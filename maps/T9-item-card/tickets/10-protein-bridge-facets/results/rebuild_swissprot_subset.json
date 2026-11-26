@@ -1,0 +1,20 @@
+{
+ "items": {
+  "rows_main_subset": 63188,
+  "rows_rebuild": 63188,
+  "equal": true
+ },
+ "facets": {
+  "rows_main_subset": 1973937,
+  "rows_rebuild": 1973937,
+  "equal": true
+ },
+ "hits": {
+  "rows_main": 2344,
+  "rows_rebuild": 577
+ },
+ "outcome": {
+  "rows_rebuild": 2741884,
+  "all_in_main": true
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "scope": "T9-10 item layer only (prot-pack recipe 3 external sections); does not edit the T1-19 registry, R6, L1, L2 or any frozen file",
+ "rule": "Standing desk authorization (human sleep period): a source whose RECORDED terms are not NC/SA/ND is ALLOW for internal non-commercial research tagged 'desk-approved, licence text not verified'; a recorded NC/SA/ND stays HOLD; T1-19 HOLD rows are quoted, not edited. The desk's 18:40Z approval named six sources (PubChem, BindingDB, STITCH, Rhea, PubChemQC, SPICE) and the 09-ticket extension covered ZINC20 and pmc-oa; the eight entries here extend the same rule and are for the desk to confirm or revoke.",
+ "registry": {
+  "goa": {
+   "l1_dataset": "source-545bc49813eb",
+   "manifest_rows": 1,
+   "recorded_values": [
+    "CC BY 4.0 (GOA/EMBL-EBI)"
+   ],
+   "recorded_where": "W1-FROZEN-MANIFEST-20261019.csv column 'license' (rows whose url contains 'goa_uniprot_gcrp.gaf')",
+   "recorded_nc_sa_nd": [],
+   "l1_schema_licence_field_in_rules": [],
+   "t1_19": {
+    "source": "source-545bc49813eb (GO)",
+    "verdict": "HOLD",
+    "tier": "T2_registry_value_only",
+    "value": "registered 'unknown'",
+    "note": "no licence text captured locally; L2 registry says 'unknown'"
+   },
+   "verdict": "ALLOW",
+   "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:goa",
+   "strictness": 2,
+   "tag": "desk-approved, licence text not verified",
+   "basis": "recorded value contains no NC/SA/ND term; licence text not verified"
+  },
+  "go-ontology": {
+   "l1_dataset": "source-545bc49813eb",
+   "manifest_rows": 1,
+   "recorded_values": [
+    "CC0 (GO)"
+   ],
+   "recorded_where": "W1-FROZEN-MANIFEST-20261019.csv column 'license' (rows whose url contains 'go.obo')",
+   "recorded_nc_sa_nd": [],
+   "l1_schema_licence_field_in_rules": [],
+   "t1_19": {
+    "source": "source-545bc49813eb (GO)",
+    "verdict": "HOLD",
+    "tier": "T2_registry_value_only",
+    "value": "registered 'unknown'",
+    "note": "no licence text captured locally; L2 registry says 'unknown'"
+   },
+   "verdict": "ALLOW",
+   "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:go-ontology",
+   "strictness": 2,
+   "tag": "desk-approved, licence text not verified",
+   "basis": "recorded value contains no NC/SA/ND term; licence text not verified"
+  },
+  "interpro": {
+   "l1_dataset": "source-1b5a15586ce7",
+   "manifest_rows": 1,
+   "recorded_values": [
+    "CC BY 4.0 (InterPro attribution)"
+   ],
+   "recorded_where": "W1-FROZEN-MANIFEST-20261019.csv column 'license' (rows whose url contains 'protein2ipr')",
+   "recorded_nc_sa_nd": [],
+   "l1_schema_licence_field_in_rules": [],
+   "t1_19": {
+    "source": "source-1b5a15586ce7 (InterPro)",
+    "verdict": "HOLD",
+    "tier": "T2_registry_value_only",
+    "value": "registered 'unknown'",
+    "note": "no licence text captured locally; L2 registry says 'unknown'"
+   },
+   "verdict": "ALLOW",
+   "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:interpro",
+   "strictness": 2,
+   "tag": "desk-approved, licence text not verified",
+   "basis": "recorded value contains no NC/SA/ND term; licence text not verified"
+  },
+  "pfam": {
+   "l1_dataset": "source-0975d15c28a0",
+   "manifest_rows": 1,
+   "recorded_values": [
+    "LGPL-ish (Pfam free, EBI terms)"
+   ],
+   "recorded_where": "W1-FROZEN-MANIFEST-20261019.csv column 'license' (rows whose url contains 'Pfam-A.regions')",
+   "recorded_nc_sa_nd": [],
+   "l1_schema_licence_field_in_rules": [],
+   "t1_19": {
+    "source": "source-0975d15c28a0 (Pfam)",
+    "verdict": "HOLD",
+    "tier": "T2_registry_value_only",
+    "value": "registered 'unknown'",
+    "note": "no licence text captured locally; L2 registry says 'unknown'"
+   },
+   "verdict": "ALLOW",
+   "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:pfam",
+   "strictness": 2,
+   "tag": "desk-approved, licence text not verified",
+   "basis": "recorded value contains no NC/SA/ND term; licence text not verified"
+  },
+  "intact": {
+   "l1_dataset": "source-1fd0ec1af2eb",
+   "manifest_rows": 1,
+   "recorded_values": [
+    "CC BY 4.0 (IntAct/IMEx)"
+   ],
+   "recorded_where": "W1-FROZEN-MANIFEST-20261019.csv column 'license' (rows whose url contains 'intact.zip')",
+   "recorded_nc_sa_nd": [],
+   "l1_schema_licence_field_in_rules": [],
+   "t1_19": {
+    "source": "source-1fd0ec1af2eb (IntAct)",
+    "verdict": "HOLD",
+    "tier": "T2_registry_value_only",
+    "value": "registered 'unknown'",
+    "note": "no licence text captured locally; L2 registry says 'unknown'"
+   },
+   "verdict": "ALLOW",
+   "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:intact",
+   "strictness": 2,
+   "tag": "desk-approved, licence text not verified",
+   "basis": "recorded value contains no NC/SA/ND term; licence text not verified"
+  },
+  "biogrid": {
+   "l1_dataset": "source-10e11a844d41",
+   "manifest_rows": 1,
+   "recorded_values": [
+    "free (BioGRID citation required)"
+   ],
+   "recorded_where": "W1-FROZEN-MANIFEST-20261019.csv column 'license' (rows whose url contains 'BIOGRID-ALL')",
+   "recorded_nc_sa_nd": [],
+   "l1_schema_licence_field_in_rules": [],
+   "t1_19": {
+    "source": "source-10e11a844d41 (BioGRID)",
+    "verdict": "HOLD",
+    "tier": "T2_registry_value_only",
+    "value": "registered 'unknown'",
+    "note": "no licence text captured locally; L2 registry says 'unknown'"
+   },
+   "verdict": "ALLOW",
+   "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:biogrid",
+   "strictness": 2,
+   "tag": "desk-approved, licence text not verified",
+   "basis": "recorded value contains no NC/SA/ND term; licence text not verified"
+  },
+  "reactome": {
+   "l1_dataset": "source-d5915ab673d7",
+   "manifest_rows": 1,
+   "recorded_values": [
+    "CC BY 4.0 (Reactome)"
+   ],
+   "recorded_where": "W1-FROZEN-MANIFEST-20261019.csv column 'license' (rows whose url contains 'all_species.3.1.sbml')",
+   "recorded_nc_sa_nd": [],
+   "l1_schema_licence_field_in_rules": [],
+   "t1_19": {
+    "source": "source-d5915ab673d7 (Reactome)",
+    "verdict": "HOLD",
+    "tier": "T2_registry_value_only",
+    "value": "registered 'unknown'",
+    "note": "no licence text captured locally; L2 registry says 'unknown'"
+   },
+   "verdict": "ALLOW",
+   "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:reactome",
+   "strictness": 2,
+   "tag": "desk-approved, licence text not verified",
+   "basis": "recorded value contains no NC/SA/ND term; licence text not verified"
+  },
+  "biolip3": {
+   "l1_dataset": "biolip3",
+   "manifest_rows": 0,
+   "recorded_values": [],
+   "recorded_where": "W1-FROZEN-MANIFEST-20261019.csv column 'license' (rows whose url contains 'BioLiP')",
+   "recorded_nc_sa_nd": [],
+   "l1_schema_licence_field_in_rules": [],
+   "t1_19": {
+    "source": "biolip3",
+    "verdict": "HOLD",
+    "tier": "T2_registry_value_only",
+    "value": "registered 'unknown'",
+    "note": "no licence text captured locally; L2 registry says 'unknown'"
+   },
+   "verdict": "ALLOW",
+   "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:biolip3",
+   "strictness": 2,
+   "tag": "desk-approved, licence text not verified",
+   "basis": "no licence value recorded for this source; T1-19 HOLD (registered 'unknown') is quoted as evidence"
+  }
+ }
+}

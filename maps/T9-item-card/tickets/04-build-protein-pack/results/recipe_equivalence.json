@@ -1,0 +1,21 @@
+{
+ "sample_items": 215040,
+ "parts": [
+  "part-00000.parquet@uniprot-swiss-prot",
+  "part-00001.parquet@uniprot-swiss-prot",
+  "part-00002.parquet@uniprot-swiss-prot",
+  "part-00121.parquet@uniprot-trembl",
+  "part-00374.parquet@uniprot-trembl",
+  "part-00011.parquet@uniprot-trembl",
+  "part-00382.parquet@uniprot-trembl",
+  "part-00235.parquet@uniprot-trembl",
+  "part-00751.parquet@uniprot-trembl",
+  "part-03044.parquet@uniprot-trembl"
+ ],
+ "prev_renderer_sha256": "26c12b7d780074dde169d4d50402edfd24f35ba07ac9f9cb0e767a8db574b1c4",
+ "current_renderer_sha256": "4fa240582ebe511b0349cd1303f6bbb02b1ee78361f94d3a89d975fb9556edd7",
+ "identical_prev_vs_current": 215040,
+ "identical_v1_vs_recipe2_with_seq": 215040,
+ "recipe2_without_seq_equals_v1_minus_sequence_lines": 215040,
+ "noseq_n": 215040
+}

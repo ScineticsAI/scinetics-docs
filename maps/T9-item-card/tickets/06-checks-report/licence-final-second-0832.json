@@ -1,0 +1,274 @@
+{
+ "check": "licence",
+ "scope": "final classes per T9-13 (user decision 2026-11-12): CLEAN_ALLOW / INTERNAL_RESEARCH_USER_APPROVED, retag tables authoritative",
+ "lines": {
+  "A": {
+   "items": 673544601,
+   "CLEAN_ALLOW": 587587054,
+   "INTERNAL_RESEARCH_USER_APPROVED": 85957547,
+   "by_dataset": {
+    "pes2o-v3": {
+     "INTERNAL_RESEARCH_USER_APPROVED": 44307295,
+     "CLEAN_ALLOW": 14752455
+    },
+    "biorxiv-abstracts-api-partial": {
+     "CLEAN_ALLOW": 104827,
+     "INTERNAL_RESEARCH_USER_APPROVED": 375876
+    },
+    "pmc-common-pile": {
+     "CLEAN_ALLOW": 11735218,
+     "INTERNAL_RESEARCH_USER_APPROVED": 2607
+    },
+    "pubmed": {
+     "INTERNAL_RESEARCH_USER_APPROVED": 39669514
+    },
+    "biorxiv-europe-pmc": {
+     "INTERNAL_RESEARCH_USER_APPROVED": 349026
+    },
+    "finefineweb": {
+     "CLEAN_ALLOW": 546735295
+    },
+    "fineweb-edu-sample-10bt": {
+     "CLEAN_ALLOW": 10195974
+    },
+    "moltextnet": {
+     "CLEAN_ALLOW": 2474586
+    },
+    "uspto-rxn-interleaved": {
+     "CLEAN_ALLOW": 1588699
+    },
+    "source-ccf889fe6089": {
+     "INTERNAL_RESEARCH_USER_APPROVED": 1253229
+    },
+    "pmc-oa-xml-txt-partial": {
+     "INTERNAL_RESEARCH_USER_APPROVED": 0
+    }
+   },
+   "basis": "recomputed: tag_class counts over 230 by_item files plus the dataset-default rows of by_dataset for datasets without by_item rows (biorxiv-europe-pmc, finefineweb, fineweb-edu-sample-10bt, moltextnet, pmc-oa-xml-txt-partial, pubmed, source-ccf889fe6089, uspto-rxn-interleaved); these are ITEMS-TABLE rows (673,544,601); the r5 ledger's item_count (628,357,032) counts chunks/records on another basis",
+   "differs_from_by_dataset_table": {},
+   "quoted_t913": {
+    "CLEAN_ALLOW": 587587054,
+    "INTERNAL_RESEARCH_USER_APPROVED": 85957547
+   }
+  },
+  "protein": {
+   "tables": [],
+   "table_files_read": 0,
+   "quoted_t913": {
+    "CLEAN_ALLOW": {
+     "items": 150006383,
+     "bytes": 215016725488
+    },
+    "INTERNAL_RESEARCH_USER_APPROVED": {
+     "items": 0
+    }
+   },
+   "source_classes": {
+    "P01": "CLEAN_ALLOW"
+   },
+   "basis": "no per-item table: pack-level class from pack_retag.json sources x item count recomputed in this run",
+   "CLEAN_ALLOW": 150006383,
+   "INTERNAL_RESEARCH_USER_APPROVED": 0,
+   "items": 150006383
+  },
+  "compound": {
+   "tables": [
+    "patch/license_retag_t913/u*.parquet"
+   ],
+   "table_files_read": 360,
+   "quoted_t913": {
+    "CLEAN_ALLOW": {
+     "items": 0
+    },
+    "INTERNAL_RESEARCH_USER_APPROVED": {
+     "items": 124664203,
+     "bytes": 96303394881,
+     "tokens_counted": 48645957065,
+     "note": "every item has a PubChem base (C01 INTERNAL_RESEARCH_USER_APPROVED)"
+    }
+   },
+   "source_classes": {
+    "C01": "INTERNAL_RESEARCH_USER_APPROVED",
+    "C02": "INTERNAL_RESEARCH_USER_APPROVED",
+    "C03": "INTERNAL_RESEARCH_USER_APPROVED",
+    "C04": "CLEAN_ALLOW",
+    "C05": "CLEAN_ALLOW",
+    "C06": "CLEAN_ALLOW",
+    "C07": "CLEAN_ALLOW"
+   },
+   "basis": "every item has the PubChem base tag (C01 INTERNAL_RESEARCH_USER_APPROVED): items = build3 items from counts.json; the retag table lists 840152 items whose facets add BindingDB-SA/STITCH terms",
+   "CLEAN_ALLOW": 0,
+   "INTERNAL_RESEARCH_USER_APPROVED": 124664203,
+   "items": 124664203,
+   "items_with_extra_research_facets": 840152
+  },
+  "gene_rna": {
+   "tables": [],
+   "table_files_read": 0,
+   "quoted_t913": {
+    "CLEAN_ALLOW": {
+     "items": 46900290,
+     "tokens_counted_gene": 318600000,
+     "tokens_estimated_rna": 20400000000
+    },
+    "INTERNAL_RESEARCH_USER_APPROVED": {
+     "items": 0
+    }
+   },
+   "source_classes": {
+    "G01": "CLEAN_ALLOW",
+    "G02": "CLEAN_ALLOW",
+    "G03": "CLEAN_ALLOW",
+    "G04": "CLEAN_ALLOW",
+    "P01": "CLEAN_ALLOW"
+   },
+   "basis": "no per-item table: pack-level class from pack_retag.json sources x item count recomputed in this run",
+   "CLEAN_ALLOW": 46900300,
+   "INTERNAL_RESEARCH_USER_APPROVED": 0,
+   "items": 46900300
+  },
+  "struct": {
+   "tables": [],
+   "table_files_read": 0,
+   "quoted_t913": {
+    "CLEAN_ALLOW": {
+     "items": 257681,
+     "tokens_counted": 3945845288
+    },
+    "INTERNAL_RESEARCH_USER_APPROVED": {
+     "items": 0
+    }
+   },
+   "source_classes": {
+    "S01": "CLEAN_ALLOW"
+   },
+   "basis": "no per-item table: pack-level class from pack_retag.json sources x item count recomputed in this run",
+   "CLEAN_ALLOW": 257681,
+   "INTERNAL_RESEARCH_USER_APPROVED": 0,
+   "items": 257681
+  },
+  "zinc": {
+   "tables": [],
+   "table_files_read": 0,
+   "quoted_t913": {
+    "CLEAN_ALLOW": {
+     "items": 0
+    },
+    "INTERNAL_RESEARCH_USER_APPROVED": {
+     "items": 1884016434,
+     "tokens_estimated": 295600000000,
+     "note": "66,186-item sample estimate from T9-09"
+    }
+   },
+   "source_classes": {
+    "L01": "INTERNAL_RESEARCH_USER_APPROVED"
+   },
+   "basis": "no per-item table: pack-level class from pack_retag.json sources x item count recomputed in this run",
+   "CLEAN_ALLOW": 0,
+   "INTERNAL_RESEARCH_USER_APPROVED": 1884016434,
+   "items": 1884016434
+  },
+  "pmc_oa": {
+   "tables": [
+    "patch/license_retag_t913/license_retag.parquet"
+   ],
+   "table_files_read": 1,
+   "quoted_t913": {
+    "CLEAN_ALLOW": {
+     "items": 114576
+    },
+    "INTERNAL_RESEARCH_USER_APPROVED": {
+     "items": 44619
+    }
+   },
+   "source_classes": {
+    "L02": "per record: CLEAN_ALLOW / INTERNAL_RESEARCH_USER_APPROVED (see class text)"
+   },
+   "basis": "recomputed from the retag table rows",
+   "CLEAN_ALLOW": 114576,
+   "INTERNAL_RESEARCH_USER_APPROVED": 44619,
+   "items": 159195
+  },
+  "small": {
+   "tables": [
+    "patch/license_retag_t913/main.parquet",
+    "patch/license_retag_t913/qm9.parquet"
+   ],
+   "table_files_read": 2,
+   "quoted_t913": {
+    "CLEAN_ALLOW": {
+     "items": 0
+    },
+    "INTERNAL_RESEARCH_USER_APPROVED": {
+     "items": 398296,
+     "bytes": 129995178
+    }
+   },
+   "source_classes": {
+    "M01": "INTERNAL_RESEARCH_USER_APPROVED",
+    "M02": "INTERNAL_RESEARCH_USER_APPROVED"
+   },
+   "basis": "recomputed from the retag table rows",
+   "CLEAN_ALLOW": 0,
+   "INTERNAL_RESEARCH_USER_APPROVED": 398296,
+   "items": 398296
+  },
+  "protv3": {
+   "tables": [
+    "patch/license_retag_t913/b*.parquet"
+   ],
+   "table_files_read": 128,
+   "quoted_t913": {
+    "CLEAN_ALLOW": {
+     "items": 63742794,
+     "bytes": 117514536679
+    },
+    "INTERNAL_RESEARCH_USER_APPROVED": {
+     "items": 61075068,
+     "bytes": 166820048477
+    }
+   },
+   "source_classes": {
+    "F01": "CLEAN_ALLOW",
+    "F02": "INTERNAL_RESEARCH_USER_APPROVED",
+    "F03": "CLEAN_ALLOW",
+    "F04": "CLEAN_ALLOW",
+    "F05": "INTERNAL_RESEARCH_USER_APPROVED",
+    "F06": "CLEAN_ALLOW",
+    "F07": "CLEAN_ALLOW",
+    "F08": "INTERNAL_RESEARCH_USER_APPROVED"
+   },
+   "basis": "research-tagged items counted from the retag tables b*.parquet (rows listing items with GOA/IntAct/BioLiP3 facets); CLEAN = v3 items (item tables, counts-protv3) minus those",
+   "INTERNAL_RESEARCH_USER_APPROVED": 61075068,
+   "CLEAN_ALLOW": 63742794,
+   "items": 124817862
+  },
+  "cellagg": {
+   "tables": [
+    "patch/license_retag_t913/items_all.parquet"
+   ],
+   "table_files_read": 1,
+   "quoted_t913": {
+    "CLEAN_ALLOW": {
+     "items": 71468,
+     "note": "ae_exp 1,810 + ae_gene 69,658 (Expression Atlas, CC BY 4.0 from the EBI page)"
+    },
+    "INTERNAL_RESEARCH_USER_APPROVED": {
+     "items": 506,
+     "note": "sra_run 506 (ENA Change-seq, unverified)"
+    }
+   },
+   "source_classes": {
+    "X01": "CLEAN_ALLOW",
+    "X02": "INTERNAL_RESEARCH_USER_APPROVED"
+   },
+   "basis": "recomputed from the retag table rows",
+   "CLEAN_ALLOW": 71468,
+   "INTERNAL_RESEARCH_USER_APPROVED": 506,
+   "items": 71974
+  }
+ },
+ "note_old_rule": "some builders still carry the old HOLD-on-NC rule in code (e.g. licreg.py in the compound and gene/RNA builders, the pmc-oa/A license_hold patch builders); the user decision (nothing is held for licence reasons) is applied through the retag tables and ledgers (A r5, gene/RNA r3), not by rebuilding",
+ "seconds": 29.2,
+ "verdict": "INFO"
+}

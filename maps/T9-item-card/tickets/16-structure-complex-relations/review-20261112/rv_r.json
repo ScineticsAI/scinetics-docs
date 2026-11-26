@@ -1,0 +1,35 @@
+{
+ "seg_files": 4392,
+ "rows_gt64_available": 0,
+ "replay": {
+  "n": 300,
+  "identical": 300,
+  "differ": 0,
+  "gt64_included": 0,
+  "coordinate_py_types": [
+   "int"
+  ],
+  "seeds": "41,42"
+ },
+ "text13": {
+  "real_hits": 0,
+  "n": 300,
+  "with_protected_text_appended_hit": 300
+ },
+ "secret_hits_all_rows": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "nonprintable_rows": 0,
+ "section_first_line_variants": [
+  [
+   "3D conformer (PubChem; computed, not measured):",
+   25456217
+  ]
+ ],
+ "coordinate_line_shape_bad_rows": 0,
+ "negative_zero_rows": 8,
+ "seconds": 199.5
+}

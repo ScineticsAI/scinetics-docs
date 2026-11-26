@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "created_at": 1792751674.3035243,
+  "task": {
+    "name": "wwpdb-explicit-ref-independent-finalizer-v1",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-16"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/wwpdb"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/input-inventory.jsonl",
+        "sha256": "cc35e405f5135b331f1b22a74805950c4fa3e301d918ca636b5b1dcceb235e94"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/ref-accessions-full-v1/manifest.jsonl",
+        "sha256": "997ebd97f1fccbad3cb5e69eb4224b627baf635a7367117852b954497ab7412c"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/ref-accessions-full-v1/summary.json",
+        "sha256": "754ca4f733eadc1d0a39ca6ac886461a30d461b0b46d7287213d54711f09f18e"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/ref-accessions-full-v1/references.jsonl"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas8/users/wzc/docs/experiments/20261023-wwpdb-explicit-accessions-finalizer/finalize.py",
+        "sha256": "3eede62175ddfe144c6b7b62c90092f548f368bfbc63038b54d8f5e61a753aa6"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "gpu_memory_mib": 0,
+    "min_cpu_cores": 1,
+    "max_cpu_cores": 1,
+    "memory_gib": 8,
+    "output_mount": "/nas/nas8",
+    "output_reserve_gib": 10,
+    "estimated_output_gib": 1,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1",
+    "argv": [
+      "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/venv/bin/python",
+      "/nas/nas8/users/wzc/docs/experiments/20261023-wwpdb-explicit-accessions-finalizer/finalize.py"
+    ],
+    "max_runtime_seconds": 14400
+  },
+  "task_sha256": "1a4ee2473d8be6c834d037805a39a92fb9d5253be6fc7e8837290b97db1a8b30",
+  "config_sha256": "a6e71ca9146ef83b8a45f9163eb8acbf8b58b652e4cb87e04acfb52805616b29",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-16",
+      "hostname": "host-10-200-1-16",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 1,
+      "host_memory_gib": 8,
+      "inputs": [
+        {
+          "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/wwpdb",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/wwpdb",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 20480,
+            "mtime_ns": 1789307068338575842,
+            "device": 53,
+            "inode": 70975489,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/input-inventory.jsonl",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/input-inventory.jsonl",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 17727801,
+            "mtime_ns": 1792739576698776606,
+            "device": 66304,
+            "inode": 189468457,
+            "is_file": true
+          },
+          "expected_sha256": "cc35e405f5135b331f1b22a74805950c4fa3e301d918ca636b5b1dcceb235e94",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/ref-accessions-full-v1/manifest.jsonl",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/ref-accessions-full-v1/manifest.jsonl",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 19024556,
+            "mtime_ns": 1792746468499775154,
+            "device": 66304,
+            "inode": 189540764,
+            "is_file": true
+          },
+          "expected_sha256": "997ebd97f1fccbad3cb5e69eb4224b627baf635a7367117852b954497ab7412c",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/ref-accessions-full-v1/summary.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/ref-accessions-full-v1/summary.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 1128,
+            "mtime_ns": 1792751580373742247,
+            "device": 66304,
+            "inode": 189546831,
+            "is_file": true
+          },
+          "expected_sha256": "754ca4f733eadc1d0a39ca6ac886461a30d461b0b46d7287213d54711f09f18e",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/ref-accessions-full-v1/references.jsonl",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/20261023_wwpdb_nonllm_v1/ref-accessions-full-v1/references.jsonl",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 3009570831,
+            "mtime_ns": 1792751580337743015,
+            "device": 66304,
+            "inode": 189540765,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/docs/experiments/20261023-wwpdb-explicit-accessions-finalizer/finalize.py",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/docs/experiments/20261023-wwpdb-explicit-accessions-finalizer/finalize.py",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 6940,
+            "mtime_ns": 1792751647840303316,
+            "device": 66305,
+            "inode": 117638526,
+            "is_file": true
+          },
+          "expected_sha256": "3eede62175ddfe144c6b7b62c90092f548f368bfbc63038b54d8f5e61a753aa6",
+          "sha256_check": "required_at_launch"
+        }
+      ],
+      "output_mount": "/nas/nas8",
+      "minimum_output_free_gib": 11,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 124,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

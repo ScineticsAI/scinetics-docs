@@ -1,0 +1,80 @@
+{
+ "items_total": {
+  "all": 150006383,
+  "note": "T9-04 coverage-final: every L1 record of Swiss-Prot and TrEMBL has a recipe-1 or recipe-2 item"
+ },
+ "candidates": {
+  "go": {
+   "uniprot-swiss-prot": {
+    "rows": 5923221,
+    "anchors": 361622,
+    "secondary_rows": 0
+   },
+   "uniprot-trembl": {
+    "rows": 554584143,
+    "anchors": 88929267,
+    "secondary_rows": 0
+   }
+  },
+  "ipr": {
+   "uniprot-swiss-prot": {
+    "rows": 5065162,
+    "anchors": 560259,
+    "secondary_rows": 0
+   },
+   "uniprot-trembl": {
+    "rows": 899843687,
+    "anchors": 123952769,
+    "secondary_rows": 0
+   }
+  },
+  "pfam": {
+   "uniprot-swiss-prot": {
+    "rows": 588849,
+    "anchors": 317731,
+    "secondary_rows": 1620
+   },
+   "uniprot-trembl": {
+    "rows": 110428342,
+    "anchors": 58636087,
+    "secondary_rows": 13357
+   }
+  },
+  "ixn": {
+   "uniprot-swiss-prot": {
+    "rows": 8479532,
+    "anchors": 76548,
+    "secondary_rows": 2631
+   },
+   "uniprot-trembl": {
+    "rows": 323321,
+    "anchors": 42244,
+    "secondary_rows": 6
+   }
+  },
+  "pw": {
+   "uniprot-swiss-prot": {
+    "rows": 440133,
+    "anchors": 39523,
+    "secondary_rows": 581
+   },
+   "uniprot-trembl": {
+    "rows": 464871,
+    "anchors": 50093,
+    "secondary_rows": 2951
+   }
+  },
+  "lig": {
+   "uniprot-swiss-prot": {
+    "rows": 691897,
+    "anchors": 22402,
+    "secondary_rows": 145
+   },
+   "uniprot-trembl": {
+    "rows": 180582,
+    "anchors": 15511,
+    "secondary_rows": 121
+   }
+  }
+ }
+}

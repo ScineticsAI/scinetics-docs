@@ -1,0 +1,35 @@
+{
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate2-20261112",
+ "reader_ops": "/nas/nas8/users/wzc/docs/maps/T2-l1-all-v3/tickets/31-combined-slot/ops",
+ "reader_module": "/nas/nas8/users/wzc/docs/maps/T2-l1-all-v3/tickets/31-combined-slot/ops/l1_v3/reader.py",
+ "reader_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate2-20261112",
+ "seed": 910001,
+ "workers": 12,
+ "threads": "none: one process per worker, pyarrow cpu/io threads = 1",
+ "items": 4500,
+ "failed": 0,
+ "seconds": 33.2,
+ "gene_builder_replay": null,
+ "by_group": {
+  "compound|pubchem-2d-sdf": {
+   "n": 1700,
+   "failed": 0,
+   "errors": {}
+  },
+  "pmc_oa|pmc-oa-xml-txt-partial": {
+   "n": 1500,
+   "failed": 0,
+   "errors": {}
+  },
+  "protein|uniprot-swiss-prot": {
+   "n": 38,
+   "failed": 0,
+   "errors": {}
+  },
+  "protein|uniprot-trembl": {
+   "n": 1262,
+   "failed": 0,
+   "errors": {}
+  }
+ }
+}

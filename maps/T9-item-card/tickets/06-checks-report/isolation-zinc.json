@@ -1,0 +1,24 @@
+{
+ "check": "isolation",
+ "line": "zinc",
+ "how": "generic hook: hold counts per split only",
+ "hold_items": 4718,
+ "hold_rows_by_split": {
+  "train": 4675,
+  "test": 19,
+  "dev": 24
+ },
+ "verdict": "PARTLY_QUOTED",
+ "note": "hold item count recomputed from the patch tables (counted); the screen results (exact/neighbour hits on samples) are quoted from the builder's Answer and its review, not re-run here",
+ "quoted_from_ticket_answer_and_review": {
+  "hold_items": 4718,
+  "protected_first_rows": 20234,
+  "also_pubchem_items": 15516,
+  "sample_bodies_screened": 1615099,
+  "sample_exact": 0,
+  "sample_neighbour": "63 + 522",
+  "full_population_molecule_screen": "not run (T9-09 Answer)",
+  "label": "QUOTED: not re-run by T9-06"
+ },
+ "hold_counts_equal_quoted": true
+}

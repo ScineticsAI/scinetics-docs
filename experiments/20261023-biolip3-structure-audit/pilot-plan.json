@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "created_at": 1792744189.3570065,
+  "task": {
+    "name": "biolip3-archive-structure-pilot-v1",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "pro5000-3"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "pro5000-nas",
+        "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files"
+      },
+      {
+        "storage_domain": "pro5000-nas",
+        "path": "/tmp/wzc_biolip3_pilot_v1.py",
+        "sha256": "1dc4829f22b540e18435ddde4f641225c1c490b328faa8738d7912a0d85e1875"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "min_cpu_cores": 1,
+    "max_cpu_cores": 1,
+    "memory_gib": 8,
+    "output_mount": "/nas/nas7",
+    "output_reserve_gib": 20,
+    "estimated_output_gib": 0.1,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/tmp",
+    "argv": [
+      "python3",
+      "/tmp/wzc_biolip3_pilot_v1.py"
+    ],
+    "max_runtime_seconds": 2400
+  },
+  "task_sha256": "9bd4a62c5969c36f3837e8535fe928ac2df3ce94632ffb88b10e789b7a8ca722",
+  "config_sha256": "a6e71ca9146ef83b8a45f9163eb8acbf8b58b652e4cb87e04acfb52805616b29",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "pro5000-3",
+      "hostname": "VM-0-11-ubuntu",
+      "pool": "pro5000",
+      "storage_domain": "pro5000-nas",
+      "gpus": [],
+      "cpu_cores": 1,
+      "host_memory_gib": 8,
+      "inputs": [
+        {
+          "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files",
+          "storage_domain": "pro5000-nas",
+          "expected_stat": {
+            "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 188416,
+            "mtime_ns": 1792572560341836547,
+            "device": 66304,
+            "inode": 103284743,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/tmp/wzc_biolip3_pilot_v1.py",
+          "storage_domain": "pro5000-nas",
+          "expected_stat": {
+            "path": "/tmp/wzc_biolip3_pilot_v1.py",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 5188,
+            "mtime_ns": 1792744171600260182,
+            "device": 64514,
+            "inode": 44338,
+            "is_file": true
+          },
+          "expected_sha256": "1dc4829f22b540e18435ddde4f641225c1c490b328faa8738d7912a0d85e1875",
+          "sha256_check": "required_at_launch"
+        }
+      ],
+      "output_mount": "/nas/nas7",
+      "minimum_output_free_gib": 20.1,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 231,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

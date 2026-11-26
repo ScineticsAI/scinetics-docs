@@ -1,0 +1,281 @@
+{
+ "line": "l14",
+ "started_utc": "2026-11-12T11:33:26Z",
+ "workers": 8,
+ "sections": {
+  "items_v4": {
+   "rows": 68671,
+   "distinct_item_id_hash": 68671,
+   "n_bytes": 181268564,
+   "n_chars": 181268564,
+   "withheld_license": 0,
+   "withheld_protected": 4274,
+   "by_license_verdict": {
+    "INTERNAL_RESEARCH_USER_APPROVED": 68671
+   },
+   "by_license_mode": {
+    "internal_research_user_approved": 68671
+   },
+   "by_split": {
+    "dev": 364,
+    "test": 324,
+    "train": 67983
+   },
+   "by_recipe_version": {
+    "4": 68671
+   },
+   "by_recipe_id": {
+    "cpd-pack": 68671
+   },
+   "columns": [
+    "item_id",
+    "logical_id",
+    "item_type",
+    "anchor_ns",
+    "anchor_value",
+    "chunk_idx",
+    "n_chunks",
+    "provenance",
+    "recipe_id",
+    "recipe_version",
+    "recipe_code_sha256",
+    "content_sha256",
+    "n_chars",
+    "n_bytes",
+    "facets_total_by_kind",
+    "facets_kept_by_kind",
+    "facets_truncated",
+    "withheld_license",
+    "evidence_best",
+    "evidence_worst",
+    "license_id",
+    "license_ids",
+    "license_verdict",
+    "license_mode",
+    "split",
+    "exposure_group",
+    "parent_ids",
+    "build_id",
+    "build_seed",
+    "l1_unit_id",
+    "l1_unit_row",
+    "n_facets",
+    "withheld_protected"
+   ]
+  },
+  "rebuild_items_vs_v4": {
+   "joined_rows": 68671,
+   "differing_content_sha256": 0,
+   "note": "items/rebuild = fresh same-code rebuild into separate files (T9-14 manifest); compared here by item_id on content_sha256"
+  },
+  "ledger": {
+   "states": {
+    "chem_ambiguous": 72798434,
+    "chem_unmapped": 91539210,
+    "pair_collapsed": 312,
+    "pair_cut_by_cap": 5628901,
+    "pair_shown": 2233623,
+    "prot_ambiguous": 166649,
+    "prot_unmapped": 12813217
+   },
+   "hc_rows": 185180346,
+   "L1_records_group": 7737384724,
+   "represented_rows": 2233935,
+   "represented_share_of_group": 0.00028871964878141943,
+   "hc_share_represented": 0.012063564240235301,
+   "statement": "cited = all 7737384724 records of the stitch group have a disposition (ledger covers the 185180346 hc rows, the rest is the below-700 / table exclusions in the ticket); represented in a body = pair_shown + pair_collapsed",
+   "below700_rows": 0
+  },
+  "tokens_quoted": {
+   "tokens": 84157420,
+   "note": "QUOTED from manifest.json (exact count by the builder with the Qwen3.5 replica tokenizer); not recounted here (n/a: 181 MB of bodies, would be cheap but the tokenizer file is the builder's)"
+  },
+  "licence": {
+   "retag_tag_class": {
+    "INTERNAL_RESEARCH_USER_APPROVED": 68671
+   },
+   "licence_use_manifest": "internal non-commercial research only",
+   "items_v4_license_verdict": {
+    "INTERNAL_RESEARCH_USER_APPROVED": 68671
+   }
+  },
+  "isolation_join": {
+   "v4_items_whose_cid_is_in_hold_list": 646,
+   "expected_from_builder": 646,
+   "note": "held items are rebuilt WITHOUT base lines (646); this join counts v4 items whose CID is in held_all_splits"
+  },
+  "isolation_bodies_secrets": {
+   "dir": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/bodies/v4",
+   "files": 360,
+   "bodies_screened": 1713,
+   "hits": {},
+   "example_item_ids": [],
+   "note": "counts and ids only; patterns = item_checks.SECRET_PATTERNS"
+  },
+  "builder_replays": [
+   {
+    "name": "check_v4",
+    "script": "14-stitch-link-facets/code/check_v4.py",
+    "args": [],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 59.3,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT check_v4.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/14-stitch-link-facets/results/check_v4.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/14-stitch-link-facets__check_v4.json"
+    ],
+    "stderr_tail": "",
+    "result_file": "/nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/14-stitch-link-facets__check_v4.json",
+    "parsed": {
+     "replay": {
+      "bodies_checked": 3359,
+      "hash_or_section_mismatch": 0,
+      "mismatching_examples": [],
+      "section_equal_to_side": 3359,
+      "dump_rule": "sha256(item_id)[:4] % 20 == 0",
+      "note": "same-code-path determinism plus an independent comparison of the section to the side table; not an independent renderer of the base facets"
+     },
+     "rebuild": {
+      "items_first": 68671,
+      "items_rebuild": 68671,
+      "differing": 0,
+      "only_in_one": 0,
+      "rebuild_files": 360,
+      "rebuild_files_newer_than_all_first_files": 360,
+      "seed_note": "the seed enters only the sha-ordered selection of non-STITCH kinds; the STITCH order is score, reviewed, accession (no seed), so this proves determinism, not seed-independence"
+     },
+     "protected": {
+      "register_keys": 68639,
+      "bodies_scanned": 68671,
+      "bodies_with_protected_key": 0,
+      "unheld_bodies_with_protected_key": 0,
+      "examples": [],
+      "held_in_changed": 646,
+      "held_bodies_with_base_lines": 0,
+      "positive_control": {
+       "planted_body_flagged": true,
+       "held_items_nonempty": true
+      }
+     },
+     "integrity": {
+      "items": 68671,
+      "unique": 68671,
+      "side_rows": 1542648,
+      "side_cids": 68671,
+      "max_protein_link_kept": 32,
+      "protein_link_kept_total": 1542648,
+      "side_rows_not_kept": 0
+     }
+    },
+    "really_read": "direct read of unit dirs and pack tables; env variable set, not used"
+   }
+  ]
+ },
+ "catalogs": {
+  "builder_replay": "none: check_v4.py reads unit directories directly (builder manifest: no L1_V3_CATALOG, units list from /nas/nas3/users/wzc/datasets/_catalog-v3-draft/units.parquet)",
+  "new_checks": "n/a (table recount only, no L1 read)"
+ },
+ "cross_checks": [
+  {
+   "name": "ledger hc rows",
+   "mine": 185180346,
+   "theirs": 185180346,
+   "source": "ledger-summary.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state chem_ambiguous",
+   "mine": 72798434,
+   "theirs": 72798434,
+   "source": "ledger-summary.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state chem_unmapped",
+   "mine": 91539210,
+   "theirs": 91539210,
+   "source": "ledger-summary.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state pair_collapsed",
+   "mine": 312,
+   "theirs": 312,
+   "source": "ledger-summary.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state pair_cut_by_cap",
+   "mine": 5628901,
+   "theirs": 5628901,
+   "source": "ledger-summary.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state pair_shown",
+   "mine": 2233623,
+   "theirs": 2233623,
+   "source": "ledger-summary.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state prot_ambiguous",
+   "mine": 166649,
+   "theirs": 166649,
+   "source": "ledger-summary.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state prot_unmapped",
+   "mine": 12813217,
+   "theirs": 12813217,
+   "source": "ledger-summary.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "items v4 rows",
+   "mine": 68671,
+   "theirs": 68671,
+   "source": "manifest.json counts.items",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "body bytes",
+   "mine": 181268564,
+   "theirs": 181268564,
+   "source": "manifest.json counts.body_bytes",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "items v4 distinct item ids (hash)",
+   "mine": 68671,
+   "theirs": 68671,
+   "source": "self",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "shown lines",
+   "mine": 1542648,
+   "theirs": 1542648,
+   "source": "ledger-summary shown_lines vs check_v4 side_rows",
+   "equal": true,
+   "note": ""
+  }
+ ],
+ "cross_checks_unequal": [],
+ "seconds": 60.6,
+ "finished_utc": "2026-11-12T11:34:26Z",
+ "annotated_after_review": "really_read and superseded_by fields added by refresh/fix_json_notes.py; no measured value changed"
+}

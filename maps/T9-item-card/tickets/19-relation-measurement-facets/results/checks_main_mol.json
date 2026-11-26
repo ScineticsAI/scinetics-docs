@@ -1,0 +1,24 @@
+{
+ "register_entries": 0,
+ "protected_keys": 68639,
+ "mol_jglaser-binding-affinity": {
+  "rendered_checked": 1265484,
+  "rendered_in_register": 0,
+  "held_records": 24215,
+  "held_flagged_by_same_check": 24215,
+  "rendered_connectivity_only_with_register": null
+ },
+ "mol_bindingdb": {
+  "rendered_checked": 144329,
+  "rendered_in_register": 0,
+  "held_records": 47265,
+  "held_flagged_by_same_check": 47265,
+  "rendered_connectivity_only_with_register": 605
+ },
+ "screen_states_in_ledgers": {
+  "jglaser-binding-affinity": {},
+  "open-alphaseq": {},
+  "protein-epistasis": {},
+  "bindingdb": {}
+ }
+}

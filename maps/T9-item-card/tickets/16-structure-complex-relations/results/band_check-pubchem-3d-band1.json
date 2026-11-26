@@ -1,0 +1,14 @@
+{
+ "dataset": "pubchem-3d",
+ "base": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/seg/conformer3d-pubchem-3d",
+ "band": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-bands-spec-20261112/seg/conformer3d-pubchem-3d-band1",
+ "modulus": 4,
+ "residue": 2,
+ "band_rows": 25461062,
+ "base_rows": 25456217,
+ "item_overlap_with_base": 0,
+ "record_overlap_with_base": 0,
+ "rows_with_wrong_residue": 0,
+ "rows_checked": 25461062,
+ "pass": true
+}

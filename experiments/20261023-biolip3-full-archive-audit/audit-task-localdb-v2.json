@@ -1,0 +1,64 @@
+{
+  "name": "biolip3-member-independent-audit-localdb-v2",
+  "kind": "cpu",
+  "authorized_nodes": [
+    "pro5000-4"
+  ],
+  "inputs": [
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files"
+    },
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files/BioLiP.txt.gz",
+      "sha256": "c92229bbc8c55c3bd84a9813c3e278ba62f4cfa44e6315cc98d9bf63ed64b6ec"
+    },
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/summary.json",
+      "sha256": "5c359326ee46ccb07757189e523557f2b621beacbb5283b89486dbc87fc695e1"
+    },
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/archives.jsonl.gz",
+      "sha256": "41adf57abd139e8a169eeb3734ef695c7a2ed8640c08d377e5a7e2468a948ad2"
+    },
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/members.jsonl.gz",
+      "sha256": "b41941922a8b7fbfcde2e51fb4072cc0825cb8d5cb92466a02449000bf00a0ce"
+    },
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/annotation-member-join.jsonl.gz",
+      "sha256": "a61b0f97efaa6928336283febc0cd50a4fff726f9c6fc0c74cd44e9b130fb1ee"
+    },
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/independent_audit_localdb.py",
+      "sha256": "01dbab3a1021052c1d2705d2e182a7db215431c2af11829a7e8c558b8f797741"
+    },
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/members.jsonl.gz",
+      "sha256": "b41941922a8b7fbfcde2e51fb4072cc0825cb8d5cb92466a02449000bf00a0ce"
+    }
+  ],
+  "gpus_per_worker": 0,
+  "gpu_memory_mib": 0,
+  "min_cpu_cores": 8,
+  "max_cpu_cores": 8,
+  "memory_gib": 32,
+  "output_mount": "/nas/nas8",
+  "output_reserve_gib": 10,
+  "estimated_output_gib": 1,
+  "workers": 1,
+  "shardable": false,
+  "cwd": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1",
+  "argv": [
+    "python3",
+    "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/independent_audit_localdb.py"
+  ],
+  "max_runtime_seconds": 28800
+}

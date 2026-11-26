@@ -1,0 +1,69 @@
+{
+ "text13": {
+  "protected_items": 166546,
+  "grams": 2769982,
+  "positive_control": {
+   "texts_tested": 300,
+   "hit_exact": 300
+  },
+  "with_real_section": {
+   "qc_b3lyp": {
+    "sections": 300,
+    "real_hits": 0,
+    "with_protected_text_appended": 300,
+    "hit_exact": 300
+   },
+   "ppi_interface": {
+    "sections": 300,
+    "real_hits": 0,
+    "with_protected_text_appended": 300,
+    "hit_exact": 300
+   },
+   "plinder_system": {
+    "sections": 300,
+    "real_hits": 0,
+    "with_protected_text_appended": 300,
+    "hit_exact": 300
+   },
+   "afdb_train": {
+    "sections": 300,
+    "real_hits": 0,
+    "with_protected_text_appended": 300,
+    "hit_exact": 300
+   },
+   "conformer3d-zinc20-3d": {
+    "sections": 300,
+    "real_hits": 0,
+    "with_protected_text_appended": 300,
+    "hit_exact": 300
+   },
+   "conformer3d-pubchem-3d": {
+    "sections": 300,
+    "real_hits": 0,
+    "with_protected_text_appended": 300,
+    "hit_exact": 300
+   }
+  }
+ },
+ "secret": {
+  "constructed_matches": 6,
+  "constructed_total": 6,
+  "real_section_matches": {
+   "qc_b3lyp": 0,
+   "ppi_interface": 0,
+   "plinder_system": 0,
+   "afdb_train": 0,
+   "conformer3d-zinc20-3d": 0,
+   "conformer3d-pubchem-3d": 0
+  }
+ },
+ "pdb": {
+  "protected_ids": 1667,
+  "constructed_protected_flagged": true,
+  "constructed_other_flagged": false
+ },
+ "molecule_register": {
+  "keys": 68639,
+  "example_key_in_register": true
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "check": "replay",
+ "line": "pmc_oa",
+ "secrets_screen": {
+  "n_bodies_screened": 1500,
+  "seed": 908155,
+  "hits_by_pattern": {},
+  "hit_item_ids": {},
+  "verdict": "PASS"
+ },
+ "seed": 908155,
+ "how": "T9-06's own A-type replay (reader.py, twice) over the line's item tables",
+ "items_replayed": 1500,
+ "population": 159195,
+ "floor_n": 1000,
+ "mismatches": 0,
+ "bad": [],
+ "seconds": 9.9,
+ "verdict": "PASS"
+}

@@ -1,0 +1,9 @@
+{
+ "check": "replay",
+ "line": "protv3",
+ "items_replayed": 250,
+ "mismatches": 0,
+ "floor_n": 1000,
+ "how": "QUOTED from the builder's Answer (T9-10 Answer: TrEMBL 150 of 150 and Swiss-Prot 100 of 100 byte-exact through reader.py (seed 20261112), base body rebuilt equal to the released hash for all 124,817,862 items); not re-run by T9-06",
+ "verdict": "QUOTED"
+}

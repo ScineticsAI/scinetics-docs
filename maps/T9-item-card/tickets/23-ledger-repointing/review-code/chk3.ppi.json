@@ -1,0 +1,11 @@
+{
+ "check": "ppi",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 7919,
+ "n_target": 600,
+ "path_split_equal": 602,
+ "unit_ok": 602,
+ "digest_equal": 602,
+ "n": 602,
+ "first_problems": []
+}

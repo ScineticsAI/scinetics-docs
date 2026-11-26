@@ -1,0 +1,6 @@
+{
+ "pcqm4mv2": 3254972,
+ "lbdd": 1584576,
+ "spice": 28897,
+ "basis": "count(distinct key) over raw rows with state ok, per source"
+}

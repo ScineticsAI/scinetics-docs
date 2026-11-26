@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "created_at": 1792781845.1703,
+  "task": {
+    "name": "afdb-original-tar-sha-independent-audit",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-16"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/source-manifest-v1.json",
+        "sha256": "211a175611cc0fb4e88137ab087179c838c983c904426749300b1e78c01f4316"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/production-v1/shards/shard-00/summary.json"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/independent_audit-v1.py",
+        "sha256": "47eb5c340212a22751ed91f7d6217431d9c80c64eb138a874b33ba274bc8f68b"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "min_cpu_cores": 4,
+    "max_cpu_cores": 4,
+    "memory_gib": 16,
+    "output_mount": "/nas/nas1",
+    "output_reserve_gib": 200,
+    "estimated_output_gib": 1,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023",
+    "argv": [
+      "/nas/nas8/users/wzc/envs/scinetics-data/bin/python",
+      "/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/independent_audit-v1.py"
+    ],
+    "max_runtime_seconds": 7200
+  },
+  "task_sha256": "a0c4b9585f8e6287f332b122910683bab9d7bd3f47978833ea08bdd3e80d5a69",
+  "config_sha256": "a6e71ca9146ef83b8a45f9163eb8acbf8b58b652e4cb87e04acfb52805616b29",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-16",
+      "hostname": "host-10-200-1-16",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 4,
+      "host_memory_gib": 16,
+      "inputs": [
+        {
+          "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1789458692961533088,
+            "device": 54,
+            "inode": 156517878,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1789458415073010594,
+            "device": 51,
+            "inode": 60227610,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1789458532427515021,
+            "device": 57,
+            "inode": 190316627,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/source-manifest-v1.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/source-manifest-v1.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 938109,
+            "mtime_ns": 1792781672039990515,
+            "device": 52,
+            "inode": 64628141,
+            "is_file": true
+          },
+          "expected_sha256": "211a175611cc0fb4e88137ab087179c838c983c904426749300b1e78c01f4316",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/production-v1/shards/shard-00/summary.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/production-v1/shards/shard-00/summary.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 355,
+            "mtime_ns": 1792781787947674779,
+            "device": 52,
+            "inode": 64691414,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/independent_audit-v1.py",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/independent_audit-v1.py",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 3070,
+            "mtime_ns": 1792781828363460100,
+            "device": 52,
+            "inode": 64628144,
+            "is_file": true
+          },
+          "expected_sha256": "47eb5c340212a22751ed91f7d6217431d9c80c64eb138a874b33ba274bc8f68b",
+          "sha256_check": "required_at_launch"
+        }
+      ],
+      "output_mount": "/nas/nas1",
+      "minimum_output_free_gib": 201,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 86,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

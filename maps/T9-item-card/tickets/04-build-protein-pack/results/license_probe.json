@@ -1,0 +1,52 @@
+{
+ "uniprot-swiss-prot": {
+  "parts_scanned": 28,
+  "parts_total": 28,
+  "records_in_parts_with_lines_rows": 575748,
+  "records_with_licence_cc_line": 575748,
+  "licence_line_texts": [
+   [
+    "Distributed under the Creative Commons Attribution (CC BY 4.0) License",
+    575748
+   ],
+   [
+    "non-homologous end joining (NHEJ) and licence HR. It then generates a",
+    6
+   ],
+   [
+    "non-homologous end joining (NHEJ) and licence HR (By similarity). It",
+    4
+   ],
+   [
+    "and licence HR. It then generates a single-stranded DNA gap via 3' to",
+    2
+   ],
+   [
+    "immunologic synapse and licences them for exocytosis. Regulates Ca(2+)-",
+    2
+   ]
+  ],
+  "records_with_NC_SA_ND_text": 0
+ },
+ "uniprot-trembl": {
+  "parts_scanned": 60,
+  "parts_total": 3323,
+  "records_in_parts_with_lines_rows": 2619469,
+  "records_with_licence_cc_line": 2619469,
+  "licence_line_texts": [
+   [
+    "Distributed under the Creative Commons Attribution (CC BY 4.0) License",
+    2619469
+   ],
+   [
+    "non-homologous end joining (NHEJ) and licence HR. It then generates a",
+    57
+   ],
+   [
+    "immunologic synapse and licences them for exocytosis. Regulates Ca(2+)-",
+    2
+   ]
+  ],
+  "records_with_NC_SA_ND_text": 0
+ }
+}

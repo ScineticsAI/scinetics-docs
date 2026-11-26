@@ -1,0 +1,58 @@
+{
+ "tamper": true,
+ "seed": 11,
+ "catalog_used": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+ "n": 50,
+ "by_stratum": {
+  "changed_new_facet_kind": {
+   "n": 20,
+   "unequal": 20
+  },
+  "candidate_only_changed": {
+   "n": 20,
+   "unequal": 20
+  },
+  "unchanged": {
+   "n": 10,
+   "unequal": 10
+  }
+ },
+ "equal": 0,
+ "unequal": 50,
+ "errors": 0,
+ "forced_protein_link_x_genes_in_sample": 20,
+ "forced_rfam_genes_in_sample": 0,
+ "failures_first5": [
+  {
+   "item_id": "B:ensembl_gene:ENSG00000101278",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000106610",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000108448",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000123965",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000113205",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true
+  }
+ ],
+ "seconds": 79.0
+}

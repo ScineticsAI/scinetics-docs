@@ -1,0 +1,226 @@
+{
+  "kind": "CPU_PREPARATION_ONLY_NOT_GPU_RESULTS",
+  "worker": "/root/structural_sidecar_cpu gpt-6.1-sol",
+  "authorization": "bus2299",
+  "gpu_started": false,
+  "paths": {
+    "recipe": "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/night-sequence/migration-cpu-r1/recipe48.candidate.json",
+    "config": "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/night-sequence/migration-cpu-r1/config48.candidate.json",
+    "entry": "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/night-sequence/migration-cpu-r1/migration_entry.py",
+    "adapter": "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/night-sequence/migration-cpu-r1/migration_adapter.py",
+    "source_workflow_executed": "/mnt/h100t-30t/users/wzc/runs/t17-12-27b-sft-20261118-r2/source/src/scinetics/train/sft/workflow.py",
+    "source_workflow_read_alias": "/mnt/h/wzc/users/wzc/runs/t17-12-27b-sft-20261118-r2/source/src/scinetics/train/sft/workflow.py",
+    "precision_helper_reference": "/nas/nas8/users/wzc/code/scinetics/src/scinetics/model/fp8_native.py",
+    "model": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-reserved-init-20261116-r1"
+  },
+  "historical_27b_measured": {
+    "run_id": "t17-12-27b-sft-20261118-r2",
+    "optimizer_steps": [
+      4,
+      13
+    ],
+    "world_size": 56,
+    "global_batch": 224,
+    "seconds": 469.54707288742065,
+    "rows": 2240,
+    "input_tokens": 436481,
+    "supervised_tokens": 171869,
+    "peak_memory_allocated_bytes": 31745388544,
+    "timing": "optimizerstep3 logthroughstep13 log; actualall56rank updates4..13",
+    "input_tokens_per_second": 929.5787902923449,
+    "supervised_tokens_per_second": 366.03145866316066
+  },
+  "historical_9b": "historical-9b.json/md;79.78–81.17k inputtok/s is fixed2048 truncated-packing hot-workset benchmark, not productionSFT baseline",
+  "support_matrix": {
+    "BF16_ZeRO3": "actual27B56rank measured;48rankA pending own acceptance",
+    "BF16_ZeRO2": "engine configuration concept supported in9B; not current27B native migration consumer",
+    "FP8_ZeRO2": "9B benchmark actual;27B SFT consumer missing integration",
+    "FP8_ZeRO3": "unverified conversion/compile/partition hooks and checkpoint restore",
+    "micro4_GA1_GCtrue": "current only exact migration shape",
+    "GCfalse": "recipe flag exists; capacity unmeasured, not selected to avoid unnecessary second variable",
+    "BF16_communication": "present9B candidate; current27B zero3 JSON leaves communication dtype default; do not silently claim pinned dtype",
+    "TE_FA3_INT8moments": "not available in current recorded H candidate; no transplant from older248320vocab runs"
+  },
+  "capacity_estimates_not_measurements": {
+    "nominal_parameters": 27000000000.0,
+    "zero2_BF16_parameter_replica_GiB": 50.29141902923584,
+    "zero2_min_partition_state_plus_parameters_48_GiB": 57.62558430433273,
+    "zero3_ideal_16byte_state_48_GiB": 8.381903171539307,
+    "limitations": "rough27B arithmetic, not actual parameter count; excludes active gathers, buffers, allocator fragmentation, activations, possible dtype differences. Old56rank measured31,745,388,544B allocated is not32768 worst-case or48rank capacity guarantee"
+  },
+  "budget": {
+    "ceiling_GPUh": 24,
+    "A_full48x1800_GPUh": 24,
+    "B_guaranteed_remaining_GPUh": 0,
+    "remaining_formula": "R=max(0,24 - A_sum(actual allocated GPU_count*inclusive seconds)/3600 - any other charged GPUh in this same window); include setup/failed tests/save/cleanup, never double-allocate",
+    "A_elapsed_status": "not measured by this worker; driver must fill real receipt, not optimistic remaining estimate",
+    "B_admission": "Only after A cleanup+RESOURCE exclusive allocation; proposed48rank cap <=75*R seconds (or small topology cap<=3600*R/gpus); include save/cleanup reserves",
+    "reserve_basis": "A request reserves600s save+30s cleanup; B durations unknown. Do not start B1 if actual remaining cap cannot cover initialization +2warmup+10measure +save+cleanup; use A timings when available, otherwise defer",
+    "examples": [
+      {
+        "A_inclusive_seconds": 1800,
+        "R_GPUh": 0,
+        "B48_seconds": 0
+      },
+      {
+        "A_inclusive_seconds": 1500,
+        "R_GPUh": 4,
+        "B48_seconds": 300
+      },
+      {
+        "A_inclusive_seconds": 1200,
+        "R_GPUh": 8,
+        "B48_seconds": 600
+      }
+    ],
+    "insufficient_next_request": "Return actual A/B GPUh ledger, checkpoint/correctness status, exact next candidate and measured initialization/update/save/cleanup durations; request a separate explicit budget/allocation only then. No automatic extraGPUh."
+  },
+  "acceptance": {
+    "comparison": "same unmodified actual SFT rows/order/labels/masks and same global192, objective normalization, optimizer/hyperparameters; exclude9B timingreader",
+    "timing": "2 warmup then10 stable optimizer updates; global consumed nonpadding attention-mask sum / max-rank synchronized elapsed; separately shifted labels!=−100 / same elapsed; sum all microsteps exactly once; never padded capacity tok/s",
+    "memory": "max across all ranks actual peak allocated AND reserved, reset at documented start; report sequence lengths from consumed batches; no extrapolated32768 claim",
+    "stability": "finite loss+grad not enough when spikes; report every update/norm and compare same-row baseline, no missing-rank prefix, native save/resume acceptance distinct from speed",
+    "promotion": "driver registers only its own actual measured configuration and limitations; this file is preparation"
+  },
+  "candidates": [
+    {
+      "order": 0,
+      "id": "A-existing-restore-gate",
+      "state": "existing_executable_exact_path_pending_actual_GPU_acceptance",
+      "settings": {
+        "world_size": 48,
+        "global_batch": 192,
+        "microbatch": 4,
+        "gradient_accumulation": 1,
+        "cutoff_len": 32768,
+        "packing": false,
+        "gradient_checkpointing": true,
+        "precision": "bf16",
+        "zero_stage": 3,
+        "learning_rate": 1e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0,
+        "optimizer": "adamw_torch",
+        "attention": "sdpa",
+        "liger": true,
+        "data": "unchanged frozen_binary_sft snapshot + labels/masks/order/cursor; hard error on overlength, never truncate"
+      },
+      "entry": "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/night-sequence/migration-cpu-r1/migration_entry.py",
+      "changes": {},
+      "purpose": "A restoration correctness; no B cards while active",
+      "stop": "existing A104→106 save→native48resume→108 save/cleanup and original inclusive allocation deadline; fail nonfinite/restore/cursor mismatch",
+      "success": "original A acceptance incl48 optimizer/master/frozen/scheduler/RNG, first rows, complete saves and released leases"
+    },
+    {
+      "order": 1,
+      "id": "B1-zero3-overlap",
+      "state": "recipe_config_supported_not_GPU_validated",
+      "settings": {
+        "world_size": 48,
+        "global_batch": 192,
+        "microbatch": 4,
+        "gradient_accumulation": 1,
+        "cutoff_len": 32768,
+        "packing": false,
+        "gradient_checkpointing": true,
+        "precision": "bf16",
+        "zero_stage": 3,
+        "learning_rate": 1e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0,
+        "optimizer": "adamw_torch",
+        "attention": "sdpa",
+        "liger": true,
+        "data": "unchanged frozen_binary_sft snapshot + labels/masks/order/cursor; hard error on overlength, never truncate"
+      },
+      "changes": {
+        "zero_optimization.overlap_comm": true
+      },
+      "entry": "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/night-sequence/migration-cpu-r1/migration_entry.py",
+      "preconditions": [
+        "A accepted and cleanup confirmed",
+        "RESOURCE new mutually exclusive allocation from remaining SAME24GPUh budget",
+        "independent run/config/output and own evidence; preserve checkpoint",
+        "test exact source/deepspeed acceptance of overlap flag with restored ZeRO3 state"
+      ],
+      "stop": "OOM/nonfinite/NCCL/restore-or-cursor mismatch, or inclusive allocation deadline; no silent fallback; original A untouched",
+      "success": "at least2 warmup+10 stable optimizer updates on same192-row ordered blocks as baseline; actual all48rank unpadded input/shift-supervised tok/s, max peak allocated/reserved, full save/cursor; improvement measured against same-data A/B baseline"
+    },
+    {
+      "order": 2,
+      "id": "B2-zero3-micro2-ga2",
+      "state": "NOT_executable_with_current_adapter_requires_bounded_delta_before_GPU",
+      "settings": {
+        "world_size": 48,
+        "global_batch": 192,
+        "microbatch": 2,
+        "gradient_accumulation": 2,
+        "cutoff_len": 32768,
+        "packing": false,
+        "gradient_checkpointing": true,
+        "precision": "bf16",
+        "zero_stage": 3,
+        "learning_rate": 1e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0,
+        "optimizer": "adamw_torch",
+        "attention": "sdpa",
+        "liger": true,
+        "data": "unchanged frozen_binary_sft snapshot + labels/masks/order/cursor; hard error on overlength, never truncate"
+      },
+      "changes": [
+        "adapter currently asserts4/1",
+        "first_rows48 grouped4 currently must become two2-row microsteps",
+        "log actual consumption per microstep and advance/save cursor192 per optimizer update",
+        "verify gradient accumulation normalization identical supervised-token objective (unequal labels per microbatch can change weighting)"
+      ],
+      "purpose": "activation-pressure fallback; same global192, not assumed faster",
+      "stop": "no GPU until delta and loss normalization reviewed; same run failures/deadline asB1",
+      "success": "same actual192 rows/labels and objective weighting; full checkpoint/resume,2 warmup+10 measured stable updates with peaks and both throughput denominators"
+    },
+    {
+      "order": 3,
+      "id": "deferred-zero2-or-fp8",
+      "state": "NOT_executable_in_migration_entry_no_GPU_in_this_pass",
+      "options": [
+        {
+          "precision": "bf16",
+          "zero_stage": 2,
+          "microbatch": 4,
+          "GA": 1,
+          "global": 192,
+          "blockers": [
+            "ZeRO3→ZeRO2 model/optimizer partition conversion not implemented",
+            "restore adapter requires fp32_partitioned_groups_flat, ds_tensor, ZeRO3 expectations; schema incompatible",
+            "replicated BF16 parameters estimated50.3GiB plus optimizer/grad partitions and activation pressure, capacity untested"
+          ]
+        },
+        {
+          "precision": "fp8 tensorwise large selected-compile compiled-norms",
+          "zero_stage": "2 or3",
+          "microbatch": 4,
+          "GA": 1,
+          "global": 192,
+          "blockers": [
+            "27B SFT workflow/migration_entry has no apply_precision hook; recipebf16 remainsBF16 regardless added arbitraryfp8 field",
+            "TorchAO/torch.compile + ZeRO3 hook/checkpoint restore compatibility untested",
+            "9B benchmark load/freeze/loss wrapper is different; importing it wholesale changes production SFT path",
+            "compiled dynamic actual SFT lengths may recompile; no fixed2048 truncation allowed",
+            "capture/restore FP32 rotary buffers and real conversion coverage require explicit integration"
+          ]
+        }
+      ],
+      "stop": "do not launch until own bounded implementation/state compatibility and separate approved remaining-budget allocation",
+      "success": "future only: matched realSFT semantic/optimizer restore and finite stable updates + input/supervised rates + memory + complete native resume"
+    }
+  ]
+}

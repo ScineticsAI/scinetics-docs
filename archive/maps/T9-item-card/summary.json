@@ -1,0 +1,18 @@
+{
+ "id": "T9",
+ "title": "benchmark 驱动的 L3 条目库与 L4 阶段1候选",
+ "status": "closed",
+ "status_text": "closed",
+ "updated": "2026-11-19T04:57:16+00:00",
+ "owner_session": null,
+ "path": "maps/T9-item-card/map.md",
+ "tickets": {
+  "open": [],
+  "claimed": [],
+  "resolved": [],
+  "other": {}
+ },
+ "driver": null,
+ "blockers": [],
+ "generated_at": "2026-11-23T16:39:14Z"
+}

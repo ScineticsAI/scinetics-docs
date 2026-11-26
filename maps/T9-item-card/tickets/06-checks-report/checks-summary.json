@@ -1,0 +1,252 @@
+{
+ "check": "summary",
+ "verdicts": {
+  "coverage": "FAIL",
+  "manifest": "FAIL",
+  "replay-A": "PASS",
+  "replay-protein": "PASS",
+  "replay-compound": "PASS",
+  "determinism": "PASS",
+  "isolation-A": "PASS",
+  "isolation-protein": "PASS",
+  "isolation-compound": "PASS",
+  "licence": "PASS",
+  "counts": "INFO",
+  "rebuild-protein": "PASS",
+  "rebuild-compound": "PASS",
+  "replay-gene_rna": "PASS",
+  "isolation-gene_rna": "PASS",
+  "licence-gene_rna": "PASS",
+  "counts-gene_rna": "INFO",
+  "replay-struct": "PASS",
+  "isolation-struct": "PASS",
+  "licence-struct": "PASS",
+  "counts-struct": "INFO",
+  "replay-zinc": "PASS",
+  "isolation-zinc": "PARTLY_QUOTED",
+  "licence-zinc": "OPEN",
+  "counts-zinc": "INFO",
+  "replay-pmc_oa": "PASS",
+  "isolation-pmc_oa": "PARTLY_QUOTED",
+  "licence-pmc_oa": "OPEN",
+  "counts-pmc_oa": "INFO",
+  "replay-small": "QUOTED",
+  "isolation-small": "PARTLY_QUOTED",
+  "licence-small": "OPEN",
+  "counts-small": "INFO",
+  "replay-protv3": "QUOTED",
+  "isolation-protv3": "PARTLY_QUOTED",
+  "counts-protv3": "INFO",
+  "replay-cellagg": "QUOTED",
+  "isolation-cellagg": "PARTLY_QUOTED",
+  "counts-cellagg": "INFO"
+ },
+ "rows": [
+  [
+   "coverage",
+   "FAIL",
+   "lines A:PASS(diff 0),protein:PASS(diff 0),compound:PASS(diff 0),gene_rna:PASS(diff 0),struct:PASS(diff 0),zinc:PASS(diff 0),pmc_oa:PASS(diff 0),small:PASS(diff 0),protv3:PASS(diff 0),cellagg:PASS(diff 0); global referenced 5.252% not covered 17.900% of 75,613,866,371"
+  ],
+  [
+   "manifest",
+   "FAIL",
+   ""
+  ],
+  [
+   "replay-A",
+   "PASS",
+   "n=12000 mismatches=0 (floor n 2000)"
+  ],
+  [
+   "replay-protein",
+   "PASS",
+   "n=1450 mismatches=0 (floor n 1000)"
+  ],
+  [
+   "replay-compound",
+   "PASS",
+   "n=1848 mismatches=0 (floor n 1000)"
+  ],
+  [
+   "determinism",
+   "PASS",
+   ""
+  ],
+  [
+   "isolation-A",
+   "PASS",
+   ""
+  ],
+  [
+   "isolation-protein",
+   "PASS",
+   ""
+  ],
+  [
+   "isolation-compound",
+   "PASS",
+   ""
+  ],
+  [
+   "licence",
+   "PASS",
+   ""
+  ],
+  [
+   "counts",
+   "INFO",
+   ""
+  ],
+  [
+   "rebuild-protein",
+   "PASS",
+   ""
+  ],
+  [
+   "rebuild-compound",
+   "PASS",
+   ""
+  ],
+  [
+   "replay-gene_rna",
+   "PASS",
+   "n=2700 mismatches=0 (floor n 1000)"
+  ],
+  [
+   "isolation-gene_rna",
+   "PASS",
+   ""
+  ],
+  [
+   "licence-gene_rna",
+   "PASS",
+   ""
+  ],
+  [
+   "counts-gene_rna",
+   "INFO",
+   ""
+  ],
+  [
+   "replay-struct",
+   "PASS",
+   "n=1168 mismatches=0 (floor n 1000)"
+  ],
+  [
+   "isolation-struct",
+   "PASS",
+   ""
+  ],
+  [
+   "licence-struct",
+   "PASS",
+   ""
+  ],
+  [
+   "counts-struct",
+   "INFO",
+   ""
+  ],
+  [
+   "replay-zinc",
+   "PASS",
+   "n=3000 mismatches=0 (floor n 1000)"
+  ],
+  [
+   "isolation-zinc",
+   "PARTLY_QUOTED",
+   ""
+  ],
+  [
+   "licence-zinc",
+   "OPEN",
+   ""
+  ],
+  [
+   "counts-zinc",
+   "INFO",
+   ""
+  ],
+  [
+   "replay-pmc_oa",
+   "PASS",
+   "n=1500 mismatches=0 (floor n 1000)"
+  ],
+  [
+   "isolation-pmc_oa",
+   "PARTLY_QUOTED",
+   ""
+  ],
+  [
+   "licence-pmc_oa",
+   "OPEN",
+   ""
+  ],
+  [
+   "counts-pmc_oa",
+   "INFO",
+   ""
+  ],
+  [
+   "replay-small",
+   "QUOTED",
+   "n=33949 mismatches=0 (floor n 1000)"
+  ],
+  [
+   "isolation-small",
+   "PARTLY_QUOTED",
+   ""
+  ],
+  [
+   "licence-small",
+   "OPEN",
+   ""
+  ],
+  [
+   "counts-small",
+   "INFO",
+   ""
+  ],
+  [
+   "replay-protv3",
+   "QUOTED",
+   "n=250 mismatches=0 (floor n 1000)"
+  ],
+  [
+   "isolation-protv3",
+   "PARTLY_QUOTED",
+   ""
+  ],
+  [
+   "licence-protv3",
+   "MISSING",
+   ""
+  ],
+  [
+   "counts-protv3",
+   "INFO",
+   ""
+  ],
+  [
+   "replay-cellagg",
+   "QUOTED",
+   "n=18000 mismatches=0 (floor n 1000)"
+  ],
+  [
+   "isolation-cellagg",
+   "PARTLY_QUOTED",
+   ""
+  ],
+  [
+   "licence-cellagg",
+   "MISSING",
+   ""
+  ],
+  [
+   "counts-cellagg",
+   "INFO",
+   ""
+  ]
+ ],
+ "built_at": "2026-11-12T08:53:31Z"
+}

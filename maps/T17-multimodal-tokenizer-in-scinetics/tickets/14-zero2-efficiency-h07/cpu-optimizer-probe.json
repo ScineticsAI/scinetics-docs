@@ -1,0 +1,10 @@
+{
+  "state": "CPU_ADAM_STEP_PASS",
+  "wall_seconds": 69.41652917861938,
+  "cpu_seconds": 67.089647,
+  "compiler_cpu_seconds": 59.636941,
+  "parameter_mean": 0.9999903440475464,
+  "torch": "2.8.0+cu128",
+  "cuda_home": "/usr/local/cuda-12.8",
+  "time": 1794991572.764019
+}

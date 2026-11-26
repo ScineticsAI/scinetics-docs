@@ -1,0 +1,15 @@
+{
+  "state": "CPU_CONVERTED_NOT_GPU_VALIDATED",
+  "source": "/mnt/h100t-30t/users/wzc/runs/t17-12-27b-sft-20261118-r2/model/checkpoint-104/global_step104",
+  "target": "/mnt/h100t-30t/users/wzc/runs/t17-12-migration-cpu-r1/rank0-sample.partial",
+  "old_world": 56,
+  "new_world": 48,
+  "complete_ranks": 1,
+  "groups": 2,
+  "global_steps": 104,
+  "global_samples_preserved": 23296,
+  "elapsed": 60.893585443496704,
+  "maxrss_kib": 16591048,
+  "partial": true,
+  "usable_for_training": false
+}

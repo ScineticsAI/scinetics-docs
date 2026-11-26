@@ -1,0 +1,857 @@
+{
+ "rows": [
+  4763030,
+  4296240,
+  4543865
+ ],
+ "catalog_records": 4763030,
+ "uri_shapes": [
+  [
+   "extracted tree",
+   "source-empty-structure",
+   2
+  ],
+  [
+   "extracted tree",
+   "source-status-marker",
+   438328
+  ],
+  [
+   "extracted tree",
+   "structure",
+   1965363
+  ],
+  [
+   "inside zip",
+   "source-empty-structure",
+   1
+  ],
+  [
+   "inside zip",
+   "source-status-marker",
+   237144
+  ],
+  [
+   "other",
+   "structure",
+   2122192
+  ]
+ ],
+ "seg1_values_top": [
+  [
+   "",
+   2122192
+  ],
+  [
+   "ppi_10A",
+   994543
+  ],
+  [
+   "ppi_6A",
+   915143
+  ],
+  [
+   "pdb_redo_ppi_10A",
+   494007
+  ],
+  [
+   "ppi_10A.zip!",
+   85751
+  ],
+  [
+   "ppi_6A.zip!",
+   84821
+  ],
+  [
+   "pdb_redo_ppi_10A.zip!",
+   66573
+  ]
+ ],
+ "example_zip_uri_shape": [
+  [
+   "ppi_10A.zip!/XX/F"
+  ],
+  [
+   "ppi_10A.zip!/XX/F"
+  ],
+  [
+   "ppi_10A.zip!/XX/F"
+  ]
+ ],
+ "example_variantless_shape": [
+  [
+   "pf/8pfc_F_N.pdb"
+  ],
+  [
+   "u6/7u67_A_F.pdb"
+  ],
+  [
+   "tq/6tqn_S_Y.pdb"
+  ]
+ ],
+ "tree_rows": 2403693,
+ "non_tree_rows": 2359337,
+ "non_tree_by_kind": [
+  [
+   "source-empty-structure",
+   1
+  ],
+  [
+   "source-status-marker",
+   237144
+  ],
+  [
+   "structure",
+   2122192
+  ]
+ ],
+ "non_tree_with_same_filename_in_tree": [
+  [
+   "source-empty-structure",
+   1
+  ],
+  [
+   "source-status-marker",
+   219164
+  ],
+  [
+   "structure",
+   1965363
+  ]
+ ],
+ "non_tree_without_same_filename_in_tree": [
+  [
+   "source-status-marker",
+   17980
+  ],
+  [
+   "structure",
+   156829
+  ]
+ ],
+ "in_tree_duplicate_extra_rows": 219165,
+ "in_tree_dup_groups_with_differing_content": 0,
+ "compose_dup_dropped": 219165,
+ "seg": {
+  "rows": 215271,
+  "distinct": 215271,
+  "text_or_counts_differ": 0,
+  "not_in_mine": 0,
+  "base_hash_or_item_mismatch": 0,
+  "split_mismatch": 0,
+  "in_hold": 0,
+  "in_protected": 0
+ },
+ "expected_entries": 215271,
+ "expected_missing_from_seg": 0,
+ "seg_unexpected": 0,
+ "entries_no_item": 581,
+ "entries_held_or_protected(control)": 1445,
+ "held_with_seg(control)": 0,
+ "my_ledger_tree_states": {
+  "1": 1820637,
+  "3": 8153,
+  "4": 353138,
+  "2": 2600
+ },
+ "worker_ledger": {
+  "1": 1820637,
+  "2": 2600,
+  "3": 8153,
+  "4": 353138,
+  "6": 2578502
+ },
+ "worker_ledger_rows_distinct": [
+  4763030,
+  4296240
+ ],
+ "worker_ledger_keys_not_in_L1": 0,
+ "L1_keys_not_in_worker_ledger": 0,
+ "disagreement_examples(mine,worker)": {
+  "(4, 1)": [
+   [
+    "2de67735/records/part-00000.parquet#2381",
+    "7QHM",
+    "ppi_10A",
+    "P",
+    "U",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#2381",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#2637",
+    "4DR2",
+    "ppi_10A",
+    "I",
+    "J",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#2637",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#2171",
+    "8DR7",
+    "ppi_10A",
+    "A",
+    "D",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#2171",
+    false,
+    false,
+    true
+   ]
+  ],
+  "(1, 4)": [
+   [
+    "a2de67735/records/part-00001.parquet#303",
+    "2AXT",
+    "ppi_10A",
+    "D",
+    "L",
+    "structure",
+    1,
+    "a2de67735/records/part-00001.parquet#303",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#4564",
+    "1ZZD",
+    "ppi_10A",
+    "A",
+    "B",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#4564",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#5709",
+    "8DR0",
+    "ppi_10A",
+    "D",
+    "H",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#5709",
+    false,
+    false,
+    true
+   ]
+  ],
+  "(3, 1)": [
+   [
+    "2de67735/records/part-00000.parquet#2390",
+    "7DRW",
+    "ppi_10A",
+    "D",
+    "L",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#2390",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#4066",
+    "3ZZQ",
+    "ppi_10A",
+    "A",
+    "C",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#4066",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00001.parquet#2378",
+    "3MG7",
+    "pdb_redo_ppi_10A",
+    "L",
+    "W",
+    "structure",
+    1,
+    "2de67735/records/part-00001.parquet#2378",
+    false,
+    false,
+    true
+   ]
+  ],
+  "(2, 1)": [
+   [
+    "2de67735/records/part-00000.parquet#3686",
+    "5WC3",
+    "ppi_10A",
+    "E",
+    "F",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#3686",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#3019",
+    "4WCF",
+    "ppi_10A",
+    "A",
+    "B",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#3019",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#1518",
+    "8DRS",
+    "ppi_10A",
+    "A",
+    "B",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#1518",
+    false,
+    false,
+    true
+   ]
+  ],
+  "(1, 3)": [
+   [
+    "4a2de67735/records/part-00002.parquet#82",
+    "6TY1",
+    "pdb_redo_ppi_10A",
+    "D",
+    "G",
+    "structure",
+    1,
+    "4a2de67735/records/part-00002.parquet#82",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#4683",
+    "2AXY",
+    "ppi_10A",
+    "A",
+    "D",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#4683",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#3573",
+    "1BJQ",
+    "ppi_10A",
+    "B",
+    "G",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#3573",
+    false,
+    false,
+    true
+   ]
+  ],
+  "(3, 4)": [
+   [
+    "2de67735/records/part-00000.parquet#4139",
+    "7DR1",
+    "ppi_10A",
+    "A",
+    "F",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#4139",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#3182",
+    "6UQ0",
+    "ppi_10A",
+    "A",
+    "I",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#3182",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#4409",
+    "7ZZQ",
+    "ppi_10A",
+    "B",
+    "W",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#4409",
+    false,
+    false,
+    true
+   ]
+  ],
+  "(2, 4)": [
+   [
+    "2de67735/records/part-00000.parquet#6167",
+    "5WCU",
+    "ppi_10A",
+    "L",
+    "O",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#6167",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#6414",
+    "1M2W",
+    "ppi_10A",
+    "A",
+    "B",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#6414",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#4020",
+    "2AXT",
+    "ppi_10A",
+    "m",
+    "t",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#4020",
+    false,
+    false,
+    true
+   ]
+  ],
+  "(1, 2)": [
+   [
+    "2de67735/records/part-00000.parquet#1488",
+    "7QH0",
+    "ppi_10A",
+    "A",
+    "B",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#1488",
+    false,
+    false,
+    true
+   ],
+   [
+    "2de67735/records/part-00000.parquet#2050",
+    "8UQ9",
+    "ppi_10A",
+    "A",
+    "a",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#2050",
+    false,
+    false,
+    true
+   ],
+   [
+    "a2de67735/records/part-00002.parquet#613",
+    "4PC1",
+    "pdb_redo_ppi_10A",
+    "B",
+    "C",
+    "structure",
+    1,
+    "a2de67735/records/part-00002.parquet#613",
+    false,
+    false,
+    true
+   ]
+  ],
+  "(4, 3)": [
+   [
+    "2de67735/records/part-00000.parquet#4635",
+    "4DR5",
+    "ppi_10A",
+    "M",
+    "U",
+    "structure",
+    1,
+    "2de67735/records/part-00000.parquet#4635",
+    false,
+    false,
+    true
+   ]
+  ],
+  "(4, 2)": [
+   [
+    "2de67735/records/part-00001.parquet#1935",
+    "7Y6J",
+    "ppi_6A",
+    "A",
+    "B",
+    "structure",
+    1,
+    "2de67735/records/part-00001.parquet#1935",
+    false,
+    false,
+    true
+   ]
+  ]
+ },
+ "debug_7QHM": [
+  [
+   58,
+   "ppi_10A",
+   "N",
+   "V",
+   "records/part-00001.parquet#967",
+   "structure",
+   1
+  ],
+  [
+   59,
+   "ppi_10A",
+   "N",
+   "X",
+   "ecords/part-00000.parquet#1441",
+   "structure",
+   1
+  ],
+  [
+   60,
+   "ppi_10A",
+   "N",
+   "Z",
+   "records/part-00001.parquet#214",
+   "structure",
+   1
+  ],
+  [
+   61,
+   "ppi_10A",
+   "O",
+   "P",
+   "ecords/part-00000.parquet#6474",
+   "structure",
+   1
+  ],
+  [
+   62,
+   "ppi_10A",
+   "O",
+   "Q",
+   "ecords/part-00000.parquet#4273",
+   "structure",
+   1
+  ],
+  [
+   63,
+   "ppi_10A",
+   "O",
+   "S",
+   "/records/part-00000.parquet#77",
+   "structure",
+   1
+  ],
+  [
+   64,
+   "ppi_10A",
+   "O",
+   "T",
+   "ecords/part-00001.parquet#1017",
+   "structure",
+   1
+  ],
+  [
+   65,
+   "ppi_10A",
+   "O",
+   "U",
+   "ecords/part-00000.parquet#2238",
+   "structure",
+   1
+  ],
+  [
+   66,
+   "ppi_10A",
+   "O",
+   "V",
+   "records/part-00000.parquet#577",
+   "structure",
+   4
+  ],
+  [
+   67,
+   "ppi_10A",
+   "O",
+   "X",
+   "ecords/part-00000.parquet#2348",
+   "structure",
+   1
+  ],
+  [
+   68,
+   "ppi_10A",
+   "O",
+   "Z",
+   "ecords/part-00001.parquet#1344",
+   "structure",
+   1
+  ],
+  [
+   69,
+   "ppi_10A",
+   "P",
+   "Q",
+   "ecords/part-00000.parquet#4901",
+   "structure",
+   1
+  ],
+  [
+   70,
+   "ppi_10A",
+   "P",
+   "R",
+   "ecords/part-00000.parquet#5086",
+   "structure",
+   1
+  ],
+  [
+   "n",
+   190,
+   "1111111111411111111111114111114114141111114111111114111411111111114111111111111411444111441111111111141444444444444444444444444444444444444444444444444444444444444444444444444444444444444444"
+  ]
+ ],
+ "entries_where_text_from_worker_state1_rows_differs_from_seg_text": 25887,
+ "mis_examples": [
+  "150L",
+  "168L",
+  "1A1B"
+ ],
+ "entries_where_state1_count_ne_min64_n": 25833,
+ "dbg_150L": {
+  "rows": [
+   [
+    "735/records/part-00001.parquet#303",
+    "pdb_redo_ppi_10A",
+    "A",
+    "B",
+    "structure",
+    " interface residues, 391 atoms",
+    4
+   ],
+   [
+    "35/records/part-00001.parquet#2238",
+    "pdb_redo_ppi_10A",
+    "A",
+    "C",
+    "structure",
+    " interface residues, 835 atoms",
+    1
+   ],
+   [
+    "67735/records/part-00001.parquet#9",
+    "pdb_redo_ppi_10A",
+    "B",
+    "C",
+    "structure",
+    " interface residues, 358 atoms",
+    1
+   ],
+   [
+    "35/records/part-00000.parquet#2171",
+    "pdb_redo_ppi_10A",
+    "B",
+    "D",
+    "structure",
+    " interface residues, 773 atoms",
+    1
+   ],
+   [
+    "35/records/part-00000.parquet#3246",
+    "pdb_redo_ppi_10A",
+    "C",
+    "D",
+    "structure",
+    " interface residues, 430 atoms",
+    1
+   ],
+   [
+    "35/records/part-00000.parquet#2586",
+    "ppi_10A",
+    "A",
+    "B",
+    "structure",
+    " interface residues, 397 atoms",
+    1
+   ],
+   [
+    "735/records/part-00000.parquet#284",
+    "ppi_10A",
+    "A",
+    "C",
+    "structure",
+    " interface residues, 757 atoms",
+    1
+   ],
+   [
+    "35/records/part-00000.parquet#4041",
+    "ppi_10A",
+    "B",
+    "C",
+    "structure",
+    " interface residues, 353 atoms",
+    1
+   ]
+  ],
+  "seg": " atoms\n- ppi_6A: chains A+B: 8 + 7 interface residues, 114 atoms\n- ppi_6A: chains A+C: 19 + 24 interface residues, 351 atoms\n- ppi_6A: chains B+C: 5 + 4 interface residues, 73 atoms\n- ppi_6A: chains B+D: 25 + 17 interface residues, 352 atoms\n- ppi_6A: chains C+D: 6 + 8 interface residues, 109 atoms\n",
+  "all_rows_in_t": [
+   [
+    "aeabc1fc194a2de67735/records/part-00001.parquet#303",
+    "pdb_redo_ppi_10A",
+    "A",
+    "B",
+    "structure"
+   ],
+   [
+    "aeabc1fc194a2de67735/records/part-00001.parquet#2238",
+    "pdb_redo_ppi_10A",
+    "A",
+    "C",
+    "structure"
+   ],
+   [
+    "aeabc1fc194a2de67735/records/part-00001.parquet#9",
+    "pdb_redo_ppi_10A",
+    "B",
+    "C",
+    "structure"
+   ],
+   [
+    "aeabc1fc194a2de67735/records/part-00000.parquet#2171",
+    "pdb_redo_ppi_10A",
+    "B",
+    "D",
+    "structure"
+   ],
+   [
+    "aeabc1fc194a2de67735/records/part-00000.parquet#3246",
+    "pdb_redo_ppi_10A",
+    "C",
+    "D",
+    "structure"
+   ],
+   [
+    "aeabc1fc194a2de67735/records/part-00000.parquet#2586",
+    "ppi_10A",
+    "A",
+    "B",
+    "structure"
+   ],
+   [
+    "aeabc1fc194a2de67735/records/part-00000.parquet#284",
+    "ppi_10A",
+    "A",
+    "C",
+    "structure"
+   ],
+   [
+    "aeabc1fc194a2de67735/records/part-00000.parquet#4041",
+    "ppi_10A",
+    "B",
+    "C",
+    "structure"
+   ]
+  ]
+ },
+ "ledger_state_disagreements_tree_rows(mine,worker)": [
+  [
+   4,
+   1,
+   1047
+  ],
+  [
+   1,
+   4,
+   1192
+  ],
+  [
+   3,
+   1,
+   170
+  ],
+  [
+   2,
+   1,
+   25
+  ],
+  [
+   1,
+   3,
+   16
+  ],
+  [
+   3,
+   4,
+   20
+  ],
+  [
+   2,
+   4,
+   3
+  ],
+  [
+   1,
+   2,
+   7
+  ],
+  [
+   4,
+   3,
+   1
+  ],
+  [
+   4,
+   2,
+   1
+  ]
+ ],
+ "non_ent_rows_state": {
+  "6": 2578502
+ },
+ "structure_rows_total": 4087555,
+ "structure_rows_state1": 20277859,
+ "marker_rows_total": 675475,
+ "marker_rows_state1": 216886,
+ "distinct_pdb_ids_in_L1_ppiref": 217924,
+ "seconds": 43.6
+}

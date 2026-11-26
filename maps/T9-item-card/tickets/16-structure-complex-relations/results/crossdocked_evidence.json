@@ -1,0 +1,18 @@
+{
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft/units.parquet",
+ "units": 10384,
+ "records": 97169633,
+ "by_type": {
+  "sdf|docked_pose": 95796164,
+  "sdf|minimised_pose": 1260524,
+  "sdf-v2000-source-literal|other_sdf": 21379,
+  "structure|crystal_ligand": 42484,
+  "structure|crystal_receptor": 49082
+ },
+ "distinct_pdb_ids": 23909,
+ "in_struct_pack_items": 23854,
+ "protected_ids_total": 1667,
+ "protected_ids_hit_in_crossdocked": 94,
+ "records_with_protected_rec_or_lig_pdb": 1320614,
+ "generated_share": 0.998837651264979
+}

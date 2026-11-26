@@ -1,0 +1,56 @@
+dataset_id,name,status,status_code,inventory_inputs,catalog_units,catalog_records,scope_note,evidence
+alphafold-47-proteomes,AlphaFold 47 蛋白组,已退出,RETIRED,769,0,0,按用户要求退出；两组对应四处工作目录均已删除，当前目录索引已撤下。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+alphafold-original-archives,AlphaFold 原始归档分片,已退出,RETIRED,142,0,0,按用户要求退出；两组对应四处工作目录均已删除，当前目录索引已撤下。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+bern2,BERN2 资源包,已完成,GROUP_PASS,1,907,713324085,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-bern2-closure-20261103-night/group-verification.json
+bindingdb,BindingDB,已完成,GROUP_PASS,2,1,3237052,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-bindingdb-closure-20261102/group-verification.json
+biolip3,BioLiP3,已完成,GROUP_PASS,1,1981,2764989,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-biolip-root-coverage-20261103/group-verification.json
+biorxiv-abstracts-api-partial,bioRxiv 官方 API 摘要快照,已完成,GROUP_PASS,308,17,480700,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-biorxiv-api-closure-20261103/group-verification.json
+biorxiv-europe-pmc,bioRxiv / Europe PMC,已完成,GROUP_PASS,3,700,349422,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-biorxiv-epmc-20261102/group-verification.json
+biorxiv-europepmc-benchmark-probe,Europe PMC bioRxiv API 基准探针,已完成,GROUP_PASS,1,23,10082,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-biorxiv-probe-closure-20261103/group-verification.json
+crossdocked2020-v1-3,CrossDocked2020 v1.3,已完成,GROUP_PASS,5257,3215321,426049339,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-crossdocked-archive-coverage-20261103/group-verification.json
+crossdocked2020-v1-3--ppiref,CrossDocked + PPIRef 混合批次,已完成,GROUP_PASS,32,166725,447299,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-mixed-crossdocked-closure-20261103/group-verification.json
+finefineweb,FineFineWeb,已完成,GROUP_PASS,5220,5220,521777947,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-small-gaps-20261103/finefineweb/group-verification.json
+fineweb-edu-sample-10bt,FineWeb-Edu sample-10BT,完成·继承旧验收,INHERITED_PASS,14,14,9672101,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+jglaser-binding-affinity,jglaser/binding_affinity,完成·继承旧验收,INHERITED_PASS,2,2,3673458,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+lbdd,LBDD,已完成,GROUP_PASS,1,11,3522714,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-lbdd-adapt-20261103/group-verification.json
+moltextnet,MolTextNet,完成·继承旧验收,INHERITED_PASS,2,1,2474584,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+nas4-supplemental,NAS4 核酸补充来源（聚合组）,已完成,GROUP_PASS,19415,19414,54719050045,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-nas4-supplemental-quality-acceptance-20261104/group-verification.json
+open-alphaseq,Open-AlphaSeq,完成·继承旧验收,INHERITED_PASS,18,18,3411816,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+pcqm4mv2,PCQM4Mv2,已完成,GROUP_PASS,2,1,3378606,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-pcqm4mv2-closure-20261102/group-verification.json
+pdbbind,PDBbind v2020,已完成,GROUP_PASS,1,77796,595652,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-pdbbind-index-20261102/group-verification.json
+pes2o-v3,PES2O-v3,已完成,GROUP_PASS,137,196,45200821,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-pes2o-closure-20261102/group-verification.json
+pmc-common-pile,PMC / Common Pile,完成·继承旧验收,INHERITED_PASS,34,34,8137734,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+pmc-oa-xml-txt-partial,PMC OA XML/TXT 部分采集,已完成,GROUP_PASS,17,21,318669,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-pmc-closure-20261103-night/group-verification.json
+ppiref,PPIRef,已完成,GROUP_PASS,231,4087786,4543865,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-ppiref-closure-v2-20261103/group-verification.json
+protein-epistasis,Protein Epistasis,已完成,GROUP_PASS,1,4490,3971087,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-protein-epistasis-closure-20261103/group-verification.json
+proteina-training-index,Proteina 官方训练索引,已完成,GROUP_PASS,1,5,67401532,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-proteina-closure-20261102/group-verification.json
+pubchem-2d-sdf,PubChem 全量 2D SDF,已完成,GROUP_PASS,703,722,250519304,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-small-gaps-20261103/pubchem-2d-sdf/group-verification.json
+pubchem-3d,PubChem 3D 单构象,已完成,GROUP_PASS,8987,14911,213925294,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-small-gaps-20261103/pubchem-3d/group-verification.json
+pubchem-cid,PubChem CID 辅助表,已完成,GROUP_PASS,12,12,1335098764,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-cid-closure-20261103/group-verification.json
+pubchem-description-text,PubChem 描述文本,已完成,GROUP_PASS,2,431,430202,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-pubchem-description-20261102/group-verification.json
+pubchem-monthly-sdf,PubChem 月度 SDF,完成·继承旧验收,INHERITED_PASS,245,484,318528,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+pubchemqc-jcim2017-b3lyp,PubChemQC JCIM2017 B3LYP,已完成,GROUP_PASS,76,49,3982424,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-pubchemqc-closure-20261103-night/group-verification.json
+pubmed,PubMed,已完成,GROUP_PASS,2596,3232,90762832,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-pubmed-closure-20261102/group-verification.json
+rna-ensembles,RNA Ensembles,已完成,GROUP_PASS,1,364,37888389,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-rna-ensembles-closure-20261103/group-verification.json
+source-0975d15c28a0,Pfam 38.2,已完成,GROUP_PASS,7,7,129443437,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-pfam-20261102/group-verification.json
+source-10e11a844d41,BioGRID MITAB 5.0.262,已完成,GROUP_PASS,1,1,2950299,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-biogrid-20261102/group-verification.json
+source-1b5a15586ce7,InterPro,已完成,GROUP_PASS,2,244,904963773,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-interpro-closure-20261103/group-verification.json
+source-1fd0ec1af2eb,IntAct,已完成,GROUP_PASS,2,4,2962608,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-intact-closure-20261103/group-verification.json
+source-2057c99a8d47,BioMatrix SFT 原生来源,完成·继承旧验收,INHERITED_PASS,47,47,23592042,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+source-3361f6950cf1,PLINDER,完成·继承旧验收,INHERITED_PASS,2891,2891,1238576187,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+source-42887feb0c12,bioRxiv API + MoleculeNet 混合批次,已完成,GROUP_PASS,1,15,763520,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-biorxiv-moleculenet-closure-20261103/group-verification.json
+source-541cbb704438,ProteinGym,已完成,GROUP_PASS,37,12070,76409032,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-proteingym-closure-20261103-night/group-verification.json
+source-545bc49813eb,GO / GOA,已完成,GROUP_PASS,5,402,1259666838,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-go-closure-20261103/group-verification.json
+source-88504af8f2ce,BioMatrix / MegaScience 等 11 来源混合批次,已完成,GROUP_PASS,1,16,261412,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-mixed30-adapt-20261103/group-verification.json
+source-995e05b92c35,SPICE 补充目录,已完成,GROUP_PASS,16,16,113986,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-spice-closure-20261103/group-verification.json
+source-ccf889fe6089,MegaScience,完成·继承旧验收,INHERITED_PASS,1,1,1253230,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+source-d5915ab673d7,Reactome,已完成,GROUP_PASS,3,66,18269023,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-reactome-adapt-20261103/group-verification.json
+stitch,STITCH,已完成,GROUP_PASS,8,129,7737384724,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-stitch-sharded-20261103/group-verification.json
+uniprot-swiss-prot,UniProt Swiss-Prot,完成·继承旧验收,INHERITED_PASS,2,2,1151496,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+uniprot-trembl,UniProt TrEMBL,完成·继承旧验收,INHERITED_PASS,22,22,298861270,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+uniref50,UniRef50,完成·继承旧验收,INHERITED_PASS,2,2,77680054,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+uspto-rxn-interleaved,USPTO RXN Interleaved,完成·继承旧验收,INHERITED_PASS,5,4,1588709,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+w1-nonprotein,W1 非蛋白来源（聚合组）,已完成,GROUP_PASS,166,30003,391908169,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-w1-closure-20261103-night/group-verification.json
+wwpdb-mmcif,wwPDB mmCIF,已完成,GROUP_PASS,186,259351,268332,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-wwpdb-closure-20261102/group-verification.json
+zinc20-2d,ZINC20 2D,已完成,GROUP_PASS,749,8550,3860620052,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-zinc2d-closure-20261103/group-verification.json
+zinc20-3d,ZINC20 3D,已完成,GROUP_PASS,10252,52780,1108458842,完整登记范围已验收并发布；来源质量和科学训练准入见回执。,/nas/nas8/users/wzc/audits/l1-small-gaps-20261103/zinc20-3d/group-verification.json

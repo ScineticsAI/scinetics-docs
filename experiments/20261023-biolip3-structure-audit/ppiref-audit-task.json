@@ -1,0 +1,24 @@
+{
+  "name": "ppiref-independent-full-receipt-audit-v1",
+  "kind": "cpu",
+  "authorized_nodes": ["node-16"],
+  "inputs": [
+    {"storage_domain": "h100-nas", "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/input-inventory.jsonl", "sha256": "25ebd25ff94ee4299499f56015e8f6a5927a6320a606b2ab31449bc6800e0ec4"},
+    {"storage_domain": "h100-nas", "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/full-receipt-v1.json"},
+    {"storage_domain": "h100-nas", "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/production-v1"},
+    {"storage_domain": "h100-nas", "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/ppiref"},
+    {"storage_domain": "h100-nas", "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/audit_ppiref_receipt.py", "sha256": "b3833b30ec2541a71bca7cd38b09693505ad56270c8f30dc32f4b43240a32105"}
+  ],
+  "gpus_per_worker": 0,
+  "min_cpu_cores": 1,
+  "max_cpu_cores": 1,
+  "memory_gib": 8,
+  "output_mount": "/nas/nas7",
+  "output_reserve_gib": 20,
+  "estimated_output_gib": 0.1,
+  "workers": 1,
+  "shardable": false,
+  "cwd": "/tmp",
+  "argv": ["python3", "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/audit_ppiref_receipt.py"],
+  "max_runtime_seconds": 3600
+}

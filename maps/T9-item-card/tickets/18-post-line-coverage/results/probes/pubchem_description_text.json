@@ -1,0 +1,16 @@
+{
+ "group_records": 430202,
+ "units_sampled": 4,
+ "n": 4000,
+ "mean_raw_bytes": 1723.25725,
+ "mean_text_values_chars": 111.648,
+ "mean_name_plus_description_plus_text_chars": 424.148,
+ "records_with_linked_cid": 3991,
+ "mean_cids_per_linked_record": 1.0328238536707592,
+ "distinct_descriptions": 2,
+ "most_common_description_share": 0.75,
+ "most_common_description": "LOTUS is one of the largest openly available, collaboratively maintained resources for natural product occurrences. It is free to use without restriction, suppo",
+ "est_text_bytes_group": 182469317.896,
+ "basis": "sample of every ~108th unit (4 of 431), n=4000 records",
+ "seconds": 0.6
+}

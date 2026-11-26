@@ -1,0 +1,379 @@
+{
+ "line": "l22",
+ "started_utc": "2026-11-12T15:48:35Z",
+ "workers": 8,
+ "sections": {
+  "items_main": {
+   "rows": 132942,
+   "distinct_item_id_hash": 132942,
+   "n_bytes": 104200442,
+   "n_chars": 104178681,
+   "n_tokens_text": 30379551,
+   "withheld_license": 0,
+   "withheld_protected": 0,
+   "by_license_verdict": {
+    "CLEAN_ALLOW": 132922,
+    "INTERNAL_RESEARCH_USER_APPROVED": 20
+   },
+   "by_license_mode": {
+    "registry:t913:C01": 20,
+    "registry:t913:F01": 48281,
+    "registry:t913:F03": 54540,
+    "registry:t913:F04": 30101
+   },
+   "by_split": {
+    "dev": 675,
+    "test": 674,
+    "train": 131593
+   },
+   "by_recipe_version": {
+    "1": 132942
+   },
+   "by_recipe_id": {
+    "defn-pack": 132942
+   },
+   "columns": [
+    "item_id",
+    "logical_id",
+    "item_type",
+    "anchor_ns",
+    "anchor_value",
+    "chunk_idx",
+    "n_chunks",
+    "provenance",
+    "recipe_id",
+    "recipe_version",
+    "recipe_code_sha256",
+    "content_sha256",
+    "n_chars",
+    "n_bytes",
+    "n_tokens_text",
+    "facets_total_by_kind",
+    "facets_kept_by_kind",
+    "facets_truncated",
+    "withheld_protected",
+    "withheld_license",
+    "evidence_best",
+    "evidence_worst",
+    "license_id",
+    "license_ids",
+    "split",
+    "exposure_group",
+    "parent_ids",
+    "build_id",
+    "build_seed",
+    "l1_dataset",
+    "l1_key",
+    "l1_ordinal",
+    "reviewed",
+    "license_verdict",
+    "license_mode",
+    "n_facets",
+    "def_chars"
+   ]
+  },
+  "seg_pc_annotation": {
+   "rows": 322308,
+   "distinct_item_id_hash": 322308,
+   "text_bytes": 123784543,
+   "by_license_id": {
+    "CLEAN_ALLOW": 306232,
+    "INTERNAL_RESEARCH_USER_APPROVED": 16076
+   },
+   "by_evidence_level": {
+    "2": 322308
+   },
+   "by_split": {
+    "dev": 1576,
+    "test": 1544,
+    "train": 319188
+   }
+  },
+  "ledger": {
+   "states_by_source": {
+    "interpro": {
+     "referenced": 54540,
+     "out_of_recipe": 2,
+     "isolation_hold": 382
+    },
+    "pfam": {
+     "referenced": 104216,
+     "alias_of_canonical": 16187,
+     "out_of_recipe": 30138,
+     "isolation_hold": 132
+    },
+    "go": {
+     "alias_of_canonical": 183709,
+     "referenced": 48281,
+     "isolation_hold": 59,
+     "out_of_recipe": 143
+    },
+    "pcdesc": {
+     "no_anchor": 33173,
+     "facet_truncated": 91,
+     "empty_text": 2,
+     "referenced": 381453,
+     "ambiguous_secondary_accession_candidate": 6068,
+     "isolation_hold": 9415
+    }
+   },
+   "rows": 867991,
+   "by_unit_builder": {
+    "interpro.xml": {
+     "ledger": 54924,
+     "states": {
+      "out_of_recipe": 2,
+      "referenced": 54540,
+      "isolation_hold": 382
+     }
+    },
+    "Pfam-A.clans": {
+     "ledger": 30133,
+     "states": {
+      "referenced": 13913,
+      "alias_of_canonical": 16187,
+      "isolation_hold": 33
+     }
+    },
+    "Pfam-A.hmm.dat": {
+     "ledger": 30134,
+     "states": {
+      "referenced": 30101,
+      "isolation_hold": 33
+     }
+    },
+    "Pfam-A.hmm": {
+     "ledger": 30134,
+     "states": {
+      "out_of_recipe": 30134
+     }
+    },
+    "Pfam-A.seed": {
+     "ledger": 30134,
+     "states": {
+      "referenced": 30101,
+      "isolation_hold": 33
+     }
+    },
+    "pfamA.txt": {
+     "ledger": 30134,
+     "states": {
+      "referenced": 30101,
+      "isolation_hold": 33
+     }
+    },
+    "Pfam.version": {
+     "ledger": 4,
+     "states": {
+      "out_of_recipe": 4
+     }
+    },
+    "go.obo": {
+     "ledger": 48351,
+     "states": {
+      "out_of_recipe": 11,
+      "referenced": 48281,
+      "isolation_hold": 59
+     }
+    },
+    "go.owl": {
+     "ledger": 183841,
+     "states": {
+      "out_of_recipe": 132,
+      "alias_of_canonical": 183709
+     }
+    },
+    "pubchem-description-text": {
+     "ledger": 430202,
+     "states": {
+      "isolation_hold": 9415,
+      "ambiguous_secondary_accession_candidate": 6068,
+      "no_anchor": 33173,
+      "empty_text": 2,
+      "referenced": 381453,
+      "facet_truncated": 91
+     }
+    }
+   }
+  },
+  "rebuild_same_seed": {
+   "items": {
+    "joined_rows": 132942,
+    "differing": 0,
+    "only_in_one": 0,
+    "key": "item_id",
+    "compared": "content_sha256"
+   },
+   "pc_seg": {
+    "joined_rows": 322308,
+    "differing": 0,
+    "only_in_one": 0,
+    "key": "item_id",
+    "compared": "append_sha256"
+   }
+  },
+  "licence": {
+   "licence_use_manifest": "internal non-commercial research only",
+   "sources": {
+    "go": "CLEAN_ALLOW",
+    "interpro": "CLEAN_ALLOW",
+    "pfam": "CLEAN_ALLOW",
+    "pubchem": "INTERNAL_RESEARCH_USER_APPROVED",
+    "chebi": "CLEAN_ALLOW"
+   },
+   "items_license_ids": {
+    "INTERNAL_RESEARCH_USER_APPROVED": 20,
+    "CLEAN_ALLOW": 132922
+   }
+  },
+  "isolation": {
+   "withheld_protected_sum_items": 0,
+   "ledger_isolation_hold": {
+    "interpro": 382,
+    "pfam": 132,
+    "go": 59,
+    "pcdesc": 9415
+   },
+   "builder_checks_quoted": "results/screens_check.json (text13 over all splits, 455,250 texts); QUOTED, not re-run"
+  },
+  "builder_replays": [
+   {
+    "name": "replay22 (n=400/source, seed 20261112)",
+    "script": "22-definition-annotation-text/code/replay22.py",
+    "args": [
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-22-defn-text-20261112/main",
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-22-defn-text-20261112/pc",
+     "20261112",
+     "400",
+     "/nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/t922_replay.json"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 39.5,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay22.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "go": {
+      "n": 400,
+      "match": 400,
+      "mismatch": 0,
+      "examples": []
+     },
+     "interpro": {
+      "n": 400,
+      "match": 400,
+      "mismatch": 0,
+      "xml_db_xref_list_equals_payload": 400,
+      "xml_rel_ref_list_equals_payload": 400,
+      "examples": []
+     },
+     "interpro_all_abstracts": {
+      "compared": 54540,
+      "differ": 0
+     },
+     "pfam": {
+      "n": 400,
+      "match": 400,
+      "mismatch": 0,
+      "examples": []
+     },
+     "pc_annotation": {
+      "n": 400,
+      "match": 400,
+      "mismatch": 0,
+      "examples": []
+     },
+     "_basis": {
+      "seed": 20261112,
+      "n_per_source": 400,
+      "sample_rule": "smallest sha256(seed|replay|item_id)"
+     }
+    }
+   }
+  ]
+ },
+ "catalogs": {
+  "builder_replay": "none: replay22.py reads the raw L1 records directly (obo/xml/Stockholm/hmm.dat/PubChem JSON), L1_V3_CATALOG set but not used",
+  "build": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101 (direct)"
+ },
+ "cross_checks": [
+  {
+   "name": "ledger state alias_of_canonical",
+   "mine": 199896,
+   "theirs": 199896,
+   "source": "results/ledger_check.json by_unit states summed",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state ambiguous_secondary_accession_candidate",
+   "mine": 6068,
+   "theirs": 6068,
+   "source": "results/ledger_check.json by_unit states summed",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state empty_text",
+   "mine": 2,
+   "theirs": 2,
+   "source": "results/ledger_check.json by_unit states summed",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state facet_truncated",
+   "mine": 91,
+   "theirs": 91,
+   "source": "results/ledger_check.json by_unit states summed",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state isolation_hold",
+   "mine": 9988,
+   "theirs": 9988,
+   "source": "results/ledger_check.json by_unit states summed",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state no_anchor",
+   "mine": 33173,
+   "theirs": 33173,
+   "source": "results/ledger_check.json by_unit states summed",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state out_of_recipe",
+   "mine": 30283,
+   "theirs": 30283,
+   "source": "results/ledger_check.json by_unit states summed",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state referenced",
+   "mine": 588490,
+   "theirs": 588490,
+   "source": "results/ledger_check.json by_unit states summed",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger rows",
+   "mine": 867991,
+   "theirs": 867991,
+   "source": "results/ledger_check.json by_unit",
+   "equal": true,
+   "note": ""
+  }
+ ],
+ "cross_checks_unequal": [],
+ "seconds": 40.1,
+ "finished_utc": "2026-11-12T15:49:15Z"
+}

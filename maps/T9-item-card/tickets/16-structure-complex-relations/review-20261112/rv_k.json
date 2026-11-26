@@ -1,0 +1,47 @@
+{
+ "tree_structure_rows": 1965363,
+ "chain_count_ne_2": 0,
+ "chain_order_differs_from_filename_order": 23180,
+ "order_swapped_exactly(a1=c2,a2=c1)": 0,
+ "order_differs_and_residue_counts_unequal(label would misattribute counts)": 0,
+ "neither_matches": 23180,
+ "examples_neither_or_swapped": [
+  [
+   "6e00-final-tot_a_b",
+   "A",
+   "B",
+   7,
+   7
+  ],
+  [
+   "6e00-final-tot_m_n",
+   "M",
+   "N",
+   7,
+   7
+  ],
+  [
+   "8j5k_A_J",
+   "a",
+   "j",
+   6,
+   5
+  ],
+  [
+   "8j5k_c_d",
+   "C",
+   "D",
+   22,
+   26
+  ],
+  [
+   "8j5k_h_l",
+   "H",
+   "L",
+   1,
+   1
+  ]
+ ],
+ "pdb_id_field_vs_filename_prefix_mismatch": 0,
+ "empty_pdb_id_field": 0
+}

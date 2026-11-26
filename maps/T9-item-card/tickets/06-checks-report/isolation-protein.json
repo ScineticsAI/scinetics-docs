@@ -1,0 +1,41 @@
+{
+ "check": "isolation",
+ "line": "protein",
+ "registry": {
+  "seqA_sha256_keys": 151224,
+  "seqB_full_digests": 26813772,
+  "source": "/nas/nas3/users/wzc/datasets/training-items-v1/prot-pack-s20261111/protected/"
+ },
+ "patch_v2_nosec": {
+  "items": 43536,
+  "by_split": {
+   "train": 43130,
+   "test": 210,
+   "dev": 196
+  },
+  "withheld_protected_sum": 43536
+ },
+ "sample": {
+  "parts_sampled": 400,
+  "parts_total": 6981,
+  "seed": 908202,
+  "records_checked": 8591248,
+  "exact_matches_in_sample": 2086,
+  "exact_matches_not_in_patch": 0,
+  "unpatched_examples": [],
+  "patch_items_in_sample": 2086,
+  "patch_items_without_exact_match": 0,
+  "overwithheld_examples": [],
+  "exact_A_beacon_gue": 0,
+  "exact_B_proteingym_line": 2086
+ },
+ "floor_on_replayed_bodies": {
+  "lines_and_bodies_checked": 22234,
+  "hits": 0,
+  "replayed_items": 1450
+ },
+ "verdict": "PASS",
+ "verdict_rule": "PASS iff every exact registry match in the sampled parts is in the seq_withheld patch, every patch item in the sampled parts is an exact match, and 0 replayed train bodies contain a registry digest line",
+ "note": "sequence-level only: the registry holds ProteinGym-source sequence strings and BEACON/GUE hashes; homology/near-duplicate leakage is not measured",
+ "seconds": 29.9
+}

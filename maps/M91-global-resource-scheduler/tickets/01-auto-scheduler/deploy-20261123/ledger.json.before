@@ -1,0 +1,1078 @@
+{
+  "TRAIN-1121-SCOPED-10H": {
+    "status": "RELEASED",
+    "run_id": "t80-r5-scoped-4535",
+    "allocation_id": "RESOURCE-20261121-T80-SCOPED-4535-01",
+    "start_by": 1795283400.0,
+    "hard_deadline": 1795318118.0,
+    "nodes": {
+      "h03": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h04": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h05": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h06": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/overnight-scoped/state.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/scratch/infra/resource-intake-20261121/TRAIN-1121-SCOPED-10H-allocation.json",
+    "request_digest": "307927bc8b462949029fbdc0025bbc3d38cff0ff2a3d165f3c81bc7c1f6eaec3",
+    "revision": 1
+  },
+  "TRAIN-R5-MINUS-FIVE-RESOURCE": {
+    "status": "RELEASED",
+    "run_id": "t80-r5-minus-five-4590",
+    "allocation_id": "RESOURCE-TRAIN-R5-MINUS-FIVE-RESOURCE-r3",
+    "revision": 3,
+    "start_by": 1795290248.7929716,
+    "hard_deadline": 1795332900.0,
+    "nodes": {
+      "h03": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h04": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h05": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h06": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/full-r5/launch/launch-state.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/scratch/infra/resource-intake-20261121/TRAIN-R5-MINUS-FIVE-RESOURCE-allocation.json",
+    "request_digest": "978019d0bc0e9cfd936aae4bd3440a2fd6ef44993d53c30c4f8286f6b31b3fc6",
+    "history": []
+  },
+  "EFF-3D-20261122-024750": {
+    "status": "RELEASED",
+    "run_id": "t80-eff-3d-validation-20261122-r1",
+    "allocation_id": "RESOURCE-EFF-3D-20261122-024750-r1",
+    "revision": 1,
+    "start_by": 1795320370.8690157,
+    "hard_deadline": 1795332900.0,
+    "nodes": {
+      "h03": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h04": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h05": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h06": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/validation/owner-state.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/validation/resource-allocation-r1.json",
+    "request_digest": "b0b875f2fbb812bf084accb18b7a2e983fb003bfe8ca0c73cef8071e9a2d698a",
+    "history": []
+  },
+  "EFF-3D-20261122-024750-VALIDATION-R2": {
+    "status": "RELEASED",
+    "run_id": "t80-eff-3d-validation-20261122-r2",
+    "allocation_id": "RESOURCE-EFF-3D-20261122-024750-VALIDATION-R2-r3",
+    "revision": 3,
+    "start_by": 1795323962.7120347,
+    "hard_deadline": 1795332900.0,
+    "nodes": {
+      "h03": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h04": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h05": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h06": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/validation-r2/owner-state.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/validation-r2/resource-allocation-r3.json",
+    "request_digest": "ee2c82727fe5e04ec0d1cca04f165d900df990b790f58a0c8560c9cacb24304d",
+    "history": []
+  },
+  "EFF-3D-20261122-024750-MAIN-E2E": {
+    "status": "RELEASED",
+    "run_id": "t80-eff-main-e2e-199f869-r1",
+    "allocation_id": "RESOURCE-EFF-3D-20261122-024750-MAIN-E2E-r1",
+    "revision": 1,
+    "start_by": 1795328196.3919725,
+    "hard_deadline": 1795332900.0,
+    "nodes": {
+      "h03": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h04": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h05": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h06": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/main-e2e/owner-state.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/main-e2e/resource-allocation-r1.json",
+    "request_digest": "32b81d1987db296366e1df1dd8be1e5f23a7bfef14d03f438760b4074f899621",
+    "history": []
+  },
+  "EFF-3D-20261122-024750-FORMAL": {
+    "status": "RELEASED",
+    "run_id": "t80-minus-five-formal-20261122-r1",
+    "allocation_id": "RESOURCE-EFF-3D-20261122-024750-FORMAL-r4",
+    "revision": 4,
+    "start_by": 1795359722.651912,
+    "hard_deadline": 1795445822.651912,
+    "nodes": {
+      "h03": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h04": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h05": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      },
+      "h06": {
+        "gpu_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "cpu_logical": 16,
+        "cpu_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "ram_max_gib": 1200
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/formal-priority/owner-state.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/formal-priority/resource-allocation-r4.json",
+    "request_digest": "241482624e428a3dffb12923b32f004b8ea2ab2dd8ad47bdc9ae7a471deef0d2",
+    "budget_mode": "unlimited",
+    "lease_duration_seconds": 43200,
+    "renew_before_seconds": 3600,
+    "extension_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/formal-priority/resource-lease-extension.json",
+    "renewals": 1,
+    "history": [
+      {
+        "allocation_id": "RESOURCE-EFF-3D-20261122-024750-FORMAL-r1",
+        "status": "RELEASED",
+        "receipt_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/formal-priority/resource-allocation-r1.json"
+      },
+      {
+        "allocation_id": "RESOURCE-EFF-3D-20261122-024750-FORMAL-r2",
+        "status": "RELEASED",
+        "receipt_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/formal-priority/resource-allocation-r2.json"
+      },
+      {
+        "allocation_id": "RESOURCE-EFF-3D-20261122-024750-FORMAL-r3",
+        "status": "RELEASED",
+        "receipt_path": "/nas/nas8/users/wzc/docs/scratch/agents/t80-05/eff-3d-20261122/formal-priority/resource-allocation-r3.json"
+      }
+    ],
+    "last_renewed_at": "2026-11-23T01:57:10.100395Z"
+  },
+  "T70-r5-paired-cpu": {
+    "status": "EXPIRED_UNSTARTED",
+    "run_id": "t70-r5-paired-completion32",
+    "allocation_id": "RESOURCE-T70-r5-paired-cpu-r2",
+    "revision": 2,
+    "start_by": 1795348166.3082144,
+    "hard_deadline": 1795350255.552905,
+    "nodes": {
+      "n04": {
+        "cpu_logical": 4,
+        "cpu_ids": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "gpu_indices": [],
+        "ram_max_gib": 16
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/scratch/desk/r5-mapping-completion/paired/owner-state.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/scratch/desk/r5-mapping-completion/paired/allocation-r2.json",
+    "request_digest": "843f384c6eab30b9aef2af67462fd1f4c29836488c9f445884a4df533d7645dd",
+    "budget_mode": "capped",
+    "lease_duration_seconds": null,
+    "renew_before_seconds": null,
+    "extension_path": null,
+    "renewals": 0,
+    "history": []
+  },
+  "R5-AB-MAPPING-CPU": {
+    "status": "RELEASED",
+    "run_id": "r5-ab-mapping-7000-9000",
+    "allocation_id": "RESOURCE-R5-AB-MAPPING-CPU-r3",
+    "revision": 3,
+    "start_by": 1795363339.8445644,
+    "hard_deadline": 1795364229.561469,
+    "nodes": {
+      "n04": {
+        "cpu_logical": 2,
+        "cpu_ids": [
+          0,
+          1
+        ],
+        "ram_max_gib": 4,
+        "gpu_indices": []
+      },
+      "h01": {
+        "cpu_logical": 1,
+        "cpu_ids": [
+          0
+        ],
+        "ram_max_gib": 4,
+        "gpu_indices": []
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/scratch/desk/r5-mapping-completion/ab/h-owner-state.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/scratch/desk/r5-mapping-completion/ab/allocation-r3.json",
+    "storage_mounts": {
+      "h01": "/mnt/n01/nas8"
+    },
+    "request_digest": "9e626b6f1717587872a549e5e1621f7136074824c7c05f63eb0485245b02eede",
+    "budget_mode": "capped",
+    "lease_duration_seconds": null,
+    "renew_before_seconds": null,
+    "extension_path": null,
+    "renewals": 0,
+    "history": [
+      {
+        "allocation_id": "RESOURCE-R5-AB-MAPPING-CPU-r2",
+        "status": "RELEASED",
+        "receipt_path": "/nas/nas8/users/wzc/docs/scratch/desk/r5-mapping-completion/ab/allocation-r2.json"
+      }
+    ]
+  },
+  "EPOCH1-EVAL-20261123-CPU": {
+    "status": "RELEASED",
+    "run_id": "epoch1-eval-12824-v0-cpu-r1",
+    "allocation_id": "RESOURCE-EPOCH1-EVAL-20261123-CPU-r1",
+    "revision": 1,
+    "start_by": 1795402491.0630121,
+    "hard_deadline": 1795403245.869942,
+    "nodes": {
+      "h03": {
+        "cpu_logical": 2,
+        "cpu_ids": [
+          32,
+          33
+        ],
+        "gpu_indices": [],
+        "ram_max_gib": 64
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/scratch/agents/epoch1-eval-20261123/cpu-owner-state.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/scratch/agents/epoch1-eval-20261123/cpu-allocation.json",
+    "storage_mounts": {},
+    "request_digest": "2ae60d19dae007aa16fc4b76f0b8e7fdabd579792f2ba93ddc0f4b718ae8ba56",
+    "budget_mode": "capped",
+    "lease_duration_seconds": null,
+    "renew_before_seconds": null,
+    "extension_path": null,
+    "renewals": 0,
+    "history": []
+  },
+  "m90-protein-20261123": {
+    "status": "RELEASED",
+    "run_id": "m90-protein-build",
+    "allocation_id": "RESOURCE-m90-protein-20261123-r2",
+    "revision": 2,
+    "start_by": 1795447281.4649239,
+    "hard_deadline": 1795449935.054269,
+    "nodes": {
+      "n04": {
+        "cpu_logical": 4,
+        "ram_max_gib": 16,
+        "cpu_ids": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "gpu_indices": []
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/maps/M90-1204-one-hour-sft/tickets/01-build/protein/state.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/maps/M90-1204-one-hour-sft/tickets/01-build/protein/receipt-r2.json",
+    "storage_mounts": {},
+    "request_digest": "367dd80f6c25b4b28479d38e668538e3e37952500153b2e25b75d3589191c5f2",
+    "budget_mode": "capped",
+    "lease_duration_seconds": null,
+    "renew_before_seconds": null,
+    "extension_path": null,
+    "renewals": 0,
+    "history": [
+      {
+        "allocation_id": "RESOURCE-m90-protein-20261123-r1",
+        "status": "RELEASED",
+        "receipt_path": "/nas/nas8/users/wzc/docs/maps/M90-1204-one-hour-sft/tickets/01-build/protein/receipt.json"
+      }
+    ]
+  },
+  "M90-MOLECULE-20261123": {
+    "status": "RELEASED",
+    "run_id": "m90-molecule-build-r1",
+    "allocation_id": "RESOURCE-M90-MOLECULE-20261123-r1",
+    "revision": 1,
+    "start_by": 1795447204.729111,
+    "hard_deadline": 1795449935.054269,
+    "nodes": {
+      "n02": {
+        "cpu_logical": 4,
+        "cpu_ids": [
+          72,
+          73,
+          74,
+          75
+        ],
+        "gpu_indices": [],
+        "ram_max_gib": 16
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/maps/M90-1204-one-hour-sft/tickets/01-build/molecule/state.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/maps/M90-1204-one-hour-sft/tickets/01-build/molecule/allocation.json",
+    "storage_mounts": {},
+    "request_digest": "9c875250bf2a100db5fcc485d28e29eb9a93f954e5ffc31f7e8141aab4cda05d",
+    "budget_mode": "capped",
+    "lease_duration_seconds": null,
+    "renew_before_seconds": null,
+    "extension_path": null,
+    "renewals": 0,
+    "history": []
+  },
+  "m90-protein-32k-20261123": {
+    "status": "RELEASED",
+    "run_id": "m90-protein-32k",
+    "allocation_id": "RESOURCE-m90-protein-32k-20261123-r1",
+    "revision": 1,
+    "start_by": 1795448435.8488178,
+    "hard_deadline": 1795449935.054269,
+    "nodes": {
+      "n04": {
+        "cpu_logical": 4,
+        "ram_max_gib": 16,
+        "cpu_ids": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "gpu_indices": []
+      }
+    },
+    "owner_state_path": "/nas/nas8/users/wzc/docs/maps/M90-1204-one-hour-sft/tickets/01-build/protein/state-32k.json",
+    "receipt_path": "/nas/nas8/users/wzc/docs/maps/M90-1204-one-hour-sft/tickets/01-build/protein/receipt-32k.json",
+    "storage_mounts": {},
+    "request_digest": "e7d75c33acee644346a2d9b99b3ec335a1abbe088330f92e65c5bfa6387cb328",
+    "budget_mode": "capped",
+    "lease_duration_seconds": null,
+    "renew_before_seconds": null,
+    "extension_path": null,
+    "renewals": 0,
+    "history": []
+  }
+}

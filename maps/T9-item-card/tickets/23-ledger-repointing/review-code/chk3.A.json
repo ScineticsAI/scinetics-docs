@@ -1,0 +1,15 @@
+{
+ "check": "A",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 7919,
+ "n_target": 600,
+ "ledger_cover_rows": 600,
+ "ledger_cover_multi": 594,
+ "n_chk": 594,
+ "item_unit_in_candidate_ledger_units": 594,
+ "unit_ok": 594,
+ "digest_equal": 594,
+ "n": 594,
+ "fallback_row_skipped": 6,
+ "first_problems": []
+}

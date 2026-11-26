@@ -1,0 +1,41 @@
+{
+ "screener_grams": 2769982,
+ "text13_protected_alone": {
+  "n": 300,
+  "hit": 300
+ },
+ "text13_qc_b3lyp": {
+  "sections": 300,
+  "real_hits": 0,
+  "with_protected_text_appended": 300,
+  "hit_after_append": 300
+ },
+ "text13_ppi_interface": {
+  "sections": 300,
+  "real_hits": 0,
+  "with_protected_text_appended": 300,
+  "hit_after_append": 300
+ },
+ "text13_plinder_system": {
+  "sections": 300,
+  "real_hits": 0,
+  "with_protected_text_appended": 300,
+  "hit_after_append": 300
+ },
+ "pdbid_ppi_interface": {
+  "sections": 215738,
+  "sections_with_other_protected_id": 0,
+  "sections_whose_own_anchor_is_protected": 0,
+  "distinct_4char_tokens_seen_per_section_avg": 1.69,
+  "injected_positive_flagged": 300,
+  "injected_n": 300
+ },
+ "pdbid_plinder_system": {
+  "sections": 140864,
+  "sections_with_other_protected_id": 0,
+  "sections_whose_own_anchor_is_protected": 0,
+  "distinct_4char_tokens_seen_per_section_avg": 1.14,
+  "injected_positive_flagged": 300,
+  "injected_n": 300
+ }
+}

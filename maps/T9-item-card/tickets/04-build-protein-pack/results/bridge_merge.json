@@ -1,0 +1,221 @@
+{
+ "ixn_intact": {
+  "kind": "interaction",
+  "anchors_in_bridge": 105186,
+  "rows_in_bridge": 1965125,
+  "by_dataset": [
+   [
+    "uniprot-swiss-prot",
+    58672,
+    1537251,
+    631824,
+    4539
+   ],
+   [
+    "uniprot-trembl",
+    42880,
+    85606,
+    85585,
+    53
+   ]
+  ]
+ },
+ "ixn_biogrid": {
+  "kind": "interaction",
+  "anchors_in_bridge": 61097,
+  "rows_in_bridge": 397664,
+  "by_dataset": [
+   [
+    "uniprot-swiss-prot",
+    57828,
+    359929,
+    359265,
+    207
+   ]
+  ]
+ },
+ "ixn_reactome_biopax": {
+  "kind": "reaction",
+  "anchors_in_bridge": 90292,
+  "rows_in_bridge": 90324,
+  "by_dataset": [
+   [
+    "uniprot-swiss-prot",
+    37470,
+    37475,
+    37475,
+    2
+   ],
+   [
+    "uniprot-trembl",
+    49852,
+    49868,
+    49868,
+    4
+   ]
+  ]
+ },
+ "ixn_reactome_graph": {
+  "kind": "reaction",
+  "anchors_in_bridge": 101189,
+  "rows_in_bridge": 103378,
+  "by_dataset": [
+   [
+    "uniprot-swiss-prot",
+    44472,
+    46236,
+    46235,
+    17
+   ],
+   [
+    "uniprot-trembl",
+    53234,
+    53251,
+    53251,
+    4
+   ]
+  ]
+ },
+ "ixn_reactome_sbml": {
+  "kind": "reaction",
+  "anchors_in_bridge": 89616,
+  "rows_in_bridge": 3553713,
+  "by_dataset": [
+   [
+    "uniprot-swiss-prot",
+    36795,
+    1591123,
+    432048,
+    2285
+   ],
+   [
+    "uniprot-trembl",
+    49826,
+    1771731,
+    576659,
+    2736
+   ]
+  ]
+ },
+ "chem_plinder": {
+  "kind": "ligand",
+  "anchors_in_bridge": 0,
+  "rows_in_bridge": null,
+  "by_dataset": []
+ },
+ "prot_biolip3": {
+  "kind": "ligand",
+  "anchors_in_bridge": 38347,
+  "rows_in_bridge": 461211,
+  "by_dataset": [
+   [
+    "uniprot-swiss-prot",
+    21289,
+    334942,
+    177542,
+    3332
+   ],
+   [
+    "uniprot-trembl",
+    15592,
+    86242,
+    76543,
+    511
+   ]
+  ]
+ },
+ "prot_go": {
+  "kind": "go",
+  "anchors_in_bridge": 137712257,
+  "rows_in_bridge": 137712257,
+  "by_dataset": [
+   [
+    "uniprot-swiss-prot",
+    371870,
+    371870,
+    371870,
+    1
+   ],
+   [
+    "uniprot-trembl",
+    137311448,
+    137311448,
+    137311448,
+    1
+   ]
+  ]
+ },
+ "prot_interpro": {
+  "kind": "domain",
+  "anchors_in_bridge": 124513028,
+  "rows_in_bridge": 124513028,
+  "by_dataset": [
+   [
+    "uniprot-swiss-prot",
+    555603,
+    555603,
+    555603,
+    1
+   ],
+   [
+    "uniprot-trembl",
+    123913903,
+    123913903,
+    123913903,
+    1
+   ]
+  ]
+ },
+ "prot_pfam": {
+  "kind": "domain",
+  "anchors_in_bridge": 58953818,
+  "rows_in_bridge": 58955684,
+  "by_dataset": [
+   [
+    "uniprot-swiss-prot",
+    313732,
+    314106,
+    314106,
+    6
+   ],
+   [
+    "uniprot-trembl",
+    58611288,
+    58612772,
+    58612772,
+    6
+   ]
+  ]
+ },
+ "prot_uniref50": {
+  "kind": "cluster_member",
+  "anchors_in_bridge": 34327824,
+  "rows_in_bridge": 34327824,
+  "by_dataset": [
+   [
+    "uniprot-swiss-prot",
+    189895,
+    189895,
+    189895,
+    1
+   ],
+   [
+    "uniprot-trembl",
+    34134674,
+    34134674,
+    34134674,
+    1
+   ]
+  ]
+ },
+ "items_with_any_bridged_facet_excluding_uniref": [
+  [
+   "uniprot-trembl",
+   148462155
+  ],
+  [
+   "uniprot-swiss-prot",
+   564129
+  ]
+ ]
+}

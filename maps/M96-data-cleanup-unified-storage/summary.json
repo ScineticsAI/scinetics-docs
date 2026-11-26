@@ -1,0 +1,22 @@
+{
+ "id": "M96",
+ "title": "数据清洗与统一存储:L4/sidecar/registry/构建批次按最小冗余收拢到 /mnt/nfsdata",
+ "status": "claimed",
+ "status_text": "claimed (claude-m96-driver, 2026-11-24)",
+ "updated": "2026-11-24T13:40:00Z",
+ "owner_session": null,
+ "path": "maps/M96-data-cleanup-unified-storage/map.md",
+ "tickets": {
+  "open": [],
+  "claimed": [],
+  "resolved": [],
+  "other": {
+   "answered,": [
+    "M96-01"
+   ]
+  }
+ },
+ "driver": null,
+ "blockers": [],
+ "generated_at": "2026-11-24T13:39:09Z"
+}

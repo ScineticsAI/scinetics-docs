@@ -1,0 +1,593 @@
+{
+  "allocation": "R074",
+  "deadline": 1794985562.865669,
+  "gpu_hours_authorized": 24,
+  "gpu_hours_conservative_actual_lease_upper_bound": 6.624418632307142,
+  "nominal_unused_gpu_hours": 17.37558136769286,
+  "metric": "eachnode monotonic lease-to-cleanup elapsed *8, includesCPUwork/NCCL/failedloading; overestimates actualGPUkerneltime",
+  "attempts": [
+    {
+      "run_id": "t17-48rank-native-gate-20261118-r074",
+      "nodes": [
+        {
+          "host": "h03",
+          "lease": {
+            "supervisor_pid": 3895033,
+            "host": "h03",
+            "node_rank": 0,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-69d3bb82-360b-8d24-e811-9f2bddaed7ed, 0",
+              "1, GPU-f094a6b9-6d50-5a0c-d747-ccb0b435dceb, 0",
+              "2, GPU-5c9a730e-353c-340a-8c92-273ddcf9baa8, 0",
+              "3, GPU-eff0e7ff-85aa-75eb-87ec-793ac35c516a, 0",
+              "4, GPU-9848dea3-4841-f0d3-ec05-b37d8f2480db, 0",
+              "5, GPU-64f0db95-74ad-9e8a-8de0-612cc7d4880d, 0",
+              "6, GPU-010e86b8-dddc-1fe5-a258-6aae2f383b96, 0",
+              "7, GPU-493ba2a9-adc0-a946-2332-a4771aabfd8c, 0"
+            ],
+            "start_wall": 1794984092.228207,
+            "deadline_wall_estimate": 1794985561.7197623,
+            "deadline_monotonic": 693308.9308290819,
+            "remaining_seconds_at_start": 1469.4915552139282
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984164.9215715,
+            "elapsed": 72.69336531904992,
+            "deadline_monotonic": 693308.9308290819,
+            "own_child_pid": 3895357
+          }
+        },
+        {
+          "host": "h04",
+          "lease": {
+            "supervisor_pid": 3923164,
+            "host": "h04",
+            "node_rank": 1,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-10ac8f8f-06ca-4e97-2fd2-12e8dc555af1, 0",
+              "1, GPU-6fe4a77e-1508-4e11-0adb-b8251ba647cc, 0",
+              "2, GPU-10a7b1a2-bd4f-5448-6cd4-454d88407b8d, 0",
+              "3, GPU-5634a61e-e372-1ace-7f95-1118fe480254, 0",
+              "4, GPU-2b56e930-cb46-ec03-fb2e-3ccdb31208f7, 0",
+              "5, GPU-ebc35c8b-f68e-9728-2d24-eaf5bd60088f, 0",
+              "6, GPU-f8ea5e70-8918-051a-8967-ceddd41090c6, 0",
+              "7, GPU-459bc24c-e44a-cde4-e594-1496bdb9d69e, 0"
+            ],
+            "start_wall": 1794984092.9687498,
+            "deadline_wall_estimate": 1794985561.6779993,
+            "deadline_monotonic": 745363.7637582965,
+            "remaining_seconds_at_start": 1468.70924949646
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984163.6122699,
+            "elapsed": 70.64352146501187,
+            "deadline_monotonic": 745363.7637582965,
+            "own_child_pid": 3923481
+          }
+        },
+        {
+          "host": "h05",
+          "lease": {
+            "supervisor_pid": 620301,
+            "host": "h05",
+            "node_rank": 2,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-56facb1a-001f-5ebd-5a75-176ec9e1050c, 0",
+              "1, GPU-9c6815e5-e135-73ab-2dcd-0f850ec5d9d4, 0",
+              "2, GPU-61517b65-53c4-8479-e39f-2965617d9a37, 0",
+              "3, GPU-f18f9203-986a-3769-1092-9684f9133cbc, 0",
+              "4, GPU-63612f8d-5ce7-7eec-0e69-3a7ab4629e72, 0",
+              "5, GPU-a602f4e6-b441-8c19-b9ab-fffe9d25a449, 0",
+              "6, GPU-895c9f7c-2476-ee6f-cc9c-469b1daa75ba, 0",
+              "7, GPU-f5882687-9d66-4050-a33f-49ebf3e52ae4, 0"
+            ],
+            "start_wall": 1794984093.751533,
+            "deadline_wall_estimate": 1794985561.6862967,
+            "deadline_monotonic": 745398.25440587,
+            "remaining_seconds_at_start": 1467.9347636699677
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984166.47996,
+            "elapsed": 72.72842939593829,
+            "deadline_monotonic": 745398.25440587,
+            "own_child_pid": 620704
+          }
+        },
+        {
+          "host": "h06",
+          "lease": {
+            "supervisor_pid": 20969,
+            "host": "h06",
+            "node_rank": 3,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-f4ab10f8-2255-89b9-ac02-237c4105e3dc, 0",
+              "1, GPU-32c80f5e-3e2c-2a18-0763-388eae1839f0, 0",
+              "2, GPU-8ceac45c-b405-1d4d-3fb3-de4b9c46b84b, 0",
+              "3, GPU-5f3394a1-ef74-badf-051f-60a2907ef509, 0",
+              "4, GPU-091aca88-32a7-d18a-df4b-4e0516e66d28, 0",
+              "5, GPU-681ee9fd-8437-93c7-e870-fb060bec6a71, 0",
+              "6, GPU-1801128b-d10e-6f13-5390-84abc7733d57, 0",
+              "7, GPU-f4d28586-9d53-b189-c06e-1cf8c59a8d27, 0"
+            ],
+            "start_wall": 1794984094.361012,
+            "deadline_wall_estimate": 1794985561.517706,
+            "deadline_monotonic": 745608.5906165463,
+            "remaining_seconds_at_start": 1467.1566939353943
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984167.0881598,
+            "elapsed": 72.72715071600396,
+            "deadline_monotonic": 745608.5906165463,
+            "own_child_pid": 21285
+          }
+        },
+        {
+          "host": "h07",
+          "lease": {
+            "supervisor_pid": 64781,
+            "host": "h07",
+            "node_rank": 4,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-9e208784-1ac0-ddb6-3943-8bde6e9fae8b, 0",
+              "1, GPU-605eb386-ded1-0905-4921-f2011674bf70, 0",
+              "2, GPU-b41dd8d0-e205-ec5c-60de-35ae100c71d7, 0",
+              "3, GPU-20cb816f-9ae3-c904-dc1a-ea89753fa0c3, 0",
+              "4, GPU-a519d53f-fdf2-2831-8c5d-5366eb688a64, 0",
+              "5, GPU-a9645fb5-840b-e70c-13ca-c85f39553768, 0",
+              "6, GPU-b4d09813-496d-085b-dabd-ea50f7d98d95, 0",
+              "7, GPU-3d2faca6-2834-3fd4-158b-4d408b5ac3c2, 0"
+            ],
+            "start_wall": 1794984095.0864284,
+            "deadline_wall_estimate": 1794985561.5873146,
+            "deadline_monotonic": 708667.6890849258,
+            "remaining_seconds_at_start": 1466.5008862018585
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984165.8697767,
+            "elapsed": 70.78335131402127,
+            "deadline_monotonic": 708667.6890849258,
+            "own_child_pid": 65120
+          }
+        },
+        {
+          "host": "h08",
+          "lease": {
+            "supervisor_pid": 3104656,
+            "host": "h08",
+            "node_rank": 5,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-c80a7d1c-0bc1-f101-ff2a-2f724ff7ca08, 0",
+              "1, GPU-14a43641-a7d5-d62e-49c1-60d4e7856ac5, 0",
+              "2, GPU-b3a6cda5-9c1c-d288-d172-087d6995cb44, 0",
+              "3, GPU-65bae000-679c-0025-4516-96eeec4376f5, 0",
+              "4, GPU-8d7f11b1-746d-e62e-ba76-7518a71b1f27, 0",
+              "5, GPU-fe987449-6000-f52b-9529-6f3d87ea1b8e, 0",
+              "6, GPU-7bd1a082-cce9-71da-26a4-c9222b822717, 0",
+              "7, GPU-f5219ed8-0826-710a-77dc-fcf20ff55592, 0"
+            ],
+            "start_wall": 1794984095.7563899,
+            "deadline_wall_estimate": 1794985561.5621076,
+            "deadline_monotonic": 1392931.0636901816,
+            "remaining_seconds_at_start": 1465.8057177066803
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984164.3734999,
+            "elapsed": 68.61711305798963,
+            "deadline_monotonic": 1392931.0636901816,
+            "own_child_pid": 3104970
+          }
+        }
+      ],
+      "gpu_hours_upper_bound": 0.9515398472622554
+    },
+    {
+      "run_id": "t17-48rank-native-gate-20261118-r074-a2",
+      "nodes": [
+        {
+          "host": "h03",
+          "lease": {
+            "supervisor_pid": 3897531,
+            "host": "h03",
+            "node_rank": 0,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-69d3bb82-360b-8d24-e811-9f2bddaed7ed, 0",
+              "1, GPU-f094a6b9-6d50-5a0c-d747-ccb0b435dceb, 0",
+              "2, GPU-5c9a730e-353c-340a-8c92-273ddcf9baa8, 0",
+              "3, GPU-eff0e7ff-85aa-75eb-87ec-793ac35c516a, 0",
+              "4, GPU-9848dea3-4841-f0d3-ec05-b37d8f2480db, 0",
+              "5, GPU-64f0db95-74ad-9e8a-8de0-612cc7d4880d, 0",
+              "6, GPU-010e86b8-dddc-1fe5-a258-6aae2f383b96, 0",
+              "7, GPU-493ba2a9-adc0-a946-2332-a4771aabfd8c, 0"
+            ],
+            "start_wall": 1794984477.9016259,
+            "deadline_wall_estimate": 1794985561.5993457,
+            "deadline_monotonic": 693308.8104123843,
+            "remaining_seconds_at_start": 1083.6977198123932
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984904.6275113,
+            "elapsed": 426.7258872310631,
+            "deadline_monotonic": 693308.8104123843,
+            "own_child_pid": 3897870
+          }
+        },
+        {
+          "host": "h04",
+          "lease": {
+            "supervisor_pid": 3925609,
+            "host": "h04",
+            "node_rank": 1,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-10ac8f8f-06ca-4e97-2fd2-12e8dc555af1, 0",
+              "1, GPU-6fe4a77e-1508-4e11-0adb-b8251ba647cc, 0",
+              "2, GPU-10a7b1a2-bd4f-5448-6cd4-454d88407b8d, 0",
+              "3, GPU-5634a61e-e372-1ace-7f95-1118fe480254, 0",
+              "4, GPU-2b56e930-cb46-ec03-fb2e-3ccdb31208f7, 0",
+              "5, GPU-ebc35c8b-f68e-9728-2d24-eaf5bd60088f, 0",
+              "6, GPU-f8ea5e70-8918-051a-8967-ceddd41090c6, 0",
+              "7, GPU-459bc24c-e44a-cde4-e594-1496bdb9d69e, 0"
+            ],
+            "start_wall": 1794984478.5389843,
+            "deadline_wall_estimate": 1794985561.5755055,
+            "deadline_monotonic": 745363.6612643463,
+            "remaining_seconds_at_start": 1083.0365211963654
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984905.6015944,
+            "elapsed": 427.0626111580059,
+            "deadline_monotonic": 745363.6612643463,
+            "own_child_pid": 3925934
+          }
+        },
+        {
+          "host": "h05",
+          "lease": {
+            "supervisor_pid": 623232,
+            "host": "h05",
+            "node_rank": 2,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-56facb1a-001f-5ebd-5a75-176ec9e1050c, 0",
+              "1, GPU-9c6815e5-e135-73ab-2dcd-0f850ec5d9d4, 0",
+              "2, GPU-61517b65-53c4-8479-e39f-2965617d9a37, 0",
+              "3, GPU-f18f9203-986a-3769-1092-9684f9133cbc, 0",
+              "4, GPU-63612f8d-5ce7-7eec-0e69-3a7ab4629e72, 0",
+              "5, GPU-a602f4e6-b441-8c19-b9ab-fffe9d25a449, 0",
+              "6, GPU-895c9f7c-2476-ee6f-cc9c-469b1daa75ba, 0",
+              "7, GPU-f5882687-9d66-4050-a33f-49ebf3e52ae4, 0"
+            ],
+            "start_wall": 1794984479.2977254,
+            "deadline_wall_estimate": 1794985561.6580815,
+            "deadline_monotonic": 745398.2261909915,
+            "remaining_seconds_at_start": 1082.360356092453
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984904.6893628,
+            "elapsed": 425.3916381630115,
+            "deadline_monotonic": 745398.2261909915,
+            "own_child_pid": 623640
+          }
+        },
+        {
+          "host": "h06",
+          "lease": {
+            "supervisor_pid": 23374,
+            "host": "h06",
+            "node_rank": 3,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-f4ab10f8-2255-89b9-ac02-237c4105e3dc, 0",
+              "1, GPU-32c80f5e-3e2c-2a18-0763-388eae1839f0, 0",
+              "2, GPU-8ceac45c-b405-1d4d-3fb3-de4b9c46b84b, 0",
+              "3, GPU-5f3394a1-ef74-badf-051f-60a2907ef509, 0",
+              "4, GPU-091aca88-32a7-d18a-df4b-4e0516e66d28, 0",
+              "5, GPU-681ee9fd-8437-93c7-e870-fb060bec6a71, 0",
+              "6, GPU-1801128b-d10e-6f13-5390-84abc7733d57, 0",
+              "7, GPU-f4d28586-9d53-b189-c06e-1cf8c59a8d27, 0"
+            ],
+            "start_wall": 1794984479.898103,
+            "deadline_wall_estimate": 1794985561.5035665,
+            "deadline_monotonic": 745608.5764773597,
+            "remaining_seconds_at_start": 1081.6054635047913
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984905.3375082,
+            "elapsed": 425.43940640601795,
+            "deadline_monotonic": 745608.5764773597,
+            "own_child_pid": 23732
+          }
+        },
+        {
+          "host": "h07",
+          "lease": {
+            "supervisor_pid": 67283,
+            "host": "h07",
+            "node_rank": 4,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-9e208784-1ac0-ddb6-3943-8bde6e9fae8b, 0",
+              "1, GPU-605eb386-ded1-0905-4921-f2011674bf70, 0",
+              "2, GPU-b41dd8d0-e205-ec5c-60de-35ae100c71d7, 0",
+              "3, GPU-20cb816f-9ae3-c904-dc1a-ea89753fa0c3, 0",
+              "4, GPU-a519d53f-fdf2-2831-8c5d-5366eb688a64, 0",
+              "5, GPU-a9645fb5-840b-e70c-13ca-c85f39553768, 0",
+              "6, GPU-b4d09813-496d-085b-dabd-ea50f7d98d95, 0",
+              "7, GPU-3d2faca6-2834-3fd4-158b-4d408b5ac3c2, 0"
+            ],
+            "start_wall": 1794984480.6388257,
+            "deadline_wall_estimate": 1794985561.578534,
+            "deadline_monotonic": 708667.6803043599,
+            "remaining_seconds_at_start": 1080.9397082328796
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984905.9210804,
+            "elapsed": 425.28225625504274,
+            "deadline_monotonic": 708667.6803043599,
+            "own_child_pid": 67658
+          }
+        },
+        {
+          "host": "h08",
+          "lease": {
+            "supervisor_pid": 3107542,
+            "host": "h08",
+            "node_rank": 5,
+            "cpus": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "gpus": [
+              "0, GPU-c80a7d1c-0bc1-f101-ff2a-2f724ff7ca08, 0",
+              "1, GPU-14a43641-a7d5-d62e-49c1-60d4e7856ac5, 0",
+              "2, GPU-b3a6cda5-9c1c-d288-d172-087d6995cb44, 0",
+              "3, GPU-65bae000-679c-0025-4516-96eeec4376f5, 0",
+              "4, GPU-8d7f11b1-746d-e62e-ba76-7518a71b1f27, 0",
+              "5, GPU-fe987449-6000-f52b-9529-6f3d87ea1b8e, 0",
+              "6, GPU-7bd1a082-cce9-71da-26a4-c9222b822717, 0",
+              "7, GPU-f5219ed8-0826-710a-77dc-fcf20ff55592, 0"
+            ],
+            "start_wall": 1794984481.408021,
+            "deadline_wall_estimate": 1794985561.6490371,
+            "deadline_monotonic": 1392931.1506196435,
+            "remaining_seconds_at_start": 1080.2410161495209
+          },
+          "cleanup": {
+            "success": false,
+            "time": 1794984904.301674,
+            "elapsed": 422.8936540570576,
+            "deadline_monotonic": 1392931.1506196435,
+            "own_child_pid": 3107943
+          }
+        }
+      ],
+      "gpu_hours_upper_bound": 5.672878785044887
+    }
+  ],
+  "released_all6": true,
+  "native_restore104_ranks": 48,
+  "optimizer_step105_completed_all48": true,
+  "checkpoint106": false,
+  "same48_second_restore": false,
+  "optimizer_step108": false,
+  "no_further_attempt_in_oldwindow": true
+}

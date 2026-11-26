@@ -1,0 +1,93 @@
+{
+  "created_at": "2026-11-23T08:27:57.201016+00:00",
+  "evalscope_commit": "2da294fb035f12f57f94e3f4cd841203dea13c68",
+  "storage_scope": "N-pool NAS; H pool is a separate storage and execution domain",
+  "physical_moves": [],
+  "duplicated_datasets": false,
+  "assets": [
+    {
+      "kind": "code",
+      "name": "evalscope",
+      "path": "/nas/nas8/users/wzc/code/evalscope-scinetics",
+      "exists_on_current_host": true,
+      "note": "current source, pin exact commit"
+    },
+    {
+      "kind": "code",
+      "name": "demo",
+      "path": "/nas/nas8/users/wzc/code/scinetics-demo",
+      "exists_on_current_host": true,
+      "note": "local preview source; not a verified active deployment"
+    },
+    {
+      "kind": "code",
+      "name": "unified-evaluation",
+      "path": "/nas/nas8/users/wzc/code/scinetics-worktrees/unified-evaluation",
+      "exists_on_current_host": true,
+      "note": "historical integration worktree"
+    },
+    {
+      "kind": "code",
+      "name": "t72-19",
+      "path": "/nas/nas8/users/wzc/docs/maps/T72-1119-9b-sft-experiment/tickets/19-epoch-r1-evaluation/code",
+      "exists_on_current_host": true,
+      "note": "general/science clients and HF exporter"
+    },
+    {
+      "kind": "code",
+      "name": "t72-20",
+      "path": "/nas/nas8/users/wzc/docs/maps/T72-1119-9b-sft-experiment/tickets/20-molecule-protein-eval",
+      "exists_on_current_host": true,
+      "note": "science scoring and comparison"
+    },
+    {
+      "kind": "data",
+      "name": "general",
+      "path": "/nas/nas7/AI4AI/benchmarks/general-v1",
+      "exists_on_current_host": true,
+      "note": "frozen input and receipts; keep in place"
+    },
+    {
+      "kind": "data",
+      "name": "scientific",
+      "path": "/nas/nas7/AI4AI/benchmarks/scientific-v1",
+      "exists_on_current_host": true,
+      "note": "frozen input and labels; keep in place"
+    },
+    {
+      "kind": "scoring",
+      "name": "biomatrix",
+      "path": "/nas/nas8/users/wzc/code/scinetics/third_party/biomatrix14_eval",
+      "exists_on_current_host": true,
+      "note": "data, scorers, frozen predictions, dependencies; keep source identity"
+    },
+    {
+      "kind": "environment",
+      "name": "general-evaluation",
+      "path": "/nas/nas7/AI4AI/benchmarks/general-v1/environments/evalscope-1.13.0",
+      "exists_on_current_host": true,
+      "note": "installed EvalScope 1.13.0; fork core imports pass; Flask absent"
+    },
+    {
+      "kind": "environment",
+      "name": "H-sglang",
+      "path": "/mnt/h100t-30t/users/wzc/envs/t50-sglang-20261117-r1",
+      "exists_on_current_host": false,
+      "note": "H pool only; documented in T72 launcher, not probed remotely"
+    },
+    {
+      "kind": "environment",
+      "name": "H-runtime",
+      "path": "/mnt/h100t-30t/users/wzc/experiments/t50-sglang-c0-20261117-recovery1/runtime",
+      "exists_on_current_host": false,
+      "note": "H pool custom runtime required by launcher; not probed remotely"
+    },
+    {
+      "kind": "contract",
+      "name": "training-evaluation",
+      "path": "/nas/nas8/users/wzc/code/scinetics/src/scinetics/evalscope_adapter.py",
+      "exists_on_current_host": true,
+      "note": "existing curriculum-state contract; T80 packed checkpoint bridge remains to adapt"
+    }
+  ]
+}

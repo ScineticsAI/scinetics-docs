@@ -1,0 +1,12 @@
+{
+ "check": "v2bytes-A",
+ "kind": "v2bytes",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 20261112,
+ "avg_common_fields": 7.806666666666667,
+ "compared": 300,
+ "record_id_equal": 300,
+ "all_common_fields_equal": 300,
+ "skip_ledger_row_fallback_or_missing": 2,
+ "first_problems": []
+}

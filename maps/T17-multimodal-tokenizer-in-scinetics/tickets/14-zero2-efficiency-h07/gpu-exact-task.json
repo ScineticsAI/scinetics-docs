@@ -1,0 +1,47 @@
+{
+  "unique_intent_id": "t17-14-h07-zero2-screen-r4",
+  "kind": "training",
+  "authorized_nodes": [
+    "h07"
+  ],
+  "allowed_gpu_indices": {
+    "h07": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "inputs": [
+    {
+      "storage_domain": "H100",
+      "path": "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r4/packet/sample-encoded.json"
+    },
+    {
+      "storage_domain": "H100",
+      "path": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-h100-replica"
+    }
+  ],
+  "argv": [
+    "python3",
+    "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r4/packet/node_run.py"
+  ],
+  "cwd": "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r4",
+  "max_runtime_seconds": 12600,
+  "gpus_per_worker": 8,
+  "gpu_memory_mib": 81559,
+  "workers": 1,
+  "cpu_cores_per_node": 16,
+  "ram_gib_per_node": 768,
+  "storage_reservation_gib": 1024,
+  "absolute_deadline": "2026-11-18T18:07:04.797836Z",
+  "budget": "shared original480GPUh incl all R103 and A/C allocations; no clock reset",
+  "env": {
+    "CUDA_HOME": "/usr/local/cuda-12.8",
+    "PATH": "/mnt/h100t-30t/users/wzc/envs/t17-fp8-20261116-r1/bin:/mnt/h100t-30t/users/wzc/envs/adt-rl/bin:/usr/local/cuda-12.8/bin:/usr/bin:/bin"
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "check": "t905",
+ "kind": "ordinal",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 20261112,
+ "range_contains_row": 700,
+ "n": 700,
+ "record_at_ordinal_has_old_cid": 700,
+ "first_problems": []
+}

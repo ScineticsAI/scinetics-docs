@@ -1,0 +1,651 @@
+{
+ "check": "determinism",
+ "lines": {
+  "A": {
+   "builder_check": {
+    "source": "/nas/nas6/users/wzc/datasets/training-items-v1/a-20261111-r1/checks/determinism.json",
+    "full_second_build": "a-20261111-r1-rep (same seed 20261111, same code), 4 shards",
+    "files_compared": 17216,
+    "identical_table_hash": 17216,
+    "different": 0,
+    "only_in_B": 0,
+    "covers": "items/ (7,781 files) and coverage/ (9,435 files) of the first build, all rows"
+   },
+   "gaps": [
+    "the additive patches (license_hold, isolation_hold, isolation_events, coverage-final*, stats) were not produced twice; the isolation screen and licence patch ran once",
+    "the A-doc recipe has no random element (chunking, split by hash), so a seed change would not change the tables; there is no different-seed control",
+    "the second build ran against the same L1 catalog state; a change in L1 between builds would show as a diff only if it happened"
+   ],
+   "verdict": "PASS",
+   "own_replay_twice": {
+    "items": 12000,
+    "twice_equal_failures": 0,
+    "note": "each item rendered twice from L1 in this run; shows determinism of the render function on fixed input, not of a full build"
+   }
+  },
+  "protein": {
+   "builder_check": {
+    "source": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/04-build-protein-pack/results/checks3.json",
+    "fresh_rebuild_not_skip": "Swiss-Prot 27 parts (571086 items = all Swiss-Prot v1 items) and TrEMBL unit input-808a (51 parts, 1085955 items) rebuilt into a new dir; patch segment rebuilt (43,536 items)",
+    "differing_columns_only": {
+     "swiss": {
+      "recipe_code_sha256": 27,
+      "build_id": 27
+     },
+     "trembl": {
+      "recipe_code_sha256": 51,
+      "build_id": 51
+     }
+    },
+    "explanation": "recipe_code_sha256 (renderer file edited after the build: one assert line; bodies equal on 215,040/215,040) and build_id (check build used id 'chk')",
+    "covers_pct_of_all_items": 1.105,
+    "covers_pct_of_trembl_v1": 0.727
+   },
+   "different_seed_control": {
+    "source": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/04-build-protein-pack/results/seed_isolate.json",
+    "seed_20261112_vs_20261111": 1085955,
+    "hash_differs": 71100,
+    "differing_pct_of_items": 6.5472,
+    "truncated_in_either_seed": 6696,
+    "differing_not_truncated": 64429,
+    "categories_in_sample_of_1000": {
+     "same_lines_reordered": 637,
+     "crossref_line_reordered_only": 328,
+     "other": 35
+    },
+    "unexplained_in_sample": 35,
+    "note": "the '3.5% unexplained' is 35 of a 1,000 sample drawn from the 64,429 differing-not-truncated items of one TrEMBL unit; if representative about 2,250 items (0.2% of that unit); never examined further"
+   },
+   "gaps": [
+    "only 0.73% of TrEMBL items (1 of 12 units) were rebuilt twice by the builder; the other 149.3M TrEMBL items have no second build",
+    "equal-render_key facets are ordered by the seed-dependent selection order: bodies are seed-sensitive for ~6.5% of items in the control unit (not a violation of same-seed equality)",
+    "the main-run versus fresh-run comparison dropped recipe_code_sha256 and build_id"
+   ],
+   "verdict": "PASS",
+   "own_replay_twice": {
+    "items": 1450,
+    "twice_equal_failures": 0,
+    "note": "each item rendered twice from L1 in this run; shows determinism of the render function on fixed input, not of a full build"
+   },
+   "own_rebuild": {
+    "check": "rebuild",
+    "line": "protein",
+    "seed_rule": "python random.Random(908209)",
+    "parts": 24,
+    "parts_total_non_checked": 6903,
+    "items": 516086,
+    "results": [
+     {
+      "part": "uniprot-trembl__input-528da2da7f4045bb__part-00336.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 2353,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-00511.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1444,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-1682bd378baabb94__part-00056.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1567,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-02540.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 2008,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-028d9d510e8258f4__part-00134.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21502,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1758,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 5,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-00548.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 2215,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-028d9d510e8258f4__part-00384.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21503,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1723,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 3,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-01543.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 2222,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-028d9d510e8258f4__part-00543.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1784,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-8fa85f9a9a8798f7__part-00562.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1341,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-02790.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1376,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-8fa85f9a9a8798f7__part-00293.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21502,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1422,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 5,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-00417.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1819,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-02298.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1475,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-01023.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1522,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-528da2da7f4045bb__part-00247.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1148,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-02870.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1220,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-02814.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1393,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-01250.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1990,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-528da2da7f4045bb__part-00564.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 2045,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-00900.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1825,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-528da2da7f4045bb__part-00778.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1736,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-8fa85f9a9a8798f7__part-00594.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21504,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 1771,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 1,
+      "coverage_columns_differing": []
+     },
+     {
+      "part": "uniprot-trembl__input-3b204da3a7243fa0__part-00566.parquet",
+      "rc": 0,
+      "items_equal_without_recipe_code_sha256+build_id": true,
+      "items_rows": 21499,
+      "items_columns_differing": [
+       "recipe_code_sha256",
+       "build_id"
+      ],
+      "facets_equal_without_": true,
+      "facets_rows": 2600,
+      "facets_columns_differing": [],
+      "coverage_equal_without_": true,
+      "coverage_rows": 11,
+      "coverage_columns_differing": []
+     }
+    ],
+    "all_identical_except_recipe_hash_and_build_id": true,
+    "not_covered": "the seq_withheld patch (rebuilt by T9-04 checks3), facet tables of TrEMBL are a 1/200 sample",
+    "verdict": "PASS",
+    "seconds": 219.3
+   }
+  },
+  "compound": {
+   "builder_check": {
+    "source": "/nas/nas3/users/wzc/datasets/training-items-v1/t9-05-cpd-20261111/checks.json",
+    "same_seed": {
+     "units": 12,
+     "items_rows": 3821692,
+     "all_identical": true,
+     "bad": []
+    },
+    "replay": {
+     "items_replayed": 76367,
+     "mismatches": 0,
+     "seed": 20261111,
+     "method": "rebuild from L1 text family + side tables with the same code, hash against original content_sha256"
+    },
+    "covers": "12 sampled units of 360 (3.8 M items, 3.1% of items); item and facet tables identical",
+    "reviewer_extra": "24 further units rebuilt in registry mode by the T9-05 reviewer (7,900,170 items): content_sha256, n_bytes, facet counts equal (ticket Review)"
+   },
+   "gaps": [
+    "side tables (J2: BindingDB, STITCH, Rhea, PubChemQC/SPICE, literature, ChEBI bridge) were built once and not rebuilt, so side-table determinism is untested",
+    "the isolation-hold patch (recipe 3) and the relabel table were not built twice (one execution each, plus the dev/test step)",
+    "bodies of 348 of the 360 units have no second build"
+   ],
+   "verdict": "PASS",
+   "own_replay_twice": {
+    "items": 1848,
+    "twice_equal_failures": 0,
+    "note": "each item rendered twice from L1 in this run; shows determinism of the render function on fixed input, not of a full build"
+   },
+   "own_rebuild": {
+    "check": "rebuild",
+    "line": "compound",
+    "seed_rule": "python random.Random(908310)",
+    "units": 12,
+    "items": 4756822,
+    "pct_of_all_units": 3.3333,
+    "pct_of_items": 3.8157,
+    "results": [
+     {
+      "unit": "ued9d3d5763d73136.parquet",
+      "items": 490173,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     },
+     {
+      "unit": "u11f5372476591070.parquet",
+      "items": 441047,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     },
+     {
+      "unit": "u9d7afe59ec65cd8f.parquet",
+      "items": 432338,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     },
+     {
+      "unit": "u9c6fe77edc853d49.parquet",
+      "items": 416822,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     },
+     {
+      "unit": "u42011912c4179d2b.parquet",
+      "items": 416499,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     },
+     {
+      "unit": "u8082543ca0aff445.parquet",
+      "items": 498815,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     },
+     {
+      "unit": "u672d63a55d05749f.parquet",
+      "items": 135401,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     },
+     {
+      "unit": "u22734df0a1bbea28.parquet",
+      "items": 429844,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     },
+     {
+      "unit": "uc314763efba2b21b.parquet",
+      "items": 498903,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     },
+     {
+      "unit": "u31c608142c3e04b9.parquet",
+      "items": 36437,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     },
+     {
+      "unit": "u9eef3cf5c197f502.parquet",
+      "items": 464594,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     },
+     {
+      "unit": "u1badc652bdc67900.parquet",
+      "items": 495949,
+      "items_equal": true,
+      "facets_equal": true,
+      "columns_only_in_main": [],
+      "columns_only_in_rebuild": [
+       "withheld_protected"
+      ],
+      "differing_columns": []
+     }
+    ],
+    "all_identical": true,
+    "rc": 0,
+    "tail": "done 12 {'items': 4756822, 'records': 4756822} 68.02175831794739\n",
+    "not_covered": "side tables (reused from the main build), the recipe-3 patch, the relabel table",
+    "verdict": "PASS",
+    "seconds": 98.7
+   }
+  }
+ },
+ "verdict": "PASS",
+ "verdict_note": "PASS here means: the comparisons that were run found equality. GAP lines list what was not run. Nothing beyond the listed coverage is claimed."
+}

@@ -1,0 +1,5 @@
+{
+ "longtail": {"out": "/nas/nasN/.../training-items-v1/<T9-09 output dir>", "datasets": ["<catalog dataset ids of the ledger>"], "seed": 906606,
+              "ledger": "<path to the final ledger parquet>", "inc": 0, "refd": ["item"], "reason_cols": ["reason"], "catalog": "v3", "ticket": "T9-09",
+              "ext": true, "group": null, "covered_rules": null}
+}

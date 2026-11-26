@@ -1,0 +1,156 @@
+{
+ "generated_utc": "2026-11-12T15:40:58Z",
+ "seconds": 1.2,
+ "l1_total_records": 75613866371,
+ "l1_total_bytes_T9_06_basis": 6788718261689,
+ "groups": 53,
+ "parts": 367,
+ "status_records": {
+  "built": 4453021203,
+  "cited_only": 54568871137,
+  "excluded": 16547113768,
+  "unaddressed": 45167251
+ },
+ "claims_total": 75614173359,
+ "reconciliation_total": 306988,
+ "difference_after_reconciliation": 0,
+ "reconciliation": {
+  "biolip3": [
+   87821,
+   "v3 catalog has 87,821 more records than the inventory (T9-09 amendment b; T9-06 reconciliation)"
+  ],
+  "ppiref": [
+   219165,
+   "v3 catalog rows (4,763,030) vs inventory distinct record_ids (4,543,865): 219,165 repeated record ids (T9-16 amendment 2026-11-12 (c))"
+  ],
+  "nas4-supplemental": [
+   2,
+   "gene/RNA ledger has 86571640 records vs 86571638 inventory rows of its rules (T9-06 reconciliation: 2)"
+  ]
+ },
+ "status_shares_pct": {
+  "built": 5.889,
+  "cited_only": 72.168,
+  "excluded": 21.884,
+  "unaddressed": 0.06
+ },
+ "without_cell_matrices": {
+  "denominator": 21056404394,
+  "records": {
+   "built": 4453021203,
+   "cited_only": 310403773,
+   "excluded": 16248119155,
+   "unaddressed": 45167251
+  },
+  "shares_pct": {
+   "built": 21.148,
+   "cited_only": 1.474,
+   "excluded": 77.165,
+   "unaddressed": 0.215
+  },
+  "definition": "nas4-supplemental rules expression-atlas-human + change-seq"
+ },
+ "built_not_attached_records": 103939389,
+ "hardcoded_constants": [
+  "REPR12 = 1,642,864,679 matrix entries printed (quoted T9-12 Answer, reviewer count)",
+  "GPA/GPI/go.owl record counts 560,383,847 / 138,479,998 / 183,841 (asserted to sum to the T9-10 out_of_recipe count; evidence quoted from T9-17 cmp_goa.json, cmp_owl.json)",
+  "JASPAR2026 389,418 / DeepSTARR zenodo 163,748 / azimuth 78,636 / small Rfam-SILVA-RNAcentral 5,352 / README 33 (T9-09 member list; asserted to sum to the nonxdc rule)",
+  "pdbbind structure-file records 83,492 = 44,606 pdb + 19,443 sdf + 19,443 mol2 (catalog extensions read in T9-18, typed here; asserted against the rule remainder)",
+  "crossdocked v3 records examined 97,169,633 (T9-16 group-numbers.csv / crossdocked_evidence.json)",
+  "v3 catalog record counts 147,089,609 (pubchem-3d), 810,395,542 (zinc20-3d)",
+  "jglaser 451,149 protected-sequence rows (T9-11) used for the expected yield; 1,836,729 distinct rows",
+  "BindingDB: stereo-held ~1M rows (T9-05 Answer) - text only, not used in any count",
+  "MoleculeNet/BindingDB/T9-13 licence figures appear only in notes (quoted)",
+  "ledger A, protein, compound, struct, zinc, pmc_oa, small, protv3 per-dataset numbers: read from T9-06 coverage.json (quoted, not recounted)"
+ ],
+ "pending_bands": {
+  "pubchem_3d_records_with_facet_r2": 101831345,
+  "pubchem_3d_attached_main": 25456217,
+  "zinc20_3d_records_with_facet_r2": 55129484,
+  "zinc20_3d_attached_main": 27565223,
+  "note": "bands are built in t9-16-facets-bands-spec-20261112 and NOT attached until reviewed; the table counts only the attached main band"
+ },
+ "cell_matrix_entries_printed_quoted": 1642864679,
+ "cell_cited_records": 54258467364,
+ "excluded_by_grade": {
+  "ledger": 1173239862,
+  "stated": 2386379827,
+  "catalog-flag": 1705660355,
+  "measured": 11205338570,
+  "contract": 76495154
+ },
+ "excluded_by_reason_class": {
+  "threshold": 6834360526,
+  "copy/alias": 4179483299,
+  "split machinery": 1189252979,
+  "duplicate content": 852554723,
+  "budget": 766125082,
+  "lookup tables": 713324085,
+  "generated": 426496638,
+  "bridge resource": 358921926,
+  "bridge": 258953870,
+  "not_selected": 252314040,
+  "low yield": 219340119,
+  "raw reads": 110848617,
+  "built, not attached": 103939389,
+  "ledger reason": 94344430,
+  "protected": 77670593,
+  "cut by cap": 44469898,
+  "out of scope": 23839895,
+  "identifier_list_not_summarised": 19999054,
+  "short text": 5750956,
+  "no anchor": 3451025,
+  "unverified copy": 3046759,
+  "item already has geometry": 2951822,
+  "not summarised": 2561881,
+  "held by earlier desk decision": 1063289,
+  "no recipe": 804593,
+  "out of recipe": 714138,
+  "fragment": 266842,
+  "multi-component": 84908,
+  "rule": 63615,
+  "empty": 56742,
+  "not text": 30272,
+  "licence": 13752,
+  "evaluation": 10082,
+  "foreign_accession_file": 3919,
+  "no content": 10
+ },
+ "unaddressed_by_group_and_kind": {
+  "source-3361f6950cf1 | low yield": 42884483,
+  "biolip3 | structure units": 1863752,
+  "nas4-supplemental | low yield": 419016
+ },
+ "inputs": {
+  "inventory": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/01-coverage-inventory/inventory.csv",
+  "T9_06_coverage_json": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/06-checks-report/coverage.json",
+  "T9_06_ledger_revisions": {
+   "A": "coverage-final-r5",
+   "protein": "coverage-final",
+   "compound": "coverage-final.parquet",
+   "gene_rna": "coverage-final-r3",
+   "struct": "coverage-final-r2",
+   "zinc": "coverage",
+   "pmc_oa": "coverage",
+   "small": "coverage-v2.parquet",
+   "protv3": "ledger-summary.json",
+   "cellagg": "coverage-v3.parquet"
+  },
+  "T9_12": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-12-cell-agg-20261112/coverage/coverage-v3.parquet",
+  "T9_17": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-17-gene-rna-merge-20261112/coverage-t917/ledger.parquet",
+  "T9_14": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/14-stitch-link-facets/results/ledger_summary.json",
+  "T9_15": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/15-pubchem-cid-w1-facets/results/ledger.json",
+  "T9_16_stats": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/stats/",
+  "catalogs": "v2 catalog /nas/nas8/users/wzc/datasets/_catalog/l1-20261101/ (inventory basis; no builder re-run), v3 draft /nas/nas3/users/wzc/datasets/_catalog-v3-draft/units.parquet (T9-16 counts); default catalog not read"
+ },
+ "reconcile_t906": {
+  "mine_same_scope": 4444650201,
+  "added_by_T9_19_to_22": 8371002,
+  "mine_total": 4453021203,
+  "t906": 4669957302,
+  "t906_recomputed": 4669957302,
+  "gap": -225307101,
+  "t906_pct_without_bands": 6.1761,
+  "strict_variant_t906": 4400565864
+ }
+}

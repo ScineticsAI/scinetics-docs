@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "created_at": 1792818178.0188482,
+  "task": {
+    "name": "epd-ensembl-explicit-id-candidates",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-3"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/nucleic-native-v1/epdnew.receipt.json",
+        "sha256": "e7f428e1a3207764ab8b2f666d279e6002cb845bce5b30f7cd6abfb2d55f91bb"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/data/20261022_parallel_production/nucleic/f4301b154031bee9/receipt.json",
+        "sha256": "a52d894c25ffe994b68f1cda4f243653b0d74f3ece7f2b41d25c352e1e1ae35a"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "min_cpu_cores": 2,
+    "max_cpu_cores": 4,
+    "memory_gib": 8,
+    "output_mount": "/nas/nas1",
+    "output_reserve_gib": 3000,
+    "estimated_output_gib": 0.2,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/nas/nas8/users/wzc/docs",
+    "argv": [
+      "/usr/bin/python3",
+      "/nas/nas8/users/wzc/docs/experiments/20261024-nucleic-source-validation/epd_ensembl_candidates.py"
+    ],
+    "max_runtime_seconds": 36000
+  },
+  "task_sha256": "53eaf1398a53f1f1d663a77d27f6190c23df977deb0d679329124040f7064f9c",
+  "config_sha256": "a6e71ca9146ef83b8a45f9163eb8acbf8b58b652e4cb87e04acfb52805616b29",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-3",
+      "hostname": "host-10-200-1-3",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 4,
+      "host_memory_gib": 8,
+      "inputs": [
+        {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/nucleic-native-v1/epdnew.receipt.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/nucleic-native-v1/epdnew.receipt.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 603,
+            "mtime_ns": 1792748616276789160,
+            "device": 59,
+            "inode": 189542424,
+            "is_file": true
+          },
+          "expected_sha256": "e7f428e1a3207764ab8b2f666d279e6002cb845bce5b30f7cd6abfb2d55f91bb",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261022_parallel_production/nucleic/f4301b154031bee9/receipt.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/data/20261022_parallel_production/nucleic/f4301b154031bee9/receipt.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 33302,
+            "mtime_ns": 1792662398131459167,
+            "device": 59,
+            "inode": 189147155,
+            "is_file": true
+          },
+          "expected_sha256": "a52d894c25ffe994b68f1cda4f243653b0d74f3ece7f2b41d25c352e1e1ae35a",
+          "sha256_check": "required_at_launch"
+        }
+      ],
+      "output_mount": "/nas/nas1",
+      "minimum_output_free_gib": 3000.2,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 115,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

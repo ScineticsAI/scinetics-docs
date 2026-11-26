@@ -1,0 +1,9 @@
+{
+  "rc": 0,
+  "finished": 1794976273.462385,
+  "elapsed": 8.14031982421875,
+  "maxrss_kib": 639796,
+  "cpu_seconds": 4.511916,
+  "cpu_locks_released": true,
+  "gpu_used": false
+}

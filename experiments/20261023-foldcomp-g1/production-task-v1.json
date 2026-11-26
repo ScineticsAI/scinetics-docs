@@ -1,0 +1,16 @@
+{
+  "name":"foldcomp-afdb-v4-d21m-payload-g1-v1",
+  "kind":"cpu",
+  "authorized_nodes":["node-3","node-16"],
+  "inputs":[
+    {"storage_domain":"h100-nas","path":"/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing"},
+    {"storage_domain":"h100-nas","path":"/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/source-manifest-v1.json","sha256":"0868d1d8c83057bcd2f896ee9b82002c36376efdc9a49d5a2eabb3c89a70b7ad"},
+    {"storage_domain":"h100-nas","path":"/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/payload_reader-v1.py","sha256":"afc6051b8c42cf853ac90c6d30c278e32c76b85a99e51ab9056576a79caadd0c"}
+  ],
+  "gpus_per_worker":0,"min_cpu_cores":4,"max_cpu_cores":4,"memory_gib":24,
+  "output_mount":"/nas/nas1","output_reserve_gib":200,"estimated_output_gib":20,
+  "workers":2,"shardable":true,"honors_shard_env":true,
+  "cwd":"/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023",
+  "argv":["/nas/nas8/users/wzc/envs/scinetics-data/bin/python","/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/payload_reader-v1.py","--output-root","/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/payload-g1-v1"],
+  "max_runtime_seconds":86400
+}

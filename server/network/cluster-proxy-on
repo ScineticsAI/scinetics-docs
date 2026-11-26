@@ -1,0 +1,4 @@
+#!/bin/sh
+# 在当前 shell 按需启用：eval "$(cluster-proxy-on)"
+cat /etc/cluster-proxy.env
+printf '%s\n' 'echo "cluster proxy on" >&2'

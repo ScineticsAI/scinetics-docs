@@ -1,0 +1,19 @@
+{
+ "text13": {
+  "protected_items": 166546,
+  "grams": 2769982,
+  "positive_control": {
+   "texts_tested": 300,
+   "hit_exact": 300,
+   "stream_items_scanned": 14951
+  },
+  "dumped_bodies_ext_screened": {
+   "n": 7443,
+   "hit_exact": 0
+  }
+ },
+ "inchikey_channel": {
+  "held_set_items": 38511,
+  "v4_items_with_held_key": 0
+ }
+}

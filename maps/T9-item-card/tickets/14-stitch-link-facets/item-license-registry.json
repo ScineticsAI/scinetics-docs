@@ -1,0 +1,51 @@
+{
+ "pack": "t9-14-stitch-facets-20261112",
+ "licence_use": "internal non-commercial research only",
+ "basis": "user decision 2026-11-12 (T9-13 ## Decision): CLEAN_ALLOW only where permissive terms were found; everything else INTERNAL_RESEARCH_USER_APPROVED with the string found or 'unverified'",
+ "derived_from": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/14-stitch-link-facets/../05-build-compound-pack/item-license-registry.t913.json",
+ "sources": {
+  "C01": {
+   "source": "PubChem (pubchem-2d-sdf, pubchem-cid)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "NCBI FTP README: \"NCBI itself places no restrictions on the use or distribution of the data contained therein. However, some submitters of the original data may claim patent, copyright, or other intellectual property rights in all or a portion of the data they have submitted. NCBI is not in a position to assess the validity of such claims and, therefore, cannot provide comment or unrestricted permission concerning the use, copying, or distribution of the information contained in the molecular databases.\" NCBI policies page: \"This site contains resources which incorporate material contributed or licensed by individuals, companies, or organizations that may be protected by U.S. and foreign copyright laws. These include, ... PubChem.\" PubChem source table (PUG REST sourcetable): 247 of 1138 depositor sources carry their own licence URL/note (reviewer re-count from the live sourcetable: 20 are NC-type, 0.98M of 351.6M substances = 0.3%, Thieme CC-BY-NC-ND alone 915,598 substances; depositor licences cannot be traced per CID), e.g. CAS Common Chemistry \"CC-BY-NC 4.0\", DrugBank \"Creative Common's Attribution-NonCommercial 4.0\", Cosmetic Ingredients Guide \"CC BY-NC-SA 4.0\".",
+   "evidence": "https://ftp.ncbi.nlm.nih.gov/pubchem/README (evidence/pubchem_ftp_readme.raw, retrieved 2026-11-12T02:54:16Z); https://www.ncbi.nlm.nih.gov/home/about/policies/ (evidence/pubchem_policies.raw, retrieved 2026-11-12T02:48:51Z); https://pubchem.ncbi.nlm.nih.gov/rest/pug/sourcetable/all/JSON (evidence/pubchem_pug_sources.raw, retrieved 2026-11-12T02:57:47Z) | local: L2 manifest license_id=unknown (pubchem-2d-sdf/l2/20261105-v1.1/chem_pubchem_2d/manifest.json)",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchem (desk-approved, licence text not verified)"
+  },
+  "C02": {
+   "source": "BindingDB (bindingdb)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "\"Data imported from ChEMBL are provided under their Creative Commons Attribution-Share Alike 3.0 Unported License . All data curated by BindingDB staff are provided under the Creative Commons Attribution 3.0 License .\"",
+   "evidence": "https://www.bindingdb.org/rwd/bind/info.jsp (evidence/bindingdb_info.raw, retrieved 2026-11-12T02:48:54Z) | local: L2 manifest license_id=unknown; T1-19 row bindingdb HOLD",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:bindingdb (desk-approved, licence text not verified)"
+  },
+  "C03": {
+   "source": "STITCH (stitch)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "Download page: \"chemical-protein links (with detailed subscores); commercial entities require a license.\"; licensing page: \"STITCH was available for licensing \u2014 both for commercial and for academic institutions.   Unfortunately, STITCH has not been updated since 2015 and is no longer available for licensing or support.\"",
+   "evidence": "http://stitch-db.org/cgi/download.pl (evidence/stitchdb_download.raw, retrieved 2026-11-12T02:57:07Z); http://stitch.embl.de/cgi/access.pl?footer_active_subpage=licensing (evidence/stitch_license.raw, retrieved 2026-11-12T02:49:03Z) | local: L2 manifest license_id=unknown; T1-19 has no stitch row",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:stitch (desk-approved, licence text not verified)"
+  },
+  "C04": {
+   "source": "Rhea (rhea; w1-nonprotein chem_rhea)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "\"Rhea is available under the Creative Commons Attribution 4.0 International (CC BY 4.0) License . This means that you are free to copy, distribute, display and make commercial use of the database in all legislations, provided you credit Rhea .\"",
+   "evidence": "https://www.rhea-db.org/help/license-disclaimer (evidence/rhea_license2.raw, retrieved 2026-11-12T02:54:28Z) | local: W1-FROZEN-MANIFEST-20261019.csv: 'CC BY 4.0 (Rhea/ExPASy)' (label, not primary)",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:rhea (desk-approved, licence text not verified)"
+  },
+  "C05": {
+   "source": "PubChemQC B3LYP/6-31G* JCIM2017 (pubchemqc-jcim2017-b3lyp)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "\"The PubChemQC B3LYP (JCIM2017) datasets are licensed under a Creative Commons Attribution 4.0 International License .\"",
+   "evidence": "https://nakatamaho.riken.jp/pubchemqc.riken.jp/b3lyp_2017.html (evidence/pubchemqc_riken.raw, retrieved 2026-11-12T02:56:33Z) | local: L2 manifest license_id=unknown (gap_pubchemqc)",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchemqc (desk-approved, licence text not verified)"
+  },
+  "C06": {
+   "source": "SPICE 2.0.1 (source-995e05b92c35)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "Zenodo record 10975225 (SPICE 2.0.1) metadata: license {'id': 'cc-zero'}; GitHub repository LICENSE (code): \"MIT License\"",
+   "evidence": "https://zenodo.org/api/records/10975225 (evidence/spice_zenodo_v2.raw, retrieved 2026-11-12T02:56:34Z); https://api.github.com/repos/openmm/spice-dataset/license (evidence/spice_readme_dir.raw, retrieved 2026-11-12T02:55:17Z) | local: L2 manifest source_version=SPICE-2.0.1, license_id=unknown",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:spice (desk-approved, licence text not verified)"
+  }
+ },
+ "rule": "item class = strictest tag of the sources whose facets are in the item; every item has a PubChem base (C01), so every item is INTERNAL_RESEARCH_USER_APPROVED"
+}

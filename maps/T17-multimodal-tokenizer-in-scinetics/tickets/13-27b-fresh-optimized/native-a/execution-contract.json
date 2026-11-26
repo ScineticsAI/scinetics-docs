@@ -1,0 +1,23 @@
+{
+  "task_id": "T17-13-A-original32",
+  "owner": "/root/fresh27b_optimized via TRAIN persistent session bridge",
+  "state_file": "/nas/nas8/users/wzc/docs/maps/T17-multimodal-tokenizer-in-scinetics/tickets/13-27b-fresh-optimized/native-a/watch-state.json",
+  "deadline": "2026-11-18T18:07:04.797836+00:00",
+  "poll_seconds": 30,
+  "stale_seconds": 1200,
+  "startup_timeout": 1200,
+  "ack_timeout": 30,
+  "driver_response_timeout": 120,
+  "handling_timeout": 600,
+  "probe_argv": [
+    "python3",
+    "/nas/nas8/users/wzc/docs/maps/T17-multimodal-tokenizer-in-scinetics/tickets/13-27b-fresh-optimized/native-a/progress_adapter.py"
+  ],
+  "escalation_argv": [
+    "execution-notify",
+    "--project",
+    "/nas/nas8/users/wzc/docs",
+    "--session",
+    "01a1e03a-3549-7700-bee5-8d2dcb5fed01"
+  ]
+}

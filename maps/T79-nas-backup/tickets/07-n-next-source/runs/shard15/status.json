@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETE",
+  "run_id": "t79-r5-shard15-r1",
+  "pid": 2382557,
+  "source": "/nas/nas3/users/wzc/datasets/1121-scinetics-t55-r5-shard15-full-raw-sa-v1",
+  "target": "/root/nfsdata/teams/scinetics/datasets/n-pool/1121-scinetics-t55-r5-shard15-full-raw-sa-v1",
+  "stage": "/root/nfsdata/teams/scinetics/datasets/n-pool/.incoming-1121-scinetics-t55-r5-shard15-full-raw-sa-v1-t79-r5-shard15-r1",
+  "compressed_bytes_sent": 926876808,
+  "started_at": "2026-11-21T18:15:12Z",
+  "updated_at": "2026-11-21T18:20:48Z",
+  "process_exit_codes": {
+    "tar": 0,
+    "zstd": 0,
+    "ssh": 0
+  },
+  "published_at": "2026-11-21T18:20:48Z"
+}

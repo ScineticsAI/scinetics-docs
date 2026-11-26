@@ -1,0 +1,32 @@
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r4/packet/measure.py", line 169, in <module>
+[rank1]:     main()
+[rank1]:   File "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r4/packet/measure.py", line 89, in main
+[rank1]:     phase('restored', checkpoint=path, client_state=state, engine_steps=engine.global_steps, optimizer_state_steps=optimizer_steps)
+[rank1]:   File "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r4/packet/measure.py", line 48, in phase
+[rank1]:     write(out/f'phase-rank-{rank}.json', {'rank':rank, 'phase':name, 'time':time.time(), **extra})
+[rank1]:   File "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r4/packet/measure.py", line 18, in write
+[rank1]:     tmp.write_text(json.dumps(value, indent=2, allow_nan=False))
+[rank1]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/mnt/h100t-30t/users/wzc/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/json/__init__.py", line 238, in dumps
+[rank1]:     **kw).encode(obj)
+[rank1]:           ^^^^^^^^^^^
+[rank1]:   File "/mnt/h100t-30t/users/wzc/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/json/encoder.py", line 202, in encode
+[rank1]:     chunks = list(chunks)
+[rank1]:              ^^^^^^^^^^^^
+[rank1]:   File "/mnt/h100t-30t/users/wzc/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/json/encoder.py", line 432, in _iterencode
+[rank1]:     yield from _iterencode_dict(o, _current_indent_level)
+[rank1]:   File "/mnt/h100t-30t/users/wzc/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+[rank1]:     yield from chunks
+[rank1]:   File "/mnt/h100t-30t/users/wzc/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+[rank1]:     yield from chunks
+[rank1]:   File "/mnt/h100t-30t/users/wzc/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+[rank1]:     yield from chunks
+[rank1]:   File "/mnt/h100t-30t/users/wzc/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/json/encoder.py", line 439, in _iterencode
+[rank1]:     o = _default(o)
+[rank1]:         ^^^^^^^^^^^
+[rank1]:   File "/mnt/h100t-30t/users/wzc/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/json/encoder.py", line 180, in default
+[rank1]:     raise TypeError(f'Object of type {o.__class__.__name__} '
+[rank1]: TypeError: Object of type Tensor is not JSON serializable
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r4/packet/measure.py", line 169, in <module>

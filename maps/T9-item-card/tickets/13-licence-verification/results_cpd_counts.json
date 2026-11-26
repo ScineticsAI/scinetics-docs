@@ -1,0 +1,17 @@
+{
+ "files": 360,
+ "facet_rows_by_dataset_state": {
+  "bindingdb|rendered": 1556718,
+  "pubchem-cid|rendered": 6095357,
+  "pubchemqc-jcim2017-b3lyp|rendered": 1898004,
+  "w1-nonprotein|rendered": 73890,
+  "stitch|rendered": 892266
+ },
+ "items_with_facet_by_dataset": {
+  "bindingdb": 803069,
+  "pubchem-cid": 2590410,
+  "pubchemqc-jcim2017-b3lyp": 1893745,
+  "w1-nonprotein": 9787,
+  "stitch": 67508
+ }
+}

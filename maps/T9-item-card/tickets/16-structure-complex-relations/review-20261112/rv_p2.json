@@ -1,0 +1,69 @@
+{
+ "units": 5982,
+ "l1_rows": 147089609,
+ "rows_distinct_unit_row_sum": 147089609,
+ "join_rows_sum": 147089609,
+ "atoms_total": 6784272374,
+ "subset_records": 36767801,
+ "subset_atoms_all_conformers": 1695887373,
+ "bad_atoms_rows": 0,
+ "my_subset_states": {
+  "1": 25456217,
+  "2": 17,
+  "4": 15097,
+  "6": 11296470
+ },
+ "my_state5_not_in_subset": 110321808,
+ "ledger_rows_distinct_keys": [
+  147089609,
+  147089609
+ ],
+ "ledger_states": {
+  "1": 25456217,
+  "2": 17,
+  "4": 15097,
+  "5": 110321808,
+  "6": 11296470
+ },
+ "ledger_rows_per_unit_ne_L1_records": null,
+ "units_whose_ledger_row_count_differs_from_L1": 0,
+ "subset_rows_state_disagreements": 0,
+ "subset_rows_missing_in_ledger": 0,
+ "ledger_state5_rows_that_are_in_my_subset": 0,
+ "seg_rows": [
+  25456217,
+  25456217,
+  25456217
+ ],
+ "seg_equals_my_state1": 25456217,
+ "my_state1_not_in_seg": 0,
+ "seg_base_split_ok": 25456217,
+ "seg_sha_ok": 25456217,
+ "seg_held_cid": 0,
+ "seg_cid_with_protected_anchor_key": 0,
+ "control_subset_records_with_protected_key_cid": 15097,
+ "control_subset_records_held(st4)": 15097,
+ "control_subset_protkey_records_in_state1": 0,
+ "control_held_by_split": null,
+ "seg_split": {
+  "train": 25201997,
+  "dev": 127087,
+  "test": 127133
+ },
+ "seg_totals": {
+  "bytes": 19746305899,
+  "atoms_of_rendered_records": 1167301230,
+  "heavy": 624496997,
+  "kept_lines": 624496997,
+  "truncated_rows": 0,
+  "max_heavy": 50
+ },
+ "share": {
+  "kept_lines_over_group_atoms": 0.09205069645984706,
+  "kept_lines_over_subset_cid_conformer_atoms": 0.36824202299193604,
+  "rendered_records_over_group_records": 0.17306604574630421,
+  "hydrogen_free_fraction_of_rendered_atoms": 0.5349921519400781,
+  "cids_in_group": null
+ },
+ "negative_zero_in_coordinate_lines": 0
+}

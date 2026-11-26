@@ -1,0 +1,68 @@
+{
+ "case_files": 82,
+ "registry_all_strings": 157569,
+ "registry_union_with_screen_v1_and_deepstarr": 239325,
+ "records_scanned": 46816118,
+ "exact_hits_total": 2173,
+ "already_held": 2163,
+ "new_hits": 10,
+ "new_by_split": {
+  "train": 10,
+  "dev": 0,
+  "test": 0
+ },
+ "new_items": [
+  [
+   "B:rnacentral:URS00006C5A7A",
+   "train",
+   "BEACON/ncRNA/cases.jsonl"
+  ],
+  [
+   "B:rnacentral:URS000070F210",
+   "train",
+   "BEACON/ncRNA/cases.jsonl"
+  ],
+  [
+   "B:rnacentral:URS0000D7792E",
+   "train",
+   "BEACON/CMP/cases.jsonl"
+  ],
+  [
+   "B:rnacentral:URS0000DB4283",
+   "train",
+   "BEACON/ncRNA/cases.jsonl"
+  ],
+  [
+   "B:rnacentral:URS0000690A14",
+   "train",
+   "BEACON/ncRNA/cases.jsonl"
+  ],
+  [
+   "B:rnacentral:URS0000727CD2",
+   "train",
+   "BEACON/ncRNA/cases.jsonl"
+  ],
+  [
+   "B:rnacentral:URS0000664CAA",
+   "train",
+   "BEACON/ncRNA/cases.jsonl"
+  ],
+  [
+   "B:rnacentral:URS0000AB92DC",
+   "train",
+   "BEACON/ncRNA/cases.jsonl"
+  ],
+  [
+   "B:rnacentral:URS000001D427",
+   "train",
+   "BEACON/SSP/cases.jsonl"
+  ],
+  [
+   "B:rnacentral:URS0001DA1C41",
+   "train",
+   "GUE/virus/covid/cases.jsonl"
+  ]
+ ],
+ "ensembl_cdna_ncrna_sequences_hit": 16,
+ "seconds": 211.4
+}

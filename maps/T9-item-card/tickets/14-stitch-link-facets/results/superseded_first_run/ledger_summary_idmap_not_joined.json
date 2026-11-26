@@ -1,0 +1,79 @@
+{
+ "cap": 32,
+ "hc700_rows": 185180346,
+ "states": [
+  [
+   "chem_ambiguous",
+   72798434
+  ],
+  [
+   "chem_unmapped",
+   91539210
+  ],
+  [
+   "pair_collapsed",
+   143
+  ],
+  [
+   "pair_cut_by_cap",
+   4983534
+  ],
+  [
+   "pair_shown",
+   1968619
+  ],
+  [
+   "prot_ambiguous",
+   143731
+  ],
+  [
+   "prot_unmapped",
+   13746675
+  ]
+ ],
+ "pairs": 5642030,
+ "compounds_with_pair": 67615,
+ "compounds_with_pair_and_item": 67615,
+ "strict_pairs_with_item": 5641828,
+ "strict_compounds_with_item": 67615,
+ "strict_compounds_shown": 67615,
+ "strict_lines_shown": 1366287,
+ "pm_tiers": [
+  [
+   "strict",
+   1879410,
+   1879410
+  ],
+  [
+   "extended",
+   792,
+   792
+  ]
+ ],
+ "items_gaining_facets": 67615,
+ "shown_lines": 1366436,
+ "chem_unmapped_reasons": [
+  [
+   "cid_not_in_pack",
+   71713330
+  ],
+  [
+   "flat_id_several_cids",
+   19285323
+  ],
+  [
+   "flat_id_stated_key_has_stereo_layer",
+   450333
+  ],
+  [
+   "cid_key_not_equal",
+   50215
+  ],
+  [
+   "no_row_in_inchikeys_unit_or_not_a_stitch_id",
+   41111
+  ]
+ ],
+ "seconds": 64.12201189994812,
+ "code_sha256": "d9ddf38527a2f2a0c102ecb9b4b738b3f83fe353b219444fd951b82cffcb3a6b"
+}

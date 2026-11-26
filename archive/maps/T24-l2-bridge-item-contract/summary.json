@@ -1,0 +1,18 @@
+{
+ "id": "T24",
+ "title": "L2跨源桥与训练条目共享契约：benchmark反推训练条目任务书",
+ "status": "closed",
+ "status_text": "closed (用户批准按盘点建议关闭, 2026-11-15)",
+ "updated": "2026-11-15T10:00:00+00:00",
+ "owner_session": null,
+ "path": "maps/T24-l2-bridge-item-contract/map.md",
+ "tickets": {
+  "open": [],
+  "claimed": [],
+  "resolved": [],
+  "other": {}
+ },
+ "driver": null,
+ "blockers": [],
+ "generated_at": "2026-11-23T16:39:14Z"
+}

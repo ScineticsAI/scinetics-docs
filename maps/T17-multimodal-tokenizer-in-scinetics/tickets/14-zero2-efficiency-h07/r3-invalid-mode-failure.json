@@ -1,0 +1,8 @@
+{
+  "error": "OutOfMemoryError('CUDA out of memory. Tried to allocate 56.00 MiB. GPU 4 has a total capacity of 79.18 GiB of which 6.25 MiB is free. Including non-PyTorch memory, this process has 79.13 GiB memory in use. Of the allocated memory 75.66 GiB is allocated by PyTorch, and 1.06 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)')",
+  "time": 1794992181.435911,
+  "peak_allocated": 81240267776,
+  "peak_reserved": 82374033408,
+  "allocated": 81240267776,
+  "reserved": 82374033408
+}

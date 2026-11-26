@@ -1,0 +1,33 @@
+{
+  "name": "expression-atlas-human-g1-parallel-v1",
+  "kind": "cpu",
+  "authorized_nodes": ["node-3", "node-16"],
+  "inputs": [
+    {"storage_domain": "h100-nas", "path": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human"},
+    {"storage_domain": "h100-nas", "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/nas4-content-hash-v2/file-hashes.sqlite", "sha256": "6ba2801471f9f07aa4e9ac7bbe771b6fb67a8e667b24bf6bf7d4556b168d239e"},
+    {"storage_domain": "h100-nas", "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-fileplan.json", "sha256": "0205b7cf92d7281b5dc0f48aae8f8b333122e004eecf530c039f55a72e72552b"},
+    {"storage_domain": "h100-nas", "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/parse_expression_atlas_g1_sharded_v1.py", "sha256": "e5ab5e03ce20e23dfe3a997cf50e6f71be018136a2d96b4b99b34409907e4d29"},
+    {"storage_domain": "h100-nas", "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/parse_expression_atlas_g1_parallel_lib_v1.py", "sha256": "5cca5d09111f0122a1f5004f7cd03488da4b87c80906251bf626e50f082606d9"}
+  ],
+  "gpus_per_worker": 0,
+  "gpu_memory_mib": 0,
+  "min_cpu_cores": 2,
+  "max_cpu_cores": 2,
+  "memory_gib": 24,
+  "output_mount": "/nas/nas7",
+  "output_reserve_gib": 151,
+  "estimated_output_gib": 20,
+  "workers": 2,
+  "shardable": true,
+  "honors_shard_env": true,
+  "cwd": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1",
+  "argv": [
+    "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/venv/bin/python",
+    "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/parse_expression_atlas_g1_sharded_v1.py"
+  ],
+  "env": {
+    "ATLAS_PARALLEL_ROOT": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1",
+    "ATLAS_SHARD_MANIFEST": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-manifest.json"
+  },
+  "max_runtime_seconds": 86400
+}

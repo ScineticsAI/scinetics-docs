@@ -1,0 +1,22 @@
+{
+ "build": {
+  "items": 807568,
+  "kept_pfam_items": 381598,
+  "kept_interaction_items": 72,
+  "withheld_license_facets": 0
+ },
+ "build-licctl": {
+  "items": 807214,
+  "kept_pfam_items": 0,
+  "kept_interaction_items": 0,
+  "withheld_license_facets": 685372
+ },
+ "licctl_facet_states": {
+  "go_goa/rendered": 4679,
+  "domain_match/rendered": 26121,
+  "pfam_region/withheld_license": 3428,
+  "go_goa/duplicate_of_base": 7471,
+  "domain_match/truncated": 205
+ },
+ "licctl_rendered_pfam_rows": 0
+}

@@ -1,0 +1,402 @@
+{
+ "check": "counts",
+ "lines": {
+  "A": {
+   "l1_records": 682016749,
+   "items": {
+    "value": 673544601,
+    "label": "counted",
+    "basis": "rows of items/*/*.parquet (7,781 files)"
+   },
+   "usable_items": {
+    "value": 673459438,
+    "label": "counted",
+    "basis": "items minus patch/license_hold records (all chunks) minus patch/isolation_hold items, joined on (l1_part, l1_row, chunk)"
+   },
+   "held": {
+    "license_hold_items": 0,
+    "isolation_hold_items": 85163,
+    "union_items": 85163,
+    "union_bytes": 515049819
+   },
+   "items_by_split": {
+    "train": 666807997,
+    "dev": 3368437,
+    "test": 3368167
+   },
+   "usable_items_by_split": {
+    "train": 666723727,
+    "dev": 3367999,
+    "test": 3367712
+   },
+   "text_bytes_referenced": {
+    "value": 2763375383755,
+    "label": "counted",
+    "basis": "sum n_bytes (UTF-8 bytes of the text the items point at; the items do not store it)"
+   },
+   "text_chars": {
+    "value": 2752750250585,
+    "label": "counted"
+   },
+   "usable_text_bytes": {
+    "value": 2762860333936,
+    "label": "counted"
+   },
+   "item_table_bytes": {
+    "value": 37477012108,
+    "label": "counted",
+    "basis": "getsize of 7,781 item files"
+   },
+   "l1_stored_bytes_read_units": {
+    "value": 1900160245278,
+    "label": "counted",
+    "basis": "getsize of records/*.parquet in the 7781 catalog units the builder read (aliases/out-of-recipe skipped)"
+   },
+   "l1_stored_bytes_all_units": {
+    "value": 2271209011233,
+    "label": "counted"
+   },
+   "ratio_item_table_to_l1_stored": 1.9723,
+   "ratio_item_table_to_text_bytes": 1.3562,
+   "items_per_l1_record": 0.9876,
+   "items_per_referenced_record": 1.0793,
+   "tokens": {
+    "label": "estimated",
+    "basis": "per dataset tokens/byte (ratio of sums, Qwen3.5 replica tokenizer) from the replay sample x counted bytes; n per dataset in `per_dataset`",
+    "est_all_items": 618431563997,
+    "se_all_items": 1900129658,
+    "est_usable_items": 618316099862,
+    "per_dataset": {
+     "pubmed": {
+      "tokens_per_byte": 0.22042,
+      "se": 0.00126,
+      "n": 1109,
+      "items_bytes": 51155592699,
+      "est_tokens_all_items": 11275715743,
+      "est_tokens_usable": 11275672384,
+      "se_tokens_all": 64456047
+     },
+     "biorxiv-abstracts-api-partial": {
+      "tokens_per_byte": 0.19954,
+      "se": 0.00075,
+      "n": 1000,
+      "items_bytes": 816975078,
+      "est_tokens_all_items": 163019207,
+      "est_tokens_usable": 163018958,
+      "se_tokens_all": 612731
+     },
+     "biorxiv-europe-pmc": {
+      "tokens_per_byte": 0.20406,
+      "se": 0.00076,
+      "n": 1001,
+      "items_bytes": 594771237,
+      "est_tokens_all_items": 121369019,
+      "est_tokens_usable": 121368758,
+      "se_tokens_all": 452026
+     },
+     "pes2o-v3": {
+      "tokens_per_byte": 0.22287,
+      "se": 0.001,
+      "n": 1207,
+      "items_bytes": 356228230423,
+      "est_tokens_all_items": 79392585714,
+      "est_tokens_usable": 79361695990,
+      "se_tokens_all": 356228230
+     },
+     "pmc-common-pile": {
+      "tokens_per_byte": 0.26041,
+      "se": 0.00189,
+      "n": 1034,
+      "items_bytes": 158922545570,
+      "est_tokens_all_items": 41385020092,
+      "est_tokens_usable": 41377219823,
+      "se_tokens_all": 300363611
+     },
+     "finefineweb": {
+      "tokens_per_byte": 0.22121,
+      "se": 0.00086,
+      "n": 2612,
+      "items_bytes": 2139959921645,
+      "est_tokens_all_items": 473380534267,
+      "est_tokens_usable": 473306709975,
+      "se_tokens_all": 1840365533
+     },
+     "fineweb-edu-sample-10bt": {
+      "tokens_per_byte": 0.21688,
+      "se": 0.00101,
+      "n": 1026,
+      "items_bytes": 45974357885,
+      "est_tokens_all_items": 9970918738,
+      "est_tokens_usable": 9969822582,
+      "se_tokens_all": 46434101
+     },
+     "moltextnet": {
+      "tokens_per_byte": 0.23853,
+      "se": 0.00069,
+      "n": 1005,
+      "items_bytes": 5114171091,
+      "est_tokens_all_items": 1219883230,
+      "est_tokens_usable": 1218152805,
+      "se_tokens_all": 3528778
+     },
+     "source-ccf889fe6089": {
+      "tokens_per_byte": 0.3046,
+      "se": 0.00297,
+      "n": 1003,
+      "items_bytes": 3305589646,
+      "est_tokens_all_items": 1006882606,
+      "est_tokens_usable": 1006805622,
+      "se_tokens_all": 9817601
+     },
+     "uspto-rxn-interleaved": {
+      "tokens_per_byte": 0.39566,
+      "se": 0.00248,
+      "n": 1003,
+      "items_bytes": 1303228481,
+      "est_tokens_all_items": 515635381,
+      "est_tokens_usable": 515632965,
+      "se_tokens_all": 3232007
+     }
+    }
+   },
+   "per_dataset": {
+    "pubmed": {
+     "items": 39669514,
+     "usable_items": 39669413,
+     "text_bytes": 51155592699,
+     "item_table_bytes": 2454352037,
+     "l1_stored_bytes_read": 74177249009,
+     "item_table_over_l1_stored_pct": 3.3088
+    },
+    "biorxiv-abstracts-api-partial": {
+     "items": 480703,
+     "usable_items": 480702,
+     "text_bytes": 816975078,
+     "item_table_bytes": 30301160,
+     "l1_stored_bytes_read": 595519896,
+     "item_table_over_l1_stored_pct": 5.0882
+    },
+    "biorxiv-europe-pmc": {
+     "items": 349026,
+     "usable_items": 349025,
+     "text_bytes": 594771237,
+     "item_table_bytes": 28830920,
+     "l1_stored_bytes_read": 507236272,
+     "item_table_over_l1_stored_pct": 5.6839
+    },
+    "pes2o-v3": {
+     "items": 59059750,
+     "usable_items": 59049330,
+     "text_bytes": 356228230423,
+     "item_table_bytes": 3187408560,
+     "l1_stored_bytes_read": 233914416053,
+     "item_table_over_l1_stored_pct": 1.3626
+    },
+    "pmc-common-pile": {
+     "items": 11737825,
+     "usable_items": 11735786,
+     "text_bytes": 158922545570,
+     "item_table_bytes": 662683805,
+     "l1_stored_bytes_read": 80228449658,
+     "item_table_over_l1_stored_pct": 0.826
+    },
+    "finefineweb": {
+     "items": 546735295,
+     "usable_items": 546666901,
+     "text_bytes": 2139959921645,
+     "item_table_bytes": 30273807949,
+     "l1_stored_bytes_read": 1491174876235,
+     "item_table_over_l1_stored_pct": 2.0302
+    },
+    "fineweb-edu-sample-10bt": {
+     "items": 10195974,
+     "usable_items": 10195217,
+     "text_bytes": 45974357885,
+     "item_table_bytes": 563069626,
+     "l1_stored_bytes_read": 16540607020,
+     "item_table_over_l1_stored_pct": 3.4042
+    },
+    "moltextnet": {
+     "items": 2474586,
+     "usable_items": 2471225,
+     "text_bytes": 5114171091,
+     "item_table_bytes": 127200498,
+     "l1_stored_bytes_read": 1566796009,
+     "item_table_over_l1_stored_pct": 8.1185
+    },
+    "source-ccf889fe6089": {
+     "items": 1253229,
+     "usable_items": 1253147,
+     "text_bytes": 3305589646,
+     "item_table_bytes": 66549057,
+     "l1_stored_bytes_read": 1064913277,
+     "item_table_over_l1_stored_pct": 6.2492
+    },
+    "uspto-rxn-interleaved": {
+     "items": 1588699,
+     "usable_items": 1588692,
+     "text_bytes": 1303228481,
+     "item_table_bytes": 82808496,
+     "l1_stored_bytes_read": 390181849,
+     "item_table_over_l1_stored_pct": 21.2231
+    }
+   },
+   "compression_statement": "A items store references and hashes: bytes shrink to ~1.36% of the referenced text and ~1.97% of L1 stored bytes, but the item count does not shrink (1.079 items per referenced record: chunking)"
+  },
+  "protein": {
+   "l1_records": 150006383,
+   "items": {
+    "value": 150006383,
+    "label": "counted",
+    "basis": "rows of items/B/prot-pack-v1 + prot-pack-v2-nosec"
+   },
+   "items_by_split": {
+    "train": 148507271,
+    "test": 748630,
+    "dev": 750482
+   },
+   "text_bytes": {
+    "value": 215101342455,
+    "label": "counted",
+    "basis": "sum n_bytes of both segments (body is ASCII: bytes = chars)"
+   },
+   "item_table_bytes": {
+    "value": 11230377617,
+    "label": "counted"
+   },
+   "l1_stored_bytes": {
+    "value": 92666594368,
+    "label": "counted",
+    "basis": "`bytes` of the L1 v3 units catalog for the two datasets",
+    "by_dataset": {
+     "uniprot-swiss-prot": 505071636,
+     "uniprot-trembl": 92161522732
+    }
+   },
+   "ratio_text_to_l1_stored": 2.321,
+   "ratio_item_table_to_l1_stored_pct": 12.1191,
+   "items_per_l1_record": 1.0,
+   "tokens": {
+    "items": 150006383,
+    "bytes": 215101342455,
+    "est_tokens": 107219553080,
+    "se": 50139452,
+    "by_dataset": {
+     "uniprot-swiss-prot": {
+      "items": 575748,
+      "token_counted_items": 575748,
+      "mean": 841.538,
+      "sd": 479.99,
+      "label": "counted (all items)"
+     },
+     "uniprot-trembl": {
+      "items": 149430635,
+      "token_counted_items": 1495078,
+      "mean": 714.278,
+      "sd": 412.34,
+      "label": "estimated (hash sample)"
+     }
+    },
+    "tokenizer_note": "n_tokens_text column written by the builder with the Qwen3.5 replica tokenizer; Swiss-Prot counted for every item, TrEMBL for a hash sample"
+   },
+   "uniref50_representatives": {
+    "clusters": 38840027,
+    "match_classes": {
+     "PRIMARY_ACCESSION_ITEM": 34327824,
+     "ACCESSION_NOT_IN_BUILT_ITEMS": 11606,
+     "UNIPARC_ONLY_ID": 4500597
+    },
+    "members_total": 244028969,
+    "members_in_clusters_with_a_representative_item": 235069322,
+    "rep_items": 34327824,
+    "rep_items_pct_of_items": 22.8842,
+    "rep_items_fewer_pct": 77.12,
+    "rep_bytes": 37163106680,
+    "rep_bytes_pct_of_bytes": 17.277,
+    "rep_bytes_fewer_pct": 82.72,
+    "rep_tokens_est": 18149284974,
+    "rep_tokens_se": 20620165,
+    "rep_tokens_pct_of_est_tokens": 16.93,
+    "label_items_bytes": "counted (item_id join to the rep-to-item bridge v2, class PRIMARY_ACCESSION_ITEM)",
+    "label_tokens": "estimated (TrEMBL token counts exist for a hash sample only)",
+    "compare_with_74pct": "the ~74% in the map is 38,840,027 clusters / 150,006,383 accessions (row-count division, includes 4,500,597 UniParc-only clusters without an item); the measured item-level figure is the one above"
+   }
+  },
+  "compound": {
+   "l1_records": 125234916,
+   "build3_items": {
+    "value": 124664203,
+    "label": "counted",
+    "basis": "rows of items/build3 (360 files)"
+   },
+   "final_items": {
+    "value": 124637872,
+    "label": "counted",
+    "basis": "build3 - 38511 held (no-body 26331 + rebuilt 12180) + 12180 recipe-3 patch rows"
+   },
+   "items_per_l1_record": 0.9952,
+   "items_per_unique_cid": 0.9998,
+   "text_bytes_build3": {
+    "value": 96303394881,
+    "label": "counted"
+   },
+   "text_bytes_final": {
+    "value": 96277357274,
+    "label": "counted",
+    "basis": "build3 bytes - bytes of held rows + patch bytes"
+   },
+   "item_table_bytes": {
+    "value": 5637087034,
+    "label": "counted"
+   },
+   "l1_stored_bytes": {
+    "value": 74255258589,
+    "label": "counted",
+    "basis": "`bytes` of the L1 v3 units catalog, pubchem-2d-sdf"
+   },
+   "ratio_text_to_l1_stored": 1.297,
+   "ratio_item_table_to_l1_stored_pct": 7.5915,
+   "tokens_build3": {
+    "value": 48645957065,
+    "label": "counted by the builder (every build3 body, 124664203 bodies, 96303394881 bytes)",
+    "tokens_per_byte": 0.50513,
+    "note": "Qwen3.5 replica tokenizer; bodies before the isolation patch (38,511 held items differ, 0.03%)"
+   },
+   "tokens_final_est": {
+    "value": 48632804628,
+    "label": "estimated: counted ratio x final bytes"
+   },
+   "replay_sample_tokens_per_byte": {
+    "pubchem-2d-sdf:v2": {
+     "n": 1548,
+     "bytes": 1461788,
+     "tokens": 739289,
+     "tokens_per_byte": 0.50574,
+     "se_tokens_per_byte": 0.00175
+    },
+    "pubchem-2d-sdf:v3": {
+     "n": 300,
+     "bytes": 123540,
+     "tokens": 64583,
+     "tokens_per_byte": 0.52277,
+     "se_tokens_per_byte": 0.00545
+    }
+   },
+   "items_by_split_build3": {
+    "train": 123418677,
+    "test": 622387,
+    "dev": 623139
+   },
+   "compression_statement": "one item per CID (0.9952 per L1 record); bodies are 1.30x the L1 stored bytes: expansion of uncompressed text, not compression; the value of the pack is the merged external facets"
+  }
+ },
+ "labels": {
+  "counted": "read from the output tables or L1 files in this run (n = all rows)",
+  "estimated": "sample-based; n and spread given",
+  "tokenizer": "Qwen3.5-27B replica tokenizer.json, add_special_tokens=False; not the L4-bound tokenizer (not fixed yet)"
+ },
+ "a_ledger_revision_used": "coverage-final-r5",
+ "a_license_hold_applied_in_usable_items": false,
+ "seconds": 1407.7,
+ "verdict": "INFO"
+}

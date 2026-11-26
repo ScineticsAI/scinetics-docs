@@ -1,0 +1,27 @@
+{
+ "records_scanned": 46816118,
+ "registry": {
+  "deepstarr_valtest": 81756,
+  "beacon_gue": 151224
+ },
+ "exact_hits_all_records": 2163,
+ "held_by_patch": 2163,
+ "residual_exact_hits_not_held": 0,
+ "residual_examples": [],
+ "held_without_a_hit_in_this_scan": 0,
+ "hits_by_label_prefix": {
+  "BEACON/ncRNA": 1124,
+  "BEACON/SSP": 992,
+  "BEACON/CMP": 43,
+  "BEACON/Modif": 1,
+  "BEACON/CRI-Off": 1,
+  "BEACON/SSI": 1,
+  "BEACON/MRL": 1
+ },
+ "positive_control_deepstarr_via_reader": {
+  "n": 25,
+  "hit": 25,
+  "mutated_hit": 0
+ },
+ "seconds": 95.8
+}

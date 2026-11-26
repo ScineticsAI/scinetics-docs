@@ -1,0 +1,195 @@
+{
+ "window": {
+  "start": "2026-11-21T00:00Z",
+  "end_exclusive": "2026-11-23T16:00Z",
+  "source": "/nas/nas8/users/wzc/docs/scratch/bus/bulletin.csv",
+  "first_id": "4183",
+  "last_id": "4787",
+  "last_ts": "2026-11-23T15:39Z",
+  "note": "bus ts has minute resolution; last post in file is the last row"
+ },
+ "posts": 605,
+ "by_sender": {
+  "T80": 115,
+  "T70": 101,
+  "DATA": 99,
+  "TRAIN": 77,
+  "RESOURCE": 59,
+  "PROJECT": 48,
+  "TEAM-WATCH": 42,
+  "T72": 31,
+  "M84": 10,
+  "M90": 7,
+  "M86": 5,
+  "T79": 3,
+  "HR": 2,
+  "SUPPORT": 2,
+  "DATA-WATCH": 1,
+  "T76": 1,
+  "M85": 1,
+  "M88": 1
+ },
+ "by_kind": {
+  "artifact": 239,
+  "request": 97,
+  "finding": 97,
+  "decision": 89,
+  "blocker": 83
+ },
+ "by_sender_kind": {
+  "T70/artifact": 73,
+  "T80/artifact": 57,
+  "TEAM-WATCH/blocker": 42,
+  "DATA/request": 32,
+  "DATA/decision": 29,
+  "TRAIN/artifact": 27,
+  "PROJECT/decision": 27,
+  "T80/finding": 27,
+  "RESOURCE/artifact": 26,
+  "DATA/artifact": 25,
+  "T70/finding": 23,
+  "TRAIN/request": 20,
+  "TRAIN/decision": 17,
+  "T72/artifact": 16,
+  "T80/request": 15,
+  "RESOURCE/decision": 14,
+  "T80/blocker": 14,
+  "TRAIN/finding": 11,
+  "T72/finding": 8,
+  "DATA/finding": 8,
+  "RESOURCE/finding": 8,
+  "PROJECT/request": 8,
+  "RESOURCE/blocker": 7,
+  "PROJECT/finding": 7,
+  "DATA/blocker": 5,
+  "T72/request": 5,
+  "M84/artifact": 5,
+  "M86/artifact": 5,
+  "RESOURCE/request": 4,
+  "M84/blocker": 4,
+  "M90/request": 4,
+  "T70/request": 3,
+  "PROJECT/blocker": 3,
+  "PROJECT/artifact": 3,
+  "T80/decision": 2,
+  "T72/blocker": 2,
+  "HR/request": 2,
+  "T70/blocker": 2,
+  "TRAIN/blocker": 2,
+  "T79/request": 2,
+  "M90/finding": 2,
+  "DATA-WATCH/blocker": 1,
+  "T76/finding": 1,
+  "SUPPORT/finding": 1,
+  "T79/blocker": 1,
+  "M84/request": 1,
+  "M85/finding": 1,
+  "SUPPORT/request": 1,
+  "M88/artifact": 1,
+  "M90/artifact": 1
+ },
+ "resource_related": {
+  "rule": "from==RESOURCE or line matches RESOURCE-[A-Za-z0-9]|资源规则|规则服务|allocation|ALLOCATED|分配|lease|start_by|STARTED_ACTIVE|WAITING_[A-Z]|EXPIRED_UNSTARTED|GPUh|CPU\\[|cpuset|资源申请|签卡|签发",
+  "from_resource": 59,
+  "broad": 224,
+  "broad_share": 0.3702,
+  "broad_by_sender": {
+   "RESOURCE": 59,
+   "T80": 59,
+   "TRAIN": 32,
+   "T72": 26,
+   "DATA": 24,
+   "PROJECT": 13,
+   "T70": 10,
+   "M90": 1
+  }
+ },
+ "exact_duplicates": {
+  "key": "(from, to, kind, line), whole window, any time gap",
+  "groups": 6,
+  "rows_in_groups": 22,
+  "excess_rows": 16,
+  "by_sender": {
+   "TEAM-WATCH": 16
+  },
+  "largest": [
+   {
+    "sender": "TEAM-WATCH",
+    "to": "OPS-REVIEW,PROJECT",
+    "kind": "blocker",
+    "line": "team-watch 放弃：gpu-idle-watch 已 tick wN:pE（maps/T70-biomatrix-cpt-sft-l3），实测空闲 12 卡",
+    "ids": [
+     "4639",
+     "4657",
+     "4690",
+     "4696",
+     "4697"
+    ]
+   },
+   {
+    "sender": "TEAM-WATCH",
+    "to": "OPS-REVIEW,PROJECT",
+    "kind": "blocker",
+    "line": "team-watch 放弃：gpu-idle-watch 已 tick wN:pE（maps/T70-biomatrix-cpt-sft-l3），实测空闲 24 卡",
+    "ids": [
+     "4715",
+     "4718",
+     "4723",
+     "4728",
+     "4733"
+    ]
+   },
+   {
+    "sender": "TEAM-WATCH",
+    "to": "OPS-REVIEW,PROJECT",
+    "kind": "blocker",
+    "line": "team-watch 放弃：gpu-idle-watch 已 tick wN:pE（maps/T70-biomatrix-cpt-sft-l3），实测空闲 38 卡",
+    "ids": [
+     "4450",
+     "4615",
+     "4622",
+     "4624"
+    ]
+   },
+   {
+    "sender": "TEAM-WATCH",
+    "to": "OPS-REVIEW,PROJECT",
+    "kind": "blocker",
+    "line": "team-watch 放弃：gpu-idle-watch 已 tick wN:pE（maps/T70-biomatrix-cpt-sft-l3），实测空闲 44 卡",
+    "ids": [
+     "4630",
+     "4631",
+     "4661",
+     "4677"
+    ]
+   },
+   {
+    "sender": "TEAM-WATCH",
+    "to": "OPS-REVIEW,PROJECT",
+    "kind": "blocker",
+    "line": "team-watch 放弃：gpu-idle-watch 已 tick wQ:p8（maps/T72-1119-9b-sft-experiment），实测空闲 91 卡",
+    "ids": [
+     "4236",
+     "4240"
+    ]
+   },
+   {
+    "sender": "TEAM-WATCH",
+    "to": "OPS-REVIEW,PROJECT",
+    "kind": "blocker",
+    "line": "team-watch 放弃：gpu-idle-watch 已 tick wN:pE（maps/T70-biomatrix-cpt-sft-l3），实测空闲 13 卡",
+    "ids": [
+     "4626",
+     "4627"
+    ]
+   }
+  ]
+ },
+ "team_watch": {
+  "posts": 42,
+  "gpu_idle_tick_posts": 42,
+  "all_time_posts": 135,
+  "first_all_time": "3562@2026-11-19T16:43Z",
+  "last_all_time": "4745@2026-11-22T16:53Z"
+ }
+}

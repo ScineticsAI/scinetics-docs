@@ -1,0 +1,11 @@
+dataset,queued_inputs,verified_inputs,running_inputs,held_inputs,verified_records,verified_raw_bytes,verified_output_bytes,output_roots,dataset_status,reason
+finefineweb,5219,2850,118,0,284862635,1239613824832,782221953664,/nas/nas5/users/wzc/datasets/finefineweb/l1/v1,PARTIAL_NEW_L1,仅按已登记队列和逐输入回执计数；整来源仍需完整分母验收
+moltextnet,1,0,0,0,0,0,0,/nas/nas5/users/wzc/datasets/moltextnet/l1/v1,PARTIAL_NEW_L1,仅按已登记队列和逐输入回执计数；整来源仍需完整分母验收
+nas4-supplemental,1,1,0,0,402296,116924268,59645090,/nas/nas3/users/wzc/datasets/nas4-supplemental/l1/v1,PARTIAL_NEW_L1,仅按已登记队列和逐输入回执计数；整来源仍需完整分母验收
+pcqm4mv2,1,0,0,0,0,0,0,/nas/nas5/users/wzc/datasets/pcqm4mv2/l1/v1,PARTIAL_NEW_L1,仅按已登记队列和逐输入回执计数；整来源仍需完整分母验收
+pmc-common-pile,17,0,0,0,0,0,0,/nas/nas5/users/wzc/datasets/pmc-common-pile/l1/v1,PARTIAL_NEW_L1,仅按已登记队列和逐输入回执计数；整来源仍需完整分母验收
+pubchem-2d-sdf,358,34,0,0,1370499,9147285261,1592318680,/nas/nas5/users/wzc/datasets/pubchem-2d-sdf/l1/v1,PARTIAL_NEW_L1,仅按已登记队列和逐输入回执计数；整来源仍需完整分母验收
+pubchem-3d,5519,4077,122,0,64770439,459275479884,178199033400,/nas/nas3/users/wzc/datasets/pubchem-3d/l1/v1,PARTIAL_NEW_L1,仅按已登记队列和逐输入回执计数；整来源仍需完整分母验收
+pubchem-monthly-sdf,2,1,0,0,11642,87117416,16895596,/nas/nas5/users/wzc/datasets/pubchem-monthly-sdf/l1/v1,PARTIAL_NEW_L1,仅按已登记队列和逐输入回执计数；整来源仍需完整分母验收
+uniref50,1,0,0,0,0,0,0,/nas/nas5/users/wzc/datasets/uniref50/l1/v1,PARTIAL_NEW_L1,仅按已登记队列和逐输入回执计数；整来源仍需完整分母验收
+zinc20-3d,2982,0,0,0,0,0,0,/nas/nas3/users/wzc/datasets/zinc20-3d/l1/v1,PARTIAL_NEW_L1,仅按已登记队列和逐输入回执计数；整来源仍需完整分母验收

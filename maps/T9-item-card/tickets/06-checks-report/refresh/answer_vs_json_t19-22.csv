@@ -1,0 +1,42 @@
+line,what,ticket_answer_says,json_or_recount,source,verdict
+T9-19,L1 records of the four groups,14293413,14293413,ledger/ledger.json total,same
+T9-19,records rendered,6613310,6613310,recount ledger/final state rendered,same
+T9-19,second copies (alias_of_canonical),3542637,3542637,recount ledger/final,same
+T9-19,section bytes,964815962,964815962,recount seg n_bytes,same
+T9-19,AlphaSeq page bytes,598454105,598454105,recount items template aseq,same
+T9-19,AlphaSeq pages,255426,255426,recount items template aseq,same
+T9-19,stability page bytes,3063982492,3063982492,recount items template stab,same
+T9-19,stability pages,243338,243338,recount items template stab,same
+T9-19,total new text bytes,4627252559,4627252559,recount,same
+T9-19,L1 stored bytes of the four groups,2876072043,2876072043,l1bytes.json by_group (sum of 4),same
+T9-19,ligand_affinity sections,738348,738348,recount seg rows,same
+T9-20,L1 records of the three groups,5078343,5078343,recount ledger,same
+T9-20,records represented,1211861,1211861,recount ledger state 1,same
+T9-20,pcqm4mv2 rendered,797260,797260,recount,same
+T9-20,lbdd rendered,412789,412789,recount,same
+T9-20,SPICE rendered,1812,1812,recount,same
+T9-20,coordinate lines,20655808,20655808,recount seg n_kept,same
+T9-20,appended bytes,619874262,619874262,recount seg n_bytes,same
+T9-20,pcqm4mv2 L1 stored bytes,1033774001,1033774001,l1bytes.json by_group,same
+T9-21,"records of the group (Answer: 18,245,419)",18245419,18245419,"ledger_units.csv: E1 + E2 states (the 2,951 records of the T9-10-scope sbml line are left out)",same
+T9-22,L1 records of the four groups,867991,867991,recount ledger main + pc,same
+T9-22,cited by an item or section (referenced),588490,588490,recount ledger state referenced,same
+T9-22,agree with content already represented (alias_of_canonical),199896,199896,recount,same
+T9-22,held by the protected-record screens,9988,9988,recount,same
+T9-22,out of recipe,30283,30283,recount,same
+T9-22,PubChem records without CID,33173,33173,recount,same
+T9-22,standalone items,132942,132942,recount main items,same
+T9-22,PubChem sections,322308,322308,"recount pc seg rows (number parsed from the Answer text '322,308 sections')",same
+T9-22,item body bytes (104.2 MB),104200000,104200442,recount main items n_bytes (MB rounded to 0.1),same
+headline,"represented (T9-18 summary.json, now) vs item-referenced + five-group reconciliation",4453021203,4453021203,summary.json + reconcile_t906.csv read now,same
+T9-18,"added by the new lines, group bindingdb",144329,144329,reconcile_t906.csv added_by_T9_19_to_22 vs ledger recount,same
+T9-18,"added by the new lines, group jglaser-binding-affinity",1265484,1265484,reconcile_t906.csv added_by_T9_19_to_22 vs ledger recount,same
+T9-18,"added by the new lines, group lbdd",412789,412789,reconcile_t906.csv added_by_T9_19_to_22 vs ledger recount,same
+T9-18,"added by the new lines, group open-alphaseq",1705870,1705870,reconcile_t906.csv added_by_T9_19_to_22 vs ledger recount,same
+T9-18,"added by the new lines, group pcqm4mv2",797260,797260,reconcile_t906.csv added_by_T9_19_to_22 vs ledger recount,same
+T9-18,"added by the new lines, group protein-epistasis",3497627,3497627,reconcile_t906.csv added_by_T9_19_to_22 vs ledger recount,same
+T9-18,"added by the new lines, group pubchem-description-text",381453,381453,reconcile_t906.csv added_by_T9_19_to_22 vs ledger recount,same
+T9-18,"added by the new lines, group source-0975d15c28a0",90303,90303,reconcile_t906.csv added_by_T9_19_to_22 vs ledger recount,same
+T9-18,"added by the new lines, group source-1b5a15586ce7",54540,54540,reconcile_t906.csv added_by_T9_19_to_22 vs ledger recount,same
+T9-18,"added by the new lines, group source-545bc49813eb",19535,48281,reconcile_t906.csv added_by_T9_19_to_22 vs ledger recount,"DIFFERENT (overlap with an earlier line, see section 6)"
+T9-18,"added by the new lines, group source-995e05b92c35",1812,1812,reconcile_t906.csv added_by_T9_19_to_22 vs ledger recount,same

@@ -1,0 +1,10 @@
+{
+  "commit": "724dbe0bffd65d5033d9029f55f875e534a8f9c8",
+  "before_launch": true,
+  "runtime": "R3",
+  "preflight_cpu": "CPUAdam actualstep PASS",
+  "prior_attempt_costs_preserved": [
+    "r1-release.json",
+    "r2-release.json"
+  ]
+}

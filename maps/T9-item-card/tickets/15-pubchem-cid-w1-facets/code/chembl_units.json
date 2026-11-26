@@ -1,0 +1,66 @@
+{
+ "chembl_id_lookup": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-202673f8b332bbc20b77",
+  5478952
+ ],
+ "atc_classification": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-95f0f170ecc457008687",
+  5579
+ ],
+ "component_sequences": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-96c8f504763a6b4433b5",
+  12986
+ ],
+ "docs": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-ded8fe250347e9bf534c",
+  101100
+ ],
+ "target_dictionary": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-212d30512ab1570bae3f",
+  18552
+ ],
+ "molecule_dictionary": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-429c071816bef88eca58",
+  2921148
+ ],
+ "assays": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-f934347be7d0e99c452a",
+  1970438
+ ],
+ "compound_structures": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-0a2c242fc2dd8cd55862",
+  2897819
+ ],
+ "molecule_atc_classification": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-6c67b9583215f5c21852",
+  4567
+ ],
+ "molecule_hierarchy": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-3aed0c8efaaf3af7afa2",
+  2828129
+ ],
+ "molecule_synonyms": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-49d6795091ba0c9a877f",
+  136061
+ ],
+ "target_components": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-d6f3fbbcca0e24f87518",
+  17284
+ ],
+ "activities": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-8b28beb0fdae779b0003",
+  24527044
+ ],
+ "drug_indication": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-7baa445881ce1095697e",
+  60055
+ ],
+ "drug_mechanism": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-d4e761a6603109ec4f94",
+  7561
+ ],
+ "activity_properties": [
+  "/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night/input-89807decf5684885fb3c",
+  12213211
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "rows": 117915648,
+ "empty_or_over_200_chars": 158622,
+ "no_item_or_protected_hold": 511546,
+ "equals_title": 9828153,
+ "candidate_rows": 107417327,
+ "candidate_distinct_pairs": 107417327,
+ "repeated_rows_same_cid_text": 0,
+ "facet_states": {
+  "rendered": 103238095,
+  "duplicate_of_base": 3065430,
+  "truncated": 290911,
+  "withheld_protected": 101
+ },
+ "facet_rows_matched_to_candidates": 106594537,
+ "seconds": 29.335342407226562
+}

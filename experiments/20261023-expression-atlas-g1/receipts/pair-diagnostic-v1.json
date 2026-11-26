@@ -1,0 +1,90 @@
+{
+  "schema": "expression-atlas-h5ad-mtx-row-diagnostic-v1",
+  "finished_utc": "2026-10-23T11:33:20Z",
+  "experiment": "E-MTAB-6524",
+  "h5ad_sha256": "9083da6b7c1c50e21a21e2ec508c732463efc2518cc2f9a3c37336efee2bebcc",
+  "matrix_sha256": "698598b8c1999511bb4a62f5c2acfe968eaf57e978b0a0f756f25d62bb709158",
+  "matrix_banner": "%%MatrixMarket matrix coordinate real general",
+  "matrix_shape_gene_cell": [
+    38263,
+    10926
+  ],
+  "matrix_nnz_declared": 34575325,
+  "matrix_nnz_read": 34575325,
+  "h5ad": {
+    "shape": [
+      10879,
+      21342
+    ],
+    "obs_count": 10879,
+    "var_count": 21342,
+    "layout": "dense",
+    "sample_rows": {
+      "0": 21342,
+      "1": 21342,
+      "2": 21342,
+      "3": 21342,
+      "4": 21342
+    },
+    "root_keys": [
+      "X",
+      "layers",
+      "obs",
+      "obsm",
+      "obsp",
+      "raw",
+      "uns",
+      "var",
+      "varm"
+    ]
+  },
+  "transpose_shape_match": false,
+  "matrix_row_labels_count": 38263,
+  "matrix_col_labels_count": 10926,
+  "row_labels_exact_h5ad_var": false,
+  "col_labels_exact_h5ad_obs": false,
+  "sample_cells": {
+    "0": {
+      "matrix_nonzero": 3209,
+      "h5ad_nonzero": 21342,
+      "common_position_count": 2812,
+      "exact_value_equal_count": 0,
+      "only_matrix_positions": 397,
+      "only_h5ad_positions": 18530
+    },
+    "1": {
+      "matrix_nonzero": 2925,
+      "h5ad_nonzero": 21342,
+      "common_position_count": 2588,
+      "exact_value_equal_count": 0,
+      "only_matrix_positions": 337,
+      "only_h5ad_positions": 18754
+    },
+    "2": {
+      "matrix_nonzero": 2418,
+      "h5ad_nonzero": 21342,
+      "common_position_count": 2122,
+      "exact_value_equal_count": 0,
+      "only_matrix_positions": 296,
+      "only_h5ad_positions": 19220
+    },
+    "3": {
+      "matrix_nonzero": 3135,
+      "h5ad_nonzero": 21342,
+      "common_position_count": 2770,
+      "exact_value_equal_count": 0,
+      "only_matrix_positions": 365,
+      "only_h5ad_positions": 18572
+    },
+    "4": {
+      "matrix_nonzero": 1845,
+      "h5ad_nonzero": 21342,
+      "common_position_count": 1620,
+      "exact_value_equal_count": 0,
+      "only_matrix_positions": 225,
+      "only_h5ad_positions": 19722
+    }
+  },
+  "interpretation": "Five-cell positional value check only. Matching values plus dimensions/axis labels are required before calling same-view; positional agreement without exact axis IDs is not identity evidence.",
+  "elapsed_seconds": 19.417
+}

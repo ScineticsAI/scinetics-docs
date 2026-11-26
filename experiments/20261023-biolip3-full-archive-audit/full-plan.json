@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "created_at": 1792748473.4428785,
+  "task": {
+    "name": "biolip3-member-full-v1",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "pro5000-4"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "pro5000-nas",
+        "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files"
+      },
+      {
+        "storage_domain": "pro5000-nas",
+        "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files/BioLiP.txt.gz",
+        "sha256": "c92229bbc8c55c3bd84a9813c3e278ba62f4cfa44e6315cc98d9bf63ed64b6ec"
+      },
+      {
+        "storage_domain": "pro5000-nas",
+        "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/scan_full.py",
+        "sha256": "8bea0e5d7bac78d257950d4a4e64bb66ce311c6c7163a9631dfaf63211d52458"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "gpu_memory_mib": 0,
+    "min_cpu_cores": 8,
+    "max_cpu_cores": 8,
+    "memory_gib": 32,
+    "output_mount": "/nas/nas8",
+    "output_reserve_gib": 10,
+    "estimated_output_gib": 5,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1",
+    "argv": [
+      "python3",
+      "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/scan_full.py"
+    ],
+    "max_runtime_seconds": 28800
+  },
+  "task_sha256": "e202f412cbe6dcc35ae20d4c981b35ff2a7991e2c55b7c860f8b8136eb18ca6d",
+  "config_sha256": "a6e71ca9146ef83b8a45f9163eb8acbf8b58b652e4cb87e04acfb52805616b29",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "pro5000-4",
+      "hostname": "VM-0-3-ubuntu",
+      "pool": "pro5000",
+      "storage_domain": "pro5000-nas",
+      "gpus": [],
+      "cpu_cores": 8,
+      "host_memory_gib": 32,
+      "inputs": [
+        {
+          "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files",
+          "storage_domain": "pro5000-nas",
+          "expected_stat": {
+            "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 188416,
+            "mtime_ns": 1792572560341836547,
+            "device": 55,
+            "inode": 103284743,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files/BioLiP.txt.gz",
+          "storage_domain": "pro5000-nas",
+          "expected_stat": {
+            "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files/BioLiP.txt.gz",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 78570940,
+            "mtime_ns": 1792569787338128060,
+            "device": 55,
+            "inode": 103284766,
+            "is_file": true
+          },
+          "expected_sha256": "c92229bbc8c55c3bd84a9813c3e278ba62f4cfa44e6315cc98d9bf63ed64b6ec",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/scan_full.py",
+          "storage_domain": "pro5000-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/scan_full.py",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 10083,
+            "mtime_ns": 1792748461740643127,
+            "device": 54,
+            "inode": 215130196,
+            "is_file": true
+          },
+          "expected_sha256": "8bea0e5d7bac78d257950d4a4e64bb66ce311c6c7163a9631dfaf63211d52458",
+          "sha256_check": "required_at_launch"
+        }
+      ],
+      "output_mount": "/nas/nas8",
+      "minimum_output_free_gib": 15,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 194,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

@@ -1,0 +1,7 @@
+task_id,group,display_task,source_version,eval_count,source,blocker
+foldbench,结构预测,FoldBench,4273f6877d82bd0b2fa476d1b2f34d121cbccc70,1522,tasks.md#foldbench全原子生物分子结构预测,需绑定模型结构输出与对应参考结构清单及官方 scorer
+browsecomp,Agent,BrowseComp,官方全量,1266,agent.md,需绑定搜索工具配额和裁判协议并接入运行器
+terminal_bench_4_0,Agent,Terminal-Bench 4.0,4.0,66,agent.md,需绑定 Harbor 执行环境及任务清单和工具接口
+terminal_bench_2_1,Agent,Terminal-Bench 2.1,7131e4375048a0e408a8fb404b5f499d726b695b,89,agent.md,历史版本需绑定独立 Harbor 执行环境
+terminal_bench_2_0,Agent,Terminal-Bench 2.0,2.0,89,agent.md,历史版本需绑定独立 Harbor 执行环境
+webwalkerqa,Agent,WebWalkerQA,既有冻结版本,680,agent.md,需接入搜索工具与独立语义及引用评分

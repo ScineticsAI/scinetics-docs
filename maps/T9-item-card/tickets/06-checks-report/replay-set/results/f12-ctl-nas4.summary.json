@@ -1,0 +1,25 @@
+{
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+ "reader_ops": "/nas/nas8/users/wzc/docs/maps/T2-l1-all-v3/tickets/31-combined-slot/ops",
+ "reader_module": "/nas/nas8/users/wzc/docs/maps/T2-l1-all-v3/tickets/31-combined-slot/ops/l1_v3/reader.py",
+ "reader_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+ "seed": 910001,
+ "workers": 6,
+ "threads": "none: one process per worker, pyarrow cpu/io threads = 1",
+ "items": 1146,
+ "failed": 0,
+ "seconds": 201.1,
+ "gene_builder_replay": null,
+ "by_group": {
+  "f12|nas4-supplemental:fastq": {
+   "n": 996,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|nas4-supplemental:mtx": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  }
+ }
+}

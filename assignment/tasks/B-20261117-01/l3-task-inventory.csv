@@ -1,0 +1,17 @@
+asset_id,records,status,evidence_or_manifest,counting_boundary
+T39-molecule-smiles,9407182,L3_CANDIDATE_L4_ENCODED,maps/T39-existing-sft-task-intake/tickets/02-build/completed-batches.json,SMILES/SELFIES平行表示，不计独立实体增量
+T39-molecule-selfies,9425897,L3_CANDIDATE_L4_ENCODED,maps/T39-existing-sft-task-intake/tickets/02-build/completed-batches.json,同上
+T39-interaction-1d,67369,L3_CANDIDATE_L4_ENCODED,maps/T39-existing-sft-task-intake/tickets/04-streaming-l4/final-receipt.json,以上三项合计18900448条，2187751651 input/889932686 supervised tokens，不能将合计再加一遍
+T36-protein-1d,3009742,STAGING,/nas/nas8/users/wzc/experiments/t36-biomatrix-l3-20261116/protein_1d,来自现成生产manifest汇总，待任务/监督接口
+T36-protein-3d,1272911,STAGING_LEGACY_3D,/nas/nas8/users/wzc/experiments/t36-biomatrix-l3-20261116/protein_3d,旧结构码不当ADT
+T39-molecule-3d,390928,FIXED_ROW_REFERENCE,maps/T39-existing-sft-task-intake/tickets/05-remaining-3d-intake/manifest.json,缺旧码输出decoder与9B监督合同
+T39-interaction-3d,18013,FIXED_ROW_REFERENCE,maps/T39-existing-sft-task-intake/tickets/05-remaining-3d-intake/manifest.json,缺逐ID配对的ADT/蛋白特征
+T45-DNA-SFT,2061943,L3_CANDIDATE_L4_ENCODED,/nas/nas6/users/wzc/datasets/sft-dna-four-batches-t45-03-20261116-r1/manifest.json,替代早期117097子集；L4 592208919 input/35797608 supervised
+T45-RNA-MRL,76319,L3_CANDIDATE_L4_REPORTED,/nas/nas6/users/wzc/datasets/l3-t45-rna-rule-sft-20261116-r1/R02.mrl/train/manifest.json,T45报告全量L4；按既有batch manifest消费
+T45-RNA-structure,81854,L3_CANDIDATE,/nas/nas6/users/wzc/datasets/l3-t45-rna-rule-sft-20261116-r1-expansion/R01.ss/train/manifest.json,无当前全量L4完成回执
+T45-RNA-degradation,1920,L3_CANDIDATE,/nas/nas6/users/wzc/datasets/l3-t45-rna-rule-sft-20261116-r1-expansion/R03.degradation/train/manifest.json,五通道目标不能乘五冒充实体量
+T45-RNA-seven-endpoints,689151,L3_CANDIDATE,/nas/nas6/users/wzc/datasets/l3-t45-rna-official-rule-sft-20261116-r2/delivery-manifest.json,SSI/SPL/APA/ncRNA/Modif/PRS/CRI-On；无当前全量L4完成回执
+T45-CRI-Off,14223,L3_CANDIDATE_L4_REPORTED,/nas/nas6/users/wzc/datasets/l3-t45-rna-cri-off-rule-sft-20261116-r1/R-CRI-OFF/train/manifest.json,L4 1267691 input/569181 supervised，bus1477
+T44-molecule-rule,20000,L3_CANDIDATE_L4_ENCODED,maps/T44-molecule-benchmark-rule-sft/tickets/03-streaming-l4/ticket.md,L4 2133623 input/509738 supervised；旧文本基线不是生产token数
+T43-protein-rule,51836,STAGING_REVIEW_FAIL,maps/T43-protein-benchmark-rule-sft/map.md,45453功能+6383设计；Spec/Code指出L1绑定合同未满足；不能列正式READY
+T46-molecule-3d-MMFF94,17379884,EXISTING_TASK_DELIVERY,maps/T9-item-card/tickets/46-balanced-100b-3d-plan/report-molecule.md,1043372466 input tokens；构象→来源计算能量，不等于结构生成，可能与基础实体重叠

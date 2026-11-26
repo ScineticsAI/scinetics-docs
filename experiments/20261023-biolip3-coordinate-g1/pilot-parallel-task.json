@@ -1,0 +1,15 @@
+{
+  "name":"biolip3-coordinate-parse-pilot-parallel-v2",
+  "kind":"cpu","authorized_nodes":["pro5000-4"],
+  "inputs":[
+    {"storage_domain":"pro5000-nas","path":"/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files"},
+    {"storage_domain":"pro5000-nas","path":"/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/archives.jsonl.gz","sha256":"41adf57abd139e8a169eeb3734ef695c7a2ed8640c08d377e5a7e2468a948ad2"},
+    {"storage_domain":"pro5000-nas","path":"/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/members.jsonl.gz","sha256":"b41941922a8b7fbfcde2e51fb4072cc0825cb8d5cb92466a02449000bf00a0ce"},
+    {"storage_domain":"pro5000-nas","path":"/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1/parse_pilot_parallel.py","sha256":"f7f93e1670a0db7ad7afa96a4ce8b6e5496ce24594024d08329983788631b874"}
+  ],
+  "gpus_per_worker":0,"gpu_memory_mib":0,"min_cpu_cores":8,"max_cpu_cores":8,"memory_gib":32,
+  "output_mount":"/nas/nas8","output_reserve_gib":10,"estimated_output_gib":5,"workers":1,"shardable":false,
+  "cwd":"/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1",
+  "argv":["python3","/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1/parse_pilot_parallel.py"],
+  "max_runtime_seconds":14400
+}

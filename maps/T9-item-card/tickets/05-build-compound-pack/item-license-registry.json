@@ -1,0 +1,134 @@
+{
+ "scope": "T9-05 item layer only; does not edit the T1-19 registry, R6, L1, L2 or any frozen file",
+ "rule": "Desk decision 2026-11-11 (human sleep authorization), corrected by the T9 driver: the six sources are ALLOW for internal non-commercial research, tagged 'desk-approved, licence text not verified'; only a source whose RECORDED terms are NC, SA or ND stays HOLD. Revocable: remove an entry from permitted_internal_noncommercial and rerun relabel.py/build_items.py --license-registry.",
+ "checked_2026-11-11": "L2 manifests license_id/commercial_use; raw source directories; license receipts in audits/science-ntp-build-20261108/licenses; T1-19 source_registry.csv",
+ "permitted_internal_noncommercial": [
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchem",
+   "source_id": "pubchem",
+   "l1_datasets": [
+    "pubchem-2d-sdf",
+    "pubchem-cid"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (absent in L2 manifests, source directories and receipts)",
+   "evidence": "license_id=unknown, commercial_use=unknown in pubchem-2d-sdf/l2/20261105-v1.1/chem_pubchem_2d/manifest.json and pubchem-cid/.../chem_pubchem_cid/manifest.json; raw dir /nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-2d and pubchem-cid-current contain no files; T1-19 row pubchem-cid = HOLD",
+   "t1_19_row_quoted_not_edited": "T1-19 row 'pubchem-cid': HOLD, registered 'unknown' (no row for pubchem-2d-sdf)",
+   "note": "none of NC, SA, ND is recorded"
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:bindingdb",
+   "source_id": "bindingdb",
+   "l1_datasets": [
+    "bindingdb"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (absent in L2 manifests, source directories and receipts)",
+   "evidence": "license_id=unknown in bindingdb/l2/20261105-v1.1/bindingdb/manifest.json; raw dir .../data/bindingdb/BindingDB_All_202609_tsv is empty; L1 payload fields carry no licence column; T1-19 row bindingdb = HOLD",
+   "t1_19_row_quoted_not_edited": "T1-19 row 'bindingdb': HOLD, registered 'unknown'",
+   "note": "none of NC, SA, ND is recorded"
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:stitch",
+   "source_id": "stitch",
+   "l1_datasets": [
+    "stitch"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (absent in L2 manifests, source directories and receipts)",
+   "evidence": "license_id=unknown in stitch/l2/20261105-v1.1/ixn_stitch_links_hc/manifest.json (and the other ixn_stitch_* and gap2_stitch_links manifests); raw dir .../data/stitch is empty; no T1-19 row",
+   "t1_19_row_quoted_not_edited": "no T1-19 row (unregistered, default HOLD)",
+   "note": "none of NC, SA, ND is recorded"
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:rhea",
+   "source_id": "rhea",
+   "l1_datasets": [
+    "rhea"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (absent in L2 manifests, source directories and receipts)",
+   "evidence": "license_id=unknown, commercial_use=unknown in w1-nonprotein/l2/20261105-v1.1/chem_rhea_rdf/manifest.json; T1-19 row 'w1-nonprotein other parts (incl. Rhea)' = HOLD",
+   "t1_19_row_quoted_not_edited": "T1-19 generic row 'w1-nonprotein (other parts: ChEMBL, ..., Rhea, ...)': HOLD, registered 'unknown'",
+   "note": "none of NC, SA, ND is recorded"
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchemqc",
+   "source_id": "pubchemqc",
+   "l1_datasets": [
+    "pubchemqc"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (absent in L2 manifests, source directories and receipts)",
+   "evidence": "license_id=unknown in pubchemqc-jcim2017-b3lyp/l2/20261105-v1.1/gap_pubchemqc/manifest.json; raw dir .../data/pubchemqc is empty; no T1-19 row",
+   "t1_19_row_quoted_not_edited": "no T1-19 row (unregistered, default HOLD)",
+   "note": "none of NC, SA, ND is recorded"
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:spice",
+   "source_id": "spice",
+   "l1_datasets": [
+    "spice"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (absent in L2 manifests, source directories and receipts)",
+   "evidence": "no L2 licence field; /nas/nas2/users/wzc/datasets/spice-2.0.1 holds only l1/, no licence or readme file; T1-19 row source-995e05b92c35 (SPICE) = HOLD",
+   "t1_19_row_quoted_not_edited": "T1-19 row 'source-995e05b92c35 (SPICE)': HOLD, registered 'unknown'",
+   "note": "none of NC, SA, ND is recorded"
+  }
+ ],
+ "sources_original_hold_view": {
+  "pubchem-unregistered": {
+   "class": "HOLD",
+   "found": "license_id=unknown, commercial_use=unknown in pubchem-2d-sdf/l2/20261105-v1.1/chem_pubchem_2d/manifest.json and pubchem-cid/.../chem_pubchem_cid/manifest.json; raw dir /nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-2d and pubchem-cid-current contain no files; T1-19 row pubchem-cid = HOLD"
+  },
+  "bindingdb-unregistered": {
+   "class": "HOLD",
+   "found": "license_id=unknown in bindingdb/l2/20261105-v1.1/bindingdb/manifest.json; raw dir .../data/bindingdb/BindingDB_All_202609_tsv is empty; L1 payload fields carry no licence column; T1-19 row bindingdb = HOLD"
+  },
+  "stitch-unregistered": {
+   "class": "HOLD",
+   "found": "license_id=unknown in stitch/l2/20261105-v1.1/ixn_stitch_links_hc/manifest.json (and the other ixn_stitch_* and gap2_stitch_links manifests); raw dir .../data/stitch is empty; no T1-19 row"
+  },
+  "pubchemqc-unregistered": {
+   "class": "HOLD",
+   "found": "license_id=unknown in pubchemqc-jcim2017-b3lyp/l2/20261105-v1.1/gap_pubchemqc/manifest.json; raw dir .../data/pubchemqc is empty; no T1-19 row"
+  },
+  "rhea-unregistered": {
+   "class": "HOLD",
+   "found": "license_id=unknown, commercial_use=unknown in w1-nonprotein/l2/20261105-v1.1/chem_rhea_rdf/manifest.json; T1-19 row 'w1-nonprotein other parts (incl. Rhea)' = HOLD"
+  },
+  "spice-unregistered": {
+   "class": "HOLD",
+   "found": "no L2 licence field; /nas/nas2/users/wzc/datasets/spice-2.0.1 holds only l1/, no licence or readme file; T1-19 row source-995e05b92c35 (SPICE) = HOLD"
+  },
+  "chebi-cc-by-4.0": {
+   "class": "ALLOW",
+   "found": "unchanged from T1-19: audits/science-ntp-build-20261108/licenses/chebi-license (CC BY 4.0). ChEBI contributes no text to any body in this pack (bridge only)"
+  }
+ },
+ "item_license_ids": {
+  "pubchem": "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchem",
+  "bindingdb": "PERMITTED_INTERNAL_NONCOMMERCIAL:bindingdb",
+  "stitch": "PERMITTED_INTERNAL_NONCOMMERCIAL:stitch",
+  "rhea": "PERMITTED_INTERNAL_NONCOMMERCIAL:rhea",
+  "pubchemqc": "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchemqc",
+  "spice": "PERMITTED_INTERNAL_NONCOMMERCIAL:spice"
+ },
+ "dataset_to_source": {
+  "pubchem-2d-sdf": "pubchem",
+  "pubchem-cid": "pubchem",
+  "bindingdb": "bindingdb",
+  "stitch": "stitch",
+  "rhea": "rhea",
+  "pubchemqc": "pubchemqc",
+  "spice": "spice"
+ },
+ "strictness": {
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:*": 1,
+  "chebi-cc-by-4.0": 1
+ },
+ "license_mode_label": "registry:desk_approved_unverified",
+ "policy": "Policy line, implemented in code/licreg.py: an entry whose recorded_terms name NC, SA or ND (regex) loads as HOLD:<id> with strictness 2; 'unknown' or absent terms stay ALLOW under the desk decision. The tag 'desk-approved, licence text not verified' is carried by this file and by item license_mode 'registry:desk_approved_unverified', not by the license_id string.",
+ "verification_scope": "Bodies-unchanged claim: 36 of 360 units by registry-mode rebuild (12 by the worker, 24 more by the reviewer, seed 5151), 11,721,862 items; build3 itself was not rebuilt."
+}

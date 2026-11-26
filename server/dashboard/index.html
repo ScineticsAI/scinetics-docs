@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>集群资源</title>
+  <style>
+    :root {
+      --bg: #eef1f4;
+      --card: #fff;
+      --line: #cfd6dd;
+      --text: #15181c;
+      --muted: #5c6670;
+      --ok: #1f8a5b;
+      --warn: #c47b14;
+      --bad: #c43c3c;
+      --bar: #e4e8ec;
+      --accent: #1d4ed8;
+      --shared: #2563eb;
+      --company: #d97706;
+      --user: #059669;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 0 0, rgba(29,78,216,.08), transparent 42%),
+        var(--bg);
+      font: 14px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .topbar {
+      background: #fff;
+      border-bottom: 3px solid var(--accent);
+      box-shadow: 0 1px 0 #dbe3ee;
+    }
+    .topbar-inner, main { max-width: 1680px; margin: 0 auto; }
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    nav a, .tab {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .tabs { display: flex; gap: 4px; }
+    .tab:hover { background: #f3f6fb; color: var(--text); }
+    .tab.active { color: var(--accent); background: #eef4ff; }
+    .account { display: flex; align-items: center; gap: 12px; color: var(--muted); font-size: 13px; }
+    .account form { margin: 0; }
+    .account button { border: 1px solid var(--line); background: #fff; border-radius: 7px; padding: 6px 10px; color: var(--text); font: inherit; cursor: pointer; }
+    .account button:hover { background: #f3f6fb; }
+    .live {
+      font-size: 12px;
+      color: var(--ok);
+      border: 1px solid #b7e0c8;
+      background: #edf8f1;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    main { padding: 28px 24px 56px; }
+    h1 { margin: 0 0 8px; font-size: 28px; font-weight: 700; letter-spacing: -0.03em; }
+    .intro { color: var(--muted); max-width: 78ch; margin: 0 0 6px; }
+    #meta { color: var(--muted); font-size: 12px; margin-bottom: 22px; }
+    .panel {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(21, 24, 28, .06);
+      margin-bottom: 22px;
+      overflow: hidden;
+    }
+    .panel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(180deg, #f8fafc, #fff);
+    }
+    .panel-head h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .panel-head .hint { color: var(--muted); font-size: 12px; }
+    .panel-body { padding: 16px 18px 18px; }
+    .resource-section + .resource-section { margin-top: 18px; }
+    .resource-section-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+    .resource-section h3 { margin: 0; font-size: 14px; color: var(--text); }
+    .legend { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 8px;
+      background: #fff;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; }
+    .dot-shared { background: var(--shared); }
+    .dot-company { background: var(--company); }
+    .dot-user { background: var(--user); }
+    .grid-pools, .disks, .nodes, .gpus { display: grid; gap: 12px; }
+    .grid-pools { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+    .disks { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 6px; }
+    .disk {
+      padding: 7px 8px 8px;
+      min-width: 0;
+    }
+    .disk .name { font-weight: 700; font-size: 12px; margin-bottom: 2px; }
+    .disk .row { font-size: 11px; gap: 4px; }
+    .disk .bar { margin: 3px 0 0; height: 4px; }
+    .nodes { grid-template-columns: 1fr; gap: 10px; }
+    .gpus { grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 8px; margin-top: 8px; }
+    .pool, .disk, .node, .gpu {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .gpu {
+      padding: 8px 8px 9px;
+      min-width: 0;
+      background: #f8fafc;
+    }
+    .gpu .row { font-size: 11px; gap: 4px; }
+    .gpu .bar { margin: 2px 0 6px; height: 4px; }
+    .pool { border-top: 4px solid var(--accent); }
+    .pool b { display: block; font-size: 14px; margin-bottom: 4px; }
+    .disk.kind-shared { border-top: 3px solid var(--shared); }
+    .disk.kind-company { border-top: 3px solid var(--company); }
+    .disk.kind-user { border-top: 3px solid var(--user); }
+    .node { padding: 0; overflow: hidden; }
+    .node.down { border-color: var(--bad); }
+    .node h2 {
+      margin: 0;
+      padding: 12px 14px;
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: #f4f7fb;
+      border-bottom: 1px solid var(--line);
+    }
+    .node h2 span { color: var(--muted); font-weight: 500; font-size: 12px; }
+    .node-body { padding: 10px 12px 12px; }
+    .cpu-summary { background: #f8fafc; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px 2px; }
+    .cpu-summary .bar { margin-bottom: 6px; }
+    .cpu-note { color: var(--muted); font-size: 11px; margin-bottom: 6px; }
+    .network-summary { margin-top: 8px; padding: 8px 10px; background: #f8fafc; border: 1px solid var(--line); border-radius: 8px; }
+    .network-devices { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 6px; margin-top: 6px; }
+    .network-device { padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+    .network-device.primary { border-color: var(--accent); background: #f5f8ff; }
+    .network-device .row { font-size: 11px; }
+    .network-note { color: var(--muted); font-size: 11px; }
+    .host-line { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+    .node-body { padding: 12px 14px 14px; }
+    .sub {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 10px 0 8px;
+      padding-left: 8px;
+      border-left: 3px solid var(--accent);
+    }
+    .bar {
+      height: 6px;
+      background: var(--bar);
+      border-radius: 99px;
+      overflow: hidden;
+      margin: 4px 0 10px;
+    }
+    .bar > span { display: block; height: 100%; background: var(--ok); }
+    .bar.warn > span { background: var(--warn); }
+    .bar.hot > span { background: var(--bad); }
+    .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; color: var(--muted); font-size: 12px; }
+    .row > span:first-child { white-space: nowrap; flex-shrink: 0; }
+    .row > span:last-child { text-align: right; }
+    .gpu .u { color: var(--text); font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 72px; }
+    .err { color: var(--bad); }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <nav class="tabs">
+        <a class="tab active" href="/">cluster</a>
+        <a class="tab" href="/docs/">docs/</a>
+      </nav>
+      <div class="account"><span><!--ACCOUNT--></span><form method="post" action="/auth/logout"><button type="submit">退出登录</button></form></div>
+    </div>
+  </div>
+  <main>
+    <header>
+      <h1>集群资源</h1>
+      <p class="intro">H100 与 Pro5000 两个资源池分别展示存储和计算节点；出站代理显示各中继的月流量。</p>
+      <div id="meta">加载中…</div>
+    </header>
+    <section class="panel">
+      <div class="panel-head">
+        <h2>01 出站代理</h2>
+        <span class="hint">两台搬瓦工各自一套餐；国内直连不计</span>
+      </div>
+      <div class="panel-body">
+        <div class="grid-pools" id="proxy"></div>
+      </div>
+    </section>
+    <div id="resource-pools"></div>
+  </main>
+  <script>
+    window.addEventListener('pageshow', e => { if (e.persisted) location.reload(); });
+    window.BOOTSTRAP = window.BOOTSTRAP || null;
+  </script>
+  <!--BOOTSTRAP-->
+  <script>
+    const prev = {};
+    function fmtBytes(n) {
+      if (!n) return "0 B";
+      const u = ["B","KB","MB","GB","TB"];
+      let i = 0, x = n;
+      while (x >= 1024 && i < u.length - 1) { x /= 1024; i++; }
+      return x.toFixed(x >= 10 || i === 0 ? 0 : 1) + " " + u[i];
+    }
+    function pctBar(p) {
+      const cls = p >= 90 ? "hot" : p >= 70 ? "warn" : "";
+      return `<div class="bar ${cls}"><span style="width:${Math.min(100, Math.max(0,p))}%"></span></div>`;
+    }
+    function fmtPct(ratio) { return Number.isFinite(ratio) ? Math.round(ratio * 100) + "%" : "—"; }
+    function diskCard(title, kind, size, avail, missing) {
+      if (missing || !size) {
+        return `<div class="disk kind-${kind}"><div class="name">${title}</div><div class="row"><span>未挂载</span></div></div>`;
+      }
+      const used = size - avail;
+      const p = size ? (used / size) * 100 : 0;
+      return `<div class="disk kind-${kind}"><div class="name">${title}</div>
+        <div class="row"><span>${fmtBytes(used)} / ${fmtBytes(size)}</span><span>${p.toFixed(0)}%</span></div>
+        ${pctBar(p)}</div>`;
+    }
+    function nasGroups(list) {
+      return `<div class="disks">${(list || []).map(d => {
+        const name = (d.mount || "").replace(/^\/nas\//, "");
+        return diskCard(name, d.kind || "company", d.size, d.avail, d.missing);
+      }).join("")}</div>`;
+    }
+    function nodeCard(n, ts) {
+        if (!n.ok) {
+          return `<article class="node down"><h2>${n.id}<span class="err">离线</span></h2><div class="err">${n.error}</div></article>`;
+        }
+        const memUsed = n.mem_total - n.mem_available;
+        const diskUsed = n.disk_root_size - n.disk_root_avail;
+        const cpuPct = Number.isFinite(n.cpu_util_ratio) ? Math.round(n.cpu_util_ratio * 100) : null;
+        const key = n.id;
+        const h100Node = ["node-3", "node-7", "node-12", "node-16"].includes(n.id);
+        const previous = prev[key];
+        const networkDevices = [...new Set([
+          ...Object.keys(n.net_rx || {}), ...Object.keys(n.net_tx || {})
+        ])].sort((a, b) => {
+          if (a === b) return 0;
+          if (h100Node && a === "ibp218s0") return -1;
+          if (h100Node && b === "ibp218s0") return 1;
+          return a.localeCompare(b);
+        });
+        const networkHtml = networkDevices.map(device => {
+          let rx = null, tx = null;
+          if (previous && ts > previous.ts) {
+            const dt = ts - previous.ts;
+            const rx0 = (previous.net_rx || {})[device], rx1 = (n.net_rx || {})[device];
+            const tx0 = (previous.net_tx || {})[device], tx1 = (n.net_tx || {})[device];
+            if (Number.isFinite(rx0) && Number.isFinite(rx1) && rx1 >= rx0) rx = (rx1 - rx0) / dt;
+            if (Number.isFinite(tx0) && Number.isFinite(tx1) && tx1 >= tx0) tx = (tx1 - tx0) / dt;
+          }
+          const up = (n.net_up || {})[device];
+          const state = up === 1 ? "UP" : up === 0 ? "DOWN" : "状态未知";
+          const rates = rx === null || tx === null ? "采样中" : `↓${fmtBytes(rx)}/s · ↑${fmtBytes(tx)}/s`;
+          const primaryNic = h100Node && device === "ibp218s0";
+          const label = primaryNic ? " · NAS NFS/RDMA 路径" : "";
+          return `<div class="network-device ${primaryNic ? "primary" : ""}">
+            <div class="row"><strong>${device}${label}</strong><span>${state}</span></div>
+            <div class="row"><span>收 / 发</span><span>${rates}</span></div>
+          </div>`;
+        }).join("");
+        prev[key] = { ts, net_rx: n.net_rx, net_tx: n.net_tx };
+        const gpus = (n.gpus || []).map(g => {
+          const users = [...new Set((g.processes||[]).map(p => p.user))].join(", ") || "空闲";
+          const util = Number.isFinite(g.util) ? Math.round(g.util * 100) : null;
+          const dram = Number.isFinite(g.dram_util) ? Math.round(g.dram_util * 100) : null;
+          const mu = g.mem_used, mt = g.mem_total;
+          const memPct = !Number.isFinite(mt) || !Number.isFinite(mu) || mt <= 0 ? null : Math.round(mu / mt * 100);
+          return `<div class="gpu">
+            <div class="row"><span>GPU ${g.index}</span><span class="u" title="${users}">${users}</span></div>
+            <div class="row"><span>计算活跃</span><span>${fmtPct(g.util)}</span></div>
+            ${util === null ? "" : pctBar(util)}
+            <div class="row"><span>DRAM 活跃</span><span>${fmtPct(g.dram_util)}</span></div>
+            ${dram === null ? "" : pctBar(dram)}
+            <div class="row"><span>显存占用</span><span>${memPct === null ? "—" : fmtBytes(mu) + " / " + fmtBytes(mt)}</span></div>
+            ${memPct === null ? "" : pctBar(memPct)}
+            <div class="row"><span>温度</span><span>${Math.round(g.temp||0)}°C</span></div>
+          </div>`;
+        }).join("");
+        return `<article class="node">
+          <h2>${n.id}<span>${n.cpu_count} 逻辑核 · 内存 ${fmtBytes(memUsed)}/${fmtBytes(n.mem_total)} · 系统盘 ${fmtBytes(diskUsed)}/${fmtBytes(n.disk_root_size)}</span></h2>
+          <div class="node-body">
+          <div class="cpu-summary"><div class="row"><span>CPU 忙碌</span><span>${cpuPct === null ? "采样中" : cpuPct + "%"}</span></div>
+            ${cpuPct === null ? "" : pctBar(cpuPct)}
+            <div class="cpu-note">I/O 等待 ${fmtPct(n.cpu_iowait_ratio)} · load ${n.load1.toFixed(2)}</div>
+          </div>
+          <div class="network-summary"><div class="row"><strong>网络接口</strong><span>${networkDevices.length} 个接口 · 采样间隔约 3 秒</span></div>
+            <div class="network-devices">${networkHtml || "<span class='network-note'>没有网卡流量指标</span>"}</div>
+            <div class="network-note">${h100Node ? "ibp218s0 承载已核实的 NAS NFS/RDMA 路径。" : ""}bond 与其物理成员会分别显示，计数不可相加。</div>
+          </div>
+          <div class="gpus">${gpus || "<div class='err'>无 GPU 指标</div>"}</div>
+          </div>
+        </article>`;
+    }
+    function render(data) {
+      document.getElementById("meta").textContent =
+        "数据更新于 " + new Date(data.ts * 1000).toLocaleString();
+      const px = data.proxy || {};
+      const proxyNodes = px.nodes || (px.label || px.error ? [px] : []);
+      const proxyEl = document.getElementById("proxy");
+      if (!proxyNodes.length) {
+        proxyEl.innerHTML = `<div class="err">${px.error || "无代理数据"}</div>`;
+      } else {
+        proxyEl.innerHTML = proxyNodes.map(n => {
+          if (!n.ok) {
+            return `<div class="pool"><b>${n.label || "中继"}</b><div class="err">${n.error || "采集失败"}</div></div>`;
+          }
+          const used = n.used || 0, plan = n.plan || 0, remain = n.remain || 0;
+          const p = plan ? (used / plan) * 100 : 0;
+          const reset = n.reset ? new Date(n.reset * 1000).toLocaleString() : "—";
+          const loc = [n.location, n.ip].filter(Boolean).join(" · ");
+          return `<div class="pool">
+            <b>${n.label || "中继"}${loc ? " · " + loc : ""}</b>
+            <div class="row"><span>已用 / 套餐</span><span>${fmtBytes(used)} / ${fmtBytes(plan)}</span></div>
+            ${pctBar(p)}
+            <div class="row"><span>剩余</span><span>${fmtBytes(remain)}（${Math.max(0, 100 - p).toFixed(1)}%）</span></div>
+            <div class="row"><span>重置</span><span>${reset}${n.suspended ? " · 已停机" : ""}</span></div>
+          </div>`;
+        }).join("");
+      }
+      const byId = Object.fromEntries((data.nodes || []).map(n => [n.id, n]));
+      document.getElementById("resource-pools").innerHTML = (data.nas_pools || []).map((p, i) => {
+        const poolNodes = (p.node_ids || []).map(id => byId[id] || {id, ok:false, error:"未采集到节点"});
+        return `<section class="panel">
+          <div class="panel-head"><h2>${String(i + 2).padStart(2, "0")} ${p.label}</h2><span class="hint">存储与计算节点</span></div>
+          <div class="panel-body">
+            <div class="resource-section"><div class="resource-section-head"><h3>存储</h3><div class="legend">
+              <span class="chip"><span class="dot dot-shared"></span>共享盘</span>
+              <span class="chip"><span class="dot dot-company"></span>公司专用盘</span>
+              <span class="chip"><span class="dot dot-user"></span>用户盘</span>
+            </div></div>${nasGroups(p.disks)}</div>
+            <div class="resource-section"><div class="resource-section-head"><h3>计算节点</h3><span class="hint">CPU、GPU、显存</span></div>
+              <div class="nodes">${poolNodes.map(n => nodeCard(n, data.ts)).join("")}</div>
+            </div>
+          </div>
+        </section>`;
+      }).join("");
+    }
+    async function tick() {
+      try {
+        const r = await fetch(new URL("api/status", location.href), { cache: "no-store" });
+        if (!r.ok) return;
+        render(await r.json());
+      } catch (_) {}
+    }
+    if (window.BOOTSTRAP) render(window.BOOTSTRAP);
+    tick();
+    setInterval(tick, 3000);
+  </script>
+</body>
+</html>

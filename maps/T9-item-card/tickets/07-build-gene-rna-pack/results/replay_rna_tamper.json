@@ -1,0 +1,97 @@
+{
+ "kind": "rna",
+ "tag": "main",
+ "n_sampled": 10,
+ "seed": 13,
+ "pass": 0,
+ "fail": 10,
+ "errors": 0,
+ "tamper": true,
+ "twice_equal": 10,
+ "sha_equal": 0,
+ "by_split": {
+  "train": 10
+ },
+ "failures": [
+  {
+   "item_id": "B:silva:LSU:KY764917.1.4019",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.22,
+   "n_bytes": 4269
+  },
+  {
+   "item_id": "B:silva:SSU:AM934680.1.1486",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.23,
+   "n_bytes": 1728
+  },
+  {
+   "item_id": "B:silva:SSU:EU024180.1.1313",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.06,
+   "n_bytes": 1593
+  },
+  {
+   "item_id": "B:silva:SSU:GALZ01007494.69.1571",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.04,
+   "n_bytes": 1750
+  },
+  {
+   "item_id": "B:silva:SSU:JX884697.1.1472",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.04,
+   "n_bytes": 1705
+  },
+  {
+   "item_id": "B:silva:SSU:KC668748.1.1496",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.05,
+   "n_bytes": 1740
+  },
+  {
+   "item_id": "B:silva:SSU:KF037536.1.1475",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.04,
+   "n_bytes": 1723
+  },
+  {
+   "item_id": "B:silva:SSU:KF917170.1.1415",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.05,
+   "n_bytes": 1630
+  },
+  {
+   "item_id": "B:silva:SSU:KY515451.1.1452",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.07,
+   "n_bytes": 1665
+  },
+  {
+   "item_id": "B:silva:SSU:KY770542.1.1421",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.05,
+   "n_bytes": 1655
+  }
+ ]
+}

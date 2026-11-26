@@ -1,0 +1,43 @@
+{
+ "check": "counts",
+ "line": "struct",
+ "l1_records_in_ledger": 268332,
+ "v1_rows": 259346,
+ "items_with_body": {
+  "value": 257681,
+  "label": "counted",
+  "basis": "v1 minus 10,296 patch ids plus the patch rows minus 1,665 held"
+ },
+ "split": {
+  "train": 255057,
+  "test": 1296,
+  "dev": 1328
+ },
+ "body_bytes": {
+  "value": 4654796059,
+  "label": "counted"
+ },
+ "tokens": {
+  "value": 3945845288,
+  "label": "counted (token column written by the builder for every body)",
+  "tokenizer": "Qwen3.5 replica tokenizer"
+ },
+ "tokens_per_byte": 0.8477,
+ "l1_v3_bytes": {
+  "value": 44347847773,
+  "label": "counted (catalog `bytes`)"
+ },
+ "l1_v2_bytes": {
+  "value": 137825060998,
+  "label": "counted (catalog `old_bytes`)"
+ },
+ "body_over_l1_v3_pct": 10.4961,
+ "item_table_bytes": {
+  "value": 32947748,
+  "label": "counted (v1 item files only)"
+ },
+ "items_per_l1_record": 0.9603,
+ "compression_statement": "a selective view (CA / C4' backbone and ligand heavy atoms; 41% of the candidate coordinate lines), not lossless; no sequence-cluster representative selection was done",
+ "verdict": "INFO",
+ "seconds": 2.7
+}

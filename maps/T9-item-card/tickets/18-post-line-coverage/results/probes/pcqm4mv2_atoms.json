@@ -1,0 +1,9 @@
+{
+ "records": 3378606,
+ "parts": 287,
+ "sampled_records": 881582,
+ "mean_atoms": 29.48390733930593,
+ "heavy_atom_share_from_T9_16": null,
+ "basis": "every 4th row group of all 287 parts, n=881582 records (population 3378606)",
+ "seconds": 1.57
+}

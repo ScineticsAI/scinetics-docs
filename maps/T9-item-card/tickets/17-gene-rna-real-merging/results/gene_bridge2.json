@@ -1,0 +1,23 @@
+{
+ "xref_rows_kept": 1611893,
+ "records_with_a_matching_xref": 146243,
+ "pairs": 176109,
+ "counts": {
+  "rows": 176109,
+  "status:merged": 134496,
+  "in_t907:True": 151926,
+  "agree:True": 151926,
+  "rule:hgnc": 176040,
+  "status:candidate_ambiguous_xref": 41581,
+  "in_t907:False": 24183,
+  "agree:False": 23233,
+  "agree:None": 950,
+  "status:candidate_conflict_with_dr_ensembl": 32,
+  "rule:ncbi_gene": 69
+ },
+ "genes_with_new_merged_link": 603,
+ "of_which_gene_had_no_t907_merged_link": 497,
+ "genes_merged_in_t907": 20357,
+ "annotation_rows": 1188059,
+ "seconds": 9.8
+}

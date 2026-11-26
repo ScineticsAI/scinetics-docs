@@ -1,0 +1,63 @@
+{
+  "status": "BEST_OBSERVED_TRAINING_AND_SAVE_CONFIG_NOT_PROMOTED",
+  "owner_next": "independent T17 driver",
+  "model": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-h100-replica",
+  "original_tokenizer_named_size": 248077,
+  "model_rows": 248320,
+  "vocab_extension": false,
+  "sample": "R4/packet/sample-encoded.json; original FineDNA first64 rows, 3-step comparison usesfirst48",
+  "precision": "bf16",
+  "micro": 1,
+  "ga": 2,
+  "global_batch": 16,
+  "gradient_checkpointing": "64nativeQwen decoder layers, nonreentrant, explicitengine.train runtimeguard",
+  "liger": true,
+  "attention": "sdpa",
+  "CPU_threads": 16,
+  "zero": {
+    "bf16": {
+      "enabled": true
+    },
+    "zero_optimization": {
+      "stage": 2,
+      "overlap_comm": false,
+      "contiguous_gradients": true,
+      "reduce_bucket_size": 5000000,
+      "allgather_bucket_size": 5000000,
+      "reduce_scatter": true,
+      "offload_optimizer": {
+        "device": "cpu",
+        "pin_memory": false
+      }
+    },
+    "optimizer": {
+      "type": "AdamW",
+      "params": {
+        "lr": 1e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0
+      }
+    },
+    "train_micro_batch_size_per_gpu": 1,
+    "gradient_accumulation_steps": 2,
+    "train_batch_size": 16,
+    "gradient_clipping": 1.0,
+    "steps_per_print": 1000000,
+    "wall_clock_breakdown": false
+  },
+  "evidence": {
+    "training_3_updates": true,
+    "native_saved_step": 3,
+    "optimizer_shards": 8,
+    "saved_seconds": 386.92369985580444,
+    "restore_update_step4": false,
+    "restore_failure": "receipt JSON serialization of Tensor-containing client_state after load_checkpoint/control-flow step3 assertions"
+  },
+  "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r4/saved-best/checkpoint/step3",
+  "interpretation": "text-only fixed-sample engineering; no full-data/3D/quality or complete resume acceptance",
+  "next_minimal_fix": "Whitelist own scalar client_state fields in restored receipt; fresh newintent loadexisting checkpoint and do1update tostep4; no replayfirst3updates"
+}

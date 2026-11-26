@@ -1,0 +1,17 @@
+{
+  "name":"afdb-restore-views-nas3-nas4-g0-retry-v1",
+  "kind":"cpu",
+  "authorized_nodes":["node-16"],
+  "inputs":[
+    {"storage_domain":"h100-nas","path":"/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects"},
+    {"storage_domain":"h100-nas","path":"/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects"},
+    {"storage_domain":"h100-nas","path":"/nas/nas8/users/wzc/docs/experiments/20261023-protein-source-discovery/inventory_restore_34.py","sha256":"f3b9f12846f419376d00b00be52ecf4951f65f13d2544a73f6a3d7e1c27298f0"}
+  ],
+  "gpus_per_worker":0,"gpu_memory_mib":0,
+  "min_cpu_cores":4,"max_cpu_cores":4,"memory_gib":8,
+  "output_mount":"/nas/nas7","output_reserve_gib":10,"estimated_output_gib":2,
+  "workers":1,"shardable":false,
+  "cwd":"/nas/nas8/users/wzc/docs/experiments/20261023-protein-source-discovery",
+  "argv":["/nas/nas8/users/wzc/envs/scinetics-data/bin/python","/nas/nas8/users/wzc/docs/experiments/20261023-protein-source-discovery/inventory_restore_34.py"],
+  "max_runtime_seconds":21600
+}

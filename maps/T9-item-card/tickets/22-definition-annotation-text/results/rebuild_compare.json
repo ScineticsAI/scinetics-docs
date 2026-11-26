@@ -1,0 +1,215 @@
+{
+ "tables": {
+  "items/interpro": {
+   "rows_a": 54540,
+   "rows_b": 54540,
+   "equal": true,
+   "mtime_a": 1794486544,
+   "mtime_b": 1794486837
+  },
+  "facets/interpro": {
+   "rows_a": 347446,
+   "rows_b": 347446,
+   "equal": true,
+   "mtime_a": 1794486546,
+   "mtime_b": 1794486839
+  },
+  "bodies/interpro": {
+   "rows_a": 54540,
+   "rows_b": 54540,
+   "equal": true,
+   "mtime_a": 1794486546,
+   "mtime_b": 1794486839
+  },
+  "ledger/interpro": {
+   "rows_a": 54924,
+   "rows_b": 54924,
+   "equal": true,
+   "mtime_a": 1794486547,
+   "mtime_b": 1794486840
+  },
+  "events/interpro": {
+   "rows_a": 1408,
+   "rows_b": 1408,
+   "equal": true,
+   "mtime_a": 1794486547,
+   "mtime_b": 1794486840
+  },
+  "items/pfam": {
+   "rows_a": 30101,
+   "rows_b": 30101,
+   "equal": true,
+   "mtime_a": 1794486589,
+   "mtime_b": 1794486882
+  },
+  "facets/pfam": {
+   "rows_a": 180288,
+   "rows_b": 180288,
+   "equal": true,
+   "mtime_a": 1794486590,
+   "mtime_b": 1794486883
+  },
+  "bodies/pfam": {
+   "rows_a": 30101,
+   "rows_b": 30101,
+   "equal": true,
+   "mtime_a": 1794486591,
+   "mtime_b": 1794486884
+  },
+  "ledger/pfam": {
+   "rows_a": 150673,
+   "rows_b": 150673,
+   "equal": true,
+   "mtime_a": 1794486591,
+   "mtime_b": 1794486884
+  },
+  "events/pfam": {
+   "rows_a": 250,
+   "rows_b": 250,
+   "equal": true,
+   "mtime_a": 1794486591,
+   "mtime_b": 1794486884
+  },
+  "items/go": {
+   "rows_a": 48281,
+   "rows_b": 48281,
+   "equal": true,
+   "mtime_a": 1794486640,
+   "mtime_b": 1794486931
+  },
+  "facets/go": {
+   "rows_a": 342365,
+   "rows_b": 342365,
+   "equal": true,
+   "mtime_a": 1794486642,
+   "mtime_b": 1794486932
+  },
+  "bodies/go": {
+   "rows_a": 48281,
+   "rows_b": 48281,
+   "equal": true,
+   "mtime_a": 1794486642,
+   "mtime_b": 1794486933
+  },
+  "ledger/go": {
+   "rows_a": 232192,
+   "rows_b": 232192,
+   "equal": true,
+   "mtime_a": 1794486643,
+   "mtime_b": 1794486934
+  },
+  "events/go": {
+   "rows_a": 869,
+   "rows_b": 869,
+   "equal": true,
+   "mtime_a": 1794486643,
+   "mtime_b": 1794486934
+  },
+  "items/pcsrc": {
+   "rows_a": 20,
+   "rows_b": 20,
+   "equal": true,
+   "mtime_a": 1794486650,
+   "mtime_b": 1794486940
+  },
+  "facets/pcsrc": {
+   "rows_a": 40,
+   "rows_b": 40,
+   "equal": true,
+   "mtime_a": 1794486650,
+   "mtime_b": 1794486940
+  },
+  "bodies/pcsrc": {
+   "rows_a": 20,
+   "rows_b": 20,
+   "equal": true,
+   "mtime_a": 1794486650,
+   "mtime_b": 1794486940
+  },
+  "ledger/pcsrc": {
+   "rows_a": 0,
+   "rows_b": 0,
+   "equal": true,
+   "mtime_a": 1794486650,
+   "mtime_b": 1794486940
+  },
+  "events/pcsrc": {
+   "rows_a": 0,
+   "rows_b": 0,
+   "equal": true,
+   "mtime_a": 1794486650,
+   "mtime_b": 1794486940
+  },
+  "pc/seg": {
+   "rows_a": 322308,
+   "rows_b": 322308,
+   "equal": true,
+   "mtime_a": 1794486643,
+   "mtime_b": 1794487588
+  },
+  "pc/ledger": {
+   "rows_a": 430202,
+   "rows_b": 430202,
+   "equal": true,
+   "mtime_a": 1794486645,
+   "mtime_b": 1794487590
+  },
+  "pc/records": {
+   "rows_a": 430202,
+   "rows_b": 430202,
+   "equal": true,
+   "mtime_a": 1794485364,
+   "mtime_b": 1794487227
+  },
+  "pc/events": {
+   "rows_a": 13978,
+   "rows_b": 13978,
+   "equal": true,
+   "mtime_a": 1794486645,
+   "mtime_b": 1794487590
+  }
+ },
+ "seed_control": {
+  "interpro": {
+   "items": 54540,
+   "items_in_seedctl": 54540,
+   "content_differs": 116,
+   "items_with_a_cap_that_bit": 116,
+   "differing_items_all_capped": true,
+   "other_columns_that_differ": [
+    "build_seed",
+    "n_bytes",
+    "n_chars",
+    "n_tokens_text"
+   ]
+  },
+  "pfam": {
+   "items": 30101,
+   "items_in_seedctl": 30101,
+   "content_differs": 100,
+   "items_with_a_cap_that_bit": 111,
+   "differing_items_all_capped": true,
+   "other_columns_that_differ": [
+    "build_seed",
+    "n_bytes",
+    "n_chars",
+    "n_tokens_text"
+   ]
+  },
+  "go": {
+   "items": 48281,
+   "items_in_seedctl": 48281,
+   "content_differs": 273,
+   "items_with_a_cap_that_bit": 273,
+   "differing_items_all_capped": true,
+   "other_columns_that_differ": [
+    "build_seed",
+    "n_bytes",
+    "n_chars",
+    "n_tokens_text"
+   ]
+  }
+ },
+ "all_equal": true,
+ "rebuild_files_newer_than_main": true
+}

@@ -1,0 +1,12 @@
+# T9-19 group list (written after the resolution job R3 `t919-r3-0@node-12` and before any section or item was rendered)
+
+Source numbers: `resolve/stats.json` in `/nas/nas6/users/wzc/datasets/training-items-v1/t9-19-relmeas-20261112` (v2 catalog `/nas/nas8/users/wzc/datasets/_catalog/l1-20261101`; none of the four groups has a row in the v3 draft catalog, checked 0 rows). Statuses are before the caps, page packing and text screens of the build.
+
+| group | L1 records | anchor | build / exclude | reason and counts |
+|---|---:|---|---|---|
+| jglaser-binding-affinity | 3,673,458 | ligand full InChIKey -> compound item (`pubchem_cid`), appended section `ligand_affinity` | build | copy B equals copy A row for row (1,836,729 of 1,836,729): `alias_of_canonical`. Of copy A: candidates 1,283,893; protein sequence in the ProteinGym register 451,149; ligand in the protected-molecule register 24,215; key maps to several items 13,083; ZINC-only ligand 28,674 and no pack item 35,702 (no section); no ligand key 13. |
+| open-alphaseq | 3,411,816 | MATa sequence hash (or MATa description when the sequence is absent) -> own entries `rel-pack` template `aseq` | build | copies identical (1,705,908 of 1,705,908): alias; candidates 1,705,908; register hits 0 in this status pass. No accession, so no join to protein items; the hit rate against protein items is not measured (shortcut, see Answer). |
+| protein-epistasis | 3,971,087 | protein domain key -> own entries `rel-pack` template `stab` | build | candidates 3,497,627; sequence in the register 467,332; no domain key 6,111 (includes the repository files, logs and notes); not a table row 4; 13 unreadable units (13 records). 57,895 domains, 70 of them have a protected row (372,900 candidate rows sit in those domains: counted, not held). |
+| bindingdb (remainder) | 3,237,052 | compound item by explicit CID with a full or connectivity-level key match, else unique full key -> appended section `bdb_measure` | build | already an activity facet in T9-05: 1,553,846 records; same facet already present 159,934; candidates 1,259,323 (a part of them match on the connectivity layer only and say so in the text); protected molecule 47,265; held item 11,409; CID/key conflict 132,831; CID not in pack 54,613; key not in pack 16,258; key several items 60; no measurement 1,510; no id 3. |
+
+Expected size is not asserted here; the build measures bytes and tokens.

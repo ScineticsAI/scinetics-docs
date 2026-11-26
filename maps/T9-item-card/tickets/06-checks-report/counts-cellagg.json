@@ -1,0 +1,24 @@
+{
+ "check": "counts",
+ "line": "cellagg",
+ "how": "generic hook: item tables + catalog bytes",
+ "ledger_revision": "coverage-v3.parquet",
+ "item_rows": 71974,
+ "body_bytes": 153418693,
+ "extra_column_sums": {},
+ "item_table_bytes": 26301354,
+ "split": {
+  "train": 71276,
+  "dev": 350,
+  "test": 348
+ },
+ "l1_v3_bytes_of_datasets": 0,
+ "tokens_in_table": {
+  "sum": 0,
+  "n_items": 0,
+  "of": 71974,
+  "label": "counted if n_items == item_rows, otherwise a sample; the builder's tokenizer, not the L4-bound one"
+ },
+ "verdict": "INFO",
+ "note": "items are counted from the item tables as written (patch/hold rows are not subtracted; line-specific)"
+}

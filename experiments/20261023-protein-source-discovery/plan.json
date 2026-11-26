@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "created_at": 1792748873.2631288,
+  "task": {
+    "name": "afdb-objects-current-g0-inventory-v1",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-3"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas8/users/wzc/docs/experiments/20261023-protein-source-discovery/inventory_afdb_objects.py",
+        "sha256": "5da72080cdbe716829ddcd2178b32312d5f34294a32618a05e11f427b28a80ff"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "gpu_memory_mib": 0,
+    "min_cpu_cores": 4,
+    "max_cpu_cores": 8,
+    "memory_gib": 16,
+    "output_mount": "/nas/nas7",
+    "output_reserve_gib": 10,
+    "estimated_output_gib": 1,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/nas/nas8/users/wzc/docs/experiments/20261023-protein-source-discovery",
+    "argv": [
+      "/nas/nas8/users/wzc/envs/scinetics-data/bin/python",
+      "/nas/nas8/users/wzc/docs/experiments/20261023-protein-source-discovery/inventory_afdb_objects.py"
+    ],
+    "max_runtime_seconds": 21600
+  },
+  "task_sha256": "dd93d7bb8080154165159565595a96ced28a06bdefe2cd3f2c7f57fbca730a5f",
+  "config_sha256": "a6e71ca9146ef83b8a45f9163eb8acbf8b58b652e4cb87e04acfb52805616b29",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-3",
+      "hostname": "host-10-200-1-3",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 8,
+      "host_memory_gib": 16,
+      "inputs": [
+        {
+          "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1789458692961533088,
+            "device": 66305,
+            "inode": 156517878,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1789458415073010594,
+            "device": 55,
+            "inode": 60227610,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1789458532427515021,
+            "device": 54,
+            "inode": 190316627,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1789462634257204716,
+            "device": 66305,
+            "inode": 156520456,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1789471206734579240,
+            "device": 55,
+            "inode": 60229255,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1789464267129386198,
+            "device": 54,
+            "inode": 190317635,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/docs/experiments/20261023-protein-source-discovery/inventory_afdb_objects.py",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/docs/experiments/20261023-protein-source-discovery/inventory_afdb_objects.py",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 3676,
+            "mtime_ns": 1792748857064250100,
+            "device": 58,
+            "inode": 117327072,
+            "is_file": true
+          },
+          "expected_sha256": "5da72080cdbe716829ddcd2178b32312d5f34294a32618a05e11f427b28a80ff",
+          "sha256_check": "required_at_launch"
+        }
+      ],
+      "output_mount": "/nas/nas7",
+      "minimum_output_free_gib": 11,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 141,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

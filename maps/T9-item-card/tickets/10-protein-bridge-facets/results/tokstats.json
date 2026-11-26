@@ -1,0 +1,24 @@
+[
+ {
+  "dataset": "uniprot-swiss-prot",
+  "n": 56302,
+  "v3_mean": 1423.9349401442223,
+  "base_mean": 854.6212035096444,
+  "diff_mean": 569.3137366345778,
+  "diff_sd": 627.3954875928189,
+  "v3_bytes_mean": 3153.111718944265,
+  "base_bytes_mean": 1886.2327803630421,
+  "tokens_per_byte_mean": 0.4551690590488722
+ },
+ {
+  "dataset": "uniprot-trembl",
+  "n": 620445,
+  "v3_mean": 1112.8062535760623,
+  "base_mean": 790.929518329586,
+  "diff_mean": 321.8767352464763,
+  "diff_sd": 246.81951247819055,
+  "v3_bytes_mean": 2273.105932032654,
+  "base_bytes_mean": 1580.2111935788023,
+  "tokens_per_byte_mean": 0.4850908602948768
+ }
+]

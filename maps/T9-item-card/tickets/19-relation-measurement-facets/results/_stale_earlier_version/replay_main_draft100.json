@@ -1,0 +1,26 @@
+{
+ "ligand_affinity": {
+  "n": 100,
+  "lines": 172,
+  "mismatches": 0,
+  "examples": []
+ },
+ "bdb_measure": {
+  "n": 100,
+  "lines": 155,
+  "mismatches": 0,
+  "examples": []
+ },
+ "aseq": {
+  "n": 100,
+  "lines": 703,
+  "mismatches": 0,
+  "examples": []
+ },
+ "stab": {
+  "n": 100,
+  "lines": 1541,
+  "mismatches": 0,
+  "examples": []
+ }
+}

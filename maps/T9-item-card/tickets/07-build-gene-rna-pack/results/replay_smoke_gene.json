@@ -1,0 +1,16 @@
+{
+ "kind": "gene",
+ "tag": "main",
+ "n_sampled": 6,
+ "seed": 7,
+ "pass": 6,
+ "fail": 0,
+ "errors": 0,
+ "tamper": false,
+ "twice_equal": 6,
+ "sha_equal": 6,
+ "by_split": {
+  "train": 6
+ },
+ "failures": []
+}

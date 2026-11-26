@@ -1,0 +1,86 @@
+--- maps/M84-company-harness-audit/tickets/03-runtime-implementation/gpu-idle-watch.py	2026-11-23 16:31:21.272721668 +0000
++++ maps/M84-company-harness-audit/tickets/03-runtime-implementation/gpu-idle-watch.py (episode-keyed)	2026-11-23 16:31:21.296720808 +0000
+@@ -15,6 +15,26 @@
+ WATCH = os.path.expanduser("~/.local/state/cluster-resource-executor/watch/latest.json")
+ H_NODES = ["h01", "h02", "h03", "h04", "h05", "h06", "h07", "h08"]
+ EVERY, THRESHOLD, COOLDOWN = 120, 8, 1800
++# One idle episode = one event per task: it opens when free capacity first reaches THRESHOLD while the task is
++# eligible and closes when capacity drops below it or the task stops being eligible. Persisted so a restart
++# inside an episode reuses its event ID instead of waking the owner again.
++EPISODES = os.path.join(ROOT, "scratch", "agents", "gpu-idle-episodes.json")
++
++
++def load_episodes():
++    try:
++        with open(EPISODES) as f:
++            data = json.load(f)
++        return data if isinstance(data, dict) else {}
++    except (OSError, ValueError):
++        return {}
++
++
++def save_episodes(episodes):
++    tmp = EPISODES + ".tmp"
++    with open(tmp, "w") as f:
++        json.dump(episodes, f, indent=1, sort_keys=True)
++    os.replace(tmp, EPISODES)
+ 
+ 
+ def log(msg):
+@@ -93,33 +113,44 @@
+         return 'unknown', False, None
+ 
+ 
+-def maybe_tick(pane, task_id, expected_session, total, now):
++def maybe_tick(pane, task_id, expected_session, total, now, episode):
+     status, empty, session = pane_state(pane)
+     if session != expected_session or status not in ('idle', 'done') or not empty:
+         return False
+     if not evaluate(ROOT, session, 'gpu_idle', task_id=task_id, now=now)['allowed']:
+         return False
+-    # Stable event identity survives this watcher's restart; delivery handles receipt state.
+-    event_id = 'gpu-idle:' + task_id + ':' + str(int(now // COOLDOWN))
++    # Keyed on the idle episode, not on time buckets: every retry inside one episode reuses one event ID,
++    # so delivery's receipt state collapses repeats; a new ID exists only after capacity dropped and came back.
++    event_id = 'gpu-idle:' + task_id + ':' + episode
+     receipt = deliver(ROOT, session, event_id,
+         f'GPU capacity available for registered ready task {task_id}; follow its existing contract and fresh admission.')
+     return receipt.get('status') in ('STARTED', 'ACCEPTED')
+ 
+ 
+ def main():
+-    log('start eligible-task GPU watch')
++    log('start eligible-task GPU watch (episode-keyed events)')
+     last = {}
++    episodes = load_episodes()
+     while True:
+         try:
+             now = time.time()
+-            candidates = [row for row in eligible_drivers(now) if now-last.get(row[0], 0) >= COOLDOWN]
+-            if candidates:
+-                total = len(free_h()) * 8 + free_np()
+-                if total >= THRESHOLD:
+-                    for pane, task_id, session in candidates:
+-                        if maybe_tick(pane, task_id, session, total, now):
+-                            last[pane] = now
+-                            log(f'ticked {pane} task={task_id} free={total}')
++            eligible = eligible_drivers(now)
++            total = len(free_h()) * 8 + free_np() if eligible else 0
++            stamp = datetime.datetime.fromtimestamp(now, datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
++            current = {}
++            if total >= THRESHOLD:
++                for _, task_id, _ in eligible:
++                    current[task_id] = episodes.get(task_id, stamp)
++            if current != episodes:
++                for task_id in set(episodes) - set(current):
++                    log(f'episode closed task={task_id} since={episodes[task_id]} free={total}')
++                episodes = current
++                save_episodes(episodes)
++            for pane, task_id, session in eligible:
++                if task_id in episodes and now-last.get(pane, 0) >= COOLDOWN:
++                    if maybe_tick(pane, task_id, session, total, now, episodes[task_id]):
++                        last[pane] = now
++                        log(f'ticked {pane} task={task_id} free={total} episode={episodes[task_id]}')
+         except Exception as exc:
+             log(f'loop error {type(exc).__name__}: {exc}')
+         time.sleep(EVERY)

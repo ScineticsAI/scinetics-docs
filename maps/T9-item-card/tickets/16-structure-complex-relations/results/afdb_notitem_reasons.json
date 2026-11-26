@@ -1,0 +1,26 @@
+{
+ "ids": 21358710,
+ "not_item": 15660661,
+ "idmapping_rows": 150006383,
+ "not_item_in_idmapping_2026_03": 0,
+ "not_item_not_in_idmapping": 15660661,
+ "items_in_idmapping": 150006383,
+ "items": 150006383,
+ "pattern_not_item": {
+  "len6": 1652047,
+  "A0A*": 14008614
+ },
+ "sample_not_item_ids": [
+  "A0A5R8QN97",
+  "A0A1G1IIZ2",
+  "A0A3T1E084",
+  "A0A7C5JTR9",
+  "A0A5C8BP35",
+  "A0A1Z4TLH9",
+  "D6JAS8",
+  "A0A806JF70",
+  "A0A379JRY8",
+  "A0A5C7M9V4"
+ ],
+ "seconds": 199.5
+}

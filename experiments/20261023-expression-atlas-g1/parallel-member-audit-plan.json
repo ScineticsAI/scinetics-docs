@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "created_at": 1792782177.7371337,
+  "task": {
+    "name": "expression-atlas-native-id-three-gzip-member-audit",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-16"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-v1/native-ids.jsonl.gz"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-00/native-ids.jsonl.gz"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-01/native-ids.jsonl.gz"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-final-v1/summary.json"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas1/shared/wzc-expression-atlas-g1-audit-20261023/audit_three_members.py",
+        "sha256": "4d930fed424fa93ede7fe46bda31123f5adee5b1d78a41aa4f0281c370c15b40"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "min_cpu_cores": 3,
+    "max_cpu_cores": 3,
+    "memory_gib": 8,
+    "output_mount": "/nas/nas1",
+    "output_reserve_gib": 100,
+    "estimated_output_gib": 1,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/nas/nas1/shared/wzc-expression-atlas-g1-audit-20261023",
+    "argv": [
+      "/nas/nas8/users/wzc/envs/scinetics-data/bin/python",
+      "/nas/nas1/shared/wzc-expression-atlas-g1-audit-20261023/audit_three_members.py"
+    ],
+    "max_runtime_seconds": 7200
+  },
+  "task_sha256": "3458440c531fcb76ee891e3a3a55486187765d448cace19993974386b0a67dbe",
+  "config_sha256": "a6e71ca9146ef83b8a45f9163eb8acbf8b58b652e4cb87e04acfb52805616b29",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-16",
+      "hostname": "host-10-200-1-16",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 3,
+      "host_memory_gib": 8,
+      "inputs": [
+        {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-v1/native-ids.jsonl.gz",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-v1/native-ids.jsonl.gz",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4678888330,
+            "mtime_ns": 1792762567715140498,
+            "device": 66304,
+            "inode": 189596890,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-00/native-ids.jsonl.gz",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-00/native-ids.jsonl.gz",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 1142723421,
+            "mtime_ns": 1792768710862302087,
+            "device": 66304,
+            "inode": 189602882,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-01/native-ids.jsonl.gz",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-01/native-ids.jsonl.gz",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 1203843505,
+            "mtime_ns": 1792771417475303028,
+            "device": 66304,
+            "inode": 189602892,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-final-v1/summary.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-final-v1/summary.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 2831,
+            "mtime_ns": 1792780702732185824,
+            "device": 66304,
+            "inode": 189662585,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas1/shared/wzc-expression-atlas-g1-audit-20261023/audit_three_members.py",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas1/shared/wzc-expression-atlas-g1-audit-20261023/audit_three_members.py",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 2768,
+            "mtime_ns": 1792782161664174700,
+            "device": 52,
+            "inode": 64628147,
+            "is_file": true
+          },
+          "expected_sha256": "4d930fed424fa93ede7fe46bda31123f5adee5b1d78a41aa4f0281c370c15b40",
+          "sha256_check": "required_at_launch"
+        }
+      ],
+      "output_mount": "/nas/nas1",
+      "minimum_output_free_gib": 101,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 93,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

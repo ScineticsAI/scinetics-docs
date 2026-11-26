@@ -1,0 +1,116 @@
+{
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+ "reader_ops": null,
+ "reader_module": "/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py",
+ "reader_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+ "seed": 910001,
+ "workers": 6,
+ "threads": "none: one process per worker, pyarrow cpu/io threads = 1",
+ "items": 2850,
+ "failed": 5,
+ "seconds": 433.7,
+ "gene_builder_replay": null,
+ "by_group": {
+  "f12|bindingdb": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|jglaser-binding-affinity": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|lbdd": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|nas4-supplemental:fastq": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|nas4-supplemental:mtx": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|open-alphaseq": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|protein-epistasis": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|proteina-training-index": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|pubchem-cid": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-0975d15c28a0": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-10e11a844d41": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-1b5a15586ce7": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-1fd0ec1af2eb": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-3361f6950cf1": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-42887feb0c12": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-545bc49813eb": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-d5915ab673d7": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|stitch": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|w1-nonprotein": {
+   "n": 150,
+   "failed": 5,
+   "errors": {
+    "KeyError in read_record ('013f4487634be84f24a2cc388ac86be041544329f10207f5f2772beb0a4bbed9:000000029239 in v2 /nas/nas2/": 1,
+    "KeyError in read_record ('1141a09112caaabe1615f0682078cf1bc2b523a2fcc6151eefce263dd7b68951:000000036635 in v2 /nas/nas2/": 1,
+    "KeyError in read_record ('005ec55286caf0ac0fd8449dc092574f3d9d29dfc19779b5ae5495c530f227be:000000000595 in v2 /nas/nas2/": 1,
+    "KeyError in read_record ('005ec55286caf0ac0fd8449dc092574f3d9d29dfc19779b5ae5495c530f227be:000000000101 in v2 /nas/nas2/": 1,
+    "KeyError in read_record ('005ec55286caf0ac0fd8449dc092574f3d9d29dfc19779b5ae5495c530f227be:000000002906 in v2 /nas/nas2/": 1
+   }
+  }
+ }
+}

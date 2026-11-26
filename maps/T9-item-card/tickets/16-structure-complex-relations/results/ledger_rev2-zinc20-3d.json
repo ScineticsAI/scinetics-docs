@@ -1,0 +1,19 @@
+{
+ "dataset": "zinc20-3d",
+ "ledgers": [
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/ledger/conformer3d-zinc20-3d",
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-bands-spec-20261112/ledger/conformer3d-zinc20-3d-band1"
+ ],
+ "rows_base": 810395542,
+ "rows_rev2": 810395542,
+ "states_rev2": {
+  "1": 55129484,
+  "2": 304,
+  "3": 24068243,
+  "4": 998,
+  "5": 709099781,
+  "6": 22096732
+ },
+ "records_with_two_nonbase_states": 0,
+ "difference_vs_base_rows": 0
+}

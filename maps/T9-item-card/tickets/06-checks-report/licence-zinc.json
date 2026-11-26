@@ -1,0 +1,13 @@
+{
+ "check": "licence",
+ "line": "zinc",
+ "how": "generic hook: label counts from the item tables",
+ "per_item_label_table_counts": {},
+ "registry_file": "item-license-registry.json",
+ "registry_head": "{'scope': 'T9-09 item layer only (zinc-pack and the pmc-oa A items); does not edit the T1-19 registry, R6, L1, L2 or any frozen file', 'rule': \"Standing desk authorization (human sleep period, AGENTS.md 'internal non-commercial research only'): a source whose RECORDED terms are not NC/SA/ND is ALLOW for internal non-commercial research, tagged 'desk-approved, licence text not verified'; a recorded NC/SA/ND stays HOLD. NOTE: the desk's 2026-11-11 18:40Z approval named six sources (PubChem, BindingDB, STITCH, Rhea, PubChemQC, SPICE); ZINC20 and pmc-oa are not among them, so this entry extends the same rule to two more sources and is for the desk to confirm or revoke.\", 'permitted_internal_noncommercial': [{'class': 'PERMITTED_INTERNAL_NONCOMMERCIAL:zinc20', 'l1_datasets': ['zinc20-2d'], 'tag': 'desk-approved, licence text not verified', 'recorded_terms': 'none found: zinc20-2d L1 payload fields are smiles, zinc_id, inchikey, mwt, logp, reactive, purchasable, tranche_name, features (no licence field); source scope/status/audit json under foundation-v1/zinc20-v1 contain no licence key; L2 plan gap3_zinc20_2d.json has no licence key; no T1-19 row for zinc', 't1_19_row': 'none (unregiste",
+ "label_counts": {
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:zinc20|ALLOW": 1884016434
+ },
+ "verdict": "OPEN",
+ "note": "labels listed; whether each is the desk tag, a recorded term or HOLD has to be judged per dataset by hand"
+}

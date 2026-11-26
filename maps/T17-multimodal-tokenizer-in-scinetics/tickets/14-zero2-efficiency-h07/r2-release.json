@@ -1,0 +1,16 @@
+{
+  "time": 1794991249.7577791,
+  "cpu_seconds": 285.550568,
+  "cpu_source": "RUSAGE_CHILDREN (torchrun waited)",
+  "gpu_allocation_hours": 0.14630043930477565,
+  "locks_closed": true,
+  "compute_processes": "",
+  "outcomes": [
+    {
+      "phase": "bf16-offload-m1",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794991249.6858397
+    }
+  ]
+}

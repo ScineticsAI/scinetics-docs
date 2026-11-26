@@ -1,0 +1,43 @@
+{
+ "check": "licence",
+ "line": "gene_rna",
+ "label_verdict_counts": {
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:rnacentral|ALLOW": 46210324,
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:silva|ALLOW": 605794,
+  "ensembl-data-terms|ALLOW": 86362
+ },
+ "registry_keys": [
+  "scope",
+  "rule",
+  "checked_2026-11-11",
+  "entries",
+  "license_mode_label"
+ ],
+ "datasets": [
+  {
+   "dataset": "Ensembl 116 (gene pack)",
+   "status": "ALLOW by T1-19 row quoted (ensembl-data-terms)",
+   "tag": "not applied"
+  },
+  {
+   "dataset": "UniProt facets in gene pack",
+   "status": "cc-by-4.0 ALLOW (T1-19)",
+   "tag": "not applied"
+  },
+  {
+   "dataset": "RNAcentral",
+   "status": "PERMITTED_INTERNAL_NONCOMMERCIAL:rnacentral",
+   "tag": "desk-approved, licence text not verified"
+  },
+  {
+   "dataset": "SILVA",
+   "status": "PERMITTED_INTERNAL_NONCOMMERCIAL:silva",
+   "tag": "desk-approved, licence text not verified"
+  }
+ ],
+ "notes": [
+  "extends the desk's 18:40Z six-source scope to RNAcentral and SILVA (T9-07 flags it for the user); no recorded terms found anywhere",
+  "EPDnew stays HOLD (no EPD record enters an item); Rfam/regulatory rows are `no_anchor`, not rendered"
+ ],
+ "verdict": "PASS"
+}

@@ -1,0 +1,108 @@
+{
+  "worker_boundary": "DONE_SUBMITTED_CURRENT_R4_ONLY",
+  "accepted": false,
+  "run_id": "t17-14-zero2-h07-20261118-r4",
+  "run_state": "FAILED",
+  "stage": "restored-best",
+  "steps_across_candidates": 8,
+  "training_save_pass": true,
+  "restore_update_pass": false,
+  "outcomes": [
+    {
+      "phase": "bf16-offload-m1",
+      "rc": 0,
+      "timed_out": false,
+      "time": 1794993363.5478585
+    },
+    {
+      "phase": "bf16-offload-m2",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794993735.654318
+    },
+    {
+      "phase": "bf16-gpuadam-m1",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794993942.29067
+    },
+    {
+      "phase": "fp8-offload-m2",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794994178.8450918
+    },
+    {
+      "phase": "saved-best",
+      "rc": 0,
+      "timed_out": false,
+      "time": 1794994960.4374259
+    },
+    {
+      "phase": "restored-best",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794995457.239081
+    }
+  ],
+  "release": {
+    "time": 1794995457.3205516,
+    "cpu_seconds": 18776.757444,
+    "cpu_source": "RUSAGE_CHILDREN (torchrun waited)",
+    "gpu_allocation_hours": 6.297752792040507,
+    "locks_closed": true,
+    "compute_processes": "",
+    "outcomes": [
+      {
+        "phase": "bf16-offload-m1",
+        "rc": 0,
+        "timed_out": false,
+        "time": 1794993363.5478585
+      },
+      {
+        "phase": "bf16-offload-m2",
+        "rc": 1,
+        "timed_out": false,
+        "time": 1794993735.654318
+      },
+      {
+        "phase": "bf16-gpuadam-m1",
+        "rc": 1,
+        "timed_out": false,
+        "time": 1794993942.29067
+      },
+      {
+        "phase": "fp8-offload-m2",
+        "rc": 1,
+        "timed_out": false,
+        "time": 1794994178.8450918
+      },
+      {
+        "phase": "saved-best",
+        "rc": 0,
+        "timed_out": false,
+        "time": 1794994960.4374259
+      },
+      {
+        "phase": "restored-best",
+        "rc": 1,
+        "timed_out": false,
+        "time": 1794995457.239081
+      }
+    ]
+  },
+  "GPU_charge_conservative_hours": 6.298209847874111,
+  "B_prior_failed_attempt_GPU_hours": 1.2711441919538709,
+  "B_known_total_GPU_charge_hours": 7.569354039827982,
+  "shared_original_deadline": "2026-11-18T18:07:04.797836Z",
+  "R4_hard_deadline": "2026-11-18T12:33:43Z",
+  "known_CPU_seconds_B_including_probes": 22081.707626999996,
+  "CPU_coverage": "RUSAGE_CHILDREN of waited torchrun; CPU probes actualself+reapedcompiler. First failed R105 raw-prepare CPU seconds not preserved and not treatedaszero. Not cgroup whole-tree accounting.",
+  "next_owner": "T17-DRIVER session01a1ee0b-6b06-7832-86fb-efd89be0c36c",
+  "no_business_relaunch": true,
+  "unlaunched_followups": [
+    "allocator-screen-prereg.json",
+    "FP8 finite compiler limit128/accum512 plus realkernel/update/save/reload proof"
+  ],
+  "submitted_at": "2026-11-18T09:58:59.756131+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "base_bodies_available": 76367,
+ "qc_b3lyp": {
+  "rows_with_rebuilt_base": 2070,
+  "base_hash_equal": 2070,
+  "base_hash_different": 0,
+  "distinct_final_hashes": 2070
+ },
+ "conformer3d-pubchem-3d": {
+  "rows_with_rebuilt_base": 15835,
+  "base_hash_equal": 15835,
+  "base_hash_different": 0,
+  "distinct_final_hashes": 15835
+ },
+ "conformer3d-zinc20-3d": {
+  "rows_with_rebuilt_base": 474,
+  "base_hash_equal": 474,
+  "base_hash_different": 0,
+  "distinct_final_hashes": 474
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "groups": {
+  "bern2": {
+   "catalog_rows": 907,
+   "records": 713324085,
+   "top_file_name_patterns": [
+    [
+     "varNrs_g.db",
+     2,
+     297377327
+    ],
+    [
+     "varNrs_Xc.db",
+     2,
+     144645656
+    ],
+    [
+     "varNrs_c.db",
+     2,
+     91285445
+    ],
+    [
+     "varNrs_Xn.db",
+     2,
+     43514553
+    ],
+    [
+     "PT_Gene.txt",
+     2,
+     36717182
+    ],
+    [
+     "varNrs_n.db",
+     2,
+     17564026
+    ]
+   ]
+  },
+  "rna-ensembles": {
+   "catalog_rows": 364,
+   "records": 37888389,
+   "top_file_name_patterns": [
+    [
+     "GSMN_SARS_DMSMaPseq_replicateN.mm",
+     2,
+     35989241
+    ],
+    [
+     "wt-N_Modified_addWTfull_parsed.mut",
+     1,
+     1326915
+    ],
+    [
+     "wt-N_Untreated_addWTfull_parsed.mut",
+     1,
+     499756
+    ],
+    [
+     "GSMN_SARS_DMSMaPseq_replicateN.wig.gz",
+     2,
+     28860
+    ],
+    [
+     "wt_N_repN-N-allcorrs.txt",
+     33,
+     8014
+    ],
+    [
+     "wt_N_repN.bm",
+     16,
+     5938
+    ]
+   ]
+  },
+  "source-2057c99a8d47": {
+   "catalog_rows": 47,
+   "records": 23592042,
+   "top_file_name_patterns": [
+    [
+     "train-N-of-N.parquet",
+     47,
+     23592042
+    ]
+   ]
+  },
+  "source-541cbb704438": {
+   "catalog_rows": 12070,
+   "records": 76409032,
+   "top_file_name_patterns": [
+    [
+     "NP_N.N.aNm",
+     897,
+     6544492
+    ],
+    [
+     "SPGN_STRSG_Olson_N.csv",
+     7,
+     3222817
+    ],
+    [
+     "HISN_YEAST_Pokusaeva_N.csv",
+     7,
+     2976990
+    ],
+    [
+     "ENVZ_ECOLI_N-N-N_bN.aNm",
+     1,
+     1879223
+    ],
+    [
+     "PHOT_CHLRE_N-N-N_bN.aNm",
+     1,
+     1627150
+    ],
+    [
+     "OTUNA_HUMAN_N-N-N_bN.aNm",
+     1,
+     1359071
+    ]
+   ]
+  },
+  "pubchem-monthly-sdf": {
+   "catalog_rows": 484,
+   "records": 318528,
+   "top_file_name_patterns": [
+    [
+     "Compound_N_N.sdf.gz",
+     242,
+     159264
+    ],
+    [
+     "Compound_N_N.sdf",
+     242,
+     159264
+    ]
+   ]
+  },
+  "source-995e05b92c35": {
+   "catalog_rows": 16,
+   "records": 113986,
+   "top_file_name_patterns": [
+    [
+     "SPICE-N.N.N.hdfN",
+     16,
+     113986
+    ]
+   ]
+  },
+  "source-88504af8f2ce": {
+   "catalog_rows": 16,
+   "records": 261412,
+   "top_file_name_patterns": [
+    [
+     "entry.list",
+     1,
+     54923
+    ],
+    [
+     "names.dat",
+     1,
+     54922
+    ],
+    [
+     "short_names.dat",
+     1,
+     54922
+    ],
+    [
+     "go-basic.obo",
+     1,
+     48345
+    ],
+    [
+     "interproNgo",
+     1,
+     29996
+    ],
+    [
+     "ParentChildTreeFile.txt",
+     1,
+     12992
+    ]
+   ]
+  }
+ },
+ "basis": "all rows of the v2 catalog file of each group (file names only, no content read)",
+ "seconds": 0.07
+}

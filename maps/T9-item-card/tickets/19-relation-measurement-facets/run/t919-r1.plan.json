@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "created_at": 1794485068.3543348,
+  "task": {
+    "name": "t919-r1",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-12"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas3/users/wzc/datasets/training-items-v1/t9-05-cpd-20261111/manifest.json"
+      }
+    ],
+    "min_cpu_cores": 8,
+    "max_cpu_cores": 24,
+    "memory_gib": 48,
+    "output_mount": "/nas/nas6",
+    "output_reserve_gib": 500,
+    "estimated_output_gib": 8,
+    "workers": 1,
+    "shardable": false,
+    "honors_shard_env": false,
+    "cwd": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/19-relation-measurement-facets/code",
+    "argv": [
+      "/nas/nas8/users/wzc/envs/scinetics-data/bin/python",
+      "-I",
+      "r1_cpd_index.py",
+      "4",
+      "32"
+    ],
+    "max_runtime_seconds": 14400
+  },
+  "task_sha256": "5c3f2c1890b93e35d30cab8cc43b066b80807b4298938494bc49985123be482a",
+  "config_sha256": "920894484eb9f66214154379c41271389ddb0d12960e1d11df787dab259cc2e6",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-12",
+      "hostname": "n03",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 24,
+      "host_memory_gib": 48,
+      "inputs": [
+        {
+          "path": "/nas/nas3/users/wzc/datasets/training-items-v1/t9-05-cpd-20261111/manifest.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas3/users/wzc/datasets/training-items-v1/t9-05-cpd-20261111/manifest.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 592588,
+            "mtime_ns": 1794454389451041508,
+            "device": 57,
+            "inode": 105558905,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        }
+      ],
+      "output_mount": "/nas/nas6",
+      "minimum_output_free_gib": 508,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 47,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

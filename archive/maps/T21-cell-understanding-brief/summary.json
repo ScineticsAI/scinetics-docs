@@ -1,0 +1,18 @@
+{
+ "id": "T21",
+ "title": "细胞与组学：benchmark反推训练条目任务书",
+ "status": "closed",
+ "status_text": "closed (用户决定先不考虑材料和细胞, 2026-11-13T16:10:17Z)",
+ "updated": "2026-11-13T08:32:25.116240+00:00",
+ "owner_session": null,
+ "path": "maps/T21-cell-understanding-brief/map.md",
+ "tickets": {
+  "open": [],
+  "claimed": [],
+  "resolved": [],
+  "other": {}
+ },
+ "driver": null,
+ "blockers": [],
+ "generated_at": "2026-11-23T16:39:14Z"
+}

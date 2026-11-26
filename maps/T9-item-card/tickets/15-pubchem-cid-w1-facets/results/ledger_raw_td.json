@@ -1,0 +1,66 @@
+{
+ "catalog": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/",
+ "pubchem_cid_l1": "/nas/nas5/users/wzc/datasets/pubchem-cid/l1/20261102-schema-v2-scale-slim-v1",
+ "tag": "final",
+ "pubchem-cid": {
+  "catalog_records": 1335098764,
+  "retired_duplicate_tables_records": 667549382,
+  "retired_duplicate_tables": [
+   [
+    "CID-PMID.gz",
+    51878601
+   ],
+   [
+    "CID-IUPAC",
+    123762515
+   ],
+   [
+    "CID-Date",
+    124664206
+   ],
+   [
+    "CID-Title",
+    124664206
+   ],
+   [
+    "CID-Synonym-filtered",
+    117915648
+   ],
+   [
+    "CID-SMILES",
+    124664206
+   ]
+  ],
+  "canonical": {
+   "title": {
+    "rows": 124664206,
+    "states": {
+     "no_item_for_this_cid": 26334,
+     "protected_molecule_hold": 12180,
+     "rendered": 124620292,
+     "withheld_protected": 5400
+    }
+   },
+   "date": {
+    "rows": 124664206,
+    "states": {
+     "no_item_for_this_cid": 26334,
+     "protected_molecule_hold": 12180,
+     "rendered": 124625675,
+     "withheld_protected": 17
+    }
+   },
+   "synonym": {
+    "rows": 124664206,
+    "states": {
+     "no_item_for_this_cid": 26334,
+     "protected_molecule_hold": 12180,
+     "rendered": 124625675,
+     "withheld_protected": 17
+    }
+   }
+  }
+ },
+ "w1-nonprotein": {},
+ "seconds": 77.55640053749084
+}

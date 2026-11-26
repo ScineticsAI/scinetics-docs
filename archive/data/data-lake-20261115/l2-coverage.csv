@@ -1,0 +1,54 @@
+dataset_id,name,l1_status,l1_records,l2_state,rules,l2_l1_records_read,l2_evidence_rows,gap_reason,snapshot_date,snapshot_date_basis,current_verification,scope_note
+bern2,BERN2 资源包,GROUP_PASS,713324085,COVERED,lit_bern2:PASS,51656789,9192428,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+bindingdb,BindingDB,GROUP_PASS,3237052,COVERED,bindingdb:PASS,3237052,40665928,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+biolip3,BioLiP3,GROUP_PASS,2764989,COVERED,prot_biolip3:PASS,989058,15707282,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+biorxiv-abstracts-api-partial,bioRxiv 官方 API 摘要快照,GROUP_PASS,480700,COVERED,lit_biorxiv_api:PASS,480700,6991490,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+biorxiv-europe-pmc,bioRxiv / Europe PMC,GROUP_PASS,349422,COVERED,lit_biorxiv_epmc:PASS,349422,2443229,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+biorxiv-europepmc-benchmark-probe,Europe PMC bioRxiv API 基准探针,GROUP_PASS,10082,COVERED,lit_biorxiv_epmc_probe:PASS,10082,70280,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+crossdocked2020-v1-3,CrossDocked2020 v1.3,GROUP_PASS,426049339,COVERED,gap_crossdocked_gnina:PASS;gap_crossdocked_sdf:PASS;gap_crossdocked_types:PASS,426049339,587547774,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+crossdocked2020-v1-3--ppiref,CrossDocked + PPIRef 混合批次,GROUP_PASS,447299,COVERED,gap_crossdocked_ppiref:PASS,447299,1668086,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+finefineweb,FineFineWeb,GROUP_PASS,521777947,COVERED,lit_finefineweb:PASS,521777947,0,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+fineweb-edu-sample-10bt,FineWeb-Edu sample-10BT,INHERITED_PASS,9672101,COVERED,lit_fineweb_edu:PASS,9672101,67704707,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+jglaser-binding-affinity,jglaser/binding_affinity,INHERITED_PASS,3673458,COVERED,ixn_jglaser:PASS,1836729,12442368,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+lbdd,LBDD,GROUP_PASS,3522714,COVERED,ixn_lbdd:PASS,3522714,11802679,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+moltextnet,MolTextNet,INHERITED_PASS,2474584,COVERED,chem_moltextnet:PASS,2474584,4949168,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+nas4-supplemental,NAS4 核酸补充来源（聚合组）,GROUP_PASS,54719050045,COVERED,gap2_nas4_bulk:PASS;gap2_nas4_heavy:PASS;gap2_nas4_meta:PASS,54719050045,371108012,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+open-alphaseq,Open-AlphaSeq,INHERITED_PASS,3411816,COVERED,gap_alphaseq:PASS,1705908,13187131,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pcqm4mv2,PCQM4Mv2,GROUP_PASS,3378606,COVERED,chem_pcqm4mv2:PASS,3378606,13514416,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pdbbind,PDBbind v2020,GROUP_PASS,595652,COVERED,prot_pdbbind:PASS,339572,384085,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pes2o-v3,PES2O-v3,GROUP_PASS,45200821,COVERED,lit_pes2o:PASS;lit_pes2o_dates:PASS,90401642,428844520,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pmc-common-pile,PMC / Common Pile,INHERITED_PASS,8137734,COVERED,lit_pmc_commonpile:PASS;lit_pmc_commonpile_dates:PASS,8137734,28482069,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pmc-oa-xml-txt-partial,PMC OA XML/TXT 部分采集,GROUP_PASS,318669,COVERED,lit_pmc_oa:PASS,318582,9513438,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+ppiref,PPIRef,GROUP_PASS,4543865,COVERED,prot_ppiref:PASS,4543865,12262665,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+protein-epistasis,Protein Epistasis,GROUP_PASS,3971087,COVERED,prot_epistasis:PASS,3971087,15243813,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+proteina-training-index,Proteina 官方训练索引,GROUP_PASS,67401532,COVERED,prot_proteina:PASS,67401532,129106742,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pubchem-2d-sdf,PubChem 全量 2D SDF,GROUP_PASS,250519304,COVERED,chem_pubchem_2d:PASS,124664574,495023865,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pubchem-3d,PubChem 3D 单构象,GROUP_PASS,213925294,COVERED,chem_pubchem_3d:PASS,101868439,305605317,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pubchem-cid,PubChem CID 辅助表,GROUP_PASS,1335098764,COVERED,chem_pubchem_cid:PASS;chem_pubchem_cid_names:PASS,667549382,792213588,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pubchem-description-text,PubChem 描述文本,GROUP_PASS,430202,COVERED,chem_pubchem_desc:PASS,430202,2556864,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pubchem-monthly-sdf,PubChem 月度 SDF,INHERITED_PASS,318528,COVERED,chem_pubchem_monthly:PASS,159264,637056,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pubchemqc-jcim2017-b3lyp,PubChemQC JCIM2017 B3LYP,GROUP_PASS,3982424,COVERED,gap_pubchemqc:PASS,3982424,63176898,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+pubmed,PubMed,GROUP_PASS,90762832,COVERED,lit_pubmed:PASS;lit_pubmed_meta:PASS,90762832,2014985568,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+rna-ensembles,RNA Ensembles,GROUP_PASS,37888389,COVERED,prot_rna:PASS,37888389,100794,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-0975d15c28a0,Pfam 38.2,GROUP_PASS,129443437,COVERED,prot_pfam:PASS,129443437,388223697,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-10e11a844d41,BioGRID MITAB 5.0.262,GROUP_PASS,2950299,COVERED,ixn_biogrid:PASS,2950299,23614097,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-1b5a15586ce7,InterPro,GROUP_PASS,904963773,COVERED,prot_interpro:PASS,904963773,2763241141,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-1fd0ec1af2eb,IntAct,GROUP_PASS,2962608,COVERED,ixn_intact:PASS,2962608,118269489,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-2057c99a8d47,BioMatrix SFT 原生来源,INHERITED_PASS,23592042,COVERED,ixn_biomatrix_sft:PASS,23592042,47184084,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-3361f6950cf1,PLINDER,INHERITED_PASS,1238576187,COVERED,chem_plinder:PASS,2793272,18609672,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-42887feb0c12,bioRxiv API + MoleculeNet 混合批次,GROUP_PASS,763520,COVERED,lit_moleculenet:PASS,763520,41132458,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-541cbb704438,ProteinGym,GROUP_PASS,76409032,COVERED,gap_proteingym:PASS,76409032,14054047,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-545bc49813eb,GO / GOA,GROUP_PASS,1259666838,COVERED,prot_go:PASS,1259666838,1537679946,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-88504af8f2ce,BioMatrix / MegaScience 等 11 来源混合批次,GROUP_PASS,261412,COVERED,ixn_mixed:PASS,261412,824859,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-995e05b92c35,SPICE 补充目录,GROUP_PASS,113986,COVERED,chem_spice:PASS,113986,9513838,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-ccf889fe6089,MegaScience,INHERITED_PASS,1253230,COVERED,ixn_megascience:PASS,1253230,3157585,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+source-d5915ab673d7,Reactome,GROUP_PASS,18269023,COVERED,ixn_reactome_biopax:PASS;ixn_reactome_graph:PASS;ixn_reactome_sbml:PASS,18269023,67476396,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+stitch,STITCH,GROUP_PASS,7737384724,COVERED,gap2_stitch_links:PASS;ixn_stitch_aliases:PASS;ixn_stitch_chemicals:PASS;ixn_stitch_inchikeys:PASS;ixn_stitch_links:SUPERSEDED_PILOT;ixn_stitch_links_hc:SUPERSEDED_PILOT,7378462798,1650173996,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+uniprot-swiss-prot,UniProt Swiss-Prot,INHERITED_PASS,1151496,COVERED,swissprot:PASS,575748,24791709,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+uniprot-trembl,UniProt TrEMBL,INHERITED_PASS,298861270,COVERED,prot_trembl_lean:PASS,149430635,1660237510,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+uniref50,UniRef50,INHERITED_PASS,77680054,COVERED,prot_uniref50:PASS,38840027,194200135,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+uspto-rxn-interleaved,USPTO RXN Interleaved,INHERITED_PASS,1588709,COVERED,chem_uspto:PASS,1588709,27644363,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+w1-nonprotein,W1 非蛋白来源（聚合组）,GROUP_PASS,391908169,COVERED,chem_aqsoldb:PASS;chem_bioassay:PASS;chem_chebi:PASS;chem_chebi_pg:PASS;chem_chebi_sdf:PASS;chem_chembl:PASS;chem_chembl37:PASS;chem_coconut:PASS;chem_gnps:PASS;chem_massbank:PASS;chem_moleculenet:PASS;chem_ord:PASS;chem_rhea:PASS;chem_rhea_rdf:PASS;chem_w1_aliases:PASS,399485013,1655797511,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+wwpdb-mmcif,wwPDB mmCIF,GROUP_PASS,268332,COVERED,prot_wwpdb:PASS;wwpdb_meta:PASS,536664,8854574,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+zinc20-2d,ZINC20 2D,GROUP_PASS,3860620052,COVERED,chem_zinc20_2d:SUPERSEDED_PILOT;gap3_zinc20_2d:PASS,1930310026,3860619985,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖
+zinc20-3d,ZINC20 3D,GROUP_PASS,1108458842,COVERED,chem_zinc20_3d:SUPERSEDED_PILOT;gap2_zinc20_3d:PASS,810395542,774777185,,2026-11-04,任务书；原CSV未标日期,未核,历史快照；旧COVERED及读取/证据数量不表示当前live全量覆盖

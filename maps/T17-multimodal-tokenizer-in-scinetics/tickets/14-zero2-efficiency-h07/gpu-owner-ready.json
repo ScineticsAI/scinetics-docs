@@ -1,0 +1,46 @@
+{
+  "owner": "TRAIN-B-zero2_h07",
+  "owner_session": "01a1e03a-3549-7700-bee5-8d2dcb5fed01",
+  "unique_intent_id": "t17-14-h07-zero2-screen-r4",
+  "ready": true,
+  "ready_until": "2026-11-18T09:30:00Z",
+  "input_ready": true,
+  "config_ready": true,
+  "environment_ready": true,
+  "CPU_evidence": {
+    "state": "CPU_READY",
+    "rows": 64,
+    "input_tokens": 83991,
+    "supervised_tokens": 7293,
+    "max_length": 15432,
+    "wall_seconds": 20.554988145828247,
+    "cpu_seconds": 10.693408,
+    "time": 1794990721.542846,
+    "model": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-h100-replica",
+    "named_vocab": 248077
+  },
+  "deadline": "2026-11-18T18:07:04.797836Z",
+  "requirements": "h07 only8GPU16CPU768GiB; fullCPU/GPU cooperativeflock in node_run; max4hbounded; failed candidates retained",
+  "change": "CPU actualHF checkpoint eval negative/train positive PASS; explicitengine.train and runtime64decoder checkpoint assertions beforefirstforward; same data/global16; standalone detachment noPTY",
+  "cpu_optimizer_probe": {
+    "state": "CPU_ADAM_STEP_PASS",
+    "wall_seconds": 69.41652917861938,
+    "cpu_seconds": 67.089647,
+    "compiler_cpu_seconds": 59.636941,
+    "parameter_mean": 0.9999903440475464,
+    "torch": "2.8.0+cu128",
+    "cuda_home": "/usr/local/cuda-12.8",
+    "time": 1794991572.764019
+  },
+  "checkpoint_mode_probe": {
+    "state": "PASS",
+    "negative_control": "eval + enabled GC invoked zero checkpoint calls",
+    "positive_control": "train + enabled GC invoked actual torch nonreentrant checkpoint once",
+    "gradient_equal": true,
+    "checkpoint_calls_train": 1,
+    "wall_seconds": 16.48686909675598,
+    "cpu_seconds": 6.66336,
+    "time": 1794992519.5380044,
+    "torch": "2.8.0+cu128"
+  }
+}

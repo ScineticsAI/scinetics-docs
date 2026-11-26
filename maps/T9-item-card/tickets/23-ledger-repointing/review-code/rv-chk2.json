@@ -1,0 +1,27 @@
+{
+ "name": "rv-chk2",
+ "kind": "cpu",
+ "authorized_nodes": [
+  "node-16",
+  "node-12"
+ ],
+ "gpus_per_worker": 0,
+ "min_cpu_cores": 1,
+ "max_cpu_cores": 1,
+ "memory_gib": 20,
+ "output_mount": "/nas/nas6",
+ "output_reserve_gib": 50,
+ "estimated_output_gib": 0.1,
+ "workers": 1,
+ "shardable": false,
+ "cwd": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/23-ledger-repointing/review-code",
+ "argv": [
+  "/usr/bin/prlimit",
+  "--as=42949672960",
+  "/nas/nas8/users/wzc/envs/scinetics-data/bin/python",
+  "-I",
+  "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/23-ledger-repointing/review-code/chk2.py"
+ ],
+ "max_runtime_seconds": 7200,
+ "inputs": []
+}

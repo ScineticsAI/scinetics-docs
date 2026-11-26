@@ -1,0 +1,11 @@
+#!/bin/sh
+# 兼容现有 CLI 包装器；代理仅继承调用者显式设置的环境变量。
+set -e
+name="$1"
+real="$2"
+shift 2
+if [ ! -x "$real" ]; then
+  echo "$name: missing executable: $real" >&2
+  exit 127
+fi
+exec "$real" "$@"

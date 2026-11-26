@@ -1,0 +1,50 @@
+{
+ "afdb_train": {
+  "rows": 5686394,
+  "bytes": 1552385408,
+  "sample_n": 3000,
+  "tokens_per_byte": 0.3271836313407337,
+  "tokens_estimate": 507915095,
+  "basis": "sample n=3000, seed 20261112; estimate"
+ },
+ "conformer3d-pubchem-3d": {
+  "rows": 25456217,
+  "bytes": 19746305899,
+  "sample_n": 3000,
+  "tokens_per_byte": 0.7644061317673829,
+  "tokens_estimate": 15094197308,
+  "basis": "sample n=3000, seed 20261112; estimate"
+ },
+ "conformer3d-zinc20-3d": {
+  "rows": 27565223,
+  "bytes": 17990028096,
+  "sample_n": 3000,
+  "tokens_per_byte": 0.7912675588276646,
+  "tokens_estimate": 14234925614,
+  "basis": "sample n=3000, seed 20261112; estimate"
+ },
+ "plinder_system": {
+  "rows": 149083,
+  "bytes": 232352280,
+  "sample_n": 3000,
+  "tokens_per_byte": 0.4603088851623783,
+  "tokens_estimate": 106953818,
+  "basis": "sample n=3000, seed 20261112; estimate"
+ },
+ "ppi_interface": {
+  "rows": 215271,
+  "bytes": 137171768,
+  "sample_n": 3000,
+  "tokens_per_byte": 0.39746499324090684,
+  "tokens_estimate": 54520975,
+  "basis": "sample n=3000, seed 20261112; estimate"
+ },
+ "qc_b3lyp": {
+  "rows": 3507725,
+  "bytes": 2336858900,
+  "sample_n": 3000,
+  "tokens_per_byte": 0.635571426002266,
+  "tokens_estimate": 1485240743,
+  "basis": "sample n=3000, seed 20261112; estimate"
+ }
+}

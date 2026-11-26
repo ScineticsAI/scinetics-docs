@@ -1,0 +1,150 @@
+{
+ "c1": {
+  "ids": 9435,
+  "ids_k0": 1701,
+  "ids_k1": 7734,
+  "ids_k>1": 0,
+  "ids_in_catalog_dist_units": 7019,
+  "rows_ledger_matched": 6018758,
+  "extent_units": 7019,
+  "extent_eq": 7019,
+  "extent_less": 0,
+  "extent_more": 0,
+  "ids_per_unit_hist": [
+   [
+    1,
+    7017
+   ],
+   [
+    17,
+    1
+   ],
+   [
+    700,
+    1
+   ]
+  ],
+  "units_not_covered_by_A_in_catalog_for_A_datasets": null
+ },
+ "map_vs_written": [
+  9435,
+  7734,
+  7734,
+  1701
+ ],
+ "unmatched_ids": [
+  1701,
+  1010,
+  691,
+  6,
+  55139466
+ ],
+ "unmatched_by_ds": [
+  [
+   "pubmed",
+   true,
+   true,
+   987,
+   26965552
+  ],
+  [
+   "pubmed",
+   true,
+   false,
+   630,
+   18427786
+  ],
+  [
+   "pes2o-v3",
+   true,
+   false,
+   60,
+   345426
+  ],
+  [
+   "pmc-common-pile",
+   true,
+   true,
+   17,
+   4068867
+  ],
+  [
+   "uspto-rxn-interleaved",
+   false,
+   true,
+   4,
+   1588709
+  ],
+  [
+   "finefineweb",
+   true,
+   false,
+   1,
+   15312
+  ],
+  [
+   "moltextnet",
+   false,
+   true,
+   1,
+   2474584
+  ],
+  [
+   "source-ccf889fe6089",
+   false,
+   true,
+   1,
+   1253230
+  ]
+ ],
+ "inv2_unmatched_dir_exists_of_200": [
+  0,
+  200,
+  1010
+ ],
+ "c2": {
+  "ids": 9435,
+  "ids_k0": 1701,
+  "ids_k1": 7734,
+  "ids_k>1": 0,
+  "ids_in_catalog_dist_units": 7019,
+  "rows_ledger_matched": 6018758,
+  "extent_units": 7019,
+  "extent_eq": 7019,
+  "extent_less": 0,
+  "extent_more": 0,
+  "ids_per_unit_hist": [
+   [
+    1,
+    7017
+   ],
+   [
+    17,
+    1
+   ],
+   [
+    700,
+    1
+   ]
+  ],
+  "units_not_covered_by_A_in_catalog_for_A_datasets": null
+ },
+ "stats": [
+  9435,
+  8832,
+  7795,
+  1004,
+  0
+ ],
+ "stats_absent_recheck": [
+  0,
+  200,
+  1004
+ ],
+ "stats_indep": [
+  7795,
+  9435,
+  7795,
+  9435
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "A": {
+  "units": 7019,
+  "extent_equals_catalog_records": 7019,
+  "extent_less": 0,
+  "extent_more": 0
+ },
+ "pmc-oa": {
+  "units": 21,
+  "extent_equals_catalog_records": 21,
+  "extent_less": 0,
+  "extent_more": 0
+ }
+}

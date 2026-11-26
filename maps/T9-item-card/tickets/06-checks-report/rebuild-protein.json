@@ -1,0 +1,398 @@
+{
+ "check": "rebuild",
+ "line": "protein",
+ "seed_rule": "python random.Random(908209)",
+ "parts": 24,
+ "parts_total_non_checked": 6903,
+ "items": 516086,
+ "results": [
+  {
+   "part": "uniprot-trembl__input-528da2da7f4045bb__part-00336.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 2353,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-00511.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1444,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-1682bd378baabb94__part-00056.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1567,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-02540.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 2008,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-028d9d510e8258f4__part-00134.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21502,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1758,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 5,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-00548.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 2215,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-028d9d510e8258f4__part-00384.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21503,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1723,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 3,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-01543.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 2222,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-028d9d510e8258f4__part-00543.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1784,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-8fa85f9a9a8798f7__part-00562.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1341,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-02790.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1376,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-8fa85f9a9a8798f7__part-00293.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21502,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1422,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 5,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-00417.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1819,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-02298.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1475,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-01023.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1522,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-528da2da7f4045bb__part-00247.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1148,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-02870.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1220,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-02814.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1393,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-01250.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1990,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-528da2da7f4045bb__part-00564.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 2045,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-bb400e7bb915c1fc-resume-20261102__part-00900.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1825,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-528da2da7f4045bb__part-00778.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1736,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-8fa85f9a9a8798f7__part-00594.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21504,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 1771,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 1,
+   "coverage_columns_differing": []
+  },
+  {
+   "part": "uniprot-trembl__input-3b204da3a7243fa0__part-00566.parquet",
+   "rc": 0,
+   "items_equal_without_recipe_code_sha256+build_id": true,
+   "items_rows": 21499,
+   "items_columns_differing": [
+    "recipe_code_sha256",
+    "build_id"
+   ],
+   "facets_equal_without_": true,
+   "facets_rows": 2600,
+   "facets_columns_differing": [],
+   "coverage_equal_without_": true,
+   "coverage_rows": 11,
+   "coverage_columns_differing": []
+  }
+ ],
+ "all_identical_except_recipe_hash_and_build_id": true,
+ "not_covered": "the seq_withheld patch (rebuilt by T9-04 checks3), facet tables of TrEMBL are a 1/200 sample",
+ "verdict": "PASS",
+ "seconds": 219.3
+}

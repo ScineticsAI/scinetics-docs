@@ -1,0 +1,9 @@
+{
+  "unique_intent_id": "t17-14-h07-cpuadam-compile-r3",
+  "owner": "TRAIN-B",
+  "ready": true,
+  "ready_until": "2026-11-18T09:05:00Z",
+  "ready_evidence": "CUDA12.8 and installedninja1.13.2 actualversions seen; code staged; onlyCPUAdam compile/tiny step, no27Bload",
+  "cpu_required": 16,
+  "ram_gib": 32
+}

@@ -1,0 +1,1205 @@
+{
+  "schema": "wwpdb-explicit-accession-finalizer-v1",
+  "at_utc": "2026-10-23T10:35:11Z",
+  "inventory_sha256": "cc35e405f5135b331f1b22a74805950c4fa3e301d918ca636b5b1dcceb235e94",
+  "full_manifest_sha256": "997ebd97f1fccbad3cb5e69eb4224b627baf635a7367117852b954497ab7412c",
+  "worker_summary_sha256": "754ca4f733eadc1d0a39ca6ac886461a30d461b0b46d7287213d54711f09f18e",
+  "output_jsonl_sha256": "a393922e9f08585a6667a2cf48d5a51b629d9a7d65bd53ee996bd3f7863a0000",
+  "output_jsonl_bytes": 3009570831,
+  "input_inventory_paths": 259351,
+  "output_rows": 259351,
+  "unique_output_paths": 259351,
+  "status_counts": {
+    "complete": 259351
+  },
+  "independently_recomputed_counters": {
+    "files_processed": 259351,
+    "struct_ref_rows": 621287,
+    "struct_ref_seq_dif_rows": 3972837,
+    "files_with_any_ref": 259325,
+    "files_without_ref": 26,
+    "duplicate_ref_ids": 0,
+    "ref_seq_rows": 1198605,
+    "orphan_ref_id": 0,
+    "ref_entity_missing": 0,
+    "accession_value_conflict": 128,
+    "missing_chain_field": 0,
+    "bad_seq_interval": 45
+  },
+  "database_ref_rows": {
+    "PDB": 102751,
+    "UNP": 508691,
+    "NOR": 229,
+    "GB": 9331,
+    "PIR": 131,
+    "EMBL": 84,
+    "NDB": 1,
+    "TREMBL": 4,
+    "REF": 23,
+    "pdb": 1,
+    "GENP": 1,
+    "GB ": 1,
+    "GENBANK": 3,
+    "gb": 4,
+    "TPG": 30,
+    "PRF": 2
+  },
+  "independent_cif_sample_n": 128,
+  "independent_cif_sample_pass": 128,
+  "independent_cif_samples": [
+    {
+      "path": "wv/6wvc.cif",
+      "size": 986761,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "uz/9uzi.cif",
+      "size": 659720,
+      "status": "complete",
+      "ref_count": 3,
+      "ref_seq_count": 3,
+      "seq_dif_count": 5,
+      "match": true
+    },
+    {
+      "path": "t2/9t2g.cif",
+      "size": 364865,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 4,
+      "match": true
+    },
+    {
+      "path": "vh/8vhc.cif",
+      "size": 1391865,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 34,
+      "match": true
+    },
+    {
+      "path": "cx/7cx3.cif",
+      "size": 870194,
+      "status": "complete",
+      "ref_count": 5,
+      "ref_seq_count": 5,
+      "seq_dif_count": 27,
+      "match": true
+    },
+    {
+      "path": "ih/3ihq.cif",
+      "size": 203771,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 7,
+      "match": true
+    },
+    {
+      "path": "qo/2qo4.cif",
+      "size": 174651,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "dm/7dm9.cif",
+      "size": 227543,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 4,
+      "match": true
+    },
+    {
+      "path": "nq/6nqv.cif",
+      "size": 2670638,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 8,
+      "seq_dif_count": 328,
+      "match": true
+    },
+    {
+      "path": "vf/6vfk.cif",
+      "size": 403325,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "t4/8t4a.cif",
+      "size": 2569668,
+      "status": "complete",
+      "ref_count": 6,
+      "ref_seq_count": 18,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "f1/5f14.cif",
+      "size": 305491,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "ii/9iis.cif",
+      "size": 984690,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 23,
+      "match": true
+    },
+    {
+      "path": "xk/6xkk.cif",
+      "size": 3328559,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 44,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "lh/1lhd.cif",
+      "size": 295004,
+      "status": "complete",
+      "ref_count": 3,
+      "ref_seq_count": 3,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "hq/3hqi.cif",
+      "size": 503102,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 4,
+      "seq_dif_count": 22,
+      "match": true
+    },
+    {
+      "path": "oy/8oyh.cif",
+      "size": 1263913,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 13,
+      "match": true
+    },
+    {
+      "path": "ai/4ai0.cif",
+      "size": 321933,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 21,
+      "match": true
+    },
+    {
+      "path": "ph/3phv.cif",
+      "size": 114273,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "kc/6kc5.cif",
+      "size": 381582,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 5,
+      "match": true
+    },
+    {
+      "path": "bg/2bge.cif",
+      "size": 335762,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "tz/5tzg.cif",
+      "size": 319525,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 10,
+      "match": true
+    },
+    {
+      "path": "kf/8kfx.cif",
+      "size": 991917,
+      "status": "complete",
+      "ref_count": 6,
+      "ref_seq_count": 6,
+      "seq_dif_count": 56,
+      "match": true
+    },
+    {
+      "path": "j4/9j4a.cif",
+      "size": 466391,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 10,
+      "match": true
+    },
+    {
+      "path": "m1/6m1j.cif",
+      "size": 680470,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 18,
+      "match": true
+    },
+    {
+      "path": "eh/6ehb.cif",
+      "size": 890509,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 3,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "bl/9blx.cif",
+      "size": 2227161,
+      "status": "complete",
+      "ref_count": 3,
+      "ref_seq_count": 6,
+      "seq_dif_count": 4,
+      "match": true
+    },
+    {
+      "path": "a6/7a68.cif",
+      "size": 273384,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 1,
+      "match": true
+    },
+    {
+      "path": "go/6gox.cif",
+      "size": 655796,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "eu/4eu2.cif",
+      "size": 5143741,
+      "status": "complete",
+      "ref_count": 14,
+      "ref_seq_count": 28,
+      "seq_dif_count": 2,
+      "match": true
+    },
+    {
+      "path": "e3/6e3z.cif",
+      "size": 1875721,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 3,
+      "seq_dif_count": 27,
+      "match": true
+    },
+    {
+      "path": "x1/3x1b.cif",
+      "size": 1796355,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "a9/7a91.cif",
+      "size": 802114,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 90,
+      "match": true
+    },
+    {
+      "path": "xp/8xpe.cif",
+      "size": 503921,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "qg/4qgt.cif",
+      "size": 408396,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 6,
+      "match": true
+    },
+    {
+      "path": "qc/8qcf.cif",
+      "size": 3814839,
+      "status": "complete",
+      "ref_count": 13,
+      "ref_seq_count": 13,
+      "seq_dif_count": 346,
+      "match": true
+    },
+    {
+      "path": "ie/3iev.cif",
+      "size": 388810,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 7,
+      "match": true
+    },
+    {
+      "path": "ll/4llv.cif",
+      "size": 1320698,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 8,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "ru/2ru9.cif",
+      "size": 1998085,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 10,
+      "match": true
+    },
+    {
+      "path": "v5/5v5f.cif",
+      "size": 933112,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 3,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "bl/6blw.cif",
+      "size": 411897,
+      "status": "complete",
+      "ref_count": 3,
+      "ref_seq_count": 3,
+      "seq_dif_count": 3,
+      "match": true
+    },
+    {
+      "path": "zo/6zoj.cif",
+      "size": 8627454,
+      "status": "complete",
+      "ref_count": 36,
+      "ref_seq_count": 36,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "gc/6gc9.cif",
+      "size": 926572,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "u1/4u1k.cif",
+      "size": 1313943,
+      "status": "complete",
+      "ref_count": 3,
+      "ref_seq_count": 6,
+      "seq_dif_count": 4,
+      "match": true
+    },
+    {
+      "path": "oq/4oqz.cif",
+      "size": 441003,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "eq/6eqc.cif",
+      "size": 5067640,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 6,
+      "seq_dif_count": 15,
+      "match": true
+    },
+    {
+      "path": "f1/1f1m.cif",
+      "size": 604702,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 4,
+      "seq_dif_count": 8,
+      "match": true
+    },
+    {
+      "path": "zn/1zn5.cif",
+      "size": 701054,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "kt/4kt0.cif",
+      "size": 4751973,
+      "status": "complete",
+      "ref_count": 9,
+      "ref_seq_count": 9,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "lv/5lve.cif",
+      "size": 165740,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 1,
+      "match": true
+    },
+    {
+      "path": "st/7stt.cif",
+      "size": 808596,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 10,
+      "match": true
+    },
+    {
+      "path": "nx/9nx2.cif",
+      "size": 1791111,
+      "status": "complete",
+      "ref_count": 5,
+      "ref_seq_count": 7,
+      "seq_dif_count": 4,
+      "match": true
+    },
+    {
+      "path": "kb/2kbq.cif",
+      "size": 2409391,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "yh/7yh5.cif",
+      "size": 1526888,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 6,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "gv/8gv7.cif",
+      "size": 748621,
+      "status": "complete",
+      "ref_count": 4,
+      "ref_seq_count": 4,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "av/4avj.cif",
+      "size": 581574,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "y1/7y1q.cif",
+      "size": 327559,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "d7/4d7a.cif",
+      "size": 1568658,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 4,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "z6/8z62.cif",
+      "size": 1306580,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "sx/3sxy.cif",
+      "size": 1038119,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 8,
+      "match": true
+    },
+    {
+      "path": "cr/7crq.cif",
+      "size": 3187690,
+      "status": "complete",
+      "ref_count": 7,
+      "ref_seq_count": 12,
+      "seq_dif_count": 10,
+      "match": true
+    },
+    {
+      "path": "hy/5hy4.cif",
+      "size": 2098259,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 8,
+      "seq_dif_count": 160,
+      "match": true
+    },
+    {
+      "path": "zi/7zi0.cif",
+      "size": 1827101,
+      "status": "complete",
+      "ref_count": 3,
+      "ref_seq_count": 6,
+      "seq_dif_count": 52,
+      "match": true
+    },
+    {
+      "path": "xy/8xye.cif",
+      "size": 2483860,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 4,
+      "seq_dif_count": 36,
+      "match": true
+    },
+    {
+      "path": "vg/6vgd.cif",
+      "size": 729247,
+      "status": "complete",
+      "ref_count": 5,
+      "ref_seq_count": 5,
+      "seq_dif_count": 18,
+      "match": true
+    },
+    {
+      "path": "rf/7rf6.cif",
+      "size": 12311708,
+      "status": "complete",
+      "ref_count": 20,
+      "ref_seq_count": 40,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "zp/4zpa.cif",
+      "size": 421609,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 2,
+      "match": true
+    },
+    {
+      "path": "h0/5h0q.cif",
+      "size": 531584,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "zc/3zci.cif",
+      "size": 269336,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 8,
+      "match": true
+    },
+    {
+      "path": "ud/5udi.cif",
+      "size": 1301852,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 3,
+      "match": true
+    },
+    {
+      "path": "gw/2gwd.cif",
+      "size": 431176,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "fu/6fuz.cif",
+      "size": 627291,
+      "status": "complete",
+      "ref_count": 3,
+      "ref_seq_count": 3,
+      "seq_dif_count": 34,
+      "match": true
+    },
+    {
+      "path": "ev/3ev4.cif",
+      "size": 268989,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "k5/7k53.cif",
+      "size": 16953463,
+      "status": "complete",
+      "ref_count": 58,
+      "ref_seq_count": 59,
+      "seq_dif_count": 2,
+      "match": true
+    },
+    {
+      "path": "fd/5fdl.cif",
+      "size": 805026,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 4,
+      "match": true
+    },
+    {
+      "path": "x9/2x9c.cif",
+      "size": 144286,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 10,
+      "match": true
+    },
+    {
+      "path": "n7/1n73.cif",
+      "size": 1275397,
+      "status": "complete",
+      "ref_count": 4,
+      "ref_seq_count": 10,
+      "seq_dif_count": 2,
+      "match": true
+    },
+    {
+      "path": "un/6un5.cif",
+      "size": 791690,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 4,
+      "seq_dif_count": 70,
+      "match": true
+    },
+    {
+      "path": "rb/7rbo.cif",
+      "size": 418067,
+      "status": "complete",
+      "ref_count": 4,
+      "ref_seq_count": 4,
+      "seq_dif_count": 6,
+      "match": true
+    },
+    {
+      "path": "np/7npe.cif",
+      "size": 2467608,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 4,
+      "seq_dif_count": 8,
+      "match": true
+    },
+    {
+      "path": "o9/3o97.cif",
+      "size": 357334,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 2,
+      "match": true
+    },
+    {
+      "path": "xu/4xuy.cif",
+      "size": 994568,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "q9/6q97.cif",
+      "size": 17872261,
+      "status": "complete",
+      "ref_count": 60,
+      "ref_seq_count": 60,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "wl/1wls.cif",
+      "size": 574940,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 24,
+      "match": true
+    },
+    {
+      "path": "f6/7f6w.cif",
+      "size": 939704,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 8,
+      "match": true
+    },
+    {
+      "path": "ug/8ugy.cif",
+      "size": 768142,
+      "status": "complete",
+      "ref_count": 4,
+      "ref_seq_count": 4,
+      "seq_dif_count": 29,
+      "match": true
+    },
+    {
+      "path": "j2/8j2d.cif",
+      "size": 1015902,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 7,
+      "match": true
+    },
+    {
+      "path": "qg/1qg0.cif",
+      "size": 566967,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "uv/2uv6.cif",
+      "size": 204910,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 1,
+      "match": true
+    },
+    {
+      "path": "w6/3w6x.cif",
+      "size": 4169292,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 12,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "c3/8c39.cif",
+      "size": 233958,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "hi/1hiw.cif",
+      "size": 584952,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 6,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "zg/9zgv.cif",
+      "size": 1021624,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 1,
+      "match": true
+    },
+    {
+      "path": "yf/6yf9.cif",
+      "size": 18259322,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 180,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "is/3ist.cif",
+      "size": 532303,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 6,
+      "match": true
+    },
+    {
+      "path": "qs/8qse.cif",
+      "size": 494391,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 4,
+      "seq_dif_count": 10,
+      "match": true
+    },
+    {
+      "path": "ge/1gec.cif",
+      "size": 225094,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 1,
+      "match": true
+    },
+    {
+      "path": "i3/4i3k.cif",
+      "size": 623025,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 2,
+      "match": true
+    },
+    {
+      "path": "ro/4ro5.cif",
+      "size": 645108,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 40,
+      "match": true
+    },
+    {
+      "path": "o9/4o9y.cif",
+      "size": 37375047,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 10,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "de/4dey.cif",
+      "size": 537341,
+      "status": "complete",
+      "ref_count": 3,
+      "ref_seq_count": 3,
+      "seq_dif_count": 5,
+      "match": true
+    },
+    {
+      "path": "m2/5m2a.cif",
+      "size": 1208085,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 6,
+      "match": true
+    },
+    {
+      "path": "eh/3ehh.cif",
+      "size": 683846,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 8,
+      "match": true
+    },
+    {
+      "path": "ou/1out.cif",
+      "size": 302215,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 2,
+      "match": true
+    },
+    {
+      "path": "zq/5zqh.cif",
+      "size": 141043,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "sn/8snq.cif",
+      "size": 226537,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 2,
+      "match": true
+    },
+    {
+      "path": "qe/4qed.cif",
+      "size": 476105,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 2,
+      "match": true
+    },
+    {
+      "path": "qe/7qe8.cif",
+      "size": 920526,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 4,
+      "seq_dif_count": 2,
+      "match": true
+    },
+    {
+      "path": "dq/3dqx.cif",
+      "size": 518132,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 2,
+      "seq_dif_count": 6,
+      "match": true
+    },
+    {
+      "path": "cq/5cq3.cif",
+      "size": 176242,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 5,
+      "match": true
+    },
+    {
+      "path": "h8/2h8q.cif",
+      "size": 827201,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 4,
+      "seq_dif_count": 16,
+      "match": true
+    },
+    {
+      "path": "om/4omf.cif",
+      "size": 1539806,
+      "status": "complete",
+      "ref_count": 3,
+      "ref_seq_count": 3,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "wg/5wgm.cif",
+      "size": 1119855,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 3,
+      "seq_dif_count": 15,
+      "match": true
+    },
+    {
+      "path": "r9/4r90.cif",
+      "size": 757334,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "ft/1ftn.cif",
+      "size": 243409,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 1,
+      "match": true
+    },
+    {
+      "path": "w1/9w1t.cif",
+      "size": 183941,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 6,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "zp/7zpz.cif",
+      "size": 455332,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "r5/1r56.cif",
+      "size": 1948481,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 8,
+      "seq_dif_count": 8,
+      "match": true
+    },
+    {
+      "path": "df/3dfh.cif",
+      "size": 938502,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 3,
+      "seq_dif_count": 30,
+      "match": true
+    },
+    {
+      "path": "uu/7uul.cif",
+      "size": 3080069,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 6,
+      "seq_dif_count": 12,
+      "match": true
+    },
+    {
+      "path": "p1/9p1i.cif",
+      "size": 6472815,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 24,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "ul/3ul1.cif",
+      "size": 719716,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 52,
+      "match": true
+    },
+    {
+      "path": "8z/28zk.cif",
+      "size": 4342371,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 4,
+      "seq_dif_count": 28,
+      "match": true
+    },
+    {
+      "path": "qi/1qi3.cif",
+      "size": 415148,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 1,
+      "seq_dif_count": 1,
+      "match": true
+    },
+    {
+      "path": "g3/1g3v.cif",
+      "size": 148651,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 4,
+      "seq_dif_count": 0,
+      "match": true
+    },
+    {
+      "path": "al/6al5.cif",
+      "size": 584395,
+      "status": "complete",
+      "ref_count": 5,
+      "ref_seq_count": 5,
+      "seq_dif_count": 15,
+      "match": true
+    },
+    {
+      "path": "dz/5dzn.cif",
+      "size": 1425365,
+      "status": "complete",
+      "ref_count": 1,
+      "ref_seq_count": 8,
+      "seq_dif_count": 8,
+      "match": true
+    },
+    {
+      "path": "h8/9h8h.cif",
+      "size": 914838,
+      "status": "complete",
+      "ref_count": 2,
+      "ref_seq_count": 2,
+      "seq_dif_count": 10,
+      "match": true
+    }
+  ],
+  "elapsed_seconds": 27.366,
+  "pass": true
+}

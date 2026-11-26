@@ -1,0 +1,19 @@
+{
+  "schema": "sft-candidate-l4-path-snapshot-v1",
+  "purpose": "sft_train_candidates",
+  "tokenizer_contract": {
+    "vocab_size": 248320,
+    "encoding_vocab_size": 248077,
+    "chat_eos_id": 248046,
+    "labels_ignore_index": -100
+  },
+  "lanes": [
+    {
+      "lane_id": "general_gsm",
+      "batch_manifest_paths": [
+        "/mnt/h100t-30t/users/wzc/runs/t17-13-27b-fresh-20261118-b2486/native-cpu/first-data/manifest.json"
+      ]
+    }
+  ],
+  "scope": "independent2step engineering smoke only; notnine-lane formal"
+}

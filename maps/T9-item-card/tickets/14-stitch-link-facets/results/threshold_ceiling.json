@@ -1,0 +1,32 @@
+{
+ "ge700": {
+  "chem_ids": 185753,
+  "rows": 185180346,
+  "ids_with_any_pack_cid": 125365,
+  "rows_on_those_ids": 93641136,
+  "ids_with_exactly_one_cid": 104168,
+  "rows_on_unique_ids": 20842702,
+  "distinct_pack_cids_any": 164129,
+  "distinct_pack_cids_from_unique_ids": 71625
+ },
+ "ge400": {
+  "chem_ids": 520468,
+  "rows": 912134078,
+  "ids_with_any_pack_cid": 373640,
+  "rows_on_those_ids": 530916861,
+  "ids_with_exactly_one_cid": 328885,
+  "rows_on_unique_ids": 273664896,
+  "distinct_pack_cids_any": 383137,
+  "distinct_pack_cids_from_unique_ids": 216847
+ },
+ "ge150": {
+  "chem_ids": 800961,
+  "rows": 7019540872,
+  "ids_with_any_pack_cid": 579291,
+  "rows_on_those_ids": 4573808735,
+  "ids_with_exactly_one_cid": 509534,
+  "rows_on_unique_ids": 3270943036,
+  "distinct_pack_cids_any": 578358,
+  "distinct_pack_cids_from_unique_ids": 335706
+ }
+}

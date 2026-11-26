@@ -1,0 +1,20 @@
+[
+  {
+    "source": "data_lake/02-local-copies/20261025-copy-status.md",
+    "archive": "archive/data/d1-stage-status-20261025/20261025-copy-status.md",
+    "original_sha256": "087fc868ef383ad353e6e9a91b79af688c2bc82341c3fc8e92e0542b68e8552c",
+    "archive_sha256": "2b68ef08751c39a3148a221cb72033ed3ed8aaabbe1857ebd0c8d9a4453caaac"
+  },
+  {
+    "source": "data_lake/05-training-construction/20261025-sft-scope.md",
+    "archive": "archive/data/d1-stage-status-20261025/20261025-sft-scope.md",
+    "original_sha256": "95a11bfdc722d09c11f62513c52c51c950738abfe6e21dccf1c82f344a82fb0a",
+    "archive_sha256": "230677e293f7b4583b0c710b97363ea8751f891f5e1f90c06d64792ed0441487"
+  },
+  {
+    "source": "data_lake/05-training-construction/20261024-training-scope.md",
+    "archive": "archive/data/d1-stage-status-20261025/20261024-training-scope.md",
+    "original_sha256": "1a5d4932c0ba547e25c271520bc880f0002fd271220b173861748bc7a43a12b6",
+    "archive_sha256": "7b4956e4e01aee7df98829fd2b9fe42114d75f6edfa7fac2b0528d7b9aa3bb69"
+  }
+]

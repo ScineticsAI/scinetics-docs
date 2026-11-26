@@ -1,0 +1,58 @@
+{
+  "schema": "expression-atlas-reader-benchmark-inputs-v1",
+  "g0_hash_index_sha256": "6ba2801471f9f07aa4e9ac7bbe771b6fb67a8e667b24bf6bf7d4556b168d239e",
+  "source_root": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1",
+  "rows_per_file_limit": 30000000,
+  "trial_2": [
+    [
+      "raw/human-rna/expression-atlas-human/single_cell/E-HCAD-35/E-HCAD-35.aggregated_filtered_counts.mtx.gz",
+      684982202,
+      "05a7741852d6e94664f45620c7983e9868027b7d5a405224fe08332c1669e04b",
+      141633985
+    ],
+    [
+      "raw/human-rna/expression-atlas-human/single_cell/E-MTAB-10287/E-MTAB-10287.aggregated_filtered_normalised_counts.mtx.gz",
+      683010573,
+      "a9344d34569b0542169556a7f896452d80202566b67e9125ca00c1406cdef6ec",
+      167923933
+    ],
+    [
+      "raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8495/E-MTAB-8495.aggregated_filtered_counts.mtx.gz",
+      681687293,
+      "d78f58ca4eba600fa0f1d5c873ebacaa576f5e7518c30391162758aac7f44f08",
+      202941345
+    ],
+    [
+      "raw/human-rna/expression-atlas-human/single_cell/E-CURD-98/E-CURD-98.aggregated_counts.mtx.gz",
+      673188233,
+      "5dab0918113c4afea9cf28d5f87b38e333b7eb16177d92e3575f7396590ff696",
+      196479370
+    ]
+  ],
+  "trial_4": [
+    [
+      "raw/human-rna/expression-atlas-human/single_cell/E-MTAB-10018/E-MTAB-10018.aggregated_filtered_normalised_counts.mtx.gz",
+      650500649,
+      "4f8e4eb5474ba8daee0526a2a3e14898161ef559ccf94f5de68e22a9810885e6",
+      165089138
+    ],
+    [
+      "raw/human-rna/expression-atlas-human/single_cell/E-CURD-98/E-CURD-98.aggregated_filtered_counts.mtx.gz",
+      635684808,
+      "130e3d9ece37908e649adc59632b77cf40d3f729a2b636fdf2ae51bab8d3d738",
+      189006796
+    ],
+    [
+      "raw/human-rna/expression-atlas-human/single_cell/E-CURD-122/E-CURD-122.aggregated_filtered_counts.mtx.gz",
+      629194631,
+      "48fc458cee8e1dd291a8eccf653c0b41e88446b59f0c51262516237ad67e5058",
+      187918675
+    ],
+    [
+      "raw/human-rna/expression-atlas-human/single_cell/E-GEOD-149689/E-GEOD-149689.aggregated_counts.mtx.gz",
+      628070386,
+      "b1ffa7f8eda221fa3a49bbaa50536bc3ec3263f99f3333b0e68bb399b3d954bc",
+      181150343
+    ]
+  ]
+}

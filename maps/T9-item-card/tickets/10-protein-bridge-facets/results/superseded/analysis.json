@@ -1,0 +1,193 @@
+{
+ "items_total": {
+  "all": 150006383,
+  "note": "T9-04 coverage-final: every L1 record of Swiss-Prot and TrEMBL has a recipe-1 or recipe-2 item"
+ },
+ "candidates": {
+  "go": {
+   "uniprot-swiss-prot": {
+    "rows": 5923221,
+    "anchors": 361622,
+    "secondary_rows": 0
+   },
+   "uniprot-trembl": {
+    "rows": 554584143,
+    "anchors": 88929267,
+    "secondary_rows": 0
+   }
+  },
+  "ipr": {
+   "uniprot-swiss-prot": {
+    "rows": 5065162,
+    "anchors": 560259,
+    "secondary_rows": 0
+   },
+   "uniprot-trembl": {
+    "rows": 899843687,
+    "anchors": 123952769,
+    "secondary_rows": 0
+   }
+  },
+  "pfam": {
+   "uniprot-swiss-prot": {
+    "rows": 588849,
+    "anchors": 317731,
+    "secondary_rows": 1620
+   },
+   "uniprot-trembl": {
+    "rows": 110428342,
+    "anchors": 58636087,
+    "secondary_rows": 13357
+   }
+  },
+  "ixn": {
+   "uniprot-swiss-prot": {
+    "rows": 8479532,
+    "anchors": 76548,
+    "secondary_rows": 2631
+   },
+   "uniprot-trembl": {
+    "rows": 323321,
+    "anchors": 42244,
+    "secondary_rows": 6
+   }
+  },
+  "pw": {
+   "uniprot-swiss-prot": {
+    "rows": 440133,
+    "anchors": 39523,
+    "secondary_rows": 581
+   },
+   "uniprot-trembl": {
+    "rows": 464871,
+    "anchors": 50093,
+    "secondary_rows": 2951
+   }
+  },
+  "lig": {
+   "uniprot-swiss-prot": {
+    "rows": 691897,
+    "anchors": 22402,
+    "secondary_rows": 145
+   },
+   "uniprot-trembl": {
+    "rows": 180582,
+    "anchors": 15511,
+    "secondary_rows": 121
+   }
+  },
+  "ixn_by_db": {
+   "uniprot-swiss-prot/intact": {
+    "rows": 2882125,
+    "anchors": 61804
+   },
+   "uniprot-swiss-prot/biogrid": {
+    "rows": 5597407,
+    "anchors": 60657
+   },
+   "uniprot-trembl/intact": {
+    "rows": 323321,
+    "anchors": 42244
+   }
+  }
+ },
+ "segment": {
+  "uniprot-swiss-prot": {
+   "items": 563582,
+   "base_bytes": 1061377283,
+   "ext_bytes": 713231462,
+   "v3_bytes": 1774608745,
+   "truncated": 36354,
+   "base_mismatch": 0,
+   "seq_withheld": 4660,
+   "with_protected_hold": 534
+  },
+  "uniprot-trembl": {
+   "items": 124254280,
+   "base_bytes": 196393950416,
+   "ext_bytes": 86166032541,
+   "v3_bytes": 282559982957,
+   "truncated": 1480188,
+   "base_mismatch": 0,
+   "seq_withheld": 38866,
+   "with_protected_hold": 278
+  }
+ },
+ "segment_split": {
+  "uniprot-swiss-prot/dev": 2868,
+  "uniprot-swiss-prot/test": 2764,
+  "uniprot-swiss-prot/train": 557950,
+  "uniprot-trembl/dev": 621417,
+  "uniprot-trembl/test": 620086,
+  "uniprot-trembl/train": 123012777
+ },
+ "kept_items_by_kind": {
+  "go_goa": {
+   "uniprot-swiss-prot": 285746,
+   "uniprot-trembl": 60736745
+  },
+  "domain_match": {
+   "uniprot-swiss-prot": 560259,
+   "uniprot-trembl": 123952769
+  },
+  "pfam_region": {
+   "uniprot-swiss-prot": 317731,
+   "uniprot-trembl": 58636087
+  },
+  "interaction": {
+   "uniprot-swiss-prot": 76548,
+   "uniprot-trembl": 42244
+  },
+  "pathway": {
+   "uniprot-swiss-prot": 39523,
+   "uniprot-trembl": 50093
+  },
+  "ligand": {
+   "uniprot-swiss-prot": 22311,
+   "uniprot-trembl": 15410
+  }
+ },
+ "tokens_sample": {
+  "uniprot-swiss-prot": {
+   "n": 563582,
+   "v3_mean": 1421.6460834448226,
+   "base_mean": 852.7866681334748
+  },
+  "uniprot-trembl": {
+   "n": 620445,
+   "v3_mean": 1112.8062535760623,
+   "base_mean": 790.929518329586
+  }
+ },
+ "license_id": {
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:interpro": 63661808,
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:go-ontology": 60957981,
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:pfam": 78362,
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:biogrid": 60610,
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:intact": 31171,
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:biolip3": 27886,
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:reactome": 44
+ },
+ "outcome_rows_by_rule_state": {
+  "biogrid/10": 1021147,
+  "biogrid/11": 4576260,
+  "biolip/10": 385270,
+  "biolip/11": 483688,
+  "biolip/13": 3521,
+  "gaf/10": 149079387,
+  "gaf/12": 377016470,
+  "gaf/14": 34411507,
+  "intact/10": 900160,
+  "intact/11": 2305286,
+  "p2ipr/10": 866516881,
+  "p2ipr/11": 38391968,
+  "pfam_regions/10": 109437805,
+  "pfam_regions/11": 1577927,
+  "pfam_regions/14": 1459,
+  "react_sbml/10": 671573,
+  "react_sbml/11": 233431
+ },
+ "isolation_events": {
+  "pdb_id": 3521
+ }
+}

@@ -1,0 +1,56 @@
+﻿id,status,domain,source,priority,scale,size,access,source_url,notes
+S01,新增,文本,OpenAlex,P1,2026-09 快照；约 6.26 亿跨实体记录，works 约 4.76 亿（含 XPAC）,JSONL 约 745 GB；Parquet 约 770 GB，二选一,公开快照,https://help.openalex.org/access/snapshot/,文献元数据、引用图；不是论文全文。不同实体不能都当论文。
+S02,新增,文本,arXiv bulk,P2,论文 PDF 与 TeX/source；以当前 manifest 为准,官方 2025-04 历史约 9.2 TB；不是 2026 现值,AWS Requester Pays，需账户并付传输费,https://info.arxiv.org/help/bulk_data_s3.html,与 peS2o 文本重叠；新增版式、源文件与版本。分别保存 PDF/source manifest。
+S03,新增,文本,FinePDFs,P2,"475,019,140 文档；约 2.919 万亿 token",数据卡约 3.65 TB,公开 Hugging Face,https://huggingface.co/datasets/HuggingFaceFW/finepdfs,多语种通用 PDF，不全是科研资料；与网页、论文语料去重。
+S04,新增,蛋白,MGnify proteins,P2,"2026_07 门户计数 1,661,142,385；对象口径须随 release 核对",待 FTP manifest 汇总,公开下载/API,https://www.ebi.ac.uk/metagenomics/proteins/,宏基因组序列；全序列与聚类代表分开登记，不能跨版本直接比较门户计数。
+S05,新增,蛋白,ESM Metagenomic Atlas,P2,"v0 约 6.17 亿预测结构；v2023_02 元数据 773,846,840 行",v0 约 15 TB；高置信聚类子集约 1 TB,公开批量归档,https://github.com/facebookresearch/esm/blob/main/scripts/atlas/README.md,元数据行不等于存在结构的条目；检查空 pLDDT 和长度限制。预测结构非实验结构。
+S06,新增,蛋白,InterPro / Pfam,P0,结构域、家族、HMM、蛋白功能映射,待版本 manifest 汇总,公开 FTP,https://interpro-documentation.readthedocs.io/en/latest/download.html,一个来源家族；与 UniProt 序列重叠，补功能标注。InterProScan 软件不计数据。
+S07,新增,蛋白,GO / GOA,P0,本体及 GAF/GPAD/GPI 注释,待版本 manifest 汇总,公开版本下载,https://www.geneontology.org/docs/download-go-annotations/,保留证据代码，区分实验与自动推断；本体和注释是不同对象。
+S08,新增,蛋白,ProteinGym,P0,约 270 万 missense 变体/217 DMS assays；约 30 万 indel/74 assays,待所选 release 文件汇总,公开归档,https://github.com/OATML-Markslab/ProteinGym,实验变异效应和评测划分；变体数不能当蛋白数，临床子集另列。
+S09,新增,蛋白,AlphaMissense,P1,约 7100 万人类 missense 变体预测,待下载对象汇总,公开预测表,https://github.com/google-deepmind/alphamissense,模型预测标签，不是新增实测数据；按基因、蛋白及变体去重。
+S10,新增,蛋白,BMRB,P1,生物大分子 NMR 化学位移、约束及代谢组数据,待 rsync 清单汇总,公开 rsync,https://bmrb.io/data_library/rsync.shtml,补充 PDB 结构之外的实验观测；蛋白与小分子档案分别登记。
+S11,新增,分子,PubChem Substance,P1,SID 原始提交记录及来源关系,待 FTP manifest 汇总,公开 FTP,https://pubchem.ncbi.nlm.nih.gov/assay/assaydownload.cgi,Compound 的 CID 标准化结果不能代替 depositor/SID 原始信息。
+S12,新增,分子,ChEBI,P0,化学实体、本体、结构及交叉引用,待版本文件汇总,公开 SQL/SDF/OBO/OWL,https://www.ebi.ac.uk/chebi/downloads,结构与 PubChem 重叠；本体层次和实体关系是主要补充。
+S13,新增,分子,SureChEMBL,P1,专利化合物及化合物—专利关联,待 Parquet 清单汇总,公开批量发布,https://www.ebi.ac.uk/about/news/updates-from-data-resources/surechembl-2-0-is-here/,按官方新批量接口冻结快照；不同法域统计可能重叠。
+S14,新增,分子,COCONUT,P0,2026-10 天然产物数据库,完整 SQL 31.91 GB；2D SDF zip 691.7 MB；3D zip 305.3 MB；CSV 207.9 MB,公开，CC0,https://coconut.naturalproducts.net/download,SQL 包含 active/inactive 等信息；其他格式不是独立分子库。3D 为 RDKit 生成且未能量最小化。
+S15,新增,分子,ZINC22,P2,门户标称约 549 亿 2D、59 亿 3D 分子,全库字节数待分片清单核算,公开批量脚本；大规模再分发需按条款,https://cartblanche.docking.org/,目录规模不等于已验证可下载对象数；与 ZINC20 重叠。wget/rsync/Globus 路径按官方说明。
+S16,新增,分子,PubChemQC PM6,P2,v2.0.0；约 2.21 亿级计算条目,作者说明原始输入/输出超过 20 TB,作者公开归档，CC BY 4.0,https://nakatamaho.riken.jp/pubchemqc.riken.jp/pm6_datasets.html,电子状态与子集有重叠，不全是独立分子；与现有 JCIM2017 不同计算版本。
+S17,新增,分子,PubChemQC B3LYP//PM6,P2,约 8600 万分子；与 JCIM2017 不同版本,原始 GAMESS 两部分各约 25 TB，共约 50 TB,作者公开归档,https://nakatamaho.riken.jp/pubchemqc.riken.jp/b3lyp_pm6_datasets.html,完整原始输出、JSON、数据库为不同保存层次；五个子集不能再加到全量。
+S18,新增,分子,QMugs,P1,超过 66.5 万分子、约 200 万构象,含波函数的解压体积超过 7 TB；压缩量待核对,作者公开数据归档,https://arxiv.org/abs/2107.00367,只取结构/标量与完整波函数的预算差别很大；数据 DOI 10.6084/m9.figshare.13235381。
+S19,新增,分子,GEOM,P1,约 3700 万构象、超过 45 万分子,待 Harvard Dataverse 文件清单汇总,公开归档,https://github.com/learningmatter-mit/geom,QM9/Drugs 子集；构象数不能当分子数，与 QM9/ChEMBL 化合物有重叠。
+S20,新增,分子,SPICE,P0,2.0.1；约 200 万构象级量化计算,HDF5 37.5 GB,公开 Zenodo,https://zenodo.org/records/10975225,数据文件与软件归档不同；包含能量/梯度等，保留原始单位与构象身份。
+S21,新增,分子,QCML,P2,TFDS 1.0.0；1720 万分子图、3350 万 DFT、147 亿半经验计算,TB 级配置标称小计约 517 TB，另有 GB 项；单独 dft_force_field 约 18 GB,公开 GCS / TFDS,https://zenodo.org/records/14859804,入口 gs://qcml-datasets/tfds/；Zenodo 本身只有小型说明附件。各属性配置重复对应同批计算，不能按样本相加。
+S22,新增,分子,MassBank,P0,2026.03 质谱库,"JSON 534,488,171 B；两种 MSP 为其他格式",公开 GitHub release,https://github.com/MassBank/MassBank-data/releases/tag/2026.03,谱图不是独立化合物；与 MoNA/GNPS 收录存在交集。
+S23,新增,分子,MoNA,P0,"门户浏览计数 3,601,153 spectra",待当前导出清单汇总,公开谱库下载,https://mona.fiehnlab.ucdavis.edu/spectra/browse,下载页 /downloads；保留实测/计算、离子化模式和碰撞能量，避免跨库重复。
+S24,新增,分子,GNPS spectral libraries,P0,公开参考谱库及注释,待所选 library 清单汇总,公开谱库下载,https://ccms-ucsd.github.io/GNPSDocumentation/gnpslibraries/,参考谱库全量不等于 MassIVE 所有原始实验数据；先冻结 library 范围。
+S25,新增,分子,AqSolDB,P0,"9,982 化合物；整合 9 个水溶解度来源",小型表格，字节数待归档核对,公开 Dataverse,https://research.tue.nl/en/datasets/aqsoldb-a-curated-reference-set-of-aqueous-solubility-and-2d-desc,DOI 10.7910/DVN/OVHAW8；先核查 RSI 是否已另存。与 ESOL 等测试集做结构级隔离。
+S26,新增,分子,EPA CompTox 数据家族,P0,"含 DSSTox、ToxCast/invitrodb、ToxValDB、ToxRefDB；ToxValDB 9.7.0 为 249,071 记录/41,855 化学物",各发布分别核算,官方可下载数据，逐项保留使用条件,https://www.epa.gov/comptox-tools/downloadable-computational-toxicology-data,一个来源家族不是一张表；数据库条目、测定、研究、化合物不能混加。
+S27,新增,分子,MoleculeNet 基准家族,P0,原始论文 17 数据集、超过 800 endpoints,小到中型，逐子集核对,公开基准及官方加载入口,https://arxiv.org/abs/1703.00564,包括 ESOL/QM9 等；可能已用于本地项目而未入 raw.md，先查重。17 个子集不算 17 个全新独立源。
+S28,新增,交叉,ChEMBL,P0,"37；2,921,148 化合物、24,527,044 活性、1,970,438 assays、18,552 targets","SQLite tar.gz 5,764,252,857 B",公开 FTP,https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/latest/chembl_37_release_notes.txt,SDF 不能代替完整活性数据库；与 BindingDB/PubChem 来源重叠，按测定和文献追溯。
+S29,新增,交叉,PubChem BioAssay,P0,完整实验测定、活性结果与 assay 描述,待 Bioassay FTP 清单汇总,公开 FTP,https://pubchem.ncbi.nlm.nih.gov/assay/assaydownload.cgi,已有 Compound SDF 不代表已有 BioAssay；保留 AID/SID/CID 与实验条件。
+S30,新增,交叉,Open Reaction Database,P0,开放反应、条件、产率、组分与来源,待固定 revision 文件清单汇总,公开 Git LFS / 官方 HF 镜像,https://github.com/open-reaction-database/ord-data,镜像 open-reaction-database/ord-data；与 USPTO 有交集，但不等同于 USPTO RXN 文本。保留结构化 schema。
+S31,新增,交叉,PLINDER,P0,蛋白—配体复合物、相似性、标注与 splits,待版本清单汇总,公开 GCS,https://github.com/plinder-org/plinder,官方示例 gs://plinder/2024-06/v2/；按 release 冻结全量，非仅教程样本。主要派生自 PDB。
+S32,新增,交叉,PINDER,P0,蛋白—蛋白 docking 配对及评测集合,2024-02 压缩约 176.3 GB；解压约 1.04 TB,公开官方镜像,https://github.com/pinder-org/pinder,https://pinderdata.org/2024-02/；保留压缩包需额外空间，与 PDB/PPIRef 重叠。
+S33,新增,交叉,STRING,P0,12.5 功能关联、物理互作、调控及证据,关系数据库 items/network/evidence 压缩合计约 319.3 GB,公开下载；少量证据有单独许可限制,https://string-db.org/cgi/download,319.3 GB 不含受限证据；简版/详细版/full links 是替代表达，不应全部计作独立网络。
+S34,新增,交叉,BioGRID,P0,5.0.262 实验互作,All MITAB zip 约 177.21 MB,公开版本下载,https://downloads.thebiogrid.org/BioGRID/Latest-Release/,MITAB/其他格式择一主格式；与 IntAct/STRING 按文献、实验、参与者去重。
+S35,新增,交叉,IntAct,P0,实验分子互作与证据,待 current FTP 清单汇总,公开 PSI-MI 批量下载,https://www.ebi.ac.uk/training/online/courses/intact-quick-tour/getting-data-from-intact/,ftp.ebi.ac.uk/pub/databases/intact/current/；保留阴性、方法与文献字段。
+S36,新增,交叉,Reactome,P0,反应、通路及组分关系,待 release 文件汇总,公开 SQL/Neo4j/BioPAX/SBML,https://reactome.org/download-data,各格式是同一知识库的不同表达；与 GO/UniProt 关联不是新增序列。
+S37,新增,交叉,Rhea,P0,生化反应、平衡式、酶和化学实体关联,待 release 文件汇总,公开 RDF/RXN/TSV,https://www.rhea-db.org/help/download,酶促生化反应，与 USPTO 合成反应互补；ChEBI 标识对齐。
+S38,新增,交叉,Open Targets,P1,26.09 targets/diseases/drugs/evidence/associations,待 FTP Parquet 清单汇总,公开完整 release,https://platform.opentargets.org/downloads/target_prioritisation/access,FTP /pub/databases/opentargets/platform/26.09/output/；汇聚多源，不能当全新独立证据相加。
+S39,新增,交叉,BRENDA,P0,2026.1 酶、底物、动力学、pH/温度等,JSON tar 79.35 MB；文本 tar 71.59 MB，二选一,CC BY 4.0，下载需主动接受许可,https://www.brenda-enzymes.org/download.php,公开发布但存在许可确认步骤；保留实验条件、物种及文献。
+S40,新增,交叉,SABIO-RK,P0,反应动力学参数、实验条件与 kinetic law,无固定全库字节数；API 枚举后核算,公开 REST 批量检索/导出,https://sabiork.h-its.org/layouts/content/docuRESTfulWeb/manual.gsp,先枚举条目 ID，再分批 TSV/SBML 导出并记录时间；不能把单次查询当全库。
+S41,补全,文本,FineWeb-Edu 全量,P2,当前登记仅 sample-10BT；全量是万亿 token 级,待固定 revision 清单汇总,公开 Hugging Face,https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu,先确定 full release；不能跨版本用 token 比值宣称准确覆盖率。
+S42,补全,文本,PMC OA 原始全文及附件,P1,已有 Common Pile 文本不代表 XML/PDF/图表/补充附件全量,待 OA 清单按许可组汇总,公开 OA 子集，按文章许可,https://pmc.ncbi.nlm.nih.gov/tools/openftlist/,OA 可批量获取范围不等于整个 PMC；保存 file list、版本与 license。
+S43,补全,文本,bioRxiv 全文,P1,已有索引/摘要约 34.9 万，不等于原始全文与附件,待 TDM 清单核算,官方 TDM 接口；逐项检查访问与费用,https://www.biorxiv.org/tdm,冻结文章版本，保存 XML/PDF/supplement 与文章许可。
+S44,补全,蛋白,UniRef90 / UniRef100,P1,当前登记 UniRef50；补更细聚类视图,待同一 release 下载清单汇总,公开 UniProt 下载,https://www.uniprot.org/api-documentation/uniref,50/90/100 是不同聚类分辨率，不是三份独立原始蛋白全集。
+S45,补全,蛋白,AFDB 全量对账,P1,48 个物种包、编码存量、恢复范围需分别匹配官方对象,不能由当前登记推算缺失字节,公开 bulk manifest/下载,https://alphafold.ebi.ac.uk/faq,按 accession、model version、文件类型及哈希核对；恢复包数差不是自动确认的缺失数。
+S46,补全,蛋白,PDB 附属原始数据,P1,已有 mmCIF；补 assemblies、structure factors、CCD/BIRD、validation,待各目录清单汇总,公开归档,https://www2.rcsb.org/docs/programmatic-access/file-download-services,结构本身和结构因子/验证数据分开；实验测量文件的可用范围随条目而异。
+S47,补全,分子,PubChem 3D 全量对账,P1,"登记交付 7,127 包并非官方全库完成证明",待固定日期官方 manifest 差集,公开 Compound_3D FTP,https://pubchem.ncbi.nlm.nih.gov/assay/assaydownload.cgi,分别核对 gzip、解压 SDF、文件完整性及 CID；交付数不能当全库总数。
+S48,补全,分子,ZINC20 tranche 全量对账,P2,当前冻结 121 tranches；2D/3D 各自核对范围,待 tranche/object 清单差集,官方 tranche 下载,https://zinc20.docking.org/tranches/home/,先固定电荷、pH、reactivity、供应目录等筛选；121 个 tranche 不代表全球全库。
+S49,扩域,RNA,RNAcentral,P1,非编码 RNA 序列、来源与注释,待 release 清单汇总,公开 FTP,https://www.rnacentral.org/help/ftp,当前四领域之外的扩展；区分 active/inactive、序列和映射。
+S50,扩域,RNA,Rfam,P1,RNA 家族、比对、协方差模型与结构注释,待 release 清单汇总,公开 FTP,https://docs.rfam.org/en/latest/ftp-help.html,与 RNAcentral 序列重叠，增加家族与二级结构信息。
+S51,扩域,基因组,RefSeq,P2,基因组、转录本、蛋白及注释,待物种/文件类型全量清单,公开 NCBI FTP,https://www.ncbi.nlm.nih.gov/refseq/,与 UniProt 序列有交集；按 release、assembly、文件类型界定全量。
+S52,扩域,单细胞,CELLxGENE / Census,P2,公开单细胞 h5ad 及 Census 表达矩阵,待固定 Census release 核算,公开数据下载,https://cellxgene.cziscience.com/datasets,新的数据模态；h5ad 与 Census 不应计成两批独立实验，保留 donor/dataset 划分。
+S53,受限,分子,OMol25,条件项,超过 1 亿 DFT 计算级数据,待访问资格和资产清单确认,HF gated 表单及地域/使用条款,https://huggingface.co/facebook/OMol25,公开说明不等于无条件可下载；当前页面列出部分地域访问限制，需按实际部署与资格核验，不绕过限制。
+S54,受限,交叉,PDBbind+,条件项,2025 版本及相关结构/亲和力,待授权范围确认,账户与使用许可,https://www.pdbbind-plus.org.cn/termofuse,不能当成无条件可镜像、可再分发的公开全库；与 PDB/BindingDB 有交集。
+S55,受限,分子,DrugBank,条件项,5.1.22 页面；学术下载暂时暂停,暂不计入可立即下载容量,需许可；下载可用性待恢复/授权,https://go.drugbank.com/releases/latest.md,公开浏览页面不等于全量数据授权。

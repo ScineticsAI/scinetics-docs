@@ -1,0 +1,24 @@
+{
+ "check": "counts",
+ "line": "pmc_oa",
+ "how": "generic hook: item tables + catalog bytes",
+ "ledger_revision": "coverage",
+ "item_rows": 159195,
+ "body_bytes": 2133609003,
+ "extra_column_sums": {},
+ "item_table_bytes": 12912912,
+ "split": {
+  "train": 157740,
+  "test": 741,
+  "dev": 714
+ },
+ "l1_v3_bytes_of_datasets": 1463187461,
+ "tokens_in_table": {
+  "sum": 0,
+  "n_items": 0,
+  "of": 159195,
+  "label": "counted if n_items == item_rows, otherwise a sample; the builder's tokenizer, not the L4-bound one"
+ },
+ "verdict": "INFO",
+ "note": "items are counted from the item tables as written (patch/hold rows are not subtracted; line-specific)"
+}

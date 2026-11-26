@@ -1,0 +1,103 @@
+{
+ "v1_all_coord_lines_total": 318018818,
+ "v1_all_coord_lines_kept": 137130021,
+ "isolation_hold_items": 1665,
+ "items_final": 257681,
+ "items_v1_segment": 259346,
+ "items_patch_v2": 10296,
+ "distinct_item_ids": 257681,
+ "body_bytes": 4654796059,
+ "body_chars": 4654796059,
+ "body_bytes_pct": {
+  "10": 4576.0,
+  "50": 16768.0,
+  "90": 31607.0,
+  "99": 39168.40000000002,
+  "100": 159342.0
+ },
+ "mean_bytes": 18064.180358660513,
+ "splits": {
+  "train": 255057,
+  "dev": 1328,
+  "test": 1296
+ },
+ "license_ids": {
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:wwpdb": 257681
+ },
+ "truncated_items": 86451,
+ "methods": {
+  "X-RAY DIFFRACTION": 205599,
+  "ELECTRON MICROSCOPY": 36497,
+  "SOLUTION NMR": 14660,
+  "ELECTRON CRYSTALLOGRAPHY": 296,
+  "SOLID-STATE NMR": 179,
+  "X-RAY DIFFRACTION; NEUTRON DIFFRACTION": 140,
+  "NEUTRON DIFFRACTION": 90,
+  "FIBER DIFFRACTION": 38
+ },
+ "facets_total_by_kind": {
+  "coord_ligand": 196669,
+  "coord_polymer": 257629,
+  "core": 257681,
+  "entity": 603081,
+  "ligand": 470243,
+  "literature": 303369,
+  "seq": 603081,
+  "uniprot": 506995
+ },
+ "facets_kept_by_kind": {
+  "coord_ligand": 189518,
+  "coord_polymer": 248998,
+  "core": 257681,
+  "entity": 602139,
+  "ligand": 470243,
+  "literature": 302818,
+  "seq": 491134,
+  "uniprot": 499978
+ },
+ "items_with_kind_truncated": {
+  "uniprot": 564,
+  "literature": 72,
+  "entity": 14
+ },
+ "coord_cut_items_v1": 81109,
+ "coord_lines_total_sum_v1": 280548129,
+ "coord_lines_kept_sum_v1": 130558510,
+ "n_atoms_sum": 3102529548,
+ "entries_with_fragments": 31,
+ "fragments_sum": 8981,
+ "tokens_exact": 3945845288,
+ "tokens_items_counted": 259346,
+ "tokens_per_byte": 0.8476945580399272,
+ "disk_bytes": {
+  "items_v1": 32947748,
+  "facets_v1": 93440589,
+  "items_patch": 3901806,
+  "facets_patch": 8503480,
+  "coverage": 487256
+ },
+ "l1": {
+  "records": 268332,
+  "v3_bytes": 44347847773,
+  "units": 200
+ },
+ "ratios": {
+  "body_bytes_over_l1_v3_bytes": 0.10496103627905812,
+  "item_table_plus_facets_over_l1_v3_bytes": 0.003129658596070603,
+  "items_over_l1_records": 0.9603066350640251
+ },
+ "facet_rows_v1": {
+  "entity": 604476,
+  "seq": 604476,
+  "ligand": 473352,
+  "uniprot": 501648,
+  "literature": 304629,
+  "coord_polymer": 259294,
+  "coord_ligand": 198013
+ },
+ "distinct_uniprot_acc": 79285,
+ "distinct_pmid": 92215,
+ "distinct_comp_id": 47169,
+ "items_with_uniprot": 239629,
+ "items_with_pmid": 214288
+}

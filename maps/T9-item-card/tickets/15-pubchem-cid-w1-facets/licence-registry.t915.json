@@ -1,0 +1,40 @@
+{
+ "note": "item-layer registry of T9-15; T1-19 and R6 untouched; base PubChem facets keep T9-13 retag",
+ "sources": {
+  "pubchem-cid": {
+   "tag": "INTERNAL_RESEARCH_USER_APPROVED",
+   "string": "NCBI places no restrictions on the use or distribution of the data; some submitters may claim rights (T9-13 row C01, quoted there)",
+   "evidence": "tickets/13-licence-verification/licence-table.md C01"
+  },
+  "chebi": {
+   "tag": "CLEAN_ALLOW",
+   "string": "CC BY 4.0 (ChEBI): 'The data on this website is available under the Creative Commons License (CC BY 4.0)' (T9-13 row C07)",
+   "evidence": "tickets/13-licence-verification/licence-table.md C07; manifest W1-FROZEN-MANIFEST S12 'CC BY 4.0 (ChEBI)'"
+  },
+  "chembl-37": {
+   "tag": "INTERNAL_RESEARCH_USER_APPROVED",
+   "string": "ChEMBL FTP README: 'licensed under ... the \"CC Attribution-ShareAlike 3.0 Unported license\"' (SA clause)",
+   "evidence": "evidence/chembl_ftp.raw (https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/latest/README, retrieved 2026-11-12T07:30:41Z)"
+  },
+  "coconut": {
+   "tag": "INTERNAL_RESEARCH_USER_APPROVED",
+   "string": "unverified at provider (page is a script shell); manifest records 'CC0'",
+   "evidence": "evidence/coconut_about.raw (retrieved 2026-11-12T07:30:47Z, no licence text readable); W1-FROZEN-MANIFEST S14"
+  },
+  "gnps": {
+   "tag": "INTERNAL_RESEARCH_USER_APPROVED",
+   "string": "unverified; manifest records 'CC BY (GNPS; per-library attribution)'",
+   "evidence": "W1-FROZEN-MANIFEST S24; evidence/gnps_ccms.raw"
+  },
+  "massbank": {
+   "tag": "INTERNAL_RESEARCH_USER_APPROVED",
+   "string": "unverified; manifest records 'CC BY (MassBank; per-record)'",
+   "evidence": "W1-FROZEN-MANIFEST S22; provider LICENSE page returned 404 (evidence/massbank_license.raw)"
+  },
+  "pubchem-bioassay": {
+   "tag": "INTERNAL_RESEARCH_USER_APPROVED",
+   "string": "unverified at provider; manifest records 'public domain (PubChem/NIH)'; depositors may claim rights (T9-13 C01)",
+   "evidence": "W1-FROZEN-MANIFEST S29"
+  }
+ }
+}

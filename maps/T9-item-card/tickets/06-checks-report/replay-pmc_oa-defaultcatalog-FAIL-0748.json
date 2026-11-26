@@ -1,0 +1,111 @@
+{
+ "check": "replay",
+ "line": "pmc_oa",
+ "secrets_screen": {
+  "n_bodies_screened": 1500,
+  "seed": 908155,
+  "hits_by_pattern": {},
+  "hit_item_ids": {},
+  "verdict": "PASS"
+ },
+ "seed": 908155,
+ "how": "T9-06's own A-type replay (reader.py, twice) over the line's item tables",
+ "items_replayed": 1500,
+ "population": 159195,
+ "floor_n": 1000,
+ "mismatches": 1500,
+ "bad": [
+  {
+   "item_id": "A:pmc-oa-xml-txt-partial:0cd8d1e2f84bfa5a439220407dabf294283c923c2093e4b93eb64d19b3a08ab0:pmc:000000001323#0",
+   "ds": "pmc-oa-xml-txt-partial",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['text']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pmc-oa-xml-txt-partial:0cd8d1e2f84bfa5a439220407dabf294283c923c2093e4b93eb64d19b3a08ab0:pmc:000000001368#0",
+   "ds": "pmc-oa-xml-txt-partial",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['text']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pmc-oa-xml-txt-partial:0cd8d1e2f84bfa5a439220407dabf294283c923c2093e4b93eb64d19b3a08ab0:pmc:000000001368#1",
+   "ds": "pmc-oa-xml-txt-partial",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['text']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pmc-oa-xml-txt-partial:0cd8d1e2f84bfa5a439220407dabf294283c923c2093e4b93eb64d19b3a08ab0:pmc:000000001722#0",
+   "ds": "pmc-oa-xml-txt-partial",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['text']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pmc-oa-xml-txt-partial:0cd8d1e2f84bfa5a439220407dabf294283c923c2093e4b93eb64d19b3a08ab0:pmc:000000002503#0",
+   "ds": "pmc-oa-xml-txt-partial",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['text']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pmc-oa-xml-txt-partial:0cd8d1e2f84bfa5a439220407dabf294283c923c2093e4b93eb64d19b3a08ab0:pmc:000000002698#0",
+   "ds": "pmc-oa-xml-txt-partial",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['text']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pmc-oa-xml-txt-partial:0cd8d1e2f84bfa5a439220407dabf294283c923c2093e4b93eb64d19b3a08ab0:pmc:000000002828#0",
+   "ds": "pmc-oa-xml-txt-partial",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['text']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pmc-oa-xml-txt-partial:0cd8d1e2f84bfa5a439220407dabf294283c923c2093e4b93eb64d19b3a08ab0:pmc:000000002846#0",
+   "ds": "pmc-oa-xml-txt-partial",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['text']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pmc-oa-xml-txt-partial:0cd8d1e2f84bfa5a439220407dabf294283c923c2093e4b93eb64d19b3a08ab0:pmc:000000003015#0",
+   "ds": "pmc-oa-xml-txt-partial",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['text']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pmc-oa-xml-txt-partial:0cd8d1e2f84bfa5a439220407dabf294283c923c2093e4b93eb64d19b3a08ab0:pmc:000000003508#0",
+   "ds": "pmc-oa-xml-txt-partial",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['text']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  }
+ ],
+ "seconds": 2.5,
+ "verdict": "FAIL"
+}

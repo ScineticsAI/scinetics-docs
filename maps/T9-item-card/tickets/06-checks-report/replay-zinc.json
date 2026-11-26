@@ -1,0 +1,20 @@
+{
+ "check": "replay",
+ "line": "zinc",
+ "seed": 908511,
+ "how": "generic hook: replay command(s) taken from the line config/manifest",
+ "items_replayed": 3000,
+ "floor_n": 1000,
+ "mismatches": 0,
+ "parts": [
+  {
+   "part": "zinc",
+   "rc": 0,
+   "n": 3000,
+   "failed": 0,
+   "tail": ""
+  }
+ ],
+ "seconds": 634.2,
+ "verdict": "PASS"
+}

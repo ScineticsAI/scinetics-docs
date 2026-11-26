@@ -1,0 +1,13 @@
+{
+  "observed_utc": "2026-11-22T17:26:38.948056+00:00",
+  "run_id": "t80-minus-five-formal-20261122-r1",
+  "attempt": 5,
+  "step": 6790,
+  "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t80-minus-five-formal-20261122-r1/model/packed-epoch-000001-step-000006523-attempt-0005",
+  "counts": {
+    "rows": 36971603,
+    "input_tokens": 6310587121,
+    "supervised_tokens": 1883604368
+  },
+  "input_fraction": 0.5288936525043547
+}

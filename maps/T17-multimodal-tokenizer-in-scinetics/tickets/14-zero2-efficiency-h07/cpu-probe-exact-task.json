@@ -1,0 +1,33 @@
+{
+  "unique_intent_id": "t17-14-h07-cpuadam-compile-r3",
+  "kind": "cpu",
+  "authorized_nodes": [
+    "h07"
+  ],
+  "inputs": [
+    {
+      "storage_domain": "H100",
+      "path": "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r3/packet/cpu_optimizer_probe.py"
+    }
+  ],
+  "argv": [
+    "/mnt/h100t-30t/users/wzc/envs/t17-fp8-20261116-r1/bin/python",
+    "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r3/packet/cpu_optimizer_probe.py"
+  ],
+  "cwd": "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r3",
+  "max_runtime_seconds": 600,
+  "gpus_per_worker": 0,
+  "workers": 1,
+  "cpu_cores_per_node": 16,
+  "ram_gib_per_node": 32,
+  "env": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "CUDA_HOME": "/usr/local/cuda-12.8",
+    "PATH": "/mnt/h100t-30t/users/wzc/envs/t17-fp8-20261116-r1/bin:/mnt/h100t-30t/users/wzc/envs/adt-rl/bin:/usr/local/cuda-12.8/bin:/usr/bin:/bin",
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "MAX_JOBS": "2",
+    "CPU_PROBE_OWN_LOCKS": "1"
+  },
+  "deadline": "2026-11-18T18:07:04.797836Z"
+}

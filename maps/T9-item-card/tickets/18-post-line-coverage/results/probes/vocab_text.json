@@ -1,0 +1,47 @@
+{
+ "groups": {
+  "source-1b5a15586ce7": {
+   "selector": "interpro.xml",
+   "source_files": {
+    "interpro.xml.gz": 1
+   },
+   "records": 54924,
+   "sampled_records": 1747,
+   "mean_raw_bytes": 14587.536920435032,
+   "est_bytes": 801205877.8179737,
+   "mean_abstract_text_chars": 1563.300515168861,
+   "est_abstract_chars": 85862717.49513452
+  },
+  "source-0975d15c28a0": {
+   "selector": "non-regions files",
+   "source_files": {
+    "Pfam-A.clans.tsv.gz": 1,
+    "pfamA.txt.gz": 1,
+    "Pfam-A.hmm.gz": 1,
+    "Pfam.version.gz": 1,
+    "Pfam-A.hmm.dat.gz": 1,
+    "Pfam-A.seed.gz": 1
+   },
+   "records": 150673,
+   "sampled_records": 24882,
+   "mean_raw_bytes": 1101.3721163893579,
+   "est_bytes": 165947040.89273372,
+   "mean_abstract_text_chars": null,
+   "est_abstract_chars": null
+  },
+  "source-545bc49813eb": {
+   "selector": "go.owl",
+   "source_files": {
+    "go.owl": 1
+   },
+   "records": 183841,
+   "sampled_records": 12288,
+   "mean_raw_bytes": 718.274658203125,
+   "est_bytes": 132048331.4387207,
+   "mean_abstract_text_chars": null,
+   "est_abstract_chars": null
+  }
+ },
+ "basis": "first 3 row groups of the first part of 3 evenly spaced units per selection",
+ "seconds": 0.99
+}

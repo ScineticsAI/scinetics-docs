@@ -1,0 +1,172 @@
+{
+  "schema": "scinetics-v0-specialized-artifact-inventory-v1",
+  "scanned_utc": "2026-10-22T04:11:31.259288+00:00",
+  "scope": "filesystem inventory after older checkpoint cleanup; excludes four registered mainline models",
+  "validation": "path, trainer_state step and file presence only; no model quality or tensor validation",
+  "artifacts": [
+    {
+      "project": "RSI-BioMatrix-Qwen35-2B-v1",
+      "run": "sft-h100-node3-1ep-v2",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-h100-node3-1ep-v2",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-h100-node3-1ep-v2/checkpoint-21000",
+      "latest_checkpoint_step": 21000
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-2B-v1",
+      "run": "sft-packed-fa3-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-packed-fa3-v1",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-packed-fa3-v1/checkpoint-84858",
+      "latest_checkpoint_step": 84858,
+      "root_global_step": 84858
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-2B-v1",
+      "run": "sft-pro5000-import-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-pro5000-import-v1",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-pro5000-import-v1/checkpoint-11000",
+      "latest_checkpoint_step": 11000
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "bench-qm9-qm40-alchemy-two-node-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/bench-qm9-qm40-alchemy-two-node-v1",
+      "root_model_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/bench-qm9-qm40-alchemy-two-node-v1/model.safetensors",
+      "root_global_step": 700
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "dpo-qm9-binary-lr5e-7-3ep-node16-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-binary-lr5e-7-3ep-node16-v1",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-binary-lr5e-7-3ep-node16-v1/checkpoint-2664",
+      "latest_checkpoint_step": 2664,
+      "root_global_step": 2664
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "dpo-qm9-cond-v1-binary-lr2e-6",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-cond-v1-binary-lr2e-6",
+      "root_model_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-cond-v1-binary-lr2e-6/model.safetensors",
+      "root_global_step": 444
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "dpo-qm9-cond-v1-binary-lr5e-7",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-cond-v1-binary-lr5e-7",
+      "root_model_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-cond-v1-binary-lr5e-7/model.safetensors",
+      "root_global_step": 888
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "dpo-qm9-cond-v1-margin-cap-lr5e-7",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-cond-v1-margin-cap-lr5e-7",
+      "root_model_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-cond-v1-margin-cap-lr5e-7/model.safetensors",
+      "root_global_step": 891
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "dpo-qm9-cond-v1-pilot",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-cond-v1-pilot",
+      "root_model_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-cond-v1-pilot/model.safetensors",
+      "root_global_step": 89
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "rft-qm9-cond-v1-lr5e-6",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/rft-qm9-cond-v1-lr5e-6",
+      "root_model_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/rft-qm9-cond-v1-lr5e-6/model.safetensors",
+      "root_global_step": 854
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-gue-beacon-continuation-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v1",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v1/checkpoint-500",
+      "latest_checkpoint_step": 500
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-lora-continuation-v3",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-lora-continuation-v3",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-lora-continuation-v3/checkpoint-11955",
+      "latest_checkpoint_step": 11955,
+      "root_adapter_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-lora-continuation-v3/adapter_model.safetensors",
+      "root_global_step": 11955
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-molecule3d-full-10ep-input-init-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-10ep-input-init-v1",
+      "root_model_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-10ep-input-init-v1/model.safetensors",
+      "root_global_step": 10180
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-molecule3d-full-5ep-input-init-inv15-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-input-init-inv15-v1",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-input-init-inv15-v1/checkpoint-5985",
+      "latest_checkpoint_step": 5985,
+      "root_global_step": 5985
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-molecule3d-full-5ep-input-init-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-input-init-v1",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-input-init-v1/checkpoint-5090",
+      "latest_checkpoint_step": 5090,
+      "root_global_step": 5090
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-molecule3d-full-5ep-lr5e-5-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-lr5e-5-v1",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-lr5e-5-v1/checkpoint-5090",
+      "latest_checkpoint_step": 5090,
+      "root_global_step": 5090
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-molecule3d-full-5ep-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-v1",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-v1/checkpoint-5090",
+      "latest_checkpoint_step": 5090,
+      "root_global_step": 5090
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-pdbbind2020-node7-gpu8-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-pdbbind2020-node7-gpu8-v1",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-pdbbind2020-node7-gpu8-v1/checkpoint-2815",
+      "latest_checkpoint_step": 2815,
+      "root_global_step": 2815
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-qm9-lora-200ep-r32-lr5e-5-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-qm9-lora-200ep-r32-lr5e-5-v1",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-qm9-lora-200ep-r32-lr5e-5-v1/checkpoint-22396",
+      "latest_checkpoint_step": 22396
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-qm9-qm40-alchemy-full-3ep-two-node-v1",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-qm9-qm40-alchemy-full-3ep-two-node-v1",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-qm9-qm40-alchemy-full-3ep-two-node-v1/checkpoint-21759",
+      "latest_checkpoint_step": 21759,
+      "root_global_step": 21759
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-task-balanced-v2",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-task-balanced-v2",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-task-balanced-v2/checkpoint-6500",
+      "latest_checkpoint_step": 6500
+    },
+    {
+      "project": "RSI-BioMatrix-Qwen35-9B-v1",
+      "run": "sft-token-budget-v4",
+      "run_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-token-budget-v4",
+      "latest_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-token-budget-v4/checkpoint-7000",
+      "latest_checkpoint_step": 7000
+    }
+  ]
+}

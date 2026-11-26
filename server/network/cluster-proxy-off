@@ -1,0 +1,6 @@
+#!/bin/sh
+# 在当前 shell 关闭代理：eval "$(cluster-proxy-off)"
+cat <<'EOF'
+unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY ALL_PROXY all_proxy
+echo "cluster proxy off" >&2
+EOF

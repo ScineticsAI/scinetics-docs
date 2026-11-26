@@ -1,0 +1,138 @@
+{
+ "groups": {
+  "bern2": [
+   {
+    "pattern": "PT_Gene.txt",
+    "unit_missing": true
+   }
+  ],
+  "rna-ensembles": [
+   {
+    "pattern": "DMSMaPseq_replicate",
+    "source_file": "GSM4787260_SARS_DMSMaPseq_replicate1.wig.gz",
+    "unit_records": 14430,
+    "columns": [
+     "schema_version",
+     "record_id",
+     "dataset",
+     "source_uri",
+     "source_version",
+     "record_kind",
+     "ordinal",
+     "payload",
+     "raw_record"
+    ],
+    "rows": [
+     {
+      "record_kind": "rna-lines",
+      "payload": "{'line_kind': 'header', 'delimiter': 'whitespace', 'fields': ['track', 'type=wiggle_0', 'name=\"sars_rep1_merge_norm', 'Reactivity\"'], 'issues': []}"
+     },
+     {
+      "record_kind": "rna-lines",
+      "payload": "{'line_kind': 'header', 'delimiter': 'whitespace', 'fields': ['variableStep', 'chrom=SARS-CoV-2'], 'issues': []}"
+     },
+     {
+      "record_kind": "rna-lines",
+      "payload": "{'line_kind': 'fields', 'delimiter': 'whitespace', 'fields': ['12', '0.105'], 'issues': []}"
+     }
+    ]
+   },
+   {
+    "pattern": "allcorrs",
+    "source_file": "wt_55_rep2-0-allcorrs.txt",
+    "unit_records": 285,
+    "columns": [
+     "schema_version",
+     "record_id",
+     "dataset",
+     "source_uri",
+     "source_version",
+     "record_kind",
+     "ordinal",
+     "payload",
+     "raw_record"
+    ],
+    "rows": [
+     {
+      "record_kind": "rna-lines",
+      "payload": "{'line_kind': 'fields', 'delimiter': 'tab', 'fields': ['176', 'Window=3', 'Metric=APC'], 'issues': []}"
+     },
+     {
+      "record_kind": "rna-lines",
+      "payload": "{'line_kind': 'fields', 'delimiter': 'tab', 'fields': ['i', 'j', 'Statistic', '+/-', 'Zij', 'Zi', 'Zj', 'Mod_Depth', 'Mod_Comuts', 'Unt_Depth', 'Unt_Comuts'], 'issues': []}"
+     },
+     {
+      "record_kind": "rna-lines",
+      "payload": "{'line_kind': 'fields', 'delimiter': 'tab', 'fields': ['18', '90', '29.81', '1', '2.41', '3.54', '1.28', '259355', '3311', '557294', '95'], 'issues': []}"
+     }
+    ]
+   }
+  ],
+  "source-2057c99a8d47": [
+   {
+    "pattern": "train-",
+    "source_file": "train-00001-of-00011.parquet",
+    "unit_records": 856900,
+    "columns": [
+     "schema_version",
+     "record_id",
+     "dataset",
+     "source_uri",
+     "source_version",
+     "record_kind",
+     "ordinal",
+     "payload",
+     "raw_record"
+    ],
+    "rows": [
+     {
+      "record_kind": "table",
+      "payload": "{'instruction': 'Optimize the molecule <|mol_sfi_start|>[O][=C][Branch2][Ring1][Ring2][C][C][N][C][Branch1][Branch2][C][=C][C][=C][S][Ring1][Branch1][=N][N][C][Ring1][#Branch2][=S][N][C][C][N][Branch2][Ring1][#Branch1][C][=Branch1][C][=O][C][=C][C][=C][C][Bran"
+     },
+     {
+      "record_kind": "table",
+      "payload": "{'instruction': 'Please modify the molecule <|mol_sfi_start|>[N][#C][S][C][C][C][=Branch1][C][=O][N][C][=C][C][=C][C][=C][Ring1][=Branch1]<|mol_sfi_end|> to increase its QED value.', 'input': '', 'output': '<|mol_sfi_start|>[N][#C][S][C][C][Branch1][Ring2][C]["
+     },
+     {
+      "record_kind": "table",
+      "payload": "{'instruction': 'There is a molecule composed of 16 carbon atoms, and 3 oxygen atoms.', 'input': '', 'output': '<|mol_sfi_start|>[C][O][C][O][C][C][Branch1][C][C][C][=C][Branch1][C][C][C][C][Branch1][C][O][C][=C][C][=C][C][=C][Ring1][=Branch1]<|mol_sfi_end|>',"
+     }
+    ]
+   }
+  ],
+  "source-541cbb704438": [
+   {
+    "pattern": "NP_",
+    "source_file": "NP_067045.1.csv",
+    "unit_records": 13,
+    "columns": [
+     "schema_version",
+     "record_id",
+     "dataset",
+     "source_uri",
+     "source_version",
+     "record_kind",
+     "ordinal",
+     "payload",
+     "raw_record"
+    ],
+    "rows": [
+     {
+      "record_kind": "csv",
+      "payload": "{'Unnamed: 0': '11136', 'protein': 'NP_004073.2', 'protein_sequence': 'MAQSKRHVYSRTPSGSRMSAEASARPLRVGSRVEVIGKGHRGTVAYVGATLFATGKWVGVILDEAKGKNDGTVQGRKYFTCDEGHGIFVRQSQIQVFEDGADTTSPETPDSSASKVLKREGTDTTAKTSKLRGLKPKKAPTARKTTTRRPKPTRPASTGVAGASSSLGPSGSASAGELSSSEPSTPAQT"
+     },
+     {
+      "record_kind": "csv",
+      "payload": "{'Unnamed: 0': '11137', 'protein': 'NP_004073.2', 'protein_sequence': 'MAQSKRHVYSRTPSGSRMSAEASARPLRVGSRVEVIGKGHRGTVAYVGATLFATGKWVGVILDEAKGKNDGTVQGRKYFTCDEGHGIFVRQSQIQVFEDGADTTSPETPDSSASKVLKREGTDTTAKTSKLRGLKPKKAPTARKTTTRRPKPTRPASTGVAGASSSLGPSGSASAGELSSSEPSTPAQT"
+     },
+     {
+      "record_kind": "csv",
+      "payload": "{'Unnamed: 0': '11138', 'protein': 'NP_004073.2', 'protein_sequence': 'MAQSKRHVYSRTPSGSRMSAEASARPLRVGSRVEVIGKGHRGTVAYVGATLFATGKWVGVILDEAKGKNDGTVQGRKYFTCDEGHGIFVRQSQIQVFEDGADTTSPETPDSSASKVLKREGTDTTAKTSKLRGLKPKKAPTARKTTTRRPKPTRPASTGVAGASSSLGPSGSASAGELSSSEPSTPAQT"
+     }
+    ]
+   }
+  ]
+ },
+ "basis": "3 first rows of the first row group of one unit per file pattern (n=3 per pattern, a look not a rate)",
+ "seconds": 0.34
+}

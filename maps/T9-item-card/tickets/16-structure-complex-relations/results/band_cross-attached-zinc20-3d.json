@@ -1,0 +1,15 @@
+{
+ "dirs": [
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/seg/conformer3d-zinc20-3d",
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/seg/conformer3d-zinc20-3d-band1"
+ ],
+ "rows": [
+  27565223,
+  27564261
+ ],
+ "pair_item_overlap": {
+  "0-1": 0
+ },
+ "union_items": 55129484,
+ "sum_rows": 55129484
+}

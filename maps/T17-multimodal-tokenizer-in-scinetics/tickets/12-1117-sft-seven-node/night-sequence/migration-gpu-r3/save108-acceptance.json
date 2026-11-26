@@ -1,0 +1,844 @@
+{
+  "time": 1794987553.9855316,
+  "rank_count": 48,
+  "global_step": 108,
+  "marker": {
+    "world_size": 48,
+    "step": 108
+  },
+  "cursor": {
+    "next_rows48": [
+      [
+        15506580,
+        5950476,
+        24702272,
+        6486827
+      ],
+      [
+        16570162,
+        4261826,
+        23200333,
+        23482769
+      ],
+      [
+        21778341,
+        12816273,
+        8675916,
+        21562021
+      ],
+      [
+        4890917,
+        23819081,
+        15231831,
+        23426357
+      ],
+      [
+        7103905,
+        11973917,
+        21203294,
+        15687909
+      ],
+      [
+        5641461,
+        12939115,
+        20826948,
+        947992
+      ],
+      [
+        12617272,
+        2220992,
+        25128105,
+        5106783
+      ],
+      [
+        5963939,
+        3474367,
+        11266269,
+        13372518
+      ],
+      [
+        5347506,
+        19898836,
+        19248646,
+        2415395
+      ],
+      [
+        11668030,
+        4832917,
+        4096315,
+        12798276
+      ],
+      [
+        19734070,
+        9617168,
+        15438451,
+        13335415
+      ],
+      [
+        9044622,
+        6434553,
+        6999896,
+        12775819
+      ],
+      [
+        15486852,
+        16148513,
+        2520314,
+        21783043
+      ],
+      [
+        18459797,
+        23075877,
+        10235139,
+        3835436
+      ],
+      [
+        6790883,
+        13490811,
+        15966398,
+        21615199
+      ],
+      [
+        20114109,
+        24905243,
+        4446838,
+        18208540
+      ],
+      [
+        16147748,
+        1804,
+        16366427,
+        19514845
+      ],
+      [
+        10876869,
+        3361208,
+        11184971,
+        23388647
+      ],
+      [
+        10370317,
+        13513701,
+        693162,
+        16435954
+      ],
+      [
+        14483319,
+        10729050,
+        10758688,
+        22954557
+      ],
+      [
+        24033106,
+        3212886,
+        4813060,
+        18660834
+      ],
+      [
+        15883412,
+        24178622,
+        10059449,
+        2071855
+      ],
+      [
+        17181729,
+        18129800,
+        16110523,
+        20423899
+      ],
+      [
+        212204,
+        6121977,
+        20798001,
+        10668733
+      ],
+      [
+        3942111,
+        1130623,
+        16053672,
+        15795055
+      ],
+      [
+        16713130,
+        24998437,
+        7580843,
+        18037371
+      ],
+      [
+        11097041,
+        1471588,
+        8198758,
+        228399
+      ],
+      [
+        23997966,
+        16772430,
+        17731514,
+        17315248
+      ],
+      [
+        9694429,
+        6122891,
+        22041751,
+        17236347
+      ],
+      [
+        17015326,
+        1631912,
+        22923867,
+        5148310
+      ],
+      [
+        23702496,
+        7719628,
+        25693088,
+        21729512
+      ],
+      [
+        2609579,
+        5482209,
+        4962844,
+        19133264
+      ],
+      [
+        16375286,
+        21713427,
+        215483,
+        13092985
+      ],
+      [
+        5549503,
+        8421430,
+        7180460,
+        14561848
+      ],
+      [
+        1165076,
+        21774343,
+        20905669,
+        21769760
+      ],
+      [
+        20684882,
+        22531664,
+        8532393,
+        3158968
+      ],
+      [
+        12092398,
+        22812925,
+        19227957,
+        9781732
+      ],
+      [
+        23772067,
+        2611692,
+        17593314,
+        4836542
+      ],
+      [
+        8684878,
+        23848369,
+        2568970,
+        14770825
+      ],
+      [
+        14728115,
+        8337637,
+        22512300,
+        24080185
+      ],
+      [
+        19003534,
+        6590424,
+        3820288,
+        20017733
+      ],
+      [
+        13042936,
+        14102259,
+        20928802,
+        19761381
+      ],
+      [
+        2875873,
+        23678099,
+        3569476,
+        132315
+      ],
+      [
+        24299295,
+        943870,
+        2669188,
+        19993020
+      ],
+      [
+        9434049,
+        3290521,
+        23216111,
+        18388792
+      ],
+      [
+        12951343,
+        20553288,
+        22706976,
+        22920264
+      ],
+      [
+        20042435,
+        16080724,
+        9987324,
+        22387267
+      ],
+      [
+        1248067,
+        22562631,
+        10664102,
+        20102897
+      ]
+    ],
+    "next_global_position": 24064,
+    "seed": 42,
+    "epoch": 0,
+    "original_world": 56,
+    "original_steps": 104,
+    "input_rows": 25705482,
+    "verified": "all completed logged positions match original permutation",
+    "checkpoint_step": 108
+  },
+  "optimizer_file_count": 48,
+  "rng_file_count": 48,
+  "receipts": [
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    },
+    {
+      "step": 108,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-108",
+      "adam_step_verified": true
+    }
+  ],
+  "finite_samples": [
+    {
+      "rank": 0,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 1,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 2,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 3,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 4,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 5,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 6,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 7,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 8,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 9,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 10,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 11,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 12,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 13,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 14,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 15,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 16,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 17,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 18,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 19,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 20,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 21,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 22,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 23,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 24,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 25,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 26,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 27,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 28,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 29,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 30,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 31,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 32,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 33,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 34,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 35,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 36,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 37,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 38,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 39,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 40,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 41,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 42,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 43,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 44,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 45,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 46,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    },
+    {
+      "rank": 47,
+      "fp32_master_sample_count": 128,
+      "fp32_master_samples_finite": true,
+      "optimizer_sample_numbers_finite": true
+    }
+  ],
+  "finite_scope": "only existing first64 FP32 master samples/group and stored optimizer samples; not whole tensors or numerical stability"
+}

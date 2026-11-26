@@ -1,0 +1,55 @@
+{
+ "pairs_total": 176109,
+ "pairs_with_dr_ensembl_line": 175159,
+ "dr_pairs_agreeing": 151926,
+ "dr_pairs_naming_another_gene": 23233,
+ "new_merged_pairs": 617,
+ "new_merged_genes": 603,
+ "new_merged_pairs_with_dr_ensembl_line": 0,
+ "symbol_check_n": 617,
+ "symbol_in_uniprot_gene_names": 607,
+ "symbol_not_found": 10,
+ "pairs_without_ensembl_symbol": 0,
+ "examples_not_found": [
+  [
+   "ENSG00000228741",
+   "SPATA13",
+   ""
+  ],
+  [
+   "ENSG00000251246",
+   "EFNA4-EFNA3",
+   ""
+  ],
+  [
+   "ENSG00000284762",
+   "PDE8B",
+   ""
+  ],
+  [
+   "ENSG00000285188",
+   "PDE4C",
+   ""
+  ],
+  [
+   "ENSG00000285188",
+   "PDE4C",
+   ""
+  ],
+  [
+   "ENSG00000286112",
+   "KYAT1",
+   "Name=CCBL1 {ECO:0000313|EMBL:EAW87840.1};\nORFNames=hCG_30593 {ECO:0000313|EMBL:E"
+  ],
+  [
+   "ENSG00000286112",
+   "KYAT1",
+   "Name=CCBL1 {ECO:0000313|EMBL:EAW87841.1};\nORFNames=hCG_30593 {ECO:0000313|EMBL:E"
+  ],
+  [
+   "ENSG00000287542",
+   "HERC3",
+   ""
+  ]
+ ]
+}

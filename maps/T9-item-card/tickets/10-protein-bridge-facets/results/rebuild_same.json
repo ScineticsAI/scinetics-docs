@@ -1,0 +1,36 @@
+{
+ "mode": "same",
+ "buckets": [
+  47
+ ],
+ "tables": {
+  "items": {
+   "rows_main": 807568,
+   "rows_other": 807568,
+   "identical": 1,
+   "differing_buckets": [],
+   "mtime_other_newer": 0
+  },
+  "facets": {
+   "rows_main": 41907,
+   "rows_other": 41907,
+   "identical": 1,
+   "differing_buckets": [],
+   "mtime_other_newer": 0
+  },
+  "hits": {
+   "rows_main": 0,
+   "rows_other": 0,
+   "identical": 1,
+   "differing_buckets": [],
+   "mtime_other_newer": 0
+  },
+  "outcome": {
+   "rows_main": 9000588,
+   "rows_other": 9000588,
+   "identical": 1,
+   "differing_buckets": [],
+   "mtime_other_newer": 0
+  }
+ }
+}

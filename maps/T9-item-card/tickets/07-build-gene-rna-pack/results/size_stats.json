@@ -1,0 +1,77 @@
+{
+ "builder_counts": {
+  "rnacentral": {
+   "items": 46210324,
+   "bytes": 39896937966,
+   "chars": 39896937966,
+   "seq_chars": 37186400755,
+   "text13:PASS_SCOPED": 46210324,
+   "nucleotide:PASS_SCOPED": 45089415,
+   "nucleotide:HIT_NEIGHBOR": 1118746,
+   "truncated_display": 98898,
+   "hit:seq_sha:beacon_gue": 2163,
+   "nucleotide:HIT_EXACT": 2163,
+   "records": 46210324,
+   "seconds": 16046.999999999995,
+   "parts": 345
+  },
+  "silva-lsu": {
+   "items": 95286,
+   "bytes": 304096323,
+   "chars": 304096323,
+   "seq_chars": 279545413,
+   "text13:PASS_SCOPED": 95286,
+   "nucleotide:PASS_SCOPED": 80543,
+   "nucleotide:HIT_NEIGHBOR": 14743,
+   "records": 95286,
+   "seconds": 94.9,
+   "parts": 3
+  },
+  "silva-ssu": {
+   "items": 510508,
+   "bytes": 871400556,
+   "chars": 871400556,
+   "seq_chars": 747391099,
+   "text13:PASS_SCOPED": 510508,
+   "nucleotide:PASS_SCOPED": 509175,
+   "nucleotide:HIT_NEIGHBOR": 1333,
+   "records": 510508,
+   "seconds": 281.0,
+   "parts": 7
+  }
+ },
+ "rna_token_sample": {
+  "n": 46662,
+  "tokens_per_byte": 0.4972971792265079,
+  "se": 9.877436703758496e-05,
+  "sample_rule": "content_sha256[:8] mod 1000 == 0 (deterministic 0.1%)"
+ },
+ "rna_bytes_total": 41072434845,
+ "rna_tokens_estimate": 20425205992.383034,
+ "rna_tokens_estimate_se": 4056903.754507324,
+ "l1_records_dir_bytes": {
+  "rnacentral": 20816456739,
+  "silva-ssu": 322796447,
+  "silva-lsu": 95446147
+ },
+ "timings": {
+  "rnacentral": {
+   "records": 46210324,
+   "process_seconds_sum": 16047.0,
+   "records_per_process_second": 2879.7,
+   "parts": 345
+  },
+  "silva-lsu": {
+   "records": 95286,
+   "process_seconds_sum": 94.9,
+   "records_per_process_second": 1004.1,
+   "parts": 3
+  },
+  "silva-ssu": {
+   "records": 510508,
+   "process_seconds_sum": 281.0,
+   "records_per_process_second": 1816.8,
+   "parts": 7
+  }
+ }
+}

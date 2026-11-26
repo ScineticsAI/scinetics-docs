@@ -1,0 +1,112 @@
+{
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate2-20261112",
+ "reader_ops": "/nas/nas8/users/wzc/docs/maps/T2-l1-all-v3/tickets/31-combined-slot/ops",
+ "reader_module": "/nas/nas8/users/wzc/docs/maps/T2-l1-all-v3/tickets/31-combined-slot/ops/l1_v3/reader.py",
+ "reader_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate2-20261112",
+ "seed": 910001,
+ "workers": 6,
+ "threads": "none: one process per worker, pyarrow cpu/io threads = 1",
+ "items": 3696,
+ "failed": 991,
+ "seconds": 503.3,
+ "gene_builder_replay": null,
+ "by_group": {
+  "f12|bindingdb": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|jglaser-binding-affinity": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|lbdd": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|nas4-supplemental:fastq": {
+   "n": 996,
+   "failed": 991,
+   "errors": {
+    "KeyError in read_record(columns=names) (\"unknown columns ['_dataset', '_unit', '_unit_row', '_version']\")": 991
+   }
+  },
+  "f12|nas4-supplemental:mtx": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|open-alphaseq": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|protein-epistasis": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|proteina-training-index": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|pubchem-cid": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-0975d15c28a0": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-10e11a844d41": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-1b5a15586ce7": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-1fd0ec1af2eb": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-3361f6950cf1": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-42887feb0c12": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-545bc49813eb": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|source-d5915ab673d7": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|stitch": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  },
+  "f12|w1-nonprotein": {
+   "n": 150,
+   "failed": 0,
+   "errors": {}
+  }
+ }
+}

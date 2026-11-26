@@ -1,0 +1,27 @@
+{
+ "base_bodies_available": 76367,
+ "conformer3d-pubchem-3d-band1": {
+  "rows_with_rebuilt_base": 16063,
+  "base_hash_equal": 16063,
+  "base_hash_different": 0,
+  "distinct_final_hashes": 16063
+ },
+ "conformer3d-pubchem-3d-band2": {
+  "rows_with_rebuilt_base": 16123,
+  "base_hash_equal": 16123,
+  "base_hash_different": 0,
+  "distinct_final_hashes": 16123
+ },
+ "conformer3d-pubchem-3d-band3": {
+  "rows_with_rebuilt_base": 16003,
+  "base_hash_equal": 16003,
+  "base_hash_different": 0,
+  "distinct_final_hashes": 16003
+ },
+ "conformer3d-zinc20-3d-band1": {
+  "rows_with_rebuilt_base": 460,
+  "base_hash_equal": 460,
+  "base_hash_different": 0,
+  "distinct_final_hashes": 460
+ }
+}

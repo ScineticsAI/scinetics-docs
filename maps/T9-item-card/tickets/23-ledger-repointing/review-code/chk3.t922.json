@@ -1,0 +1,11 @@
+{
+ "check": "t922",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 7919,
+ "n_target": 600,
+ "key_at_ordinal_equals_old_key": 1,
+ "unit_ok": 600,
+ "digest_equal": 600,
+ "n": 600,
+ "first_problems": []
+}

@@ -1,0 +1,388 @@
+{
+ "check": "licence",
+ "lines": {
+  "A": {
+   "verdict": "PASS",
+   "megascience": {
+    "items": 1253229,
+    "in_license_hold": 1253229,
+    "all_held": true
+   },
+   "license_relabel_by_dataset": [
+    {
+     "l1_dataset": "pubmed",
+     "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:pubmed",
+     "license_basis": "desk tag only",
+     "license_source": "",
+     "note": "desk-approved, licence text not verified; no licence field in L1",
+     "items": 39669514
+    },
+    {
+     "l1_dataset": "biorxiv-abstracts-api-partial",
+     "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:biorxiv-abstracts-api-partial",
+     "license_basis": "desk tag only",
+     "license_source": "",
+     "note": "desk-approved, licence text not verified; records carry a `license` field (cc_by, cc0, cc_no, ...): NC/ND values are held item by item (see held_items), the other values are not mapped item by item",
+     "items": 480703
+    },
+    {
+     "l1_dataset": "biorxiv-europe-pmc",
+     "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:biorxiv-europe-pmc",
+     "license_basis": "desk tag only",
+     "license_source": "",
+     "note": "desk-approved, licence text not verified; no licence field in L1",
+     "items": 349026
+    },
+    {
+     "l1_dataset": "pes2o-v3",
+     "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:pes2o-v3",
+     "license_basis": "desk tag only",
+     "license_source": "",
+     "note": "desk-approved, licence text not verified; `oa_license` present in 11,063,281 of 45,200,821 records: NC/SA/ND values are held item by item (see held_items); records with no key stay under the tag",
+     "items": 59059750
+    },
+    {
+     "l1_dataset": "pmc-common-pile",
+     "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:pmc-common-pile",
+     "license_basis": "desk tag only",
+     "license_source": "",
+     "note": "desk-approved, licence text not verified; every record has `metadata.license` (CC BY, CC0, BY-SA); BY-SA records are held item by item (see held_items)",
+     "items": 11737825
+    },
+    {
+     "l1_dataset": "finefineweb",
+     "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:finefineweb",
+     "license_basis": "desk tag only",
+     "license_source": "",
+     "note": "desk-approved, licence text not verified; no licence key found in a full scan of extra_fields_json",
+     "items": 546735295
+    },
+    {
+     "l1_dataset": "fineweb-edu-sample-10bt",
+     "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:fineweb-edu-sample-10bt",
+     "license_basis": "desk tag only",
+     "license_source": "",
+     "note": "desk-approved, licence text not verified; no licence field in L1",
+     "items": 10195974
+    },
+    {
+     "l1_dataset": "moltextnet",
+     "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:moltextnet",
+     "license_basis": "desk tag only",
+     "license_source": "",
+     "note": "desk-approved, licence text not verified; no licence key found in a full scan of extra_fields_json",
+     "items": 2474586
+    },
+    {
+     "l1_dataset": "source-ccf889fe6089",
+     "license_id": "cc-by-nc-sa-4.0",
+     "license_basis": "dataset card (other copy)",
+     "license_source": "/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1/README.md",
+     "note": "dataset card of a public copy of MegaScience, not of the L1 source directory; all items held (see held_items); copy vs L1 comparison in checks/megascience-compare.json",
+     "items": 1253229
+    },
+    {
+     "l1_dataset": "uspto-rxn-interleaved",
+     "license_id": "PERMITTED_INTERNAL_NONCOMMERCIAL:uspto-rxn-interleaved",
+     "license_basis": "desk tag only",
+     "license_source": "",
+     "note": "desk-approved, licence text not verified; no licence field in L1",
+     "items": 1588699
+    },
+    {
+     "l1_dataset": "pmc-oa-xml-txt-partial",
+     "license_id": "",
+     "license_basis": "no items",
+     "license_source": "",
+     "note": "no items (out_of_recipe)",
+     "items": 0
+    }
+   ],
+   "datasets": [
+    {
+     "dataset": "pubmed",
+     "item_label": "pubmed-nlm",
+     "labels_in_item_table": {
+      "pubmed-nlm": 39669514
+     },
+     "tag": "desk-approved, licence text not verified",
+     "tag_text": "PERMITTED_INTERNAL_NONCOMMERCIAL:pubmed",
+     "recorded_terms_basis": "no licence field in L1; label only",
+     "license_hold_items_by_split": {},
+     "status": "label consistent with the desk decision"
+    },
+    {
+     "dataset": "biorxiv-abstracts-api-partial",
+     "item_label": "biorxiv-per-article",
+     "labels_in_item_table": {
+      "biorxiv-per-article": 480703
+     },
+     "tag": "desk-approved, licence text not verified",
+     "tag_text": "PERMITTED_INTERNAL_NONCOMMERCIAL:biorxiv-abstracts-api-partial",
+     "recorded_terms_basis": "L1 column `license` per record (cc_by_nc_nd, cc_by_nc, cc_by_nd held; cc_no 136,300 listed, not held)",
+     "license_hold_items_by_split": {
+      "train": 235880,
+      "test": 1326,
+      "dev": 1227
+     },
+     "status": "label consistent with the desk decision"
+    },
+    {
+     "dataset": "biorxiv-europe-pmc",
+     "item_label": "europepmc-biorxiv",
+     "labels_in_item_table": {
+      "europepmc-biorxiv": 349026
+     },
+     "tag": "desk-approved, licence text not verified",
+     "tag_text": "PERMITTED_INTERNAL_NONCOMMERCIAL:biorxiv-europe-pmc",
+     "recorded_terms_basis": "no licence field in L1; label only",
+     "license_hold_items_by_split": {},
+     "status": "label consistent with the desk decision"
+    },
+    {
+     "dataset": "pes2o-v3",
+     "item_label": "pes2o-odc-by",
+     "labels_in_item_table": {
+      "pes2o-odc-by": 59059750
+     },
+     "tag": "desk-approved, licence text not verified",
+     "tag_text": "PERMITTED_INTERNAL_NONCOMMERCIAL:pes2o-v3",
+     "recorded_terms_basis": "L1 extra_fields_json metadata.oa_license on 11,063,281 of 45,200,821 records (NC/ND/SA held); absent on 34,137,540",
+     "license_hold_items_by_split": {
+      "train": 4031350,
+      "dev": 20037,
+      "test": 20600
+     },
+     "status": "label consistent with the desk decision"
+    },
+    {
+     "dataset": "pmc-common-pile",
+     "item_label": "pmc-common-pile-cc",
+     "labels_in_item_table": {
+      "pmc-common-pile-cc": 11737825
+     },
+     "tag": "desk-approved, licence text not verified",
+     "tag_text": "PERMITTED_INTERNAL_NONCOMMERCIAL:pmc-common-pile",
+     "recorded_terms_basis": "L1 metadata.license on all 4,068,867 built records (by-sa held)",
+     "license_hold_items_by_split": {
+      "train": 2593,
+      "test": 10,
+      "dev": 4
+     },
+     "status": "label consistent with the desk decision"
+    },
+    {
+     "dataset": "finefineweb",
+     "item_label": "finefineweb-odc-by",
+     "labels_in_item_table": {
+      "finefineweb-odc-by": 546735295
+     },
+     "tag": "desk-approved, licence text not verified",
+     "tag_text": "PERMITTED_INTERNAL_NONCOMMERCIAL:finefineweb",
+     "recorded_terms_basis": "no licence key found in extra_fields_json (full scan by T9-03); label only",
+     "license_hold_items_by_split": {},
+     "status": "label consistent with the desk decision"
+    },
+    {
+     "dataset": "fineweb-edu-sample-10bt",
+     "item_label": "fineweb-edu-odc-by",
+     "labels_in_item_table": {
+      "fineweb-edu-odc-by": 10195974
+     },
+     "tag": "desk-approved, licence text not verified",
+     "tag_text": "PERMITTED_INTERNAL_NONCOMMERCIAL:fineweb-edu-sample-10bt",
+     "recorded_terms_basis": "no licence field in L1; label only",
+     "license_hold_items_by_split": {},
+     "status": "label consistent with the desk decision"
+    },
+    {
+     "dataset": "moltextnet",
+     "item_label": "moltextnet-src",
+     "labels_in_item_table": {
+      "moltextnet-src": 2474586
+     },
+     "tag": "desk-approved, licence text not verified",
+     "tag_text": "PERMITTED_INTERNAL_NONCOMMERCIAL:moltextnet",
+     "recorded_terms_basis": "no licence key found in extra_fields_json (full scan by T9-03); label only",
+     "license_hold_items_by_split": {},
+     "status": "label consistent with the desk decision"
+    },
+    {
+     "dataset": "source-ccf889fe6089",
+     "item_label": "megascience-cc-by-nc-sa",
+     "labels_in_item_table": {
+      "megascience-cc-by-nc-sa": 1253229
+     },
+     "tag": "desk-approved, licence text not verified",
+     "tag_text": "PERMITTED_INTERNAL_NONCOMMERCIAL:source-ccf889fe6089",
+     "recorded_terms_basis": "no licence field in L1; the dataset card of another copy says cc-by-nc-sa-4.0 (license_relabel basis 'dataset card (other copy)'); HELD as NC-SA in ledger r4 / patch/license_hold",
+     "license_hold_items_by_split": {
+      "train": 1240775,
+      "dev": 6229,
+      "test": 6225
+     },
+     "status": "HELD (cc-by-nc-sa-4.0 per the dataset card of another copy; a conservative hold, the L1 source itself is not proven to carry it)"
+    },
+    {
+     "dataset": "uspto-rxn-interleaved",
+     "item_label": "uspto-rxn-interleaved-src",
+     "labels_in_item_table": {
+      "uspto-rxn-interleaved-src": 1588699
+     },
+     "tag": "desk-approved, licence text not verified",
+     "tag_text": "PERMITTED_INTERNAL_NONCOMMERCIAL:uspto-rxn-interleaved",
+     "recorded_terms_basis": "no licence field in L1; label only",
+     "license_hold_items_by_split": {},
+     "status": "label consistent with the desk decision"
+    }
+   ],
+   "held_by_recorded_license": {
+    "biorxiv-abstracts-api-partial|CC-BY-NC-ND": 1,
+    "biorxiv-abstracts-api-partial|cc_by_nc": 41520,
+    "biorxiv-abstracts-api-partial|cc_by_nc_nd": 171533,
+    "biorxiv-abstracts-api-partial|cc_by_nd": 25379,
+    "pes2o-v3|CCBYNC": 2139369,
+    "pes2o-v3|CCBYNCND": 1052862,
+    "pes2o-v3|CCBYNCSA": 628868,
+    "pes2o-v3|CCBYND": 20675,
+    "pes2o-v3|CCBYSA": 230213,
+    "pmc-common-pile|Creative Commons - Attribution Share-Alike - https://creativecommons.org/licenses/by-sa/4.0/": 2607,
+    "source-ccf889fe6089|cc-by-nc-sa-4.0 (dataset card, YAML front matter `license:` in /nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1/README.md; same 1,253,230 rows and 5 columns as the L1 source parquet, not byte-compared)": 1253229
+   },
+   "fresh_sample": {
+    "rule": "crc32('T906L|unit|part|rg') % 20 == 1 over pes2o-v3, pmc-common-pile, biorxiv-api L1 records",
+    "counts": {
+     "pes2o-v3|records_sampled": 2299359,
+     "pes2o-v3|recorded_nc_sa_nd": 105115,
+     "pes2o-v3|with_items": 105115,
+     "pes2o-v3|held": 105115,
+     "biorxiv-abstracts-api-partial|records_sampled": 33719,
+     "biorxiv-abstracts-api-partial|recorded_nc_sa_nd": 16367,
+     "biorxiv-abstracts-api-partial|with_items": 16367,
+     "biorxiv-abstracts-api-partial|held": 16367,
+     "pmc-common-pile|records_sampled": 213948,
+     "pmc-common-pile|recorded_nc_sa_nd": 57,
+     "pmc-common-pile|with_items": 57,
+     "pmc-common-pile|held": 57
+    },
+    "recorded_nc_sa_nd_items_not_in_patch": 0,
+    "examples": []
+   },
+   "verdict_rule": "PASS iff every item label is the dataset's expected label and every sampled record with a recorded NC/SA/ND term (by the desk rule) has its items in patch/license_hold",
+   "notes": [
+    "item tables still carry the pre-tag label strings; the desk tag applies to the label, nothing was rebuilt",
+    "source-ccf889fe6089 (MegaScience): held in A ledger r4 and patch/license_hold as cc-by-nc-sa-4.0; the term comes from the dataset card of another copy (license_relabel basis), not from the L1 source directory",
+    "unknown/unheld: 36.8M pes2o records without oa_license, ~62,000 publisher-specific strings, 136,300 biorxiv cc_no (T9-03)"
+   ]
+  },
+  "protein": {
+   "verdict": "PASS",
+   "item_label_license_ids_counts": {
+    "cc-by-4.0|cc-by-4.0": 150006383
+   },
+   "facet_rows_sample_200_swiss_files": {
+    "cc-by-4.0|rendered": 17277503,
+    "cc-by-4.0|withheld_protected": 4662
+   },
+   "datasets": [
+    {
+     "dataset": "uniprot-swiss-prot",
+     "item_label": "cc-by-4.0",
+     "tag": "desk-approved, licence text not verified",
+     "recorded_terms_basis": "every record carries the CC line 'Distributed under the Creative Commons Attribution (CC BY 4.0) License' (T9-04 scan: 575,748 of 575,748)"
+    },
+    {
+     "dataset": "uniprot-trembl",
+     "item_label": "cc-by-4.0",
+     "tag": "desk-approved, licence text not verified",
+     "recorded_terms_basis": "same CC line on 2,619,469 of 2,619,469 records in a 1.8% sample of line parts (T9-04), other parts not scanned"
+    }
+   ],
+   "notes": [
+    "label cc-by-4.0 was a builder assumption (hard-coded) and is corroborated by the CC line in the records (T9-04), so it is desk-approved plus partly verified, not verified for all TrEMBL parts",
+    "bridge sources (IntAct, BioGRID, Reactome, BioLiP3, GO, InterPro, Pfam) have no registry row and contribute no rendered facet; UNREGISTERED = HOLD in the builder"
+   ],
+   "verdict_rule": "PASS iff all items have license_id and license_ids = cc-by-4.0 (builder registry class ALLOW in protpack.LICENSE; the item table has no verdict column)"
+  },
+  "compound": {
+   "verdict": "PASS",
+   "relabel_table_rows": 124664203,
+   "license_id_verdict_mode": {
+    "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchem|ALLOW|registry:desk_approved_unverified": 122697218,
+    "PERMITTED_INTERNAL_NONCOMMERCIAL:spice|ALLOW|registry:desk_approved_unverified": 28580,
+    "PERMITTED_INTERNAL_NONCOMMERCIAL:rhea|ALLOW|registry:desk_approved_unverified": 9035,
+    "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchemqc|ALLOW|registry:desk_approved_unverified": 1861862,
+    "PERMITTED_INTERNAL_NONCOMMERCIAL:stitch|ALLOW|registry:desk_approved_unverified": 67508
+   },
+   "items_carrying_each_source": {
+    "PERMITTED_INTERNAL_NONCOMMERCIAL:bindingdb": 803069,
+    "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchem": 124664203,
+    "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchemqc": 1868601,
+    "PERMITTED_INTERNAL_NONCOMMERCIAL:rhea": 9787,
+    "PERMITTED_INTERNAL_NONCOMMERCIAL:spice": 29227,
+    "PERMITTED_INTERNAL_NONCOMMERCIAL:stitch": 67508
+   },
+   "datasets": [
+    {
+     "dataset": "pubchem",
+     "item_label": "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchem",
+     "tag": "desk-approved, licence text not verified",
+     "recorded_terms_basis": "no recorded terms in L1/L2 manifests (license_id unknown); desk tag"
+    },
+    {
+     "dataset": "bindingdb",
+     "item_label": "PERMITTED_INTERNAL_NONCOMMERCIAL:bindingdb",
+     "tag": "desk-approved, licence text not verified",
+     "recorded_terms_basis": "no recorded terms; T1-19 HOLD row exists and is not edited"
+    },
+    {
+     "dataset": "stitch",
+     "item_label": "PERMITTED_INTERNAL_NONCOMMERCIAL:stitch",
+     "tag": "desk-approved, licence text not verified",
+     "recorded_terms_basis": "no recorded terms; T1-19 has no row"
+    },
+    {
+     "dataset": "rhea",
+     "item_label": "PERMITTED_INTERNAL_NONCOMMERCIAL:rhea",
+     "tag": "desk-approved, licence text not verified",
+     "recorded_terms_basis": "no recorded terms"
+    },
+    {
+     "dataset": "pubchemqc",
+     "item_label": "PERMITTED_INTERNAL_NONCOMMERCIAL:pubchemqc",
+     "tag": "desk-approved, licence text not verified",
+     "recorded_terms_basis": "no recorded terms; T1-19 has no row"
+    },
+    {
+     "dataset": "spice",
+     "item_label": "PERMITTED_INTERNAL_NONCOMMERCIAL:spice",
+     "tag": "desk-approved, licence text not verified",
+     "recorded_terms_basis": "no recorded terms; T1-19 HOLD row exists"
+    }
+   ],
+   "registry_file": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/05-build-compound-pack/item-license-registry.json",
+   "registry_keys": [
+    "scope",
+    "rule",
+    "checked_2026-11-11",
+    "permitted_internal_noncommercial",
+    "sources_original_hold_view",
+    "item_license_ids",
+    "dataset_to_source",
+    "strictness",
+    "license_mode_label",
+    "policy",
+    "verification_scope"
+   ],
+   "notes": [
+    "labels live in the relabel table relabel/build3/ (join on item_id); the build3 item table still says HOLD (provisional); the 12,180 recipe-3 patch rows carry their own license fields",
+    "BindingDB stereo-layer mismatch rows (993,603) are not merged into facets",
+    "T1-19 not edited"
+   ],
+   "verdict_rule": "PASS iff the relabel table covers all 124,664,203 build3 items with ALLOW under a PERMITTED_INTERNAL_NONCOMMERCIAL:<source> id"
+  }
+ },
+ "verdict": "PASS",
+ "scope_statement": "labels only: a check that the registry/patch state is consistent with the desk decision, not a legal review; every 'desk-approved, licence text not verified' tag is revocable",
+ "seconds": 552.4
+}

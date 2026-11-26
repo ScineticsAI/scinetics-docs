@@ -1,0 +1,11 @@
+{
+  "display_alias": "Scinetics-9B-SFT-20261009",
+  "model_id": "scinetics-v0-9b-sft-step11688",
+  "step": 11688,
+  "completion_utc": "2026-10-09T03:22:05.393369+00:00",
+  "completion_jst": "2026-10-09T12:22:05.393369+09:00",
+  "checkpoint": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-sft-step11688",
+  "date_basis": "completion acceptance timestamp; not later audit or storage migration date",
+  "source": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/completion-v1/acceptance.json",
+  "rename_performed": false
+}

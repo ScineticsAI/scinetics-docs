@@ -1,0 +1,14 @@
+{
+ "rows": 51878601,
+ "cid_not_in_2d_set": 16130,
+ "no_item_for_this_cid": 0,
+ "rows_with_item": 51862471,
+ "distinct_pairs_with_item": 49934934,
+ "repeated_pair_rows_with_item": 1927537,
+ "held_item_distinct_pairs": 4359604,
+ "t905_rendered_literature_facets": 6095357,
+ "rendered_pairs_matched_to_rows": 6033040,
+ "smiles_rows": 124664206,
+ "iupac_rows": 123762515,
+ "seconds": 9.99032998085022
+}

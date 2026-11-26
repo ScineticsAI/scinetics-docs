@@ -1,0 +1,24 @@
+First live-default ledger-sample run (run t9-06rs-liveLS3-1032580, 270 rows, 639.7 s, read at 2026-11-12T10:46Z):
+A-text rows 170/170 pass, informational rows 80/100 pass, all 20 zinc20-2d rows failed with ValueError('<zinc id>' is not in list), got sha empty.
+The JSON of that run (live-LS.json) was overwritten at 11:05:29Z by a later pass of the same job (the job re-executed itself repeatedly; cause: a builder module re-execs the interpreter for PYTHONHASHSEED, which restarts replay_set.py with the same argv - not verified), so this file is the COPY of the console lines printed at the time, not the original JSON.
+Failing rows (dataset item_id expected-sha[:12] error):
+zinc20-2d zinc:911360006 93cbb357c11e ValueError('911360006' is not in list)
+zinc20-2d zinc:161149579 d1abc6cfb5da ValueError('161149579' is not in list)
+zinc20-2d zinc:1819046196 0910cb9959e7 ValueError('1819046196' is not in list)
+zinc20-2d zinc:1674386912 36d9f7e94b78 ValueError('1674386912' is not in list)
+zinc20-2d zinc:776503851 9ea2e5839838 ValueError('776503851' is not in list)
+zinc20-2d zinc:69854960 267205c16ed6 ValueError('69854960' is not in list)
+zinc20-2d zinc:2271330 e31beeffae99 ValueError('2271330' is not in list)
+zinc20-2d zinc:331391072 9e0ac53b9e33 ValueError('331391072' is not in list)
+zinc20-2d zinc:19758221 dde4f7495c0d ValueError('19758221' is not in list)
+zinc20-2d zinc:1082235779 a7043e98ed0a ValueError('1082235779' is not in list)
+zinc20-2d zinc:2325897490 2b93f10dfa80 ValueError('2325897490' is not in list)
+zinc20-2d zinc:307651184 62b1564a08f5 ValueError('307651184' is not in list)
+zinc20-2d zinc:2112202916 26461082d1b4 ValueError('2112202916' is not in list)
+zinc20-2d zinc:160175691 01eee58c9703 ValueError('160175691' is not in list)
+zinc20-2d zinc:587953333 e44597222b6a ValueError('587953333' is not in list)
+zinc20-2d zinc:2385587986 30d40ae5adb6 ValueError('2385587986' is not in list)
+zinc20-2d zinc:586924346 fb0381688f85 ValueError('586924346' is not in list)
+zinc20-2d zinc:560548328 92e9724c3787 ValueError('560548328' is not in list)
+zinc20-2d zinc:929140685 99a338a281ab ValueError('929140685' is not in list)
+zinc20-2d zinc:2224424279 c3995fa81c51 ValueError('2224424279' is not in list)

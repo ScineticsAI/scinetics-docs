@@ -1,0 +1,17 @@
+{
+  "schema": "expression-atlas-h5ad-layer-shape-fix-pilot-v1",
+  "observed_utc": "2026-10-23T13:40:00Z",
+  "change": "Avoid eager evaluation of z.shape for sparse layer groups; use the layer shape attribute when present, otherwise the dataset shape.",
+  "code_sha256": "5cca5d09111f0122a1f5004f7cd03488da4b87c80906251bf626e50f082606d9",
+  "result": "PASS",
+  "samples": [
+    {"source_path": "raw/human-rna/expression-atlas-human/single_cell/E-ANND-2/E-ANND-2.project.h5ad", "source_sha256": "422b9bdf00c31ee4bbc2a6d6fad83bb987fc486b5cb0b63ca3843b1123aa1d92", "x_shape": [209126, 17695], "obs_rows": 209126, "var_rows": 17695, "shape_matches_indices": true, "layers": {"counts": [209126, 17695]}, "native_id_rows": 226821, "elapsed_seconds": 2.09},
+    {"source_path": "raw/human-rna/expression-atlas-human/single_cell/E-ANND-3/E-ANND-3.project.h5ad", "source_sha256": "107c4e4c4f6922548161e78ed042f4e8eac3bb5c108afc76bc05643f6f29afb8", "x_shape": [27051, 58870], "obs_rows": 27051, "var_rows": 58870, "shape_matches_indices": true, "layers": {"decontXcounts": [27051, 58870], "raw_counts": [27051, 58870]}, "native_id_rows": 85921, "elapsed_seconds": 0.8},
+    {"source_path": "raw/human-rna/expression-atlas-human/single_cell/E-CURD-10/E-CURD-10.project.h5ad", "source_sha256": "9d0c5da85bffebdb0ecac4e17dc6a3d5908dcb21186ea90c8b25041940672bf2", "x_shape": [118, 22122], "obs_rows": 118, "var_rows": 22122, "shape_matches_indices": true, "layers": {"filtered": [118, 22122], "normalised": [118, 22122]}, "native_id_rows": 22240, "elapsed_seconds": 0.22},
+    {"source_path": "raw/human-rna/expression-atlas-human/single_cell/E-CURD-11/E-CURD-11.project.h5ad", "source_sha256": "743fd66a7cc0a64453b0a4aac0dc8818e24fa0b60074963bac69bf915e29b2f2", "x_shape": [176, 24769], "obs_rows": 176, "var_rows": 24769, "shape_matches_indices": true, "layers": {"filtered": [176, 24769], "normalised": [176, 24769]}, "native_id_rows": 24945, "elapsed_seconds": 0.25},
+    {"source_path": "raw/human-rna/expression-atlas-human/single_cell/E-CURD-112/E-CURD-112.project.h5ad", "source_sha256": "a28e15b7dad9404515340709997b97c37c202ae982ab38efaebd602149368988", "x_shape": [34015, 24582], "obs_rows": 34015, "var_rows": 24582, "shape_matches_indices": true, "layers": {"filtered": [34015, 24582], "normalised": [34015, 24582]}, "native_id_rows": 58597, "elapsed_seconds": 1.59}
+  ],
+  "sample_count": 5,
+  "native_id_rows_total": 418524,
+  "boundary": "Repairs parser mechanics and index/shape bookkeeping only. Does not validate gene/cell identity, expression values, scientific equivalence, or experiment identity."
+}

@@ -1,0 +1,3 @@
+records 3751386 secs 26.0
+distinct uniprot in complexes 49844 pairs 391724
+draft lines (cap16) 275772 bytes 22856727

@@ -1,0 +1,11 @@
+{
+ "genes": 86346,
+ "genes_with_any_link_incl_candidates": 23737,
+ "genes_with_merged_link": 20354,
+ "genes_with_merged_link_pct": 23.6,
+ "protein_coding_genes_in_gtf": 20131,
+ "protein_coding_gtf_with_merged_link": 19224,
+ "protein_coding_gtf_with_any_link": 20082,
+ "protein_coding_pct_merged": 95.5,
+ "source": "ensg-to-uniprot.parquet joined to GTF gene rows (side/genes.parquet) with gene_biotype protein_coding"
+}

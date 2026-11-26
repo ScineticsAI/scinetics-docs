@@ -1,0 +1,113 @@
+{
+ "build_id": "t9-14-stitch-facets-20261112",
+ "seed": 20261111,
+ "recipe": {
+  "id": "cpd-pack",
+  "version": 4,
+  "base": "cpd-pack v2 (v3 for protected-molecule items); segment items/v4 replaces the T9-05 row of each listed item_id"
+ },
+ "licence_use": "internal non-commercial research only",
+ "licence_registry": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/14-stitch-link-facets/item-license-registry.json",
+ "licence_retag": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/patch/license_retag_t914/retag.parquet",
+ "tag_classes_in_pack": {
+  "INTERNAL_RESEARCH_USER_APPROVED": 68671
+ },
+ "catalogs_used": {
+  "stitch_link_units_v2_catalog": {
+   "path": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/stitch.parquet",
+   "sha256": "3b985d1c602236dd9a1b5b40742f0450379b097d125e004440ce721909c9876e"
+  },
+  "pubchem_2d_units_catalog": {
+   "path": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft/units.parquet",
+   "sha256": "bc308ef2409e7639e77f01ad07df2bf7c4c7f6cc127c1a1753902052d174529e",
+   "note": "same file as T9-05; not the default _catalog/l1-v3"
+  },
+  "anchor_index": "/nas/nas3/users/wzc/datasets/training-items-v1/t9-05-cpd-20261111/anchor_index",
+  "reader": "direct pyarrow/duckdb reads of unit directories (units.py, scan_links.py); no L1 reader module, no L1_V3_CATALOG"
+ },
+ "inputs": {
+  "released_bridges": "/nas/nas6/users/wzc/datasets/_l2_bridges/20261108-expansion/chemical (read only)",
+  "new_bridges": "/nas/nas6/users/wzc/datasets/_l2_bridges/20261112-t914-stitch",
+  "idmapping_sha256": "d1f524932f715e35a0c056d4df24cd001368ff3ce0f747e6eaec812f940f07ec",
+  "hold_lists": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/hold/held_all_splits.parquet (T9-05 held_cids 38,132 train + held_dev_test 379)",
+  "tokenizer": "/nas/nas8/users/wzc/models/Qwen3.5-27B-h100-replica-20261023/tokenizer.json"
+ },
+ "counts": {
+  "units": 360,
+  "items": 68671,
+  "held_rebuilt_without_base_lines": 646,
+  "body_bytes": 181268564,
+  "body_chars": 181268564,
+  "tokens": 84157420,
+  "token_bodies": 68671,
+  "token_bytes": 181268564,
+  "tokenizer": "Qwen3.5-27B replica tokenizer.json, add_special_tokens=False, full count of all bodies (not the L4-bound tokenizer)"
+ },
+ "ledger_summary": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/ledger-summary.json",
+ "ledger_code_sha256": "a976a6dcff8c8734a2c00f56a5a236de3a1f0aa1b6bf17d14531f60fa4534391",
+ "runs": [
+  "t9-14-analyze-0@node-16",
+  "t9-14-scan-0@node-16",
+  "t9-14-idmap-0@node-12",
+  "t9-14-chemb-0@node-12",
+  "t9-14-prepg-0@node-12 (ledger, side, pairs; final)",
+  "t9-14-buildallp-0@node-12 (items/v4)",
+  "t9-14-rebuildallr1-0@node-3 (items/rebuild)",
+  "t9-14-legacyalll1-0@node-3 (items/legacy)",
+  "t9-14-pairclsq-0@node-12 (side/pair_class.parquet, item_class.parquet)"
+ ],
+ "note_first_run": "A first build (67,615 items) was made before the idmapping bridge was joined (double 'string:' prefix in prep_stitch.py); superseded and deleted; its summaries are kept in results/superseded_first_run/. items/v4 was built with build_items_v4.py before the --legacy branch was added; items/rebuild with the final file, 0 of 68,671 hashes differ.",
+ "code_sha256": {
+  "analyze_bridge.py": "a9c2a48afe5d2e9498233af7f44b902bd1dfcd8b0e386e26c269880f1858ddfb",
+  "bridge_chem.py": "2e988a9ec53d59444aa61c3eb760ca14b5e09d77172dd3a9e3320d912de60aea",
+  "bridge_idmap.py": "b8a2eff449fde9ca4270db11bdf220cecfb94f330bb96f7ab4fe4064a0e1cad5",
+  "build_items_v4.py": "c5f6d78f5ed8de71dada8f11ccbb0692d21511dbe0b60d680ec178cd6e0132f4",
+  "check_v4.py": "9ebc2bd621d4832b6e21df667764b61279230f7f76446763ddcd5b08445bcf05",
+  "common.py": "027c7e65e315e03c4e869f77fb27f4cecb3d5b87526d71fb0544f493b53b24f1",
+  "cpdlib.py": "ac614c9a631e7b9519979579551fc656fa7bef5a4243e942fe100d2cfbccfdaf",
+  "cpdlib_v3.py": "17e71cea6fd1e008a1bbb3a77e0aa52c57f8ce1827966d77e38deb136f17b4bb",
+  "cpdlib_v4.py": "2de659b64d3f90b03586218245f1defd1226f7dd2b9f7142fe4898ff2b7bc527",
+  "ledger_check.py": "096c1344d64bb58208b6ab94390dbcf10be92bfe21e76074149da145385cc466",
+  "licreg.py": "0da73527beec2f3286f8d242774c3c8d853d548cfad050d89775f36bb4d97cfb",
+  "mk_retag.py": "f1d5270c7f33475c2a90546d2e23557918d073a7951ac5e9194bad562aa813df",
+  "pair_class.py": "67663687f6b132d591771224ad26a6bc75275e26d30588510038ef88497c9dd8",
+  "prep_stitch.py": "a976a6dcff8c8734a2c00f56a5a236de3a1f0aa1b6bf17d14531f60fa4534391",
+  "protein_end_rows.py": "05f77cb0cc992f140b27a303b2281460ec8f398a5075bfbd33329c7c66c2bd27",
+  "retag_flag.py": "9b57b77e34e2ee89db9e4361ee82aa85c4856dd822c3051ad7bbc33b9b12c64d",
+  "sample_tables.py": "6163ed515f24c53f2cea93903d6cc139e02d8edca56d14a854182ca5b474ea9b",
+  "scan_links.py": "cbc965e737b41a98b4946d562ab1f044c2d5fe9f5608e5f502b899637d4e47c7",
+  "units.py": "c25df32cb58d385eae3587017db101b0eefe16b8afe0cabbc0407707556bf432",
+  "variants.py": "d5cac51b4c93b2c2928479ac2656219470ddce2272a77750b13aa93dd02465c3",
+  "xrun.py": "cfd4b5d48353755b30ae4a9c54c7a1241150714fb3135d72abb025938b785807"
+ },
+ "additions_after_review": {
+  "pair_class": {
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/side/pair_class.parquet",
+   "sha256": "259aabdacd2c19b4e8bb69886d39657852cf31d03725f0898016f8c96586bc65",
+   "code": "pair_class.py",
+   "run": "t9-14-pairclsq-0@node-12",
+   "rows": 6328128,
+   "columns": "cid, uniprot, chem_class (E1|E2), protein_tier (strict|extended), in_primary, score, n_rows, rank, score_primary, n_rows_primary, rank_primary, shown, shown_primary",
+   "strict_primary_subset": "68,052 compounds, 6,173,590 pairs, 1,501,257 shown lines, 1,501,410 rows (results/pair_class.json; equals results/variants.json first row)"
+  },
+  "item_class": {
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/side/item_class.parquet",
+   "sha256": "9c1a7596765c057ff71685859a78e58775e40d9809811f03d22eb72922bd1f0a",
+   "rows": 68671
+  },
+  "retag_column": {
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/patch/license_retag_t914/retag.parquet",
+   "column": "in_strict_primary_subset",
+   "code": "retag_flag.py",
+   "true_rows": 68052
+  },
+  "protein_side": {
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/protein_side/top32_by_uniprot.parquet",
+   "sha256": "93cab7e1300e7692834f74e72569de573ed38a9a94da918bb839e7f2d3195044",
+   "rows": 4586060,
+   "note": "reverse protein-side facet excluded (condition b not shown)"
+  },
+  "spec_page_diff": "/nas/nas8/users/wzc/docs/scratch/desk/T9-14-spec-page-changes.diff"
+ },
+ "note_code_hashes": "code_sha256 lists the files as they are now. items/v4 was built with the build_items_v4.py version before the --legacy/--reverse branches (sha 8b1b9e86...), items/rebuild and items/legacy with the current one; recipe code (cpdlib*.py) and the 0 differing hashes of items/rebuild vs items/v4 show the rendering is unchanged."
+}

@@ -1,0 +1,17 @@
+{
+  "state": "CPU_AGGREGATION_MOCK_PASS",
+  "GPU_executed": false,
+  "mock_ranks": 2,
+  "warmup_excluded_steps": 2,
+  "measured_mock_steps": 2,
+  "mock_result": {
+    "input_tokens": 160,
+    "shifted_supervised_tokens": 40,
+    "seconds": 4,
+    "input_tokens_per_second": 40.0,
+    "supervised_tokens_per_second": 10.0,
+    "peak_allocated_bytes": 1500,
+    "peak_reserved_bytes": 2000
+  },
+  "limit": "No Trainer callback, CUDA timing, collectives or GPU throughput executed."
+}

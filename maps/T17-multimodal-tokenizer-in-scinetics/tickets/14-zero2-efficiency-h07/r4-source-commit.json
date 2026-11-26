@@ -1,0 +1,11 @@
+{
+  "commit": "40b1da2c94be4a7bb588d8c1e36214f9fc794865",
+  "before_launch": true,
+  "runtime": "R4",
+  "regression": "actual HF GC eval negative/train positive PASS;64activeGC training guard",
+  "prior_attempt_costs_preserved": [
+    "r1-release.json",
+    "r2-release.json",
+    "r3-release.json"
+  ]
+}

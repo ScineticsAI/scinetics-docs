@@ -1,0 +1,26 @@
+{
+ "line": "l21",
+ "started_utc": "2026-11-12T15:39:46Z",
+ "workers": 4,
+ "sections": {
+  "ledger_units": {
+   "csv_lines": 66,
+   "distinct_lines": 52,
+   "records_all_lines": 18269023,
+   "records_distinct_lines": 18248370,
+   "states": {
+    "E1_excluded_low_yield_biopax_traversal_tested": 3751401,
+    "E2_excluded_low_yield_graphdb_same_content_sampled": 14494018,
+    "T9-10_scope_sbml(23323_cited_281_ledger_reason_per_T9-18;_split_not_per_unit)": 2951
+   }
+  },
+  "decision": "excluded, nothing built: no facet, no output directory, no body changed (ticket Answer); no replay, no isolation check, no licence tag (no items)"
+ },
+ "catalogs": {
+  "note": "none: ledger_units.csv is a file of unit counts; no reader process"
+ },
+ "cross_checks": [],
+ "cross_checks_unequal": [],
+ "seconds": 0.0,
+ "finished_utc": "2026-11-12T15:39:46Z"
+}

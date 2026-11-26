@@ -1,0 +1,98 @@
+{
+ "kind": "gene",
+ "tag": "main",
+ "n_sampled": 10,
+ "seed": 13,
+ "pass": 0,
+ "fail": 10,
+ "errors": 0,
+ "tamper": true,
+ "twice_equal": 10,
+ "sha_equal": 0,
+ "by_split": {
+  "train": 9,
+  "dev": 1
+ },
+ "failures": [
+  {
+   "item_id": "B:ensembl_gene:ENSG00000132763",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 5.46,
+   "n_bytes": 15681
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000258736",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 1.03,
+   "n_bytes": 9649
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000262662",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.42,
+   "n_bytes": 2073
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000264084",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.27,
+   "n_bytes": 757
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000284345",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.08,
+   "n_bytes": 887
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000186960",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 6.92,
+   "n_bytes": 17016
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000289119",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.53,
+   "n_bytes": 2536
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000300185",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 0.77,
+   "n_bytes": 6891
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000171402",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 20.18,
+   "n_bytes": 10935
+  },
+  {
+   "item_id": "B:ensembl_gene:ENSG00000173821",
+   "twice_equal": true,
+   "sha_equal": false,
+   "n_bytes_equal": true,
+   "seconds": 41.11,
+   "n_bytes": 21310
+  }
+ ]
+}

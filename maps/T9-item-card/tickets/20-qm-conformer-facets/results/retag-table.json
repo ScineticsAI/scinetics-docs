@@ -1,0 +1,38 @@
+{
+ "rows": [
+  {
+   "kind": "conformer3d-pcqm4mv2",
+   "license_id": "pcqm4mv2",
+   "tag_class": "CLEAN_ALLOW",
+   "rows": 797260,
+   "items": 797260,
+   "bytes": 367697405,
+   "tokens_estimate": 276707517,
+   "segment_role": "base",
+   "generated": "generated 3D coordinate text (computed, not measured)"
+  },
+  {
+   "kind": "conformer3d-lbdd",
+   "license_id": "lbdd",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "rows": 412789,
+   "items": 412789,
+   "bytes": 250974113,
+   "tokens_estimate": 197094009,
+   "segment_role": "base",
+   "generated": "generated 3D coordinate text (computed, not measured)"
+  },
+  {
+   "kind": "conformer3d-spice",
+   "license_id": "spice",
+   "tag_class": "CLEAN_ALLOW",
+   "rows": 1812,
+   "items": 1812,
+   "bytes": 1202744,
+   "tokens_estimate": 916820,
+   "segment_role": "base",
+   "generated": "generated 3D coordinate text (computed, not measured)"
+  }
+ ],
+ "note": "tag classes per the map licence decision; R6 and the T1-19 registry untouched"
+}

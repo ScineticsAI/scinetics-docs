@@ -1,0 +1,29 @@
+{
+  "name": "dzh-dna-report-archive",
+  "kind": "cpu",
+  "authorized_nodes": [
+    "node-3"
+  ],
+  "inputs": [
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas8/users/wzc/dzh-stage1-review.zip"
+    }
+  ],
+  "gpus_per_worker": 0,
+  "min_cpu_cores": 1,
+  "max_cpu_cores": 2,
+  "memory_gib": 8,
+  "output_mount": "/nas/nas6",
+  "output_reserve_gib": 20,
+  "estimated_output_gib": 2,
+  "workers": 1,
+  "shardable": false,
+  "cwd": "/nas/nas8/users/wzc/docs/assignment/tasks/B-20261117-06/archive-collection",
+  "argv": [
+    "python3",
+    "/nas/nas8/users/wzc/docs/assignment/tasks/B-20261117-06/archive-collection/collect.py",
+    "/nas/nas6/users/wzc/datasets/dzh-dna-report-archive/20261117T094738Z"
+  ],
+  "max_runtime_seconds": 3600
+}

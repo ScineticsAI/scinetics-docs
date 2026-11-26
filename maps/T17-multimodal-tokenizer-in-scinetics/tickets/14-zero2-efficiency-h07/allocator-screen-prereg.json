@@ -1,0 +1,21 @@
+{
+  "state": "PREREGISTERED_NOT_LAUNCHED",
+  "written_at": "2026-11-18T09:26:32.691401+00:00",
+  "question": "Can expandable_segments remove the observed long-batch ZeRO2 m2 allocation failure without changing data, global batch or precision?",
+  "candidate": "bf16-offload-m2-expand",
+  "reference": "R4 bf16-offload-m2 (two complete updates then long-sample OOM); R4 bf16-offload-m1 complete3 quantitative reference",
+  "only_changed_factor": "PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True",
+  "model": "original27b-h100-replica, native tokenizer248077/model rows248320",
+  "sample": "same R4 sample-encoded.json, original FineDNA L3 prefix64; first48 per3-update screen",
+  "seed": 42,
+  "micro": 2,
+  "ga": 1,
+  "global_batch": 16,
+  "zero_stage": 2,
+  "optimizer_offload": "cpu",
+  "CPU_threads": 16,
+  "stop": "3 updates; candidate<=1200s; save/reload only when all3 numeric acceptable and faster; preserve original shared480GPUh/18:07:04 and earlier B12:34:44 cleanup bound, no reset",
+  "success": "all3 updates, same per-step input/supervised denominators, loss abs diff<=0.03 and firstgrad rel diff<=15% against R4 BF16-m1; step2+3 input/totalwall; actual save/reload required before recommending",
+  "launch_condition": "R4 complete and released; RESOURCE fresh standalone new intent; no overlapping GPU process",
+  "interpretation": "prospective memory-strategy engineering screen, no quality claim"
+}

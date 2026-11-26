@@ -1,0 +1,64 @@
+{
+ "check": "replay",
+ "line": "compound",
+ "seed": 908303,
+ "items_replayed": 1848,
+ "items_replayed_global_or_main": 1400,
+ "population": 124664203,
+ "strata_population": {
+  "build3_items": 124664203,
+  "patch_v3_items": 12180,
+  "held_ids": 38511,
+  "truncated_candidates_in_30_units": 3200
+ },
+ "mismatches": 0,
+ "by_sample": {
+  "main": {
+   "n": 1400,
+   "mismatches": 0
+  },
+  "patch_v3": {
+   "n": 300,
+   "mismatches": 0
+  },
+  "truncated": {
+   "n": 148,
+   "mismatches": 0
+  }
+ },
+ "bad": [],
+ "floor_n": 1000,
+ "reader": "ops/l1_v3/reader.py read_record/children (each item read twice, caches cleared between)",
+ "shared_code": "recipe/facet-selection functions are the builders' own (same files); only the L1 read path differs from the bulk builders",
+ "tokens": {
+  "tokenizer": "/nas/nas8/users/wzc/models/Qwen3.5-27B-h100-replica-20261023/tokenizer.json",
+  "note": "Qwen3.5 replica tokenizer, not the L4-bound tokenizer; add_special_tokens=False",
+  "by_group": {
+   "pubchem-2d-sdf:v2": {
+    "n": 1548,
+    "bytes": 1461788,
+    "tokens": 739289,
+    "tokens_per_byte": 0.50574,
+    "se_tokens_per_byte": 0.00175
+   },
+   "pubchem-2d-sdf:v3": {
+    "n": 300,
+    "bytes": 123540,
+    "tokens": 64583,
+    "tokens_per_byte": 0.52277,
+    "se_tokens_per_byte": 0.00545
+   }
+  }
+ },
+ "seconds": 17.2,
+ "rate_items_per_s": 107.5,
+ "secrets_screen": {
+  "n_bodies_screened": 1848,
+  "seed": 908303,
+  "hits_by_pattern": {},
+  "hit_item_ids": {},
+  "verdict": "PASS",
+  "note": "regex screen over the replayed bodies (counts and item ids only, never the matching text)"
+ },
+ "verdict": "PASS"
+}

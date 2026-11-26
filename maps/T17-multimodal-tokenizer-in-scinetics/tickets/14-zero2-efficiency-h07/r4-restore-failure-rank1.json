@@ -1,0 +1,8 @@
+{
+  "error": "TypeError('Object of type Tensor is not JSON serializable')",
+  "time": 1794995425.6125758,
+  "peak_allocated": 57269801472,
+  "peak_reserved": 57342427136,
+  "allocated": 57269799936,
+  "reserved": 57342427136
+}

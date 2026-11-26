@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "checks": [
+    "CPT_catalog_pin",
+    "CPT_source_manifest_pins",
+    "1028_legacy_receipt_pins",
+    "CPT_training_sum",
+    "inventory_delta_matches_legacy_validation",
+    "SFT_source_pool_row_sum",
+    "41_new_endpoints_sum",
+    "SFT2_mixture_encoding_plan_agreement",
+    "SFT2_actual_consumption_agreement"
+  ],
+  "raw_data_bodies_rehashed": false,
+  "training_executed": false
+}

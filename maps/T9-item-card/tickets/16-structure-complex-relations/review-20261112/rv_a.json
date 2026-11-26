@@ -1,0 +1,131 @@
+{
+ "l1_units": 40,
+ "l1_files": 258,
+ "l1_rows": 3982415,
+ "l1_distinct_record_id": 3982415,
+ "l1_distinct_cid": 3982415,
+ "l1_null_ik": 0,
+ "l1_null_done": 5,
+ "l1_payload_bytes": 32437341052,
+ "ledger_rows": 3982415,
+ "ledger_distinct": 3982415,
+ "ledger_states": {
+  "1": 3726375,
+  "2": 5,
+  "3": 245434,
+  "4": 7712,
+  "8": 2889
+ },
+ "l1_not_in_ledger": 0,
+ "ledger_not_in_l1": 0,
+ "items": 124664203,
+ "items_distinct_cid": 124664203,
+ "held_cids": 38511,
+ "protected_keys": 68639,
+ "own_counts": {
+  "held": 7712,
+  "ok": 3726375,
+  "bad": 5,
+  "no_item": 245434,
+  "protected_key": 2889
+ },
+ "own_vs_ledger": [
+  [
+   "bad",
+   2,
+   5
+  ],
+  [
+   "held",
+   4,
+   7712
+  ],
+  [
+   "no_item",
+   3,
+   245434
+  ],
+  [
+   "ok",
+   1,
+   3726375
+  ],
+  [
+   "protected_key",
+   8,
+   2889
+  ]
+ ],
+ "ctl_rows_record_ik_protected": 8784,
+ "ctl_rows_held_cid": 7712,
+ "ctl_rows_held_and_protik": 5751,
+ "ctl_rows_protik_not_held": 2889,
+ "ctl_rows_protik_no_item": 144,
+ "seg_rows": 3726375,
+ "seg_distinct_item": 3726375,
+ "seg_distinct_src_record": 3726375,
+ "seg_not_in_l1": 0,
+ "seg_vs_ledger_state1": [
+  3726375,
+  3726375
+ ],
+ "seg_item_matches_cid": 3726375,
+ "seg_sha_ok": 3726375,
+ "seg_held_cid": 0,
+ "seg_record_ik_protected": 0,
+ "seg_any_anchor_ik_protected": 0,
+ "seg_connectivity_block_protected_info": 5977,
+ "join_ik_equal_some_anchor": 1862883,
+ "join_ik_equal_connectivity_some_anchor": 3507725,
+ "seg_license": {
+  "pubchemqc-b3lyp": 3726375
+ },
+ "seg_split": {
+  "dev": 18476,
+  "train": 3689295,
+  "test": 18604
+ },
+ "seg_evidence_level": {
+  "3": 3726375
+ },
+ "seg_kind_values": {
+  "qc_b3lyp": 3726375
+ },
+ "seg_buildid": {
+  "t9-16-facets-20261112": 3726375
+ },
+ "share": {
+  "rows_in_bodies": 3726375,
+  "rows_total": 3982415,
+  "append_bytes": 2477097648,
+  "payload_bytes_of_rendered_rows": 30366759969,
+  "atoms": 108835259,
+  "heavy": 52434129,
+  "kept_heavy": 52434129,
+  "truncated_rows": 0,
+  "rows_gt64": 0,
+  "payload_bytes_total": 32437341052
+ },
+ "evidence_id_in_ledger": 0,
+ "evidence_id_in_seg_src": 0,
+ "evidence_id_in_l1_pg12": 0,
+ "evidence_prefix20_in_seg": 0,
+ "secret_pos_control": [
+  1,
+  3,
+  1,
+  1,
+  1,
+  2
+ ],
+ "secret_hits_in_seg_by_pattern": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "seg_char_classes_nonprintable": 0,
+ "seconds": 89.7
+}

@@ -1,0 +1,9 @@
+{
+ "check": "replay",
+ "line": "small",
+ "items_replayed": 33949,
+ "mismatches": 0,
+ "floor_n": 1000,
+ "how": "QUOTED from the builder's Answer (T9-11 Answer: main segment 20,567 + patch segment 13,382 items, independent reading path); not re-run by T9-06",
+ "verdict": "QUOTED"
+}

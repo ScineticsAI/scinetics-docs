@@ -1,0 +1,8 @@
+{
+  "unique_intent_id": "t17-14-h07-native-prepare-r1",
+  "ready": true,
+  "owner": "TRAIN-B",
+  "ready_until": "2026-11-18T08:45:00Z",
+  "code_staged": "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r1/packet/prepare.py",
+  "outputs": "/mnt/h100t-30t/users/wzc/runs/t17-14-zero2-h07-20261118-r1/packet/cpu-ready.json"
+}

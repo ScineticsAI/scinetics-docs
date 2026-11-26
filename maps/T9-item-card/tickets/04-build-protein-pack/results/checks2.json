@@ -1,0 +1,142 @@
+{
+ "fresh_swiss": {
+  "rc": 0,
+  "sec": 34.5,
+  "builder_stdout_tail": "done parts=27 items=571086 errors=0 seconds=34.0"
+ },
+ "fresh_swiss_items": {
+  "files": 27,
+  "rows": 571086,
+  "table_hash_new": "d778145bcd0b4d19",
+  "table_hash_main": "4308de14fc809bf6",
+  "identical": false
+ },
+ "fresh_swiss_facets": {
+  "files": 27,
+  "rows": 16920600,
+  "table_hash_new": "0e89117b89dbcaec",
+  "table_hash_main": "0e89117b89dbcaec",
+  "identical": true
+ },
+ "fresh_swiss_coverage": {
+  "files": 27,
+  "rows": 7333,
+  "table_hash_new": "1c45fd62fc5f4c63",
+  "table_hash_main": "1c45fd62fc5f4c63",
+  "identical": true
+ },
+ "fresh_trembl_808a": {
+  "rc": 0,
+  "sec": 12.5,
+  "builder_stdout_tail": "done parts=51 items=1085955 errors=0 seconds=12.1"
+ },
+ "fresh_trembl_808a_items": {
+  "files": 51,
+  "rows": 1085955,
+  "table_hash_new": "a38da196eb49f259",
+  "table_hash_main": "9c033da60459670f",
+  "identical": false
+ },
+ "fresh_trembl_808a_facets": {
+  "files": 51,
+  "rows": 71634,
+  "table_hash_new": "74114c7d63e5e60f",
+  "table_hash_main": "74114c7d63e5e60f",
+  "identical": true
+ },
+ "fresh_trembl_808a_coverage": {
+  "files": 51,
+  "rows": 12066,
+  "table_hash_new": "b54b26d73ab760c6",
+  "table_hash_main": "b54b26d73ab760c6",
+  "identical": true
+ },
+ "fresh_patch": {
+  "rc": 0,
+  "sec": 52.4,
+  "tail": "done items=43536 errors=0 seconds=50.5"
+ },
+ "fresh_patch_items": {
+  "files": 2194,
+  "rows": 43536,
+  "identical": true,
+  "main_files": 2194
+ },
+ "fresh_patch_facets": {
+  "files": 2194,
+  "rows": 366861,
+  "identical": true,
+  "main_files": 2194
+ },
+ "fresh_patch_coverage-patch": {
+  "files": 2194,
+  "rows": 42081,
+  "identical": true,
+  "main_files": 2194
+ },
+ "patch_floor": {
+  "patch_items": 43536,
+  "records_with_protected_sequence": 43536,
+  "train_lines_ge32_plus_whole_body_checked": 925307,
+  "prefix_hits": 0,
+  "exact_hits_vs_full_digest_list": 0
+ },
+ "coverage_final": {
+  "by_disposition": [
+   [
+    "uniprot-swiss-prot",
+    "item",
+    "",
+    571086
+   ],
+   [
+    "uniprot-swiss-prot",
+    "item",
+    "seq_withheld",
+    4662
+   ],
+   [
+    "uniprot-trembl",
+    "item",
+    "",
+    149391761
+   ],
+   [
+    "uniprot-trembl",
+    "item",
+    "seq_withheld",
+    38874
+   ]
+  ],
+  "total": 150006383,
+  "l1_denominator": 150006383,
+  "difference": 0,
+  "overlapping_runs": 0
+ },
+ "replay_patch": {
+  "sampled": 334,
+  "seed": 7,
+  "parts_sampled": 50,
+  "byte_exact": 334,
+  "mismatch": 0,
+  "bad": []
+ },
+ "seed_isolate": {
+  "items": 1085955,
+  "hash_differs": 71100,
+  "truncated_in_either_seed": 6696,
+  "differing_and_truncated": 6671,
+  "differing_not_truncated": 64429,
+  "sample_n": 1000,
+  "categories_in_sample": {
+   "same_lines_reordered": 637,
+   "crossref_line_reordered_only": 76,
+   "other": 287
+  },
+  "other_examples": [
+   "B:uniprot:Q6QXM7",
+   "B:uniprot:K0E3Z9",
+   "B:uniprot:C0L6A5"
+  ]
+ }
+}

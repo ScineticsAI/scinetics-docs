@@ -1,0 +1,34 @@
+{
+ "text13": {
+  "protected_items": 166546,
+  "grams": 2769982,
+  "positive_control": {
+   "texts_tested": 300,
+   "hit_exact": 300,
+   "stream_items_scanned": 14951
+  },
+  "negative_control_constructed": [
+   "PASS_SCOPED",
+   ""
+  ]
+ },
+ "pdb": {
+  "protected_ids": 1667,
+  "positive_control": {
+   "protected_rows": 5,
+   "flagged": 5,
+   "negative_row_flagged": 0
+  }
+ },
+ "line_floor": {
+  "registry_B_prefixes": 26813772,
+  "positive_control": {
+   "protected_sequence_items_tested": 20,
+   "found": 20
+  },
+  "negative_control": {
+   "items_tested": 20,
+   "found": 0
+  }
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "total": 1238576187,
+ "rows": [
+  {
+   "table": "index/annotation_table.parquet",
+   "rows": 1076340,
+   "share_of_group": 0.000869,
+   "disposition": "rendered (plinder_system, systems part)",
+   "reason": "states: {1: 784667, 2: 30, 3: 3413, 4: 288230} (1 rendered, 2 no item, 3 held, 4 cut by the 32-line cap)"
+  },
+  {
+   "table": "index/ligand_affinity.parquet",
+   "rows": 1076340,
+   "share_of_group": 0.000869,
+   "disposition": "joined into the annotation lines (cited; affinity text appears only for rows with a value)",
+   "reason": "joined by ligand_id; not a separate ledger state"
+  },
+  {
+   "table": "index/bindingdb_measurements.parquet",
+   "rows": 640592,
+   "share_of_group": 0.000517,
+   "disposition": "rendered (plinder_system, measurements part)",
+   "reason": "states: {1: 341067, 2: 95, 3: 2823, 4: 296607}"
+  },
+  {
+   "table": "index/entry_chains.parquet",
+   "rows": 1158876,
+   "share_of_group": 0.000936,
+   "disposition": "excluded: duplicates struct-pack content",
+   "reason": "chain sequences and UniProt ids are rendered by struct-pack from the wwPDB entry (seq and uniprot facets); PLINDER adds no new field except chain flags"
+  },
+  {
+   "table": "index/entry_metadata.parquet",
+   "rows": 259015,
+   "share_of_group": 0.000209,
+   "disposition": "excluded: header fields duplicate struct-pack",
+   "reason": "method, resolution and dates are in the struct-pack header; validation metrics columns not rendered (no line format)"
+  },
+  {
+   "table": "index/entry_sources.parquet",
+   "rows": 259015,
+   "share_of_group": 0.000209,
+   "disposition": "excluded: mmCIF revision numbers only",
+   "reason": "two integer columns per entry"
+  },
+  {
+   "table": "index/alignment_chain_lookup.parquet",
+   "rows": 1093677,
+   "share_of_group": 0.000883,
+   "disposition": "excluded: index of residue positions",
+   "reason": "residue index lists used to align chains, no entity content"
+  },
+  {
+   "table": "index/entry_biounit_chains.parquet",
+   "rows": 6113489,
+   "share_of_group": 0.004936,
+   "disposition": "not built: no line format",
+   "reason": "per-biounit chain contact counts, 6.1M rows; blocker: a per-entry summary format and cap"
+  },
+  {
+   "table": "index/interface_annotation_table.parquet",
+   "rows": 3829913,
+   "share_of_group": 0.003092,
+   "disposition": "not built: no line format",
+   "reason": "protein-protein interface contacts and PRODIGY labels, 3.8M rows; blocker: a cap and a join to the ppi_interface lines"
+  },
+  {
+   "table": "index/interface_apo_structures.parquet",
+   "rows": 2719323,
+   "share_of_group": 0.002196,
+   "disposition": "not built: no line format",
+   "reason": "apo structure links with alignment scores, 2.7M rows"
+  },
+  {
+   "table": "index/linked_apo_structures.parquet",
+   "rows": 1003667,
+   "share_of_group": 0.00081,
+   "disposition": "not built: no line format",
+   "reason": "apo structure links per system, 1.0M rows"
+  },
+  {
+   "table": "index/ligand_pocket_residues.parquet",
+   "rows": 16529785,
+   "share_of_group": 0.013346,
+   "disposition": "not built: per-residue table",
+   "reason": "16.5M rows of pocket residues; a summary would need a cap per system"
+  },
+  {
+   "table": "index/ligand_mmp_pairs.parquet",
+   "rows": 12076377,
+   "share_of_group": 0.00975,
+   "disposition": "not built: pair table",
+   "reason": "12.1M matched molecular pairs of ligands (SMILES pairs); would attach to compounds, not entries"
+  },
+  {
+   "table": "index/system_validation.parquet",
+   "rows": 611929,
+   "share_of_group": 0.000494,
+   "disposition": "not built: no line format",
+   "reason": "ligand/pocket validation statistics, 0.6M rows"
+  },
+  {
+   "table": "index/interface_clusters.parquet",
+   "rows": 3829913,
+   "share_of_group": 0.003092,
+   "disposition": "excluded: split/cluster machinery",
+   "reason": "cluster labels used to build PLINDER splits"
+  },
+  {
+   "table": "index/interface_membership.parquet",
+   "rows": 3829913,
+   "share_of_group": 0.003092,
+   "disposition": "excluded: split/cluster machinery",
+   "reason": "system to representative mapping"
+  },
+  {
+   "table": "index/interface_representatives.parquet",
+   "rows": 1407047,
+   "share_of_group": 0.001136,
+   "disposition": "excluded: split/cluster machinery",
+   "reason": "representatives of interface clusters"
+  },
+  {
+   "table": "index/interface_half_representatives.parquet",
+   "rows": 2753040,
+   "share_of_group": 0.002223,
+   "disposition": "excluded: split/cluster machinery",
+   "reason": "half-interface representatives"
+  },
+  {
+   "table": "index/ligand_clusters.parquet",
+   "rows": 1076340,
+   "share_of_group": 0.000869,
+   "disposition": "excluded: split/cluster machinery",
+   "reason": "ligand cluster labels"
+  },
+  {
+   "table": "index/ligand_pocket_membership.parquet",
+   "rows": 796475,
+   "share_of_group": 0.000643,
+   "disposition": "excluded: split/cluster machinery",
+   "reason": "pocket cluster membership"
+  },
+  {
+   "table": "index/ligand_pocket_representatives.parquet",
+   "rows": 639773,
+   "share_of_group": 0.000517,
+   "disposition": "excluded: split/cluster machinery",
+   "reason": "pocket cluster representatives"
+  },
+  {
+   "table": "interface_sampling",
+   "rows": 779571274,
+   "share_of_group": 0.629409,
+   "disposition": "excluded: similarity graph and split sampling",
+   "reason": "(query_node, target_node) pair files and cluster labels (schemas read from the footers), 779,571,274 rows"
+  },
+  {
+   "table": "ligand_sampling",
+   "rows": 300531370,
+   "share_of_group": 0.242643,
+   "disposition": "excluded: similarity graph and split sampling",
+   "reason": "same schemas as interface_sampling, 300,531,370 rows"
+  },
+  {
+   "table": "ligand_scores",
+   "rows": 92630480,
+   "share_of_group": 0.074788,
+   "disposition": "excluded: similarity graph",
+   "reason": "(query_ligand_id, target_ligand_id, tanimoto) edges, 92,630,480 rows"
+  },
+  {
+   "table": "protein_clusters",
+   "rows": 2187354,
+   "share_of_group": 0.001766,
+   "disposition": "excluded: split/cluster machinery",
+   "reason": "chain cluster tables"
+  },
+  {
+   "table": "ligand_archives",
+   "rows": 874870,
+   "share_of_group": 0.000706,
+   "disposition": "excluded: duplicate of struct-pack ligand coordinates (provisional, sample check below)",
+   "reason": "SDF of crystal ligands + pharmacophore features; 874,870 rows"
+  }
+ ],
+ "sum_rows": 1238576187,
+ "unlisted": []
+}

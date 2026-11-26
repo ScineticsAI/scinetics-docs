@@ -1,0 +1,18 @@
+{
+  "run_root": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r074",
+  "output": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r074/model",
+  "base_checkpoint": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-reserved-init-20261116-r1",
+  "binary_sft": {
+    "snapshot": "/mnt/h100t-30t/users/wzc/runs/t17-12-27b-sft-20261118-r2/packet/candidate-h-paths.json",
+    "vocab_size": 264472,
+    "metadata_index": "/mnt/h100t-30t/users/wzc/runs/t17-10-c0-sft-20261117-r1/metadata-index.pkl"
+  },
+  "expected_rows": 25705482,
+  "train_token_budget": 5086138866,
+  "supervised_token_budget": 1903499696,
+  "world_size": 48,
+  "binary_resume_probe": false,
+  "flash_attn": "sdpa",
+  "track_consumption": true,
+  "source_src": "/mnt/h100t-30t/users/wzc/runs/t17-12-27b-sft-20261118-r2/source/src"
+}

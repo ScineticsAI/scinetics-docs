@@ -1,0 +1,124 @@
+{
+ "population_records_csv_tsv_units": 3966591,
+ "units": 31,
+ "requested": 6000,
+ "read": 6000,
+ "unread": 0,
+ "seed": 20261112,
+ "mean_row_bytes": 868.014,
+ "sd": 463.38812832297145,
+ "se": 5.982315012750313,
+ "rows_with_long_string": 4096,
+ "per_unit": {
+  "Data_tables_for_figs.zip!|dG_GEMME_non_redundant_natural_Fig6.csv": {
+   "n": 6,
+   "mean_bytes": 1531.5,
+   "rows_with_long_string": 0
+  },
+  "Data_tables_for_figs.zip!|dG_extdG_data_Fig1.csv": {
+   "n": 1,
+   "mean_bytes": 193.0,
+   "rows_with_long_string": 0
+  },
+  "Data_tables_for_figs.zip!|dG_for_double_mutants_Fig4.csv": {
+   "n": 397,
+   "mean_bytes": 151.44584382871537,
+   "rows_with_long_string": 0
+  },
+  "Data_tables_for_figs.zip!|dG_non_redundant_natural_Fig5.csv": {
+   "n": 4,
+   "mean_bytes": 484.5,
+   "rows_with_long_string": 0
+  },
+  "Data_tables_for_figs.zip!|dG_site_feature_Fig3.csv": {
+   "n": 22,
+   "mean_bytes": 3082.409090909091,
+   "rows_with_long_string": 0
+  },
+  "Megascale|Megascale-D-full.csv": {
+   "n": 208,
+   "mean_bytes": 359.42788461538464,
+   "rows_with_long_string": 0
+  },
+  "Megascale|Megascale-D-test.csv": {
+   "n": 26,
+   "mean_bytes": 233.73076923076923,
+   "rows_with_long_string": 0
+  },
+  "Megascale|Megascale-D-train.csv": {
+   "n": 142,
+   "mean_bytes": 227.51408450704224,
+   "rows_with_long_string": 0
+  },
+  "Megascale|Megascale-D-val.csv": {
+   "n": 14,
+   "mean_bytes": 230.78571428571428,
+   "rows_with_long_string": 0
+  },
+  "Megascale|Megascale-S-full.csv": {
+   "n": 380,
+   "mean_bytes": 157.92894736842106,
+   "rows_with_long_string": 0
+  },
+  "Megascale|cdna1_test.csv": {
+   "n": 29,
+   "mean_bytes": 311.9655172413793,
+   "rows_with_long_string": 0
+  },
+  "Megascale|cdna1_train.csv": {
+   "n": 164,
+   "mean_bytes": 312.8780487804878,
+   "rows_with_long_string": 0
+  },
+  "Megascale|cdna2_test.csv": {
+   "n": 34,
+   "mean_bytes": 326.11764705882354,
+   "rows_with_long_string": 0
+  },
+  "Megascale|cdna2_train.csv": {
+   "n": 162,
+   "mean_bytes": 334.98765432098764,
+   "rows_with_long_string": 0
+  },
+  "Processed_K50_dG_datasets.zip!|Double_DMS_list.csv": {
+   "n": 2,
+   "mean_bytes": 223.0,
+   "rows_with_long_string": 0
+  },
+  "Processed_K50_dG_datasets.zip!|Single_DMS_list.csv": {
+   "n": 2,
+   "mean_bytes": 819.5,
+   "rows_with_long_string": 0
+  },
+  "Processed_K50_dG_datasets.zip!|Tsuboyama2023_Dataset1_20230416.csv": {
+   "n": 2787,
+   "mean_bytes": 1038.6856835306783,
+   "rows_with_long_string": 2787
+  },
+  "Processed_K50_dG_datasets.zip!|Tsuboyama2023_Dataset2_Dataset3_20230416": {
+   "n": 1213,
+   "mean_bytes": 1358.8244023083264,
+   "rows_with_long_string": 1213
+  },
+  "author_repo|Raw_NGS_counts_overlapped_seqs_STEP1_lib": {
+   "n": 13,
+   "mean_bytes": 1605.7692307692307,
+   "rows_with_long_string": 13
+  },
+  "thermompnn_ref|mega_test.csv": {
+   "n": 45,
+   "mean_bytes": 1497.111111111111,
+   "rows_with_long_string": 45
+  },
+  "thermompnn_ref|mega_train.csv": {
+   "n": 311,
+   "mean_bytes": 247.2411575562701,
+   "rows_with_long_string": 0
+  },
+  "thermompnn_ref|mega_val.csv": {
+   "n": 38,
+   "mean_bytes": 1485.0,
+   "rows_with_long_string": 38
+  }
+ }
+}

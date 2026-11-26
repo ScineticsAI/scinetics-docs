@@ -1,0 +1,14 @@
+[Unit]
+Description=Apply mihomo 28647 client allowlist
+DefaultDependencies=no
+After=network-pre.target
+Before=network.target mihomo.service
+Wants=network-pre.target
+
+[Service]
+Type=oneshot
+ExecStart=/etc/mihomo/apply-firewall.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

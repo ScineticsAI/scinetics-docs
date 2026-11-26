@@ -1,0 +1,17 @@
+{
+ "intact_rows": 1787425,
+ "micluster_rows": 1173270,
+ "intact_rows_with_two_uniprot": 1670353,
+ "micluster_rows_with_two_uniprot": 1090639,
+ "intact_distinct_pairs": 1048237,
+ "micluster_distinct_pairs": 1056330,
+ "pairs_in_both": 1048237,
+ "pairs_only_in_micluster": 8093,
+ "pairs_only_in_intact": 0,
+ "micluster_rows_with_miscore": 1173270,
+ "intact_rows_with_miscore": 1787283,
+ "pairs_in_both_with_a_micluster_score_equal_to_an_intact_row_score": 0,
+ "pair_pubmed_in_micluster_not_in_intact": 8228,
+ "pair_pubmed_in_intact_not_in_micluster": 0,
+ "micluster_distinct_interaction_ids": 593437
+}

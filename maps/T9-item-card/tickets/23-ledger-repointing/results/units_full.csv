@@ -1,0 +1,11 @@
+pack,table,id_col,id_kind,n_datasets,n_distinct_units,live_unit_id_eq,live_unit_id_eq_and_dataset,live_v2_input_hash_prefix_and_dataset,c2_unit_id_eq,live_or_c2_members_key_eq(key,kind),v2cat_key_eq,v2cat_key_and_dataset
+A-text,coverage-final,unit_id,hex16,11,9435,14,14,7019,14,0,0
+prot-pack,coverage-final,unit,input-name,2,12,0,0,11,0,0,0
+t9-05-cpd,coverage-final,unit_id,hex16,1,360,360,360,0,360,0,0
+struct-pack,coverage-final,unit_id,hex16,1,200,200,200,0,200,0,0
+t9-07,coverage-final,unit_key,key,1,54,0,0,0,0,54,54
+t9-09-zinc20,coverage,unit,hex16,1,4275,0,0,0,0,0,0
+t9-09-pmc-oa,coverage,unit,hex16,1,21,0,0,21,0,0,0
+t9-11,coverage-v2,l1_key,key,6,4537,0,0,0,0,4536,4536
+t9-12,coverage-v3,unit_id,key,1,19347,0,0,0,0,19347,19347
+t9-17,coverage-t917,unit_key,key,1,54,0,0,0,0,54,54

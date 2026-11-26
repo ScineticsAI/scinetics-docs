@@ -1,0 +1,61 @@
+{
+ "dr_string_only_ids": 1563874,
+ "idmapping_ids": 328564,
+ "idmapping_ids_not_in_dr": 88623,
+ "protein_first_view_rows": [
+  [
+   "extended_one_reviewed",
+   8021,
+   614066
+  ],
+  [
+   "prot_ambiguous",
+   14338,
+   735110
+  ],
+  [
+   "prot_unmapped",
+   3027985,
+   122146666
+  ],
+  [
+   "strict_one",
+   1630138,
+   61684504
+  ]
+ ],
+ "by_class": [
+  [
+   "none",
+   3027985,
+   122146666
+  ],
+  [
+   "one",
+   1630138,
+   61684504
+  ],
+  [
+   "several",
+   22359,
+   1349176
+  ]
+ ],
+ "dr_only_by_class": [
+  [
+   "none",
+   3116608,
+   126433001
+  ],
+  [
+   "one",
+   1551649,
+   58119328
+  ],
+  [
+   "several",
+   12225,
+   628017
+  ]
+ ]
+}

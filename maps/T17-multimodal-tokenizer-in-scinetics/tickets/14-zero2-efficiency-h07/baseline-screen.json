@@ -1,0 +1,29 @@
+{
+  "state": "3_UPDATES_COMPLETE_SAVE_RESTORE_PENDING",
+  "candidate": "bf16-offload-m1",
+  "source": "r4-bf16-offload-m1-metrics.jsonl",
+  "steps": 3,
+  "input_tokens_all3": 73883,
+  "supervised_tokens_all3": 5683,
+  "longest_real_row": 15432,
+  "selection_window_steps": [
+    2,
+    3
+  ],
+  "window_seconds": 299.21321606100537,
+  "input_tokens_per_second": 191.76291995170905,
+  "supervised_tokens_per_second": 13.084315096569085,
+  "peak_allocated_bytes": 76060274688,
+  "peak_reserved_bytes": 80859889664,
+  "losses": [
+    2.289098272698497,
+    1.7033196625734883,
+    1.6114696909670998
+  ],
+  "grad_norms": [
+    13.551908493041992,
+    9.765019416809082,
+    7.050875663757324
+  ],
+  "interpretation": "tentative engineering screen; same fixed originalL3 prefix; only native text; no quality conclusion; no save/reload yet"
+}

@@ -1,0 +1,909 @@
+{
+ "tag": "main",
+ "checks": {
+  "rna_items": {
+   "files": 355,
+   "rows": 46816118,
+   "rnacentral_rows": 46210324,
+   "rnacentral_distinct_ids_40bit": 46210324,
+   "silva_rows": 605788,
+   "violations": {
+    "rnac_id_not_URS_hex10": 0,
+    "item_id_pattern": 0,
+    "logical_id_ne_item_id": 0,
+    "exposure_group_pattern": 0,
+    "recipe_code_sha_ne_file": 0,
+    "verdict_not_allow": 0,
+    "n_bytes_ne_n_chars": 0,
+    "license_id_not_registered": 0,
+    "silva_dup": 6
+   },
+   "split_counts": {
+    "train": 46347790,
+    "test": 234374,
+    "dev": 233954
+   },
+   "split_recompute_sample": {
+    "n": 1170628,
+    "mismatch": 0
+   },
+   "recipe_code_sha256_expected": "4a4f6952741d76d2ef83fe03819a9078091ec2ef69b523c41f61e864de196721"
+  },
+  "gene_items": {
+   "rows": 86346,
+   "distinct": 86346,
+   "violations": {
+    "item_id_pattern": 0,
+    "logical_ne": 0,
+    "exposure": 0,
+    "recipe_sha": 0,
+    "split": 0,
+    "kept_gt_cap": 0,
+    "kept_gt_total": 0,
+    "n_facets_ne_sum": 0,
+    "truncflag": 0,
+    "licence_not_strictest": 0,
+    "verdict": 0
+   },
+   "split_counts": {
+    "train": 85523,
+    "dev": 407,
+    "test": 416
+   },
+   "truncated_items": 2744
+  }
+ },
+ "ledger_final": {
+  "name": "final",
+  "tag": "main",
+  "scope_units": 54,
+  "denominator_catalog_records": 86571640,
+  "ledger_records": 86571640,
+  "difference": 0,
+  "nas4_supplemental_total_catalog_records": 54719050045,
+  "complement_outside_scope": 54632478405,
+  "problems": [],
+  "n_problems": 0,
+  "referenced_records": 57071366,
+  "referenced_fraction": 0.6592385912984899
+ },
+ "ledger_v1": {
+  "name": "v1",
+  "tag": "main",
+  "scope_units": 54,
+  "denominator_catalog_records": 86571640,
+  "ledger_records": 86571640,
+  "difference": 0,
+  "nas4_supplemental_total_catalog_records": 54719050045,
+  "complement_outside_scope": 54632478405,
+  "problems": [],
+  "n_problems": 0,
+  "referenced_records": 57077348,
+  "referenced_fraction": 0.6593076901396346
+ },
+ "ledger_final_by_group": [
+  {
+   "group": "ensembl-cdna",
+   "disposition": "excluded",
+   "reason": "alias_of_canonical",
+   "n_sum": 465769,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-cdna",
+   "disposition": "excluded",
+   "reason": "core_withheld:isolation_hold",
+   "n_sum": 104,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-cdna",
+   "disposition": "excluded",
+   "reason": "facet_truncated",
+   "n_sum": 27723,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-cdna",
+   "disposition": "item",
+   "reason": null,
+   "n_sum": 437942,
+   "item_count_sum": 437942
+  },
+  {
+   "group": "ensembl-dna",
+   "disposition": "excluded",
+   "reason": "alias_of_canonical",
+   "n_sum": 3128,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-dna",
+   "disposition": "excluded",
+   "reason": "out_of_recipe",
+   "n_sum": 298,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-dna",
+   "disposition": "item",
+   "reason": null,
+   "n_sum": 2830,
+   "item_count_sum": 2830
+  },
+  {
+   "group": "ensembl-gtf",
+   "disposition": "excluded",
+   "reason": "alias_of_canonical",
+   "n_sum": 11248799,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-gtf",
+   "disposition": "excluded",
+   "reason": "core_withheld:isolation_hold",
+   "n_sum": 6185,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-gtf",
+   "disposition": "excluded",
+   "reason": "facet_truncated",
+   "n_sum": 898738,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-gtf",
+   "disposition": "excluded",
+   "reason": "no_anchor",
+   "n_sum": 5,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-gtf",
+   "disposition": "excluded",
+   "reason": "out_of_recipe",
+   "n_sum": 711959,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-gtf",
+   "disposition": "item",
+   "reason": null,
+   "n_sum": 9631912,
+   "item_count_sum": 9631912
+  },
+  {
+   "group": "ensembl-ncrna",
+   "disposition": "excluded",
+   "reason": "alias_of_canonical",
+   "n_sum": 203778,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-ncrna",
+   "disposition": "excluded",
+   "reason": "facet_truncated",
+   "n_sum": 19051,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-ncrna",
+   "disposition": "item",
+   "reason": null,
+   "n_sum": 184727,
+   "item_count_sum": 184727
+  },
+  {
+   "group": "ensembl-small",
+   "disposition": "excluded",
+   "reason": "alias_of_canonical",
+   "n_sum": 8,
+   "item_count_sum": 0
+  },
+  {
+   "group": "ensembl-small",
+   "disposition": "excluded",
+   "reason": "out_of_recipe",
+   "n_sum": 12,
+   "item_count_sum": 0
+  },
+  {
+   "group": "regulatory",
+   "disposition": "excluded",
+   "reason": "alias_of_canonical",
+   "n_sum": 2914734,
+   "item_count_sum": 0
+  },
+  {
+   "group": "regulatory",
+   "disposition": "excluded",
+   "reason": "no_anchor",
+   "n_sum": 2914734,
+   "item_count_sum": 0
+  },
+  {
+   "group": "regulatory-small",
+   "disposition": "excluded",
+   "reason": "alias_of_canonical",
+   "n_sum": 1832,
+   "item_count_sum": 0
+  },
+  {
+   "group": "regulatory-small",
+   "disposition": "excluded",
+   "reason": "out_of_recipe",
+   "n_sum": 1832,
+   "item_count_sum": 0
+  },
+  {
+   "group": "rfam",
+   "disposition": "excluded",
+   "reason": "no_anchor",
+   "n_sum": 10070931,
+   "item_count_sum": 0
+  },
+  {
+   "group": "rfam",
+   "disposition": "excluded",
+   "reason": "out_of_recipe",
+   "n_sum": 8491,
+   "item_count_sum": 0
+  },
+  {
+   "group": "rnacentral",
+   "disposition": "excluded",
+   "reason": "core_withheld:isolation_hold",
+   "n_sum": 2163,
+   "item_count_sum": 0
+  },
+  {
+   "group": "rnacentral",
+   "disposition": "item",
+   "reason": null,
+   "n_sum": 46208161,
+   "item_count_sum": 46208161
+  },
+  {
+   "group": "silva",
+   "disposition": "item",
+   "reason": null,
+   "n_sum": 605794,
+   "item_count_sum": 605794
+  }
+ ],
+ "patch": {
+  "tag": "main",
+  "exact_items_rna": 2163,
+  "exact_by_split_rna": {
+   "train": 2137,
+   "test": 16,
+   "dev": 10
+  },
+  "exact_gene_seq_items": 16,
+  "exact_gene_text_items": 1,
+  "gene_text_items": [
+   "ENSG00000127616"
+  ],
+  "gene_text_evidence": [
+   "sci:legacy/extended-cases#OPI:gene_name_to_cancer:75:input grams=2/2"
+  ],
+  "neighbor_events_by_channel_split": {
+   "nucleotide|dev": 5725,
+   "nucleotide|test": 5875,
+   "nucleotide|train": 1159302,
+   "text13|test": 1,
+   "text13|train": 175
+  },
+  "exact_events_by_channel": {
+   "text13": 1,
+   "nucleotide": 2179,
+   "seq_sha:beacon_gue:tseq": 16,
+   "seq_sha:beacon_gue:gseq": 16,
+   "seq_sha:beacon_gue": 2163
+  },
+  "protected_sets": "DeepSTARR val/test sha (81,756), BEACON/GUE sha (151,224), screen-v1 text13 / molecule / pdb / 32-mer neighbours"
+ },
+ "patch_gene_stats": {
+  "items": 16,
+  "bytes": 5819,
+  "chars": 5819,
+  "tokens": 2739,
+  "facet_total:annot": 16,
+  "facet_kept:annot": 16,
+  "facet_total:transcript": 16,
+  "facet_kept:transcript": 16,
+  "text13:PASS_SCOPED": 16,
+  "genes": 16,
+  "genes_in_gtf": 16,
+  "genes_fasta_only": 0,
+  "with_gseq": 16,
+  "with_tseq": 16,
+  "bad_dna": 0,
+  "noncontiguous_gtf_blocks": 0,
+  "bridge_genes_with_proteins": 0,
+  "chunks_used": 14,
+  "seconds": 41.4,
+  "top_hubs_candidates": [
+   [
+    2,
+    "ENSG00000283788"
+   ],
+   [
+    2,
+    "ENSG00000274309"
+   ],
+   [
+    2,
+    "ENSG00000252689"
+   ],
+   [
+    2,
+    "ENSG00000221783"
+   ],
+   [
+    2,
+    "ENSG00000221031"
+   ]
+  ]
+ },
+ "results": {
+  "compare_gene_rebuild.json": {
+   "a": "main",
+   "b": "rebuild",
+   "ignored_columns": [],
+   "compared": {
+    "rna_items": {
+     "files": 25,
+     "equal": 25,
+     "rows": 3188767,
+     "rows_differing": 0
+    },
+    "gene_items": {
+     "files": 1,
+     "equal": 1,
+     "rows": 86346,
+     "rows_differing": 0
+    },
+    "gene_facets": {
+     "files": 1,
+     "equal": 1,
+     "rows": 1375073,
+     "rows_differing": 0
+    },
+    "coverage": {
+     "files": 26,
+     "equal": 26,
+     "rows": 1488274,
+     "rows_differing": 0
+    }
+   },
+   "differences": [],
+   "b_stats_files_from_a_build": 26,
+   "b_build_seconds_sum": 1684.2,
+   "all_equal": true
+  },
+  "compare_gene_seedctl.json": {
+   "a": "main",
+   "b": "seedctl",
+   "ignored_columns": [
+    "build_seed"
+   ],
+   "compared": {
+    "rna_items": {
+     "files": 0,
+     "equal": 0,
+     "rows": 0,
+     "rows_differing": 0
+    },
+    "gene_items": {
+     "files": 1,
+     "equal": 0,
+     "rows": 86346,
+     "rows_differing": 2725
+    },
+    "gene_facets": {
+     "files": 1,
+     "equal": 0,
+     "rows": 1375073,
+     "rows_differing": 95417
+    },
+    "coverage": {
+     "files": 1,
+     "equal": 0,
+     "rows": 1488249,
+     "rows_differing": 0
+    }
+   },
+   "differences": [
+    {
+     "tree": "gene_items",
+     "file": "part-0.parquet",
+     "rows": 86346,
+     "rows_differing": 2725
+    },
+    {
+     "tree": "gene_facets",
+     "file": "part-0.parquet",
+     "rows": 1375073,
+     "rows_differing": 95417
+    },
+    {
+     "tree": "coverage",
+     "file": "gene-pack.parquet",
+     "rows": 1488249,
+     "rows_differing": 0
+    }
+   ],
+   "b_stats_files_from_a_build": 1,
+   "b_build_seconds_sum": 620.0,
+   "all_equal": false
+  },
+  "compare_rna_rebuild.json": {
+   "a": "main",
+   "b": "rebuild",
+   "ignored_columns": [
+    "build_seed",
+    "license_mode"
+   ],
+   "compared": {
+    "rna_items": {
+     "files": 25,
+     "equal": 25,
+     "rows": 3188767,
+     "rows_differing": 0
+    },
+    "gene_items": {
+     "files": 0,
+     "equal": 0,
+     "rows": 0,
+     "rows_differing": 0
+    },
+    "gene_facets": {
+     "files": 0,
+     "equal": 0,
+     "rows": 0,
+     "rows_differing": 0
+    },
+    "coverage": {
+     "files": 25,
+     "equal": 25,
+     "rows": 25,
+     "rows_differing": 0
+    }
+   },
+   "differences": [],
+   "b_stats_files_from_a_build": 25,
+   "b_build_seconds_sum": 1032.8,
+   "all_equal": true
+  },
+  "compare_rna_rebuild_noignore.json": {
+   "a": "main",
+   "b": "rebuild",
+   "ignored_columns": [],
+   "compared": {
+    "rna_items": {
+     "files": 25,
+     "equal": 25,
+     "rows": 3188767,
+     "rows_differing": 0
+    },
+    "gene_items": {
+     "files": 1,
+     "equal": 1,
+     "rows": 86346,
+     "rows_differing": 0
+    },
+    "gene_facets": {
+     "files": 1,
+     "equal": 1,
+     "rows": 1375073,
+     "rows_differing": 0
+    },
+    "coverage": {
+     "files": 26,
+     "equal": 26,
+     "rows": 1488274,
+     "rows_differing": 0
+    }
+   },
+   "differences": [],
+   "b_stats_files_from_a_build": 26,
+   "b_build_seconds_sum": 1684.2,
+   "all_equal": true
+  },
+  "final_screen_rna.json": {
+   "records_scanned": 46816118,
+   "registry": {
+    "deepstarr_valtest": 81756,
+    "beacon_gue": 151224
+   },
+   "exact_hits_all_records": 2163,
+   "held_by_patch": 2163,
+   "residual_exact_hits_not_held": 0,
+   "residual_examples": [],
+   "held_without_a_hit_in_this_scan": 0,
+   "hits_by_label_prefix": {
+    "BEACON/ncRNA": 1124,
+    "BEACON/SSP": 992,
+    "BEACON/CMP": 43,
+    "BEACON/Modif": 1,
+    "BEACON/CRI-Off": 1,
+    "BEACON/SSI": 1,
+    "BEACON/MRL": 1
+   },
+   "positive_control_deepstarr_via_reader": {
+    "n": 25,
+    "hit": 25,
+    "mutated_hit": 0
+   },
+   "seconds": 95.8
+  },
+  "replay_gene_main.json": {
+   "kind": "gene",
+   "tag": "main",
+   "n_sampled": 400,
+   "seed": 13,
+   "pass": 400,
+   "fail": 0,
+   "errors": 0,
+   "tamper": false,
+   "twice_equal": 400,
+   "sha_equal": 400,
+   "by_split": {
+    "train": 396,
+    "test": 2,
+    "dev": 2
+   },
+   "failures": []
+  },
+  "replay_gene_tamper.json": {
+   "kind": "gene",
+   "tag": "main",
+   "n_sampled": 10,
+   "seed": 13,
+   "pass": 0,
+   "fail": 10,
+   "errors": 0,
+   "tamper": true,
+   "twice_equal": 10,
+   "sha_equal": 0,
+   "by_split": {
+    "train": 9,
+    "dev": 1
+   },
+   "failures": [
+    {
+     "item_id": "B:ensembl_gene:ENSG00000132763",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 5.46,
+     "n_bytes": 15681
+    },
+    {
+     "item_id": "B:ensembl_gene:ENSG00000258736",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 1.03,
+     "n_bytes": 9649
+    },
+    {
+     "item_id": "B:ensembl_gene:ENSG00000262662",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.42,
+     "n_bytes": 2073
+    },
+    {
+     "item_id": "B:ensembl_gene:ENSG00000264084",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.27,
+     "n_bytes": 757
+    },
+    {
+     "item_id": "B:ensembl_gene:ENSG00000284345",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.08,
+     "n_bytes": 887
+    },
+    {
+     "item_id": "B:ensembl_gene:ENSG00000186960",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 6.92,
+     "n_bytes": 17016
+    },
+    {
+     "item_id": "B:ensembl_gene:ENSG00000289119",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.53,
+     "n_bytes": 2536
+    },
+    {
+     "item_id": "B:ensembl_gene:ENSG00000300185",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.77,
+     "n_bytes": 6891
+    },
+    {
+     "item_id": "B:ensembl_gene:ENSG00000171402",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 20.18,
+     "n_bytes": 10935
+    },
+    {
+     "item_id": "B:ensembl_gene:ENSG00000173821",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 41.11,
+     "n_bytes": 21310
+    }
+   ]
+  },
+  "replay_rna_main.json": {
+   "kind": "rna",
+   "tag": "main",
+   "n_sampled": 2000,
+   "seed": 7,
+   "pass": 2000,
+   "fail": 0,
+   "errors": 0,
+   "tamper": false,
+   "twice_equal": 2000,
+   "sha_equal": 2000,
+   "by_split": {
+    "train": 1985,
+    "test": 10,
+    "dev": 5
+   },
+   "failures": []
+  },
+  "replay_rna_tamper.json": {
+   "kind": "rna",
+   "tag": "main",
+   "n_sampled": 10,
+   "seed": 13,
+   "pass": 0,
+   "fail": 10,
+   "errors": 0,
+   "tamper": true,
+   "twice_equal": 10,
+   "sha_equal": 0,
+   "by_split": {
+    "train": 10
+   },
+   "failures": [
+    {
+     "item_id": "B:silva:AB597203.1.1774",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.44,
+     "n_bytes": 2093
+    },
+    {
+     "item_id": "B:silva:CP027207.135627.138573",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.09,
+     "n_bytes": 3192
+    },
+    {
+     "item_id": "B:silva:EU861941.1.1499",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.08,
+     "n_bytes": 1746
+    },
+    {
+     "item_id": "B:silva:FN421899.1.1362",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.08,
+     "n_bytes": 1608
+    },
+    {
+     "item_id": "B:silva:GU366045.1.1507",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.05,
+     "n_bytes": 1717
+    },
+    {
+     "item_id": "B:silva:KF063690.1.1349",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.06,
+     "n_bytes": 1599
+    },
+    {
+     "item_id": "B:silva:KF286044.1.1278",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.05,
+     "n_bytes": 1482
+    },
+    {
+     "item_id": "B:silva:KU341133.1.1463",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.04,
+     "n_bytes": 1699
+    },
+    {
+     "item_id": "B:silva:LPUQ01000202.72548.76281",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.08,
+     "n_bytes": 4043
+    },
+    {
+     "item_id": "B:silva:MF077159.1.1368",
+     "twice_equal": true,
+     "sha_equal": false,
+     "n_bytes_equal": true,
+     "seconds": 0.05,
+     "n_bytes": 1611
+    }
+   ]
+  },
+  "replay_silva_main.json": {
+   "kind": "rna",
+   "tag": "main",
+   "n_sampled": 200,
+   "seed": 11,
+   "pass": 200,
+   "fail": 0,
+   "errors": 0,
+   "tamper": false,
+   "twice_equal": 200,
+   "sha_equal": 200,
+   "by_split": {
+    "train": 199,
+    "dev": 1
+   },
+   "failures": []
+  },
+  "replay_smoke_gene.json": {
+   "kind": "gene",
+   "tag": "main",
+   "n_sampled": 6,
+   "seed": 7,
+   "pass": 6,
+   "fail": 0,
+   "errors": 0,
+   "tamper": false,
+   "twice_equal": 6,
+   "sha_equal": 6,
+   "by_split": {
+    "train": 6
+   },
+   "failures": []
+  },
+  "size_stats.json": {
+   "builder_counts": {
+    "rnacentral": {
+     "items": 46210324,
+     "bytes": 39896937966,
+     "chars": 39896937966,
+     "seq_chars": 37186400755,
+     "text13:PASS_SCOPED": 46210324,
+     "nucleotide:PASS_SCOPED": 45089415,
+     "nucleotide:HIT_NEIGHBOR": 1118746,
+     "truncated_display": 98898,
+     "hit:seq_sha:beacon_gue": 2163,
+     "nucleotide:HIT_EXACT": 2163,
+     "records": 46210324,
+     "seconds": 16046.999999999995,
+     "parts": 345
+    },
+    "silva-lsu": {
+     "items": 95286,
+     "bytes": 304096323,
+     "chars": 304096323,
+     "seq_chars": 279545413,
+     "text13:PASS_SCOPED": 95286,
+     "nucleotide:PASS_SCOPED": 80543,
+     "nucleotide:HIT_NEIGHBOR": 14743,
+     "records": 95286,
+     "seconds": 70.80000000000001,
+     "parts": 3
+    },
+    "silva-ssu": {
+     "items": 510508,
+     "bytes": 871400556,
+     "chars": 871400556,
+     "seq_chars": 747391099,
+     "text13:PASS_SCOPED": 510508,
+     "nucleotide:PASS_SCOPED": 509175,
+     "nucleotide:HIT_NEIGHBOR": 1333,
+     "records": 510508,
+     "seconds": 252.19999999999996,
+     "parts": 7
+    }
+   },
+   "rna_token_sample": {
+    "n": 46662,
+    "tokens_per_byte": 0.4972971792265079,
+    "se": 9.877436703758496e-05,
+    "sample_rule": "content_sha256[:8] mod 1000 == 0 (deterministic 0.1%)"
+   },
+   "rna_bytes_total": 41072434845,
+   "rna_tokens_estimate": 20425205992.383034,
+   "rna_tokens_estimate_se": 4056903.754507324,
+   "l1_records_dir_bytes": {
+    "rnacentral": 20816456739,
+    "silva-ssu": 322796447,
+    "silva-lsu": 95446147
+   },
+   "timings": {
+    "rnacentral": {
+     "records": 46210324,
+     "process_seconds_sum": 16047.0,
+     "records_per_process_second": 2879.7,
+     "parts": 345
+    },
+    "silva-lsu": {
+     "records": 95286,
+     "process_seconds_sum": 70.8,
+     "records_per_process_second": 1345.8,
+     "parts": 3
+    },
+    "silva-ssu": {
+     "records": 510508,
+     "process_seconds_sum": 252.2,
+     "records_per_process_second": 2024.2,
+     "parts": 7
+    }
+   }
+  }
+ },
+ "protected_registry": {
+  "deepstarr_files": [
+   [
+    "raw/deepstarr-zenodo-5502060/Sequences_Val.fa",
+    40570,
+    40570
+   ],
+   [
+    "raw/deepstarr-zenodo-5502060/Sequences_Test.fa",
+    41186,
+    41186
+   ]
+  ],
+  "deepstarr_records_read": 81756,
+  "deepstarr_distinct_sha": 81756,
+  "beacon_gue_distinct_sha": 151224,
+  "reviewer_list_for_comparison": "81,756 distinct deepstarr_valtest hashes in _review-t9-03/protected_hashes.json (not used as input)"
+ },
+ "screen_channel_counts_main": {
+  "text13": 46902464,
+  "nucleotide": 46902464,
+  "hit": 2163,
+  "facet_total": 1445709,
+  "facet_kept": 1375073
+ }
+}

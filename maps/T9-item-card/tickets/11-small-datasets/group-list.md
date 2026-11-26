@@ -1,0 +1,14 @@
+# T9-11 group list
+
+Records and bytes are from the L1 catalog and file sizes (`out/bytes_scan.log`; pcqm4mv2 from the v3 catalog). Overlap numbers are counts from the lookup of full RDKit InChIKeys against the PubChem pack keys, the ZINC20 key table and the T1-18 protected-molecule register (`resolve/stats.json` in the output dir `/nas/nas6/users/wzc/datasets/training-items-v1/t9-11-small-20261111/`). Licence column: L2 manifests say `license_id: unknown` for all six; T1-19 rows are HOLD "registered unknown" (quoted, not edited; none for pcqm4mv2); protein-epistasis has CC-BY-4.0 recorded in its L1 records (SOURCE_NOTES.md, zenodo metadata).
+
+| group | records | stored bytes | type | anchor | bridge | protected status (measured) | decision |
+|---|---:|---:|---|---|---|---|---|
+| lbdd | 3,522,714 | 2.54 GB | MOSES SMILES csv 1,936,962; 3D molblock+charges 1,585,751; LFS pointer 1 | full InChIKey (RDKit) | of 1,936,962 SMILES rows: 1,356,937 key in PubChem pack, 283,610 in ZINC items, 296,380 own (+29 same-key repeats), 6 protected, 0 unparsed | 6 rows protected (held) | **build** SMILES rows (own items for keys in neither pack, alias otherwise); 3D molblocks `out_of_recipe` |
+| MoleculeNet (source-42887feb0c12) | 763,520 | 0.09 GB | 15 csv tables, SMILES + labels | full InChIKey | as above | registered-protected rows 308 held; 10,061 aliased rows have protected keys (handled by the T9-05 patch); qm9.csv rows and rows sharing its molecules are built but flagged in a candidate table, hold-or-release open | **build** own items with labels (main segment 7,659 items; qm9-related 94,257 items in a patch segment, flagged) |
+| jglaser-binding-affinity | 3,673,458 (two copies) | 0.18 GB | protein-ligand pairs | ligand InChIKey + sequence | ligand: 931,237 of 977,540 distinct keys in PubChem pack | 451,149 of 1,836,729 rows have a protein sequence in the ProteinGym registry (64-bit prefix match) | **exclude** `out_of_recipe` (pair relation, no target facet); copy B identical to A in 1,836,729 of 1,836,729 rows |
+| open-alphaseq | 3,411,816 (two copies) | 0.17 GB | yeast display pair affinities | none (descriptions, sequences) | none | 0 sequence hits in the ProteinGym registry | **exclude** `out_of_recipe`; copies identical (1,705,908 of 1,705,908) |
+| protein-epistasis | 3,971,087 | 2.13 GB | mutation stability tables | WT_name/PDB id, no accession | none | 467,330 of 1,820,457 sequence rows hit the ProteinGym registry | **exclude** `out_of_recipe` (relation; partly protected) |
+| pcqm4mv2 | 3,378,606 | 1.03 GB | 3D conformer SDF | none in record; RDKit key from the mol block | sample n=30,000 (29,983 distinct keys): 55.0% in PubChem pack, 24.9% only in ZINC, 20.1% neither (about 6% without a connectivity-level PubChem match, reviewer n=4,000) | 0.1% protected (sample) | **exclude** `out_of_recipe` (3D facet) |
+
+Order of work: measure all, build the molecule groups (lbdd, MoleculeNet), check, write the Answer.

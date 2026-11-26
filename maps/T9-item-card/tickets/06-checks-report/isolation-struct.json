@@ -1,0 +1,61 @@
+{
+ "check": "isolation",
+ "line": "struct",
+ "held_counts": {
+  "ticket_answer": {
+   "hold_items": 1665,
+   "hold_split": {
+    "train": 1651,
+    "dev": 8,
+    "test": 6
+   },
+   "patch_items": 10296,
+   "patch_split": {
+    "train": 10177,
+    "dev": 64,
+    "test": 55
+   },
+   "final_bodies": 257681
+  },
+  "recomputed": {
+   "hold_items": 1665,
+   "hold_split": {
+    "train": 1651,
+    "dev": 8,
+    "test": 6
+   },
+   "patch_items": 10296,
+   "patch_split": {
+    "train": 10177,
+    "dev": 64,
+    "test": 55
+   },
+   "final_bodies": 257681
+  },
+  "equal": true
+ },
+ "protected_pdb_ids": {
+  "register": 1667,
+  "present_in_v1_items": 1665,
+  "final_bodies_with_protected_id": 0,
+  "all_present_ids_held": true
+ },
+ "secrets_screen": {
+  "n_bodies_screened": 2011,
+  "seed": 908508,
+  "hits_by_pattern": {},
+  "hit_item_ids": [],
+  "verdict": "PASS"
+ },
+ "sample": {
+  "rule": "random.Random(908508); bodies rebuilt from L1 with the builder's build_item, screened with screen-v1 text13/molecule/nucleotide/parent_pdb + exact sequence hashes",
+  "sampled": 2200,
+  "final_set_bodies_screened": 2011,
+  "exact_hits_in_final_bodies": 0,
+  "examples": [],
+  "neighbour_only_not_held": 15,
+  "body_hash_equal": 2011
+ },
+ "verdict": "PASS",
+ "seconds": 82.4
+}

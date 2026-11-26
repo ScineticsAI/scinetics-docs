@@ -1,0 +1,76 @@
+{
+  "status": "candidate_requires_new_user_authorization_and_RESOURCE_allocation",
+  "nodes": [
+    "h03",
+    "h04",
+    "h05",
+    "h06",
+    "h07",
+    "h08"
+  ],
+  "gpu_per_node": 8,
+  "cpu_per_node": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "ram_gib_per_node": 768,
+  "output_free_gib_required": 1024,
+  "total_gpu_hours_cap": 24,
+  "inclusive_seconds": 1800,
+  "clock": "single coordinator timestamp before first supervisor/GPU occupation; absolute deadline=timestamp+1800; all nodes and failures share it; no reset",
+  "purpose": "104->106 native save -> native48 resume106 ->108 save -> independent release",
+  "source_checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-12-migration-cpu-r1/world48/checkpoint-104",
+  "global_batch": 192,
+  "cursor_start": 23296,
+  "precision": "BF16",
+  "zero_stage": 3,
+  "microbatch": 4,
+  "gradient_accumulation": 1,
+  "no_optimizer_reset": true,
+  "known_measured_seconds": {
+    "load_restore_approx": 227,
+    "first_update": 195
+  },
+  "unknown_seconds": [
+    "second update",
+    "48-rank native save106",
+    "reload106",
+    "48-rank native save108"
+  ],
+  "feasibility": "30min completion not established; candidate is a bounded attempt, not guaranteed completion",
+  "time_policy": {
+    "cleanup": 30,
+    "save_reserve_each": 300,
+    "minimum_each_phase": 840,
+    "nccl_max_with_full1800": 90,
+    "phase1_end_offset": 930,
+    "phase1_save_trigger_offset": 630,
+    "phase2_end_offset": 1770,
+    "phase2_save_trigger_offset": 1470
+  },
+  "no_auto_retry": true,
+  "B0_B1": "separate authorization/budget; not included; no optimization claim",
+  "budget_decision": {
+    "prior_nominal_unused_gpu_hours": 17.37558136769286,
+    "prefer_reuse_unused_with_explicit_new_window": true,
+    "unused_at48_seconds": 1303.1686025769645,
+    "candidate_full_window_gpu_hours": 24,
+    "additional_gpu_hours_if_full1800_approved": 6.624418632307142,
+    "not_automatically_authorized": true,
+    "unused_only_window_rejected_by_candidate_minimum": true
+  }
+}

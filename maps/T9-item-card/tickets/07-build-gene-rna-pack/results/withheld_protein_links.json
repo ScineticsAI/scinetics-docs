@@ -1,0 +1,7 @@
+{
+ "withheld_seq_entries_in_protein_pack_patch": 43536,
+ "links": 3320,
+ "genes": 3279,
+ "merged_links": 2887,
+ "source": "prot-pack-s20261111/items/B/prot-pack-v2-nosec item ids joined to ensg-to-uniprot.parquet"
+}

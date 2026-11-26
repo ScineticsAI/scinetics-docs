@@ -1,0 +1,24 @@
+{
+  "status": "inputs_loaded",
+  "suite": "quick",
+  "catalog": "/nas/nas8/users/wzc/docs/assignment/tasks/B-20261123-01/inputs/benchmark",
+  "selected_tasks": [
+    "math_500"
+  ],
+  "evalscope_version": "1.13.0",
+  "evalscope_source": "/nas/nas8/users/wzc/code/scinetics-eval/evalscope/__init__.py",
+  "datasets": {
+    "math_500": "/nas/nas7/AI4AI/benchmarks/general-v1/prepared/quick-v1/math_500"
+  },
+  "input_counts": {
+    "math_500": 100
+  },
+  "model_identity": null,
+  "m92": null,
+  "protocol": {
+    "temperature": 0.0,
+    "max_tokens": 8192,
+    "seed": 42,
+    "concurrency": 4
+  }
+}

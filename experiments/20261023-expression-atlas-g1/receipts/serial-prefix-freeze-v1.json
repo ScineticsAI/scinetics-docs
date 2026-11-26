@@ -1,0 +1,114 @@
+{
+  "run_id": "expression-atlas-human-g1-full-v1",
+  "state": "USER_STOP",
+  "frozen_epoch": 1792762681.6878328,
+  "checkpoint": {
+    "completed_files": 13863,
+    "completed_bytes": 116263623841,
+    "files_size": 7722689,
+    "ids_size": 4678888330,
+    "ids_rows": 310858334,
+    "last_source_path": "raw/human-rna/expression-atlas-human/single_cell/E-CURD-114/E-CURD-114.aggregated_filtered_counts.decorated.mtx_rows",
+    "elapsed_seconds": 7020.285
+  },
+  "checkpoint_path": {
+    "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-v1/checkpoint.json",
+    "size_bytes": 315,
+    "sha256": "91dcb65cfd2bb6cfa04cedd2e494ba5476ab11eca90ad9ce8a90783623ac353f"
+  },
+  "outputs": {
+    "files.jsonl.gz": {
+      "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-v1/files.jsonl.gz",
+      "size_bytes": 7722689,
+      "sha256": "28d5d5310bcf7d9f46c81235262beec514f6e649da1a976f91ec58f54fb58252"
+    },
+    "native-ids.jsonl.gz": {
+      "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-v1/native-ids.jsonl.gz",
+      "size_bytes": 4678888330,
+      "sha256": "c9431e272a048842aefbbfd6ce0e44ff3a48b981060fa419294158e4cf0de41f"
+    }
+  },
+  "facts_count": 13863,
+  "error_receipts": [
+    {
+      "source_path": "raw/human-rna/expression-atlas-human/single_cell/E-ANND-2/E-ANND-2.project.h5ad",
+      "error": "AttributeError: 'Group' object has no attribute 'shape'",
+      "source_sha256": "422b9bdf00c31ee4bbc2a6d6fad83bb987fc486b5cb0b63ca3843b1123aa1d92"
+    },
+    {
+      "source_path": "raw/human-rna/expression-atlas-human/single_cell/E-ANND-3/E-ANND-3.project.h5ad",
+      "error": "AttributeError: 'Group' object has no attribute 'shape'",
+      "source_sha256": "107c4e4c4f6922548161e78ed042f4e8eac3bb5c108afc76bc05643f6f29afb8"
+    },
+    {
+      "source_path": "raw/human-rna/expression-atlas-human/single_cell/E-CURD-10/E-CURD-10.project.h5ad",
+      "error": "AttributeError: 'Group' object has no attribute 'shape'",
+      "source_sha256": "9d0c5da85bffebdb0ecac4e17dc6a3d5908dcb21186ea90c8b25041940672bf2"
+    },
+    {
+      "source_path": "raw/human-rna/expression-atlas-human/single_cell/E-CURD-11/E-CURD-11.project.h5ad",
+      "error": "AttributeError: 'Group' object has no attribute 'shape'",
+      "source_sha256": "743fd66a7cc0a64453b0a4aac0dc8818e24fa0b60074963bac69bf915e29b2f2"
+    },
+    {
+      "source_path": "raw/human-rna/expression-atlas-human/single_cell/E-CURD-112/E-CURD-112.project.h5ad",
+      "error": "AttributeError: 'Group' object has no attribute 'shape'",
+      "source_sha256": "a28e15b7dad9404515340709997b97c37c202ae982ab38efaebd602149368988"
+    }
+  ],
+  "runtime_artifacts": {
+    "active-progress.json": {
+      "at": 1792762665.9901063,
+      "completed_files_before_active": 0,
+      "completed_bytes_before_active": 0,
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-CURD-114/E-CURD-114.aggregated_filtered_counts.mtx.gz",
+      "active_records_read": 88000000,
+      "active_uncompressed_bytes_read": 0,
+      "elapsed_seconds": 7118.55
+    },
+    "latest-metrics.json": {
+      "at": 1792762643.7433298,
+      "pid": 3572883,
+      "application_metrics": {
+        "at": 1792762566.6617923,
+        "completed_files": 13860,
+        "total_files": 18354,
+        "completed_bytes": 116262481706,
+        "expected_bytes": 461222218544,
+        "accepted": 13855,
+        "review": 0,
+        "failed": 5,
+        "native_id_rows": 310711742,
+        "throughput_files_per_second": 1.975,
+        "throughput_source_bytes_per_second": 16563432.514,
+        "queue_remaining": 4494,
+        "current_file": "raw/human-rna/expression-atlas-human/single_cell/E-CURD-114/E-CURD-114.aggregated_counts.mtx.gz",
+        "unit": "source_files_and_bytes"
+      },
+      "free_output_bytes": 195363217408
+    },
+    "metrics.json": {
+      "at": 1792762566.6617923,
+      "completed_files": 13860,
+      "total_files": 18354,
+      "completed_bytes": 116262481706,
+      "expected_bytes": 461222218544,
+      "accepted": 13855,
+      "review": 0,
+      "failed": 5,
+      "native_id_rows": 310711742,
+      "throughput_files_per_second": 1.975,
+      "throughput_source_bytes_per_second": 16563432.514,
+      "queue_remaining": 4494,
+      "current_file": "raw/human-rna/expression-atlas-human/single_cell/E-CURD-114/E-CURD-114.aggregated_counts.mtx.gz",
+      "unit": "source_files_and_bytes"
+    }
+  },
+  "uncommitted_partials": [
+    {
+      "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-v1/.ids-13864.part.gz",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

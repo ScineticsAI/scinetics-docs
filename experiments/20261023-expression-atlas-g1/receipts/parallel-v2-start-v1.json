@@ -1,0 +1,164 @@
+{
+  "captured_utc": "2026-10-23T13:50:27.993630+00:00",
+  "runs": [
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s0",
+      "node": "node-16",
+      "state": "RUNNING",
+      "supervisor_pid": 3709569,
+      "task_pid": 3709719,
+      "cpu_cores_allocated": 4,
+      "shard_index": 0,
+      "shard_count": 2,
+      "metrics": {
+        "at": 1792763401.020558,
+        "pid": 3709719,
+        "application_metrics": {
+          "at": 1792763282.4326975,
+          "shard_index": 0,
+          "shard_count": 2,
+          "file_workers_per_shard": 4,
+          "completed_files": 7,
+          "total_files": 2247,
+          "completed_bytes": 45533580005,
+          "expected_bytes": 177373052825,
+          "states": {
+            "COMPLETE": 7
+          },
+          "native_id_rows": 1869453,
+          "queue_remaining": 2240,
+          "throughput_files_per_second": 0.638,
+          "throughput_source_bytes_per_second": 2054825007.847,
+          "unit": "source_files_and_bytes"
+        },
+        "free_output_bytes": 194244431872
+      },
+      "request_sha256": "91af3c8ffdb6cff570a64f3923993a6bb9b23f29ea46d8ab02e995dd72ea82c8"
+    },
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s1",
+      "node": "node-3",
+      "state": "RUNNING",
+      "supervisor_pid": 47860,
+      "task_pid": 48078,
+      "cpu_cores_allocated": 4,
+      "shard_index": 1,
+      "shard_count": 2,
+      "metrics": {
+        "at": 1792763401.7936838,
+        "pid": 48078,
+        "application_metrics": {
+          "at": 1792763282.9252954,
+          "shard_index": 1,
+          "shard_count": 2,
+          "file_workers_per_shard": 4,
+          "completed_files": 11,
+          "total_files": 2249,
+          "completed_bytes": 56436230797,
+          "expected_bytes": 177373052891,
+          "states": {
+            "COMPLETE": 11
+          },
+          "native_id_rows": 2495195,
+          "queue_remaining": 2238,
+          "throughput_files_per_second": 0.741,
+          "throughput_source_bytes_per_second": 1927422989.93,
+          "unit": "source_files_and_bytes"
+        },
+        "free_output_bytes": 194244509696
+      },
+      "request_sha256": "b7b09484f157af45ebe15657bd7d8e5f6a350bc9dac18345ba5305f60618daf2"
+    }
+  ],
+  "active_progress": [
+    {
+      "at": 1792763420.1662853,
+      "completed_files_before_active": 6,
+      "completed_bytes_before_active": 42314718292,
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-7407/E-MTAB-7407.aggregated_filtered_normalised_counts.mtx.gz",
+      "active_records_read": 130000000,
+      "active_uncompressed_bytes_read": 0,
+      "elapsed_seconds": 147.09,
+      "worker": "worker-3709778",
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s0"
+    },
+    {
+      "at": 1792763424.9241683,
+      "completed_files_before_active": 6,
+      "completed_bytes_before_active": 42314718292,
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-10283/E-MTAB-10283.aggregated_counts.mtx.gz",
+      "active_records_read": 138000000,
+      "active_uncompressed_bytes_read": 0,
+      "elapsed_seconds": 151.85,
+      "worker": "worker-3709777",
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s0"
+    },
+    {
+      "at": 1792763417.20971,
+      "completed_files_before_active": 6,
+      "completed_bytes_before_active": 42314718292,
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8142/E-MTAB-8142.aggregated_filtered_normalised_counts.mtx.gz",
+      "active_records_read": 131000000,
+      "active_uncompressed_bytes_read": 0,
+      "elapsed_seconds": 144.13,
+      "worker": "worker-3709775",
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s0"
+    },
+    {
+      "at": 1792763426.6364112,
+      "completed_files_before_active": 6,
+      "completed_bytes_before_active": 42314718292,
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8142/E-MTAB-8142.aggregated_filtered_counts.mtx.gz",
+      "active_records_read": 142000000,
+      "active_uncompressed_bytes_read": 0,
+      "elapsed_seconds": 153.56,
+      "worker": "worker-3709776",
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s0"
+    },
+    {
+      "at": 1792763419.5444677,
+      "completed_files_before_active": 10,
+      "completed_bytes_before_active": 53834176858,
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8142/E-MTAB-8142.aggregated_counts.mtx.gz",
+      "active_records_read": 84000000,
+      "active_uncompressed_bytes_read": 0,
+      "elapsed_seconds": 200.08,
+      "worker": "worker-48084",
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s1"
+    },
+    {
+      "at": 1792763424.550545,
+      "completed_files_before_active": 10,
+      "completed_bytes_before_active": 53834176858,
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-7407/E-MTAB-7407.aggregated_counts.mtx.gz",
+      "active_records_read": 85000000,
+      "active_uncompressed_bytes_read": 0,
+      "elapsed_seconds": 205.08,
+      "worker": "worker-48085",
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s1"
+    },
+    {
+      "at": 1792763420.449756,
+      "completed_files_before_active": 10,
+      "completed_bytes_before_active": 53834176858,
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-HCAD-4/E-HCAD-4.aggregated_filtered_normalised_counts.mtx.gz",
+      "active_records_read": 79000000,
+      "active_uncompressed_bytes_read": 0,
+      "elapsed_seconds": 200.98,
+      "worker": "worker-48086",
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s1"
+    },
+    {
+      "at": 1792763419.8878932,
+      "completed_files_before_active": 10,
+      "completed_bytes_before_active": 53834176858,
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-HCAD-4/E-HCAD-4.aggregated_counts.mtx.gz",
+      "active_records_read": 80000000,
+      "active_uncompressed_bytes_read": 0,
+      "elapsed_seconds": 200.42,
+      "worker": "worker-48087",
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s1"
+    }
+  ],
+  "note": "Status CLI emitted supervisor_alive=false warning; direct SSH ps at capture verified both runner supervisors and all 8 parser children alive. Latest app metrics are stale versus per-worker progress JSON. File checkpoint counters below must be treated separately from in-flight rows."
+}

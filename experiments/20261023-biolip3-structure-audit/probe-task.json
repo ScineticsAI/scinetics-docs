@@ -1,0 +1,34 @@
+{
+  "name": "biolip3-structure-audit-readability",
+  "kind": "cpu",
+  "authorized_nodes": [
+    "pro5000-1",
+    "pro5000-2",
+    "pro5000-3",
+    "pro5000-4"
+  ],
+  "inputs": [
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files"
+    },
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas8/users/wzc/docs"
+    },
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas7/AI4AI/experiments/20261023_afdb_47proteomes_v1/input-inventory.jsonl",
+      "sha256": "0bbd68b1c5a7c4a9eba404c4cad8b38e989cdf0c426d1d9cc36b09cc1f99a2fe"
+    }
+  ],
+  "gpus_per_worker": 0,
+  "min_cpu_cores": 1,
+  "max_cpu_cores": 1,
+  "memory_gib": 2,
+  "output_mount": "/nas/nas8",
+  "output_reserve_gib": 10,
+  "estimated_output_gib": 0,
+  "workers": 1,
+  "shardable": false
+}

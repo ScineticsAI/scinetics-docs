@@ -1,0 +1,35 @@
+{
+ "pairs": 6328128,
+ "pack_pairs": 6328128,
+ "pairs_disagreeing_with_pack_pairs_table": 0,
+ "chem_class": [
+  [
+   "E1",
+   "extended",
+   124228
+  ],
+  [
+   "E1",
+   "strict",
+   6173590
+  ],
+  [
+   "E2",
+   "extended",
+   131
+  ],
+  [
+   "E2",
+   "strict",
+   30179
+  ]
+ ],
+ "primary": {
+  "pairs": 6173590,
+  "compounds": 68052,
+  "shown_lines": 1501257,
+  "rows_behind_shown_pairs": 1501410,
+  "rows_behind_all_pairs": 6174420
+ },
+ "seconds": 20
+}

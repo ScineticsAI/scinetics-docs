@@ -1,0 +1,17 @@
+{
+  "status": "FROZEN_BY_USER",
+  "decision_bus": 4453,
+  "effective_at": "2026-11-21T15:57:31.117492+00:00",
+  "scope": "Scinetics new CPU/GPU allocations, training/evaluation/data construction and backup/migration dispatch; user-facing intranet services and read-only monitoring retained",
+  "resource_owner_session": "01a1e9ac-3620-7c33-9140-7290c7cd319a",
+  "resume_condition": "New explicit user decision after code review/refactor",
+  "business_jobs": "Original DATA/TRAIN owners preserve and safely stop or finish existing jobs",
+  "read_only_panel": "keep",
+  "storage_and_intranet_human_services": "keep pending user scope answer",
+  "new_allocation_enabled": false,
+  "resource_owner_stopped_business_processes": false,
+  "timers_disabled": 21,
+  "old_team_watch_pid_stopped": 753181,
+  "read_only_sampler_pid": 119438,
+  "report": "scratch/infra/resource-intake-20261121/freeze-status-20261122.md"
+}

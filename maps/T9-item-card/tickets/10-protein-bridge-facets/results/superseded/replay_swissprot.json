@@ -1,0 +1,15 @@
+{
+ "sampled": 100,
+ "ok": 99,
+ "bad": [
+  "B:uniprot:Q9SE37"
+ ],
+ "frag_checked": 2468,
+ "frag_bad": 4,
+ "by_dataset": {
+  "uniprot-swiss-prot": [
+   100,
+   99
+  ]
+ }
+}

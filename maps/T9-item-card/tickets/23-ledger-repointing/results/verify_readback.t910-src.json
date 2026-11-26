@@ -1,0 +1,11 @@
+{
+ "check": "t910-src",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 20261112,
+ "n": 1984,
+ "locate_unit_equal": 1064,
+ "locate_unit_is_packed_into_canonical": 920,
+ "unit_ok": 1984,
+ "digest_equal": 1984,
+ "first_problems": []
+}

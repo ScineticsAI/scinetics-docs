@@ -1,0 +1,13 @@
+{
+ "source": "/nas/nas3/users/wzc/datasets/uniprot-idmapping/raw/2026_03/idmapping_selected.tab.gz",
+ "source_sha256_pinned": "d1f524932f715e35a0c056d4df24cd001368ff3ce0f747e6eaec812f940f07ec",
+ "distinct_string_ids_in_hc700_rows": 4680482,
+ "idmapping_identifier_rows": 90877953,
+ "pairs": 350303,
+ "string_ids_with_any_pair": 349479,
+ "pairs_taxid_agree": 329385,
+ "string_ids_with_taxid_agree_pair": 328564,
+ "seconds": 295.75434732437134,
+ "rule": "exact identifier equality (version stripped on UniProt side) + taxid equality; non-agreeing taxid rows kept with taxid_agree=false and never merged",
+ "code_sha256": "b8a2eff449fde9ca4270db11bdf220cecfb94f330bb96f7ab4fe4064a0e1cad5"
+}

@@ -1,0 +1,37 @@
+{
+ "go": {
+  "n": 400,
+  "match": 400,
+  "mismatch": 0,
+  "examples": []
+ },
+ "interpro": {
+  "n": 400,
+  "match": 400,
+  "mismatch": 0,
+  "xml_db_xref_list_equals_payload": 400,
+  "xml_rel_ref_list_equals_payload": 400,
+  "examples": []
+ },
+ "interpro_all_abstracts": {
+  "compared": 54540,
+  "differ": 0
+ },
+ "pfam": {
+  "n": 400,
+  "match": 400,
+  "mismatch": 0,
+  "examples": []
+ },
+ "pc_annotation": {
+  "n": 400,
+  "match": 400,
+  "mismatch": 0,
+  "examples": []
+ },
+ "_basis": {
+  "seed": 20261112,
+  "n_per_source": 400,
+  "sample_rule": "smallest sha256(seed|replay|item_id)"
+ }
+}

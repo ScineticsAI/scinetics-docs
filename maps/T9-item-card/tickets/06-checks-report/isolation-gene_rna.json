@@ -1,0 +1,41 @@
+{
+ "check": "isolation",
+ "line": "gene_rna",
+ "held_counts": {
+  "ticket_answer": {
+   "rna_items": 2163,
+   "rna_split": {
+    "train": 2137,
+    "dev": 10,
+    "test": 16
+   },
+   "gene_seq_rerendered": 16,
+   "gene_text_dropped_items": 1
+  },
+  "recomputed": {
+   "rna_items": 2163,
+   "rna_split": {
+    "train": 2137,
+    "test": 16,
+    "dev": 10
+   },
+   "gene_seq_rerendered": 16,
+   "gene_text_dropped_items": 1
+  },
+  "equal": true
+ },
+ "sample": {
+  "rule": "random.Random(908407) over 355 L1 record parts of RNAcentral+SILVA, 15% of parts",
+  "parts": 53,
+  "records": 6885489,
+  "exact_registry_hits": 302,
+  "hits_not_in_hold": 0,
+  "examples": [],
+  "by_registry": {
+   "beacon_gue": 302
+  }
+ },
+ "not_rechecked": "gene pack: no fresh sequence/text rescan (only the hold counts above); neighbour hits (1,170,902 RNA/SILVA/gene events per T9-07) are counted by the builder, not held",
+ "verdict": "PASS",
+ "seconds": 85.3
+}

@@ -1,0 +1,13 @@
+{
+ "items_compared": 26293,
+ "items_differing": 56,
+ "cause": {
+  "entity/ligand/uniprot/literature cap applied (seed-dependent selection)": 56
+ },
+ "capped_kinds": {
+  "uniprot": 55,
+  "literature": 1,
+  "entity": 1
+ },
+ "unexplained_examples": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "expression-atlas-three-gzip-member-parallel-audit-v1",
+  "inputs": [
+    {
+      "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-v1/native-ids.jsonl.gz",
+      "compressed_bytes": 4678888330,
+      "compressed_sha256": "c9431e272a048842aefbbfd6ce0e44ff3a48b981060fa419294158e4cf0de41f",
+      "uncompressed_bytes": 116125342048,
+      "newline_rows": 310858334,
+      "gzip_members": 13863,
+      "all_members_crc_eof_pass": true
+    },
+    {
+      "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-00/native-ids.jsonl.gz",
+      "compressed_bytes": 1142723421,
+      "compressed_sha256": "8fc41093f183eada2d0e0af971b0018b4e0e4574b882e002ad74edb294074788",
+      "uncompressed_bytes": 25598705178,
+      "newline_rows": 65478948,
+      "gzip_members": 2247,
+      "all_members_crc_eof_pass": true
+    },
+    {
+      "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-01/native-ids.jsonl.gz",
+      "compressed_bytes": 1203843505,
+      "compressed_sha256": "fa7ef228abe7d7176abb07b69fd536de4c5627266855de7dc88e91d314619f81",
+      "uncompressed_bytes": 26079018341,
+      "newline_rows": 66038841,
+      "gzip_members": 2249,
+      "all_members_crc_eof_pass": true
+    }
+  ],
+  "compressed_bytes_sum": 7025455256,
+  "merged_output_compressed_bytes": 7025455256,
+  "newline_rows_sum": 442376123,
+  "expected_rows_from_final_summary": 442376123,
+  "output_sha_from_final_summary": "37dde04badc7013ac1ad503acf3a5028f4419f858a0199c3bf7bba781d864e92",
+  "all_member_eof_crc_pass": true,
+  "pass": true,
+  "elapsed_seconds": 313.091,
+  "parallelism": "3 separate gzip input files; no byte-range splitting"
+}

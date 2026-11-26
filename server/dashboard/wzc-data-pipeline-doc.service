@@ -1,0 +1,8 @@
+[Unit]
+Description=Refresh wzc data pipeline Markdown from run receipts
+
+[Service]
+Type=oneshot
+User=wzc
+ExecStart=/usr/bin/python3 /nas/nas8/users/wzc/docs/scripts/update_data_pipeline_md.py
+ExecStartPost=/usr/bin/python3 /nas/nas8/users/wzc/docs/scripts/sync_open_docs.py --apply

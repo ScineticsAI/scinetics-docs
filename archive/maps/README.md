@@ -1,0 +1,73 @@
+# 已关闭的旧 map
+
+2026-11-20 之前关闭的 69 个 map，从 `maps/` 移来，内容原样保留。它们不再维护；其他旧 map、任务书证据和登记表里仍写着 `maps/<id>/` 的旧路径，需要时把 `maps/` 换成 `archive/maps/`。现行状态看 [STATUS.md](../../STATUS.md) 与各层登记表。
+
+- [T1-l3-first-release](T1-l3-first-release/map.md)（2026-11-11）：训练池级（L3）首次交付。冻结发布 sel-v2-20261111T0320Z-r6：74 段、615,037,754 行，准入 train 141.26B token（超 50B 线 91.26B），15 项检查全过，三轮独立复审，验收结论 ACCEPT_WITH_HOLDS（保留项见 ACCEPTANCE 记录）
+- [T2-l1-all-v3](T2-l1-all-v3/map.md)（2026-11-19）：数据底座：L1 交付、统一树与外传备份。用户 2026-11-19 决定把数据线收进唯一盘点票：L1 全量 v3 的状态与去向改由 T72-01 维护；原 38 张票归档保留证据，未完项不再独立调度。
+- [T3-l4-ntp](T3-l4-ntp/map.md)（2026-11-11）：L4 初版（仅 NTP）导出流程。L4 NTP 导出流程已建好并验证：998,278,438 token 单池临时配比样本同种子两次 129/129 文件逐字节一致，T-14/T-15 PASS，复审通过；多池混合与对话渲染、全量导出未做
+- [T4-l3-labeling-handoff](T4-l3-labeling-handoff/map.md)（2026-11-17）：L3 打标与分层任务书包（交实习生）。历史任务书包已交付；2026-11-17归档旧执行建议与过期阻塞，当前文献交付承接T51-09/CPT接口T40。不是打标或CPT/SFT生产完成。
+- [T5-storage-inventory](T5-storage-inventory/map.md)（2026-11-11）：存储盘点（nas8 优先，n01 与 p01 两边）。两池 nas8 只读盘点完成：n01 候选 78 个可排名目录 3.87 TB（另 2.08 TB 受保护），p01 127 个 3.28 TB；p01 caiqingran 1.197 TB 为最大单项，未找到引用，待人决定是否询问属主
+- [T6-nas8-cleanup](T6-nas8-cleanup/map.md)（2026-11-12）：nas8 清理（仅 wzc 自己的数据，逐项批准）。7/7 ticket resolved；[清空候选](../../archive/experiments/maps/T6-nas8-cleanup/tickets/05-empty-trash/ticket.md)释放 266.13 GB（df 差）；[重复副本](../../archive/experiments/maps/T6-nas8-cleanup/tickets/07-trash-dup-rows-8-9/ticket.md)22.30 GB 仅入 trash、尚未释放；UNSURE 203.24 GB 按用户决定保留，跳过的 5.35 GB 不计为已删。
+- [T7-eval-task-contract](T7-eval-task-contract/map.md)（2026-11-11）：整改对账与评测/任务契约（W0+W1）。对账表 W0–W7：已验 0 / 待验 6 / 缺失 2（W5 W6）；首轮端点契约 GUE（仅 DNA）+ MMLU-Pro，评分对象 v0 SFT 2B/9B 仅验证接口；FoldBench 与 NTP 开发集未就绪。
+- [T8-lifecycle-policy](T8-lifecycle-policy/map.md)（2026-11-11）：撤回、属性失效与策略锁定（W4）。第一版的一条硬检查（整体撤回不因取最新 ADMIT 复活，T-18）已批并写入两页合同；门禁与资格检查代码在 ops/lifecycle_v1，仅验证于夹具和 R6 的 282,719/615,037,754 行子集（无事件）；未接入发布检查器和构建流程；其余规则仅报告，T-19 与 T-09/10/11/13 扩展推迟
+- [T9-item-card](T9-item-card/map.md)（2026-11-19）：benchmark 驱动的 L3 条目库与 L4 阶段1候选。用户决定退役 T9，历史交付与数据依赖原位归档，未完成任务搁置。
+- [T10-l4-stage1-candidate](T10-l4-stage1-candidate/map.md)（2026-11-15）：L4 阶段1候选（已并入T9）。10B p2与100B p3已交付；L3/L4统一归T9，p4未完成范围交蛋白desk。
+- [T11-storage-inventory-all](T11-storage-inventory-all/map.md)（2026-11-12）：全盘存储盘点（L1、当前 L3 结果、raw 优先）。只读盘点完成：L1 v2 侧 5,365 GB（NAS4-supplemental+FineFineWeb 约 70%）；L3 约 0.68 TB（nas3）；raw 1.96 TiB；H100 33.3 TB / Pro5000 22.1 TB（item 级，多为他人数据）；Pro5000 内重复估计约 587 GB；冗余清单 9 行建议复核，均非删除结论。
+- [T12-hostname-rename](T12-hostname-rename/map.md)（2026-11-12）：统一主机名（p01 / n01 / h01）。4/4 ticket resolved；[16 台主机改名](../../archive/experiments/maps/T12-hostname-rename/tickets/03-rollout-all-nodes/ticket.md)完成并保留旧名与回退，[执行器监视器修复](../../archive/experiments/maps/T12-hostname-rename/tickets/04-fix-executor-watcher/ticket.md)独立复核通过。
+- [T13-docs-names-and-gateway](T13-docs-names-and-gateway/map.md)（2026-11-12）：docs 仓库更新：新主机名 + 中转站文档。docs 当前设计页已换新主机名（历史页未动）；server/gateway/ 成为中转站唯一正本；带日期段落移入 server/reports/；0918 面板入口收到内网；均经独立复核，余下小问题见 Not yet specified
+- [T14-sci-fm-survey](T14-sci-fm-survey/map.md)（2026-11-16）：科学基础模型综述（历史参考，已退出主调度）。综述与训练方法证据保留；训练方法归 T17，benchmark/目标输入归 T9，下载与 L1 接入归 T2。本图不再派工。
+- [T15-data-site-restructure](T15-data-site-restructure/map.md)（2026-11-13）：data.scinetics.ai 文档重构：保留配图，强化 L1–L4 各层之间的联系和每个概念在框架中的位置。9/9 ticket resolved；文档与前端契约统一、配图保留及进度可视化已交付；[定时盘点与 preview-g](../../archive/experiments/maps/T15-data-site-restructure/tickets/09-scheduled-inventory/ticket.md)检查通过，小时与每日 timer 已启用，desk 记录已切换 preview-g。
+- [T16-training-framework-stable](T16-training-framework-stable/map.md)（2026-11-15）：稳定最新的训练框架并给出稳定版本介绍。稳定提交 origin/main 35f9646 已钉住，介绍页已写；门槛只部分重跑：0.8B BF16/FP8 各 10 步 PASS（终点 loss 相对差 0.303%）、221 文件一致 PASS；CPU 测试因系统 Python 缺 numpy/torch 记 FAIL（11 errors），恢复、导出、2B 未重跑。训练框架此后以 1114（commit 4acdcc9，见 T28-05）为准，35f9646 上不再补测。
+- [T17-multimodal-tokenizer-in-scinetics](T17-multimodal-tokenizer-in-scinetics/map.md)（2026-11-19）：训练框架与 tokenizer：scinetics 训练代码、stage-1 训练配方（含回放配比）与多模态 tokenizer/编码头。用户依 bus3045/3048 退役本图派发。未验收票保留历史状态，h05 9B 后依 bus3056 停于第 8 步并释放。
+- [T18-protein-understanding-brief](T18-protein-understanding-brief/map.md)（2026-11-13）：蛋白序列、结构与功能：benchmark反推训练条目任务书。蛋白五条能力的简报已交付，见 [任务书](../../archive/experiments/maps/T18-protein-understanding-brief/tickets/02-capability-items/brief-draft.md)；成果已被 [T24](../T24-l2-bridge-item-contract/map.md) 引用，后续覆盖与缺口由 T24 承接，未宣称训练就绪。
+- [T19-dna-rna-understanding-brief](T19-dna-rna-understanding-brief/map.md)（2026-11-13）：DNA与RNA（分轨）：benchmark反推训练条目任务书。DNA/RNA 四能力简报已交付，见 [任务书](../../archive/experiments/maps/T19-dna-rna-understanding-brief/tickets/02-capability-item-brief/brief-draft.md)；成果已被 [T24](../T24-l2-bridge-item-contract/map.md) 引用，后续覆盖与缺口由 T24 承接，scorer 未运行。
+- [T20-molecule-reaction-understanding-brief](T20-molecule-reaction-understanding-brief/map.md)（2026-11-13）：小分子与反应（分轨）：benchmark反推训练条目任务书。分子与反应四端点简报及分子 3D 调研已交付，见 [任务书](../../archive/experiments/maps/T20-molecule-reaction-understanding-brief/tickets/02-capability-item-brief/brief.md)与[3D 报告](../../archive/experiments/maps/T20-molecule-reaction-understanding-brief/tickets/03-molecule-3d-benchmarks/report.md)；成果已被 [T24](../T24-l2-bridge-item-contract/map.md) 引用，后续缺口由 T24 承接，非生产准入完成。
+- [T21-cell-understanding-brief](T21-cell-understanding-brief/map.md)（2026-11-13）：细胞与组学：benchmark反推训练条目任务书。未核；交付物路径 maps/T21-cell-understanding-brief/tickets/01-benchmark-contract/{brief-draft.md,report.md}；ticket 无 Answer，缺最终结论与验收/复审通过记录，用户已决定暂不考虑该方向。
+- [T22-materials-understanding-brief](T22-materials-understanding-brief/map.md)（2026-11-13）：材料：benchmark反推训练条目任务书。未核；交付物路径 maps/T22-materials-understanding-brief/tickets/01-benchmark-contract/{brief-draft.md,report.md}；ticket 无 Answer，缺最终结论与验收/复审通过记录，用户已决定暂不考虑该方向。
+- [T23-crossmodal-understanding-brief](T23-crossmodal-understanding-brief/map.md)（2026-11-13）：跨模态与证据约束科学推理：benchmark反推训练条目任务书。跨模态与证据推理六项能力简报已交付，见 [任务书](../../archive/experiments/maps/T23-crossmodal-understanding-brief/tickets/02-capability-items/brief-draft.md)；成果已被 [T24](../T24-l2-bridge-item-contract/map.md) 引用，后续覆盖与缺口由 T24 承接，未新增训练条目或评分。
+- [T24-l2-bridge-item-contract](T24-l2-bridge-item-contract/map.md)（2026-11-15）：L2跨源桥与训练条目共享契约：benchmark反推训练条目任务书。核心 benchmark 表 51 行、覆盖矩阵、逐缺口补法与六模态 CPT/SFT 小样（666+666）已交付，7/7 票 resolved、独立审阅通过；精确任务缺口转 T26-01，数据构造转 T29。
+- [T25-l1-l4-tree-and-offsite-backup](T25-l1-l4-tree-and-offsite-backup/map.md)（2026-11-15）：L1–L4 统一树与外传备份（已并入数据底座）。用户批准并入 T2；归并关闭，不代表传输与验证终点全部完成。
+- [T26-l4-stage2-sft-pool](T26-l4-stage2-sft-pool/map.md)（2026-11-15）：L4 阶段 2（SFT）训练池候选。merged into T29；T26-01由T29-05接续，历史小样保留，训练池未宣称完成
+- [T27-unify-internal-docs-site](T27-unify-internal-docs-site/map.md)（2026-11-14）：内部文档统一到 data.scinetics.ai：docs 正本只经这一个站展示，下架 cluster 站的文档路由与 open_docs。用户决定关闭;未完成项不再调度;文档重组由数据desk直接做。
+- [T28-grad-clip-h01](T28-grad-clip-h01/map.md)（2026-11-15）：h01 集群 10B 训练梯度裁剪排查（已并入训练框架与 tokenizer）。用户 2026-11-15 决定（bus #571）并入 T17「训练框架与 tokenizer」；归并关闭，不代表裁剪原因已查清。原终点成为 T17 终点 B(i)。
+- [T29-benchmark-data-build](T29-benchmark-data-build/map.md)（2026-11-16）：核心 benchmark 的 CPT/SFT 候选构造与缺口交接（已并入 T9）。原候选构造、缺口验收和交接范围并入 T9；本目录只保留历史票据与证据。
+- [T30-saprot-protein3d-head](T30-saprot-protein3d-head/map.md)（2026-11-19）：把 SaProt-650M 接入 scinetics 作为蛋白 3D 理解头，调试通过后合入 main。用户 2026-11-19 决定收掉：SaProt 蛋白 3D 的交付已由 T69 的逐残基 sidecar 与 T65-08/T65-10 的 ContinuousStream 消费承接，本图无独立去向。
+- [T31-pdb-verifiable-spatial-tasks](T31-pdb-verifiable-spatial-tasks/map.md)（2026-11-19）：能否从现有 PDB 加工出带残基定位、答案可程序核验、且真正需要 3D 的蛋白结构理解训练与评测数据？。用户 2026-11-19 决定收掉：PDB 可核验空间任务不属于 1119/1120 两条主线；三池扫描确认无真活执行器作业。结构输入与残基可核验性的现行做法由 T69 的逐残基 sidecar 与 T65-08/T65-10 的 ContinuousStream 消费承接。
+- [T32-replay-mix-2b-9b](T32-replay-mix-2b-9b/map.md)（2026-11-17）：新配方继续训练中，通用回放的份额与调度对通用遗忘和科学收益的影响（2B 筛选，9B 确认）。用户授权归档/取消旧回放分支；2B筛查保留，9B主指标缺测，04未启动；非科学成功闭环
+- [T33-dna-rna-inventory](T33-dna-rna-inventory/map.md)（2026-11-16）：DNA 和 RNA 在 L1、L3、L4 各有多少数据，哪些来源没有进 L1？。旧盘点归并收口；已有Answer和盘点原件保留，后继库存由T46及DNA/RNA desk接续，未核项不称完成。
+- [T34-protein-l1-closure](T34-protein-l1-closure/map.md)（2026-11-17）：蛋白 L1 新标准闭合与可消费性。归并关闭、未完项已转交T52既有来源票；不代表原目标全部完成，历史证据保留。
+- [T35-protein-biomatrix-protocol](T35-protein-biomatrix-protocol/map.md)（2026-11-17）：BioMatrix 蛋白任务协议与输入覆盖闭合。归并关闭、未完项已转交T55既有来源/构造/交付票；不代表原目标全部完成，历史证据保留。
+- [T36-protein-sft-l3-intake](T36-protein-sft-l3-intake/map.md)（2026-11-17）：蛋白 SFT 资产盘点与 L3 条目交接。归并关闭、未完项已转交T55既有来源/构造/交付票；不代表原目标全部完成，历史证据保留。
+- [T37-dna-9b-training-delivery](T37-dna-9b-training-delivery/map.md)（2026-11-16）：DNA真实序列构造与9B四节点训练交付。已交付3535篇完整DNA文档、1757402674 tokens和930分片，TRAIN #1393确认接收；训练运行归TRAIN。
+- [T38-molecule-adt-9b-training-delivery](T38-molecule-adt-9b-training-delivery/map.md)（2026-11-17）：小分子2D与ADT特征构造及9B四节点训练交付。2D delivered: 1,273,484 docs / 200,000,015 EOS-inclusive u32 tokens in two immutable buckets; ADT/9B consumption residual transferred to TRAIN T42-02/T42-12, with no MOL live job.
+- [T39-existing-sft-task-intake](T39-existing-sft-task-intake/map.md)（2026-11-17）：现有 SFT 按能力任务拆分与 L3 接入。5/5票resolved；18900448条非蛋白SFT完成L3/L4，408941条3D固定引用已交；编码接入由T51、结构接口由PROT/TRAIN接续，不再派工。
+- [T40-multiview-cpt-diagnosis](T40-multiview-cpt-diagnosis/map.md)（2026-11-19）：BioMatrix 多视图 CPT 诊断与 L3 关联配方设计。用户 2026-11-19 决定收掉：1120 CPT 已由 T68 交付并被 TRAIN consumed，多视图诊断无独立去向；状态并入 T72-01。
+- [T41-protein-encoder-comparison](T41-protein-encoder-comparison/map.md)（2026-11-17）：SaProt与GCP蛋白理解对照。归并关闭，非全部旧目标完成；蛋白冻结EC读出及验证集配对/置换完成；未证明完整BioMatrix或泛化架构优越，接口残项转T17-11。
+- [T42-dna-molecule-9b-execution](T42-dna-molecule-9b-execution/map.md)（2026-11-17）：DNA与ADT小分子9B持续训练执行。归并关闭，非全部旧目标完成；历史DNA5570步/分子3019步按时限收尾；分子对照未建立稳定MolStructTok优势；后续执行转T17，评测转T50。
+- [T43-protein-benchmark-rule-sft](T43-protein-benchmark-rule-sft/map.md)（2026-11-17）：蛋白 benchmark 驱动的规则 SFT 构造。归并关闭、未完项已转交T55既有来源/构造/交付票；不代表原目标全部完成，历史证据保留。
+- [T44-molecule-benchmark-rule-sft](T44-molecule-benchmark-rule-sft/map.md)（2026-11-19）：分子及相互作用 benchmark 驱动的规则 SFT 构造。用户 2026-11-19 决定收掉：分子规则 SFT 产出已进 1119 r14，状态并入 T72-01。
+- [T45-other-modalities-rule-sft](T45-other-modalities-rule-sft/map.md)（2026-11-17）：核酸与其他模态 benchmark 驱动的规则 SFT 构造。历史图归档：15/15 tickets resolved；R02.mrl 76,319 条 RNA L4 与 CRI-Off train-only 14,223 条 L3/L4 已交付，保留原生标签与测试用途边界，未启动训练。剩余输入缺口与单行游标修复由 T51-07 承接；归档不等同于科学成功。
+- [T46-data-capability-inventory-20261117](T46-data-capability-inventory-20261117/map.md)（2026-11-17）：1117 数据库存与benchmark能力覆盖盘点。9票及最终合并复核通过；264目标视图，核心51构造33完整18部分，编码9完整11部分31未知，消费2部分49未知。
+- [T47-replay-construction-plan-20261117](T47-replay-construction-plan-20261117/map.md)（2026-11-17）：1117 夜间五图交付复盘与回放构造方案。五图复盘24行交付表、知识数学18配方、指令文本4配方及综合方案均三轴PASS；数据与消费/效果边界明确，未运行新生产。
+- [T48-protein-capability-coverage-20261117](T48-protein-capability-coverage-20261117/map.md)（2026-11-18）：Protein capability coverage execution。旧文本覆盖与扩词表编码阶段归档；15片3009742条历史交付保留，其余结构/原版tokenizer消费交当前owner，不代表全能力覆盖完成。
+- [T49-three-pool-storage](T49-three-pool-storage/map.md)（2026-11-17）：N/H/P 三池存储互联。16节点、16活动账号共512跨池入口读写通过；99源ACL和165旧挂载保持；yzm保留既有禁用。
+- [T50-sglang-model-benchmarks](T50-sglang-model-benchmarks/map.md)（2026-11-19）：最新模型 SGLang 全可用GPU评测。用户 2026-11-19 决定收掉：sglang 模型 benchmark 与 1117 checkpoint-781 评测不属于当前两条主线；三池扫描确认无真活作业。
+- [T51-sft-eval-l4-delivery-20261117](T51-sft-eval-l4-delivery-20261117/map.md)（2026-11-19）：1118 SFT与评测输入的L4离散编码交付。用户 2026-11-19 决定把数据线收进唯一盘点票：1119 SFT 的 r14 交付（31,687,450 行）与缺口改由 T72-01 维护；原 14 张票归档保留 r14 的完整来源证据。
+- [T52-protein-raw-source-intake](T52-protein-raw-source-intake/map.md)（2026-11-19）：蛋白原始来源转换与登记。用户 2026-11-19 决定收掉：蛋白原始来源的 3D 侧已由 T69 接走，其余状态并入 T72-01。
+- [T53-gpu-monitor](T53-gpu-monitor/map.md)（2026-11-17）：三池 GPU 按用户用量与每小时项目摘要。已部署持久分钟采样与小时摘要服务，覆盖三池16节点128卡，7项测试通过。
+- [T54-hr-ds-ranking](T54-hr-ds-ranking/map.md)（2026-11-18）：HR 简历 DS rubric 粗筛排序。DS完成92份简历粗筛，强推18、面试47、待补证6、备选11、不推10；完整排序与逐人依据已保存。
+- [T55-biomatrix-sft-raw-construction](T55-biomatrix-sft-raw-construction/map.md)（2026-11-19）：BioMatrix SFT 原始来源追溯与新增理解任务构造。用户 2026-11-19 决定收掉：BioMatrix SFT 原始构造与 T70 的 L3 拆分重复，去向归 T73；状态并入 T72-01。
+- [T56-resource-coordination](T56-resource-coordination/map.md)（2026-11-19）：RESOURCE 跨desk资源协调。用户决定退役旧资源协调 map，历史分配和释放证据归档在原位。
+- [T57-agent-collaboration-review](T57-agent-collaboration-review/map.md)（2026-11-17）：Agent 协作框架使用复盘与改进建议。2项只读调查及独立复核完成；定位启动隔离、通信闭环与状态语义缺口，交付六项优先改进建议，未修改运行框架。
+- [T58-single-project-team](T58-single-project-team/map.md)（2026-11-17）：合并为一个Scinetics项目team与统一主desk。单一PROJECT team及herdr主工作区已完成；10执行角色交接、余下4工作区收拢、8个训练辅助终端回收，独立复核PASS。
+- [T59-terminal-project-dashboard](T59-terminal-project-dashboard/map.md)（2026-11-18）：终端项目面板：map、worker与milestone。T59-03三轴与新增通知/计划暂停显示、独立回归、review及Herdr现场验收全部通过；未改业务作业与其他map claim。
+- [T60-execution-contract](T60-execution-contract/map.md)（2026-11-19）：通用执行契约：可靠接单、作业监督与故障接续。用户 2026-11-19 决定收掉：共享框架改动权此前已交 T67，而 T67 同时收掉；资源准入由执行器原子判定的现状直接写在 docs/agents/project-team.md。
+- [T61-home-workspace-layout](T61-home-workspace-layout/map.md)（2026-11-19）：Home实体目录与项目入口完整整理。用户 2026-11-19 决定收掉：工作区布局不属于 1119/1120 两条主线，无 live 作业。
+- [T62-unified-model-evaluation](T62-unified-model-evaluation/map.md)（2026-11-19）：统一模型推理评测入口。用户 2026-11-19 决定收掉：统一评测入口不单独立图；27B 与 9B 的评测结论分别归 T73 与 T72。
+- [T63-data-dashboard](T63-data-dashboard/map.md)（2026-11-19）：数据前端统计与图表。首页分层统计已发布；10 小时盘点按原截止完成 11 轮，终态库存 L1 79 / L3 64 / L4 3（146 项）。
+- [T64-team-documentation-portal](T64-team-documentation-portal/map.md)（2026-11-19）：Scinetics 团队文档总入口。管理员统一站已上线，10 个数据模态和 16 个评测场景与团队正文共用导航、检索和兼容链接。
+- [T66-qwen27b-internal-api](T66-qwen27b-internal-api/map.md)（2026-11-19）：官方 Qwen3.5-27B 五节点内网推理 API。40 replicas and one authenticated SSH gateway verified, bounded load ramp recorded, all 40 GPU allocations released.
+- [T67-framework-unload](T67-framework-unload/map.md)（2026-11-19）：框架减负：把跨部门手续换成执行器与产物状态。用户 2026-11-19 决定收掉：框架减负不属于 1119/1120 两条主线；已落地的结论（执行器原子准入、状态看产物与执行器记录）留在 docs/agents/project-team.md。
+- [T68-1120-biomatrix-cpt-l4](T68-1120-biomatrix-cpt-l4/map.md)（2026-11-19）：1120 BioMatrix CPT 转换为 v260376 L4。七组 L4 保留 173,573,634 篇 / 59,943,295,422 tokens；TRAIN h01 实读 8/8 入口并回 consumed（#3300）。
+- [T71-27b-four-node-zero2-throughput](T71-27b-four-node-zero2-throughput/map.md)（2026-11-19）：27B 四节点纯 GPU ZeRO-2 吞吐与 GA 选择。用户 2026-11-19 决定并入 T73：27B 四节点工作归 T73-01/02/03。阶段一 6 GPUh 已用 5.82147（七次尝试、零稳态更新），四个一次性结论（监督判据、memlock、cgroup 1200GiB、FP8 维度 ÷16）与预算单位教训已写入 T73 map；BF16 260376 扩表成果保留在 t71-27b-bf16-v260376-mean-jitter-r1。
+- [T74-ops-review](T74-ops-review/map.md)（2026-11-19）：运行审查：把反复出现的失效变成会失败的检查。用户 2026-11-21 撤销运行审查部门，T74 不再作为活跃部门 map；未完事项按下文交原业务 driver 或 Infra，审查历史与回执原样保留。

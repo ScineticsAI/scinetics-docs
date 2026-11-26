@@ -1,0 +1,164 @@
+{
+ "protected_ids": 1667,
+ "struct_items": [
+  259346,
+  259346
+ ],
+ "hold_ids": 1665,
+ "protected_minus_hold": 2,
+ "hold_minus_protected": 0,
+ "protected_not_struct_item": 2,
+ "patch_items_v2_protected": 10296,
+ "ppi_units": 463,
+ "ppi_catalog_records": 4763030,
+ "ppi_records_scanned": 4763030,
+ "ppi_kinds": {
+  "structure": 4087555,
+  "source-status-marker": 675472,
+  "source-empty-structure": 3
+ },
+ "ppi_mismatch_counters": {
+  "chain_order_vs_filename": 49823,
+  "unparsed_non_structure_source-empty-structure": 3
+ },
+ "marker_filename_examples": [
+  ".1ak1-final-tot.noppi",
+  ".1ak2-final-tot.noppi",
+  ".1ak5-final-tot.noppi"
+ ],
+ "ppi_entries_with_rows": 217924,
+ "ppi_seg_rows": 215271,
+ "ppi_seg_distinct_anchor": 215271,
+ "ppi_compare": {
+  "seg_text_differs": 215271,
+  "seg_entry_not_in_my_composition": 0,
+  "base_or_item_mismatch": 5122000000,
+  "split_mismatch": 0,
+  "seg_in_hold": 0,
+  "seg_in_protected": 0,
+  "seg_not_a_struct_item": 0
+ },
+ "ppi_expected_entries": 215738,
+ "ppi_expected_not_in_seg": 467,
+ "ppi_entries_no_item": 738,
+ "ppi_entries_held_or_protected_with_rows(control)": 1449,
+ "ppi_held_entries_with_seg(control)": 0,
+ "ppi_my_ledger": {
+  "records_in_entries": 4763027,
+  "rendered": 3372288,
+  "cut_by_cap": 1365390,
+  "held_or_protected": 19214,
+  "no_item": 6135,
+  "sum": 4763027
+ },
+ "ppi_ledger_rows_distinct": [
+  2184528,
+  1717738
+ ],
+ "ppi_ledger_minus_mine": 1717738,
+ "ppi_mine_minus_ledger": 4543863,
+ "ppi_records_not_in_my_entries": 219167,
+ "atoms_cols": [
+  "record_id",
+  "child_ordinal",
+  "record_type",
+  "serial",
+  "model",
+  "element",
+  "atom_name",
+  "alt_id",
+  "label_comp_id",
+  "label_asym_id",
+  "label_entity_id",
+  "label_seq_id",
+  "auth_comp_id",
+  "auth_atom_id",
+  "auth_asym_id",
+  "auth_seq_id",
+  "ins_code",
+  "x",
+  "y",
+  "z",
+  "occupancy",
+  "b_factor",
+  "formal_charge",
+  "src_segid",
+  "fmt_name_lead",
+  "fmt_width",
+  "fmt_negzero",
+  "fmt_comp",
+  "fmt_segid",
+  "fmt_tail",
+  "fmt_line"
+ ],
+ "ppi_residue_semantics_sample": {
+  "tested": 33,
+  "chain_residue_counts_match_atoms": 0,
+  "cols_used": [
+   [],
+   []
+  ]
+ },
+ "ppi_read_record_replay": {
+  "n": 300,
+  "differ": 300,
+  "seed": 7
+ },
+ "ppi_share": {
+  "records": 4763030,
+  "structures": 4087555,
+  "markers": 675472,
+  "lines_rendered": 3372288,
+  "cut": 1365390,
+  "share_records_in_bodies": 0.7080131764863963,
+  "share_structure_records_in_bodies": "see ledger"
+ },
+ "ppi_seconds": 921.7,
+ "plinder_unit_counts": [
+  1,
+  1
+ ],
+ "plinder_ann_rows": 1076340,
+ "plinder_aff_rows": 1076340,
+ "plinder_aff_not_in_ann": 0,
+ "plinder_ann_not_in_aff": 0,
+ "plinder_aff_with_value": 4804,
+ "plinder_ligid_prefix_ne_entry": 0,
+ "plinder_systemid_prefix_ne_entry": 0,
+ "plinder_compare": {
+  "seg_rows": 140864,
+  "seg_text_differs": 0,
+  "not_in_mine": 0,
+  "base_item_split_mismatch": 6186,
+  "seg_in_hold": 0,
+  "seg_in_protected": 0
+ },
+ "plinder_entries": 141761,
+ "plinder_expected": 140864,
+ "plinder_expected_not_in_seg": 0,
+ "plinder_no_item": 6,
+ "plinder_held_with_rows(control)": 891,
+ "plinder_held_with_seg(control)": 0,
+ "plinder_my_ledger": {
+  "rendered": 784667,
+  "cut": 288230,
+  "held": 3413,
+  "no_item": 30,
+  "sum": 1076340
+ },
+ "plinder_aff_in_rendered_lines": 4689,
+ "plinder_aff_value_rows_total": 4804,
+ "plinder_worker_ledger_states": {
+  "1": 784667,
+  "2": 30,
+  "3": 3413,
+  "4": 288230
+ },
+ "plinder_ledger_vs_ann_ids": {
+  "ledger": 1076340,
+  "ann": 1076340,
+  "ledger_minus_ann": 0,
+  "ann_minus_ledger": 0
+ },
+ "plinder_seconds": 1435.5
+}

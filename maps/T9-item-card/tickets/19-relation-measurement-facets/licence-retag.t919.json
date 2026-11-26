@@ -1,0 +1,50 @@
+{
+ "licence_use": "internal non-commercial research only",
+ "source": "licence-registry.t919.json (copied from 13-licence-verification/licence-retag-sources.json)",
+ "kinds": [
+  {
+   "kind": "ligand_affinity",
+   "source_row": "M03",
+   "rows": 738348,
+   "tag_counts": {
+    "INTERNAL_RESEARCH_USER_APPROVED": 738348
+   },
+   "tag_class_registry": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "unverified; HF card has no licence entry (cardData: tags molecules, chemistry, SMILES). The card's own text lists the sources it merges: BindingDB, PDBbind, BindingMOAD, BioLiP.",
+   "evidence": "https://hf-mirror.com/api/datasets/jglaser/binding_affinity (evidence/jglaser_api3.raw, retrieved 2026-11-12T03:03:28Z); https://hf-mirror.com/datasets/jglaser/binding_affinity/raw/main/README.md (evidence/jglaser_hf.raw, retrieved 2026-11-12T02:58:17Z)"
+  },
+  {
+   "kind": "bdb_measure",
+   "source_row": "C02",
+   "rows": 88820,
+   "tag_counts": {
+    "INTERNAL_RESEARCH_USER_APPROVED": 88820
+   },
+   "tag_class_registry": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "\"Data imported from ChEMBL are provided under their Creative Commons Attribution-Share Alike 3.0 Unported License . All data curated by BindingDB staff are provided under the Creative Commons Attribution 3.0 License .\"",
+   "evidence": "https://www.bindingdb.org/rwd/bind/info.jsp (evidence/bindingdb_info.raw, retrieved 2026-11-12T02:48:54Z) | local: L2 manifest license_id=unknown; T1-19 row bindingdb HOLD"
+  },
+  {
+   "kind": "aseq",
+   "source_row": "M04",
+   "rows": 255426,
+   "tag_counts": {
+    "INTERNAL_RESEARCH_USER_APPROVED": 255426
+   },
+   "tag_class_registry": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "unverified; HF card (no licence field in the API record): \"Can I use this dataset for model training or benchmarking?  Yes — the dataset is released fully open source, and is suitable for both academic and commercial use.\"",
+   "evidence": "https://hf-mirror.com/datasets/aalphabio/open-alphaseq/raw/main/README.md (evidence/alphaseq_hf.raw, retrieved 2026-11-12T02:57:57Z); https://hf-mirror.com/api/datasets/aalphabio/open-alphaseq (evidence/alphaseq_api3.raw, retrieved 2026-11-12T03:03:27Z)"
+  },
+  {
+   "kind": "stab",
+   "source_row": "M05",
+   "rows": 243338,
+   "tag_counts": {
+    "CLEAN_ALLOW": 243338
+   },
+   "tag_class_registry": "CLEAN_ALLOW",
+   "license_string": "Zenodo 7992926 (\"Mega-scale experimental analysis of protein folding stability in biology and design\") license {'id': 'cc-by-4.0'}; Zenodo 13345274 license {'id': 'cc-by-4.0'}",
+   "evidence": "https://zenodo.org/api/records/7992926 (evidence/epistasis_zenodo1.raw, retrieved 2026-11-12T02:53:48Z); https://zenodo.org/api/records/13345274 (evidence/epistasis_zenodo2.raw, retrieved 2026-11-12T02:53:49Z) | local: L1 records SOURCE_NOTES.md, zenodo_7992926_metadata.json, zenodo_13345274_metadata.json (cc-by-4.0)"
+  }
+ ]
+}

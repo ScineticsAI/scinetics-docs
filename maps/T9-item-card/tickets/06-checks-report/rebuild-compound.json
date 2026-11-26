@@ -1,0 +1,149 @@
+{
+ "check": "rebuild",
+ "line": "compound",
+ "seed_rule": "python random.Random(908310)",
+ "units": 12,
+ "items": 4756822,
+ "pct_of_all_units": 3.3333,
+ "pct_of_items": 3.8157,
+ "results": [
+  {
+   "unit": "ued9d3d5763d73136.parquet",
+   "items": 490173,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  },
+  {
+   "unit": "u11f5372476591070.parquet",
+   "items": 441047,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  },
+  {
+   "unit": "u9d7afe59ec65cd8f.parquet",
+   "items": 432338,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  },
+  {
+   "unit": "u9c6fe77edc853d49.parquet",
+   "items": 416822,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  },
+  {
+   "unit": "u42011912c4179d2b.parquet",
+   "items": 416499,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  },
+  {
+   "unit": "u8082543ca0aff445.parquet",
+   "items": 498815,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  },
+  {
+   "unit": "u672d63a55d05749f.parquet",
+   "items": 135401,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  },
+  {
+   "unit": "u22734df0a1bbea28.parquet",
+   "items": 429844,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  },
+  {
+   "unit": "uc314763efba2b21b.parquet",
+   "items": 498903,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  },
+  {
+   "unit": "u31c608142c3e04b9.parquet",
+   "items": 36437,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  },
+  {
+   "unit": "u9eef3cf5c197f502.parquet",
+   "items": 464594,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  },
+  {
+   "unit": "u1badc652bdc67900.parquet",
+   "items": 495949,
+   "items_equal": true,
+   "facets_equal": true,
+   "columns_only_in_main": [],
+   "columns_only_in_rebuild": [
+    "withheld_protected"
+   ],
+   "differing_columns": []
+  }
+ ],
+ "all_identical": true,
+ "rc": 0,
+ "tail": "done 12 {'items': 4756822, 'records': 4756822} 68.02175831794739\n",
+ "not_covered": "side tables (reused from the main build), the recipe-3 patch, the relabel table",
+ "verdict": "PASS",
+ "seconds": 98.7
+}

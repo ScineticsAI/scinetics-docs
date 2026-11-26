@@ -1,0 +1,324 @@
+{
+  "record_kind": "historical_measured_engineering_recipe_not_production_SFT_optimum",
+  "worker": "/root/structural_sidecar_cpu (gpt-6.1-sol)",
+  "basis": "Read-only extraction; no new GPU run or source modification. Best observed high-throughput current-vocabulary 9B candidate in specified a2 evidence; no exhaustive search claim.",
+  "paths": {
+    "local_train": "/nas/nas8/users/wzc/docs/scratch/desk/streaming-fast-20261117/attempt-a2/train.py",
+    "executed_train": "/mnt/h100t-30t/users/wzc/streaming-fast-20261117/attempt-a2/train.py",
+    "executed_source": "/mnt/h100t-30t/users/wzc/streaming-fast-20261117/attempt-a2/source/src",
+    "source_commit_reported": "8fcc863",
+    "weights": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/9b-cpt-reserved-init-20261116-r1",
+    "python": "/mnt/h100t-30t/users/wzc/envs/t17-fp8-20261116-r1/bin/python",
+    "deps": "/mnt/h100t-30t/users/wzc/streaming-fast-20261117/attempt-a2/deps",
+    "summary": "scratch/desk/streaming-fast-20261117/attempt-a2/latest-summary.json",
+    "rank0_evidence": "scratch/desk/streaming-fast-20261117/attempt-a2/results/rank-0.jsonl",
+    "receipt": "scratch/desk/streaming-fast-20261117/attempt-a2/supervision-a2/receipt.json"
+  },
+  "model": {
+    "class": "Qwen3_5ForConditionalGeneration",
+    "family": "Qwen3.5-9B",
+    "vocab_size_documented": 264472,
+    "load_dtype": "bfloat16",
+    "attention": "sdpa",
+    "trainable": "all non-visual parameters; visual frozen",
+    "use_cache": false,
+    "gradient_checkpointing": {
+      "enabled": true,
+      "use_reentrant": false
+    },
+    "seed": 42
+  },
+  "batch": {
+    "world_size": 8,
+    "nodes": 1,
+    "gpu": "8 H100 on h01",
+    "micro_per_gpu": 16,
+    "gradient_accumulation": 1,
+    "global_sequences": 128,
+    "sequence_length": 2048,
+    "input_tokens_per_update": 262144
+  },
+  "optimizer": {
+    "name": "torch.optim.AdamW",
+    "lr": 5e-06,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.1,
+    "fused": true,
+    "foreach": false,
+    "state": "FP32 AdamW states documented; no INT8 moments",
+    "warmup": "lr=5e-6*min(1,(step+1)/20), global across phases",
+    "grouping": "bounded_parameter_groups(trainable_parameters, world*2**30)",
+    "grad_clip": 1.0
+  },
+  "precision": {
+    "precision": "fp8",
+    "scope": "large",
+    "recipe": "tensorwise",
+    "compile_scope": "selected",
+    "compile_mode": "default",
+    "compile_norms": true,
+    "converted_linears": 184,
+    "fullgraph_required": true
+  },
+  "precision_counts": {
+    "compiled_norms": 81,
+    "selected_linears": 184,
+    "compiled_regions": 201,
+    "direct_bf16_linears": 0
+  },
+  "deepspeed": {
+    "train_micro_batch_size_per_gpu": 16,
+    "gradient_accumulation_steps": 1,
+    "train_batch_size": 128,
+    "bf16": {
+      "enabled": true
+    },
+    "gradient_clipping": 1.0,
+    "zero_allow_untested_optimizer": true,
+    "zero_optimization": {
+      "stage": 2,
+      "contiguous_gradients": true,
+      "reduce_scatter": true,
+      "overlap_comm": true,
+      "reduce_bucket_size": 50000000,
+      "allgather_bucket_size": 50000000
+    },
+    "data_types": {
+      "grad_accum_dtype": "bf16"
+    },
+    "communication_data_type": "bf16",
+    "steps_per_print": 1000000
+  },
+  "kernels": {
+    "qwen_fast_path_required": true,
+    "causal_conv1d": "1.6.2.post1 in isolated deps (experiment document)",
+    "FLA": "existing H environment; exact version not pinned in inspected receipt",
+    "Liger": "0.8.5 documented; fused linear CE mean, FP32 accumulation",
+    "TE_FA3": false,
+    "fp32_buffers": "capture before DeepSpeed, restore rotary buffers after init",
+    "fused_loss_check": {
+      "absolute_loss_error": 0.0,
+      "relative_tied_gradient_error": 0.0,
+      "checks": [
+        "causal shift",
+        "ignore_index",
+        "mean reduction",
+        "tied embedding/head gradient"
+      ]
+    }
+  },
+  "reader": {
+    "code": "scratch/desk/streaming-fast-20261117/attempt-a2/batch_reader.py",
+    "catalog": "scratch/desk/streaming-fast-20261117/attempt-a2/gpu-catalog.json",
+    "remote": "N NAS files served by n03 HTTP 28882, persistent per-rank connection via reverse SSH 127.0.0.1:28883 on h01",
+    "local": "H shared /mnt/h100t-30t/users/wzc/streaming-reliability-20261117/data/<index>",
+    "prefetch_batches": 2,
+    "prefetch_workers_per_rank": 1,
+    "range_batch_max": 64,
+    "dna": "fixed 2048 u32 blocks; existing all-N exclusion",
+    "sft": "u32 input/i32 labels/u64 offsets; concatenate records, labels[0]=-100 per record, truncate final record to fit 2048 capacity",
+    "mixed": "8 DNA and 8 packed SFT sequences per rank",
+    "boundary_attention": "no per-record block attention or position reset passed; concatenated sequence is causal across records"
+  },
+  "measurement": {
+    "scenarios": [
+      "dna",
+      "mixed",
+      "sft"
+    ],
+    "repetitions_each": 3,
+    "arms": [
+      "remote",
+      "local"
+    ],
+    "steps_per_window": 15,
+    "warmup_steps_per_window": 5,
+    "measured_steps_per_window": 10,
+    "total_updates_per_rank": 270,
+    "measured_global_updates": 180,
+    "input_tokens_per_update": 262144,
+    "measured_input_tokens": 47185920,
+    "throughput_formula": "n*262144/sum(max rank step_seconds); step includes data wait, H2D, forward/backward/optimizer and CUDA synchronize, excludes initialization and phase barriers",
+    "denominator": "input token count; not shifted targets, supervised-only tokens, useful SFT answers or unique data",
+    "remote_input_tps_range": [
+      79775.11572551906,
+      81168.98490354765
+    ],
+    "remote_local_ratio_range": [
+      0.9878188761550372,
+      1.0117773277664661
+    ],
+    "max_remote_data_fraction": 0.0001050700951649464,
+    "phases": [
+      {
+        "scenario": "dna",
+        "rep": 0,
+        "remote": {
+          "n": 10,
+          "tokens_per_second": 79988.63399529412,
+          "data_fraction": 0.0001050700951649464
+        },
+        "local": {
+          "n": 10,
+          "tokens_per_second": 79700.91770639406,
+          "data_fraction": 0.00012013619260277459
+        }
+      },
+      {
+        "scenario": "dna",
+        "rep": 1,
+        "remote": {
+          "n": 10,
+          "tokens_per_second": 79873.36305449893,
+          "data_fraction": 4.795951397917652e-05
+        },
+        "local": {
+          "n": 10,
+          "tokens_per_second": 79418.02391577036,
+          "data_fraction": 3.137667143757125e-05
+        }
+      },
+      {
+        "scenario": "dna",
+        "rep": 2,
+        "remote": {
+          "n": 10,
+          "tokens_per_second": 79775.11572551906,
+          "data_fraction": 1.784140249655391e-05
+        },
+        "local": {
+          "n": 10,
+          "tokens_per_second": 79517.95152221901,
+          "data_fraction": 2.7457934432347856e-05
+        }
+      },
+      {
+        "scenario": "mixed",
+        "rep": 0,
+        "remote": {
+          "n": 10,
+          "tokens_per_second": 80252.73430898768,
+          "data_fraction": 5.7004197618685154e-05
+        },
+        "local": {
+          "n": 10,
+          "tokens_per_second": 79779.84692566682,
+          "data_fraction": 2.3339887024351507e-05
+        }
+      },
+      {
+        "scenario": "mixed",
+        "rep": 1,
+        "remote": {
+          "n": 10,
+          "tokens_per_second": 79788.14080307378,
+          "data_fraction": 4.937570695119736e-05
+        },
+        "local": {
+          "n": 10,
+          "tokens_per_second": 80017.58177826986,
+          "data_fraction": 1.7289776071866947e-05
+        }
+      },
+      {
+        "scenario": "mixed",
+        "rep": 2,
+        "remote": {
+          "n": 10,
+          "tokens_per_second": 80149.62098495696,
+          "data_fraction": 6.569477859933709e-05
+        },
+        "local": {
+          "n": 10,
+          "tokens_per_second": 79216.66041073488,
+          "data_fraction": 1.735877517938981e-05
+        }
+      },
+      {
+        "scenario": "sft",
+        "rep": 0,
+        "remote": {
+          "n": 10,
+          "tokens_per_second": 81010.92064285278,
+          "data_fraction": 7.924913214796206e-05
+        },
+        "local": {
+          "n": 10,
+          "tokens_per_second": 80705.70147591089,
+          "data_fraction": 0.00011242652440534125
+        }
+      },
+      {
+        "scenario": "sft",
+        "rep": 1,
+        "remote": {
+          "n": 10,
+          "tokens_per_second": 81168.98490354765,
+          "data_fraction": 9.588380371462848e-05
+        },
+        "local": {
+          "n": 10,
+          "tokens_per_second": 81126.01721846595,
+          "data_fraction": 7.842996167513637e-05
+        }
+      },
+      {
+        "scenario": "sft",
+        "rep": 2,
+        "remote": {
+          "n": 10,
+          "tokens_per_second": 80060.58680191929,
+          "data_fraction": 8.976590491013762e-05
+        },
+        "local": {
+          "n": 10,
+          "tokens_per_second": 81047.84058545755,
+          "data_fraction": 6.126979344992257e-05
+        }
+      }
+    ],
+    "receipt": {
+      "rc": 0,
+      "timed_out": false,
+      "process_group_absent": true,
+      "wall_seconds": 979.597498124931,
+      "gpu_count": 8
+    },
+    "gpu_hours": 2.1768833291665133
+  },
+  "failure_exclusions": [
+    {
+      "attempt": "a1",
+      "evidence": "experiments/20261117-streaming-reliability.md lines150-154; scratch/desk/streaming-fast-20261117/supervision-a1/receipt.json",
+      "reason": "missing causal-conv1d, Qwen fast path unavailable; stopped before updates, no throughput result",
+      "wall_seconds_documented": 289.357805,
+      "gpu_hours_documented": 0.643017,
+      "receipt": {
+        "rc": 1,
+        "timed_out": true,
+        "process_group_absent": true,
+        "wall_seconds": 289.3578051290242,
+        "gpu_count": 8
+      }
+    },
+    {
+      "attempt": "8-node earlier reliability SFT first pair",
+      "evidence": "experiments/20261117-training-conclusions.md",
+      "reason": "remote9.08k vs local17.78k and 29.12s step tail; preserve as failure of all-pairs claim, not proof network caused it"
+    }
+  ],
+  "not_directly_production_reusable": [
+    "SFT truncates final record and allows cross-record causal attention; timing packing is not approved production semantic reader",
+    "Small approximately1.2GiB hot reused working set, not full-library/cold-storage/multi-day data",
+    "Single-node8 ranks batch128 cannot be copied to7nodes56 ranks without matching global batch, rank partitioning, memory and communication checks",
+    "No full FP8 model/optimizer checkpoint save/resume acceptance",
+    "No online ADT/SaProt encoder or dual3D GPU consumption",
+    "Short finite-loss/norm updates and CE parity do not establish SFT quality or scientific correctness",
+    "Current h02 environment and latest architecture must satisfy actual fastpath/precision dependencies; original source commit and wrapper must not silently mix with live code",
+    "No exhaustive hyperparameter search; historical248320-vocab TE/FA3/INT8-moment recipe is a different comparison and not imported here"
+  ]
+}

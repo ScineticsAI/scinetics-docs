@@ -1,0 +1,391 @@
+{
+  "schema": "scinetics-model-generation-registry-v1",
+  "recorded_date": "2026-10-20",
+  "generation_definition_source": "user_instruction_in_this_conversation",
+  "generations": {
+    "v0": "existing 2B/9B five-modality CPT/SFT model family",
+    "v1": "new model generation under design; no final weights designated here"
+  },
+  "models": [
+    {
+      "model_id": "scinetics-v0-2b-cpt-step18000",
+      "model_generation": "v0",
+      "size": "2B",
+      "stage": "CPT",
+      "global_step": 18000,
+      "epoch": 0.8187493603520622,
+      "max_steps": 21985,
+      "weights_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-cpt-step18000",
+      "checkpoint_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-cpt-step18000",
+      "config": {
+        "path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-cpt-step18000/config.json",
+        "resolved_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-cpt-step18000/config.json",
+        "exists": true,
+        "sha256": "ebcc6c425955adc8dff4d7b05681db912f3a506e66f7492caefbe084b5ceadc8"
+      },
+      "tokenizer": {
+        "path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-cpt-step18000/tokenizer.json",
+        "resolved_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-cpt-step18000/tokenizer.json",
+        "exists": true,
+        "sha256": "a317c62f56c56b5b9659b8aba34822825437430d9e81a819cbff32fc7d6fb05d"
+      },
+      "trainer_state": {
+        "path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-cpt-step18000/trainer_state.json",
+        "resolved_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-cpt-step18000/trainer_state.json",
+        "exists": true,
+        "sha256": "2a4e81cbfe9a55f3252817c08acfb0bb9b3bdada02123fca0dd1d0dd7101556f"
+      },
+      "weight_files": [
+        {
+          "path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-cpt-step18000/model.safetensors",
+          "bytes": 8322468560,
+          "sha256": null,
+          "validation": "existence_and_size_only",
+          "resolved_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-cpt-step18000/model.safetensors"
+        }
+      ],
+      "control_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/cpt2b-fa3-v1",
+      "code": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/cpt2b-fa3-v1/train_cluster_v2.py",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/cpt2b-fa3-v1/train_cluster_v2.py",
+        "exists": true,
+        "sha256": "5b3a9ef43fdb53af243d0297976f40482d4f9be8cc41416469055a33211b4c27",
+        "historical_training_commit": null,
+        "archive": {
+          "path": "/nas/nas8/users/wzc/code/scinetics/baselines/cpt/qwen35-2b/cpt2b-fa3-v1/train_cluster_v2.py",
+          "resolved_path": "/nas/nas8/users/wzc/code/scinetics/baselines/cpt/qwen35-2b/cpt2b-fa3-v1/train_cluster_v2.py",
+          "exists": true,
+          "sha256": "5b3a9ef43fdb53af243d0297976f40482d4f9be8cc41416469055a33211b4c27"
+        },
+        "archive_manifest_sha256": "5b3a9ef43fdb53af243d0297976f40482d4f9be8cc41416469055a33211b4c27",
+        "matches_archive_manifest": true,
+        "identity_scope": "current_file_matches_archived_source"
+      },
+      "completion_evidence": null,
+      "completion_status": "intermediate_checkpoint",
+      "metrics_status": "awaiting_user_metrics",
+      "metrics": null,
+      "checkpoint_storage_verification": {
+        "date_utc": "2026-10-22",
+        "method": "rsync --checksum --dry-run after copy; no file differences",
+        "result": "passed",
+        "legacy_path_symlink": false,
+        "nas8_original_removed": true
+      },
+      "former_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-18000"
+    },
+    {
+      "model_id": "scinetics-v0-2b-sft-step5274",
+      "model_generation": "v0",
+      "size": "2B",
+      "stage": "SFT",
+      "global_step": 5274,
+      "epoch": 1.0,
+      "max_steps": 5274,
+      "weights_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-sft-step5274",
+      "checkpoint_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-sft-step5274",
+      "config": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-balanced-dnarna-v1/config.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-balanced-dnarna-v1/config.json",
+        "exists": true,
+        "sha256": "5df0699bebe002bc16420d907fd3c2a6397afcf833568209ee2e08fe5e681dc7"
+      },
+      "tokenizer": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-balanced-dnarna-v1/tokenizer.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-balanced-dnarna-v1/tokenizer.json",
+        "exists": true,
+        "sha256": "a317c62f56c56b5b9659b8aba34822825437430d9e81a819cbff32fc7d6fb05d"
+      },
+      "trainer_state": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-balanced-dnarna-v1/trainer_state.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-balanced-dnarna-v1/trainer_state.json",
+        "exists": true,
+        "sha256": "8efd0916041aec048d1d17ef5264c78eba8a07b07a39afdc1af4f1684a3754e3"
+      },
+      "weight_files": [
+        {
+          "path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-sft-step5274/model.safetensors",
+          "bytes": 8322468560,
+          "sha256": null,
+          "validation": "existence_and_size_only",
+          "resolved_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-sft-step5274/model.safetensors"
+        }
+      ],
+      "control_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/sft-balanced-dnarna-v1",
+      "code": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/sft-balanced-dnarna-v1/train-full.py",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/sft-balanced-dnarna-v1/train-full.py",
+        "exists": true,
+        "sha256": "49ad5c357f2ded63cb445e51d9c2585b6b38458bc24d087a912b1b5c35a70051",
+        "historical_training_commit": null,
+        "archive": {
+          "path": "/nas/nas8/users/wzc/code/scinetics/baselines/sft/qwen35-2b/sft-balanced-dnarna-v1/train-full.py",
+          "resolved_path": "/nas/nas8/users/wzc/code/scinetics/baselines/sft/qwen35-2b/sft-balanced-dnarna-v1/train-full.py",
+          "exists": true,
+          "sha256": "49ad5c357f2ded63cb445e51d9c2585b6b38458bc24d087a912b1b5c35a70051"
+        },
+        "archive_manifest_sha256": "49ad5c357f2ded63cb445e51d9c2585b6b38458bc24d087a912b1b5c35a70051",
+        "matches_archive_manifest": true,
+        "identity_scope": "current_file_matches_archived_source"
+      },
+      "completion_evidence": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/eval-qwen35-2b-balanced-sft-v1/completion-acceptance.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/eval-qwen35-2b-balanced-sft-v1/completion-acceptance.json",
+        "exists": true,
+        "sha256": "71a055261d4c89364b38c95a77014aa908ac36f2f00f646706fc39c08d610dc5"
+      },
+      "completion_status": "historical_completion_receipt_present",
+      "metrics_status": "awaiting_user_metrics",
+      "metrics": null,
+      "checkpoint_storage_verification": {
+        "date_utc": "2026-10-22",
+        "method": "rsync --checksum --dry-run after copy; no file differences",
+        "result": "passed",
+        "legacy_path_symlink": false,
+        "nas8_original_removed": true
+      },
+      "former_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-balanced-dnarna-v1/checkpoint-5274"
+    },
+    {
+      "model_id": "scinetics-v0-9b-cpt-step21985",
+      "model_generation": "v0",
+      "size": "9B",
+      "stage": "CPT",
+      "global_step": 21985,
+      "epoch": 1.0,
+      "max_steps": 21985,
+      "weights_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-cpt-step21985",
+      "checkpoint_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-cpt-step21985",
+      "config": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/config.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/config.json",
+        "exists": true,
+        "sha256": "a50c0f86de82cbd4f0f7f094a322f2eb031d19e06ff35074fbd0d1a5286ab081"
+      },
+      "tokenizer": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/tokenizer.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/tokenizer.json",
+        "exists": true,
+        "sha256": "a317c62f56c56b5b9659b8aba34822825437430d9e81a819cbff32fc7d6fb05d"
+      },
+      "trainer_state": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/trainer_state.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/trainer_state.json",
+        "exists": true,
+        "sha256": "c0232c946e2ae686037be9f9b3b55422bfbdf1fa7e0ea3bade4491950317ab68"
+      },
+      "weight_files": [
+        {
+          "path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-cpt-step21985/model.safetensors",
+          "bytes": 19084242080,
+          "sha256": null,
+          "validation": "existence_and_size_only",
+          "resolved_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-cpt-step21985/model.safetensors"
+        }
+      ],
+      "control_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/cpt9b-fa3-v1",
+      "code": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/cpt9b-fa3-v1/train_cluster_v3.py",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/cpt9b-fa3-v1/train_cluster_v3.py",
+        "exists": true,
+        "sha256": "0bd37cc751143bc93bfef6e20b19b72d430980f5001f6f179b9a22129507c154",
+        "historical_training_commit": null,
+        "archive": {
+          "path": "/nas/nas8/users/wzc/code/scinetics/baselines/cpt/qwen35-9b/cpt9b-fa3-v1/train_cluster_v3.py",
+          "resolved_path": "/nas/nas8/users/wzc/code/scinetics/baselines/cpt/qwen35-9b/cpt9b-fa3-v1/train_cluster_v3.py",
+          "exists": true,
+          "sha256": "0bd37cc751143bc93bfef6e20b19b72d430980f5001f6f179b9a22129507c154"
+        },
+        "archive_manifest_sha256": "0bd37cc751143bc93bfef6e20b19b72d430980f5001f6f179b9a22129507c154",
+        "matches_archive_manifest": true,
+        "identity_scope": "current_file_matches_archived_source"
+      },
+      "completion_evidence": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-five-modality-v1/cpt-completion-acceptance.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-five-modality-v1/cpt-completion-acceptance.json",
+        "exists": true,
+        "sha256": "29945b5a5832a80948bd85261fc084dce364d5fcbd12606aa2133741c0c9e91d"
+      },
+      "completion_status": "historical_completion_receipt_present",
+      "metrics_status": "awaiting_user_metrics",
+      "metrics": null,
+      "checkpoint_storage_verification": {
+        "date_utc": "2026-10-22",
+        "method": "rsync --checksum --dry-run after copy; no file differences",
+        "result": "passed",
+        "legacy_path_symlink": false,
+        "nas8_original_removed": true
+      },
+      "former_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-21985"
+    },
+    {
+      "model_id": "scinetics-v0-9b-sft-step11688",
+      "model_generation": "v0",
+      "size": "9B",
+      "stage": "SFT",
+      "global_step": 11688,
+      "epoch": 1.0,
+      "max_steps": 11688,
+      "weights_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-sft-step11688",
+      "checkpoint_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-sft-step11688",
+      "config": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v2/config.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v2/config.json",
+        "exists": true,
+        "sha256": "ed0fe5a3b4155ab5160df15d44a308ff740d1c58384e2a2b4265e8a96af58e15"
+      },
+      "tokenizer": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v2/tokenizer.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v2/tokenizer.json",
+        "exists": true,
+        "sha256": "a317c62f56c56b5b9659b8aba34822825437430d9e81a819cbff32fc7d6fb05d"
+      },
+      "trainer_state": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v2/trainer_state.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v2/trainer_state.json",
+        "exists": true,
+        "sha256": "a65ef06538dc4c315f5ac692a5158567f0beb1b1064559c0ac647a2f9d268bfd"
+      },
+      "weight_files": [
+        {
+          "path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-sft-step11688/model.safetensors",
+          "bytes": 19084242080,
+          "sha256": null,
+          "validation": "existence_and_size_only",
+          "resolved_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-sft-step11688/model.safetensors"
+        }
+      ],
+      "control_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2",
+      "code": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/train.py",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/train.py",
+        "exists": true,
+        "sha256": "9ef71214afaf389c2ba4dc5056512ee1450ec75cd0fc151826961e416fcfe888",
+        "historical_training_commit": null,
+        "prelaunch_receipt": {
+          "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/prelaunch-acceptance.json",
+          "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/prelaunch-acceptance.json",
+          "exists": true,
+          "sha256": "ab884a44d6f3da5273b9c1c5b5f40e0e802ac5ed7d42d8330e038319bda63a9d"
+        },
+        "pinned_sha256": "9ef71214afaf389c2ba4dc5056512ee1450ec75cd0fc151826961e416fcfe888",
+        "matches_prelaunch_pin": true,
+        "identity_scope": "prelaunch_pinned_file",
+        "frozen_code_files": [
+          {
+            "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/mixed_data.py",
+            "historical_sha256": "a3d9a74f52dd68ba8a64a21d87b697fd52a5e97414189e14780e457943009b55",
+            "current_sha256": "a3d9a74f52dd68ba8a64a21d87b697fd52a5e97414189e14780e457943009b55",
+            "matches": true
+          },
+          {
+            "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/consumer_qa.py",
+            "historical_sha256": "e356b83eff328c41cb6a12e0307b6b9edea287cd165f0aba0ff1539f9e380215",
+            "current_sha256": "e356b83eff328c41cb6a12e0307b6b9edea287cd165f0aba0ff1539f9e380215",
+            "matches": true
+          },
+          {
+            "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/train.py",
+            "historical_sha256": "9ef71214afaf389c2ba4dc5056512ee1450ec75cd0fc151826961e416fcfe888",
+            "current_sha256": "9ef71214afaf389c2ba4dc5056512ee1450ec75cd0fc151826961e416fcfe888",
+            "matches": true
+          },
+          {
+            "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/storage_guard.py",
+            "historical_sha256": "4acfcb0df46547c559e645265631bd42ff066f37ce78c6b80b394c3787a6ab79",
+            "current_sha256": "4acfcb0df46547c559e645265631bd42ff066f37ce78c6b80b394c3787a6ab79",
+            "matches": true
+          },
+          {
+            "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/zero2.json",
+            "historical_sha256": "856b84e05fd2c454c2f767762079cc2176d736a6c1f5e7e71bdf55c4fce8b31b",
+            "current_sha256": "856b84e05fd2c454c2f767762079cc2176d736a6c1f5e7e71bdf55c4fce8b31b",
+            "matches": true
+          },
+          {
+            "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/zero_accum.py",
+            "historical_sha256": "57099af66e61aedbdd2d67eea051f6b2ccbebfca75dcbe945e4e0c786943c8a5",
+            "current_sha256": "57099af66e61aedbdd2d67eea051f6b2ccbebfca75dcbe945e4e0c786943c8a5",
+            "matches": true
+          },
+          {
+            "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/fa3_compat.py",
+            "historical_sha256": "2d350a14d43a7a4745a509d0244d1d4e63cc354fd8e52017b0fad4b3e39a2617",
+            "current_sha256": "2d350a14d43a7a4745a509d0244d1d4e63cc354fd8e52017b0fad4b3e39a2617",
+            "matches": true
+          },
+          {
+            "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/reporter_resume.py",
+            "historical_sha256": "ae0ddd372b1fd13a54fce6550ac4a6f42f476bf1b6a807a319f28335136d32d7",
+            "current_sha256": "ae0ddd372b1fd13a54fce6550ac4a6f42f476bf1b6a807a319f28335136d32d7",
+            "matches": true
+          },
+          {
+            "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/packed.py",
+            "historical_sha256": "a7cd55f7ec41cf93c31f5ed9d8afad95c2e96f94a5d09f497db172ab634f2cde",
+            "current_sha256": "a7cd55f7ec41cf93c31f5ed9d8afad95c2e96f94a5d09f497db172ab634f2cde",
+            "matches": true
+          },
+          {
+            "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/code/token_budget.py",
+            "historical_sha256": "8a0c64924dc643967cf321e1af95dd29144562ab260877d0b109715ac335cc24",
+            "current_sha256": "8a0c64924dc643967cf321e1af95dd29144562ab260877d0b109715ac335cc24",
+            "matches": true
+          }
+        ]
+      },
+      "completion_evidence": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/completion-v1/acceptance.json",
+        "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-gue-beacon-continuation-v2/completion-v1/acceptance.json",
+        "exists": true,
+        "sha256": "7cd5b52566442a13ba159c5607c59f6e52fc4857a3dbef1186f6bcb3863577f9"
+      },
+      "completion_status": "historical_completion_receipt_present",
+      "metrics_status": "awaiting_user_metrics",
+      "metrics": null,
+      "checkpoint_storage_verification": {
+        "date_utc": "2026-10-22",
+        "method": "rsync --checksum --dry-run after copy; no file differences",
+        "result": "passed",
+        "legacy_path_symlink": false,
+        "nas8_original_removed": true
+      },
+      "former_checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v2/checkpoint-11688"
+    }
+  ],
+  "dependencies": {
+    "python_environment": "/nas/nas8/users/yjx/envs/biomatrix-qwen35-lf095-v1",
+    "llama_factory_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/LLaMA-Factory",
+    "llama_factory_observed_HEAD": "7af909522a951e3ad9f022ea6f88b6755257eaa5",
+    "llama_factory_commit_scope": "current checkout observation only; training-time commit and local patches not fully bound",
+    "shared_python_path_manifest": {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/fa3-entry-v1/manifest.json",
+      "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/fa3-entry-v1/manifest.json",
+      "exists": true,
+      "sha256": "ace7defae66a03c9efa952a99d94ba664414172aa298a56cae8d757f5ca60240"
+    },
+    "kernel_build_v3": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/kernel-build-v3",
+    "kernel_build_v4": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/kernel-build-v4",
+    "kernel_acceptance": {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/kernel-build-v4/final-acceptance.json",
+      "resolved_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/kernel-build-v4/final-acceptance.json",
+      "exists": true,
+      "sha256": "f57f9a4cae011e71b505c50569b05c5de7c39ce78539628b35cda5b5a064ccd0"
+    },
+    "archive_provenance": {
+      "path": "/nas/nas8/users/wzc/code/scinetics/provenance/original-sources.json",
+      "resolved_path": "/nas/nas8/users/wzc/code/scinetics/provenance/original-sources.json",
+      "exists": true,
+      "sha256": "6a2831400f743c525fdbea6e7ebbb99e68965f636e2642039bcadb9a3298a20e"
+    },
+    "archive_raw_subtree_commit": "d2a3415e7c0593e431b21bbae3b598af14abbf2c",
+    "archive_commit_scope": "source archival commit, not historical training execution commit"
+  },
+  "limits": [
+    "No tensor loading or full weight hashing",
+    "Model generation does not follow legacy directory v1/v2/v5 suffixes",
+    "No benchmark scores inferred from training losses",
+    "Representative historical artifacts indexed, not an exhaustive list of all intermediate v0 runs"
+  ],
+  "storage_updated_date": "2026-10-22"
+}

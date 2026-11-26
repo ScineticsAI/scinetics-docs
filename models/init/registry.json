@@ -1,0 +1,209 @@
+{
+  "checked_at": "2026-10-16T04:13:44.815502+00:00",
+  "scope": "Qwen3.5 H100 9B and 2B init/CPT; no tensor loading or weight hash recomputation",
+  "records": [
+    {
+      "id": "qwen35-9b-init-v1",
+      "stage": "init",
+      "size": "9B",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/models/Qwen3.5-9B-BioMatrix-DNA-RNA-init-v1",
+      "source_revision": "68c46c4b3498877f3ef123c856ecfde50c39f404",
+      "receipt_passed": true,
+      "old_vocab_rows": 248320,
+      "new_vocab_rows": 264465,
+      "initialization": {
+        "seed": 42,
+        "matrix_order": [
+          "model.language_model.embed_tokens.weight",
+          "lm_head.weight"
+        ],
+        "mean": 0.0,
+        "std": 0.02,
+        "dtype": "bfloat16",
+        "method": "independent native-dtype normal; original rows unchanged"
+      },
+      "evidence": [
+        {
+          "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/models/Qwen3.5-9B-BioMatrix-DNA-RNA-init-v1/initialization-receipt.json",
+          "sha256": "8eb8151f2b5f6874f627ce479407bfcedc4028ea2101be41447e491f2bd8f976"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/code/scinetics/cpt/qwen35-9b/cpt9b-fa3-v1/train.yaml",
+          "sha256": "7a81ed1921d51132776010fe8e73ea76cca8dc1c32be8d45d668a75490d8e16a"
+        }
+      ],
+      "metadata_check": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/models/Qwen3.5-9B-BioMatrix-DNA-RNA-init-v1",
+        "exists": true,
+        "weight_files": [
+          {
+            "name": "model.safetensors-00001-of-00004.safetensors",
+            "exists": true,
+            "bytes": 5540955920
+          },
+          {
+            "name": "model.safetensors-00002-of-00004.safetensors",
+            "exists": true,
+            "bytes": 5335161608
+          },
+          {
+            "name": "model.safetensors-00003-of-00004.safetensors",
+            "exists": true,
+            "bytes": 5368717408
+          },
+          {
+            "name": "model.safetensors-00004-of-00004.safetensors",
+            "exists": true,
+            "bytes": 3325995736
+          }
+        ],
+        "config_exists": true,
+        "tokenizer_exists": true
+      }
+    },
+    {
+      "id": "qwen35-9b-cpt-21985",
+      "stage": "cpt",
+      "size": "9B",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1",
+      "checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-21985",
+      "parent_model_id": "qwen35-9b-init-v1",
+      "global_step": 21985,
+      "epoch": 1.0,
+      "planned_max_steps": 21985,
+      "completion_accepted": true,
+      "evidence": [
+        {
+          "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-21985/trainer_state.json",
+          "sha256": "6b4e888545703dbb7fb7ae942c4ef837261ec466648653ff0a41e1505d606008"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/code/scinetics/cpt/qwen35-9b/cpt9b-fa3-v1/train.yaml",
+          "sha256": "7a81ed1921d51132776010fe8e73ea76cca8dc1c32be8d45d668a75490d8e16a"
+        },
+        {
+          "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-five-modality-v1/cpt-completion-acceptance.json",
+          "sha256": "29945b5a5832a80948bd85261fc084dce364d5fcbd12606aa2133741c0c9e91d"
+        }
+      ],
+      "metadata_check": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1",
+        "exists": true,
+        "weight_files": [
+          {
+            "name": "model.safetensors",
+            "exists": true,
+            "bytes": 19084242080
+          }
+        ],
+        "config_exists": true,
+        "tokenizer_exists": true
+      },
+      "checkpoint_metadata_check": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-21985",
+        "exists": true,
+        "weight_files": [
+          {
+            "name": "model.safetensors",
+            "exists": true,
+            "bytes": 19084242080
+          }
+        ],
+        "config_exists": true,
+        "tokenizer_exists": true
+      },
+      "historical_model_sha256": "94004f46e8011f8b7f254dae09b624eafd29d1b52b6ecbc36c67d3788c55d3a5"
+    },
+    {
+      "id": "qwen35-2b-init-v1",
+      "stage": "init",
+      "size": "2B",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/models/Qwen3.5-2B-BioMatrix-DNA-RNA-init-v1",
+      "source_revision": null,
+      "receipt_passed": true,
+      "old_vocab_rows": 248320,
+      "new_vocab_rows": 264465,
+      "initialization": {
+        "seed": 42,
+        "mean": 0.0,
+        "std": 0.02,
+        "method": "independent normal in source bfloat16; unchanged original prefix"
+      },
+      "evidence": [
+        {
+          "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/models/Qwen3.5-2B-BioMatrix-DNA-RNA-init-v1/initialization-receipt.json",
+          "sha256": "3b3f047bee467f9acf0ffa783d16b2e665cda2204b2b9190cf3cda3b857fa832"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/code/scinetics/cpt/qwen35-2b/cpt2b-fa3-v1/train.yaml",
+          "sha256": "6ebbd8278c38deb0c634ef818f1d272c6a834c64a63981f9bb842ed89e0833f7"
+        }
+      ],
+      "metadata_check": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/models/Qwen3.5-2B-BioMatrix-DNA-RNA-init-v1",
+        "exists": true,
+        "weight_files": [
+          {
+            "name": "model.safetensors",
+            "exists": true,
+            "bytes": 4614351440
+          }
+        ],
+        "config_exists": true,
+        "tokenizer_exists": true
+      }
+    },
+    {
+      "id": "qwen35-2b-cpt-18000",
+      "stage": "cpt",
+      "size": "2B",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-18000",
+      "checkpoint_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-18000",
+      "parent_model_id": "qwen35-2b-init-v1",
+      "global_step": 18000,
+      "epoch": 0.8187493603520622,
+      "planned_max_steps": 21985,
+      "completion_accepted": null,
+      "evidence": [
+        {
+          "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-18000/trainer_state.json",
+          "sha256": "2a4e81cbfe9a55f3252817c08acfb0bb9b3bdada02123fca0dd1d0dd7101556f"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/code/scinetics/cpt/qwen35-2b/cpt2b-fa3-v1/train.yaml",
+          "sha256": "6ebbd8278c38deb0c634ef818f1d272c6a834c64a63981f9bb842ed89e0833f7"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/code/AI4AI/configs/experiments/nc-d0-cpt18000-v1.json",
+          "sha256": "a0f5b2e357c5a6b7683201471a3609e92196db426703ca1d0d6f6380f32cb91e"
+        }
+      ],
+      "metadata_check": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-18000",
+        "exists": true,
+        "weight_files": [
+          {
+            "name": "model.safetensors",
+            "exists": true,
+            "bytes": 8322468560
+          }
+        ],
+        "config_exists": true,
+        "tokenizer_exists": true
+      },
+      "checkpoint_metadata_check": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-18000",
+        "exists": true,
+        "weight_files": [
+          {
+            "name": "model.safetensors",
+            "exists": true,
+            "bytes": 8322468560
+          }
+        ],
+        "config_exists": true,
+        "tokenizer_exists": true
+      }
+    }
+  ]
+}

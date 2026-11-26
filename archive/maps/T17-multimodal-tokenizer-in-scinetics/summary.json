@@ -1,0 +1,18 @@
+{
+ "id": "T17",
+ "title": "训练框架与 tokenizer：scinetics 训练代码、stage-1 训练配方（含回放配比）与多模态 tokenizer/编码头",
+ "status": "closed",
+ "status_text": "closed",
+ "updated": "2026-11-19",
+ "owner_session": null,
+ "path": "maps/T17-multimodal-tokenizer-in-scinetics/map.md",
+ "tickets": {
+  "open": [],
+  "claimed": [],
+  "resolved": [],
+  "other": {}
+ },
+ "driver": null,
+ "blockers": [],
+ "generated_at": "2026-11-23T16:39:14Z"
+}

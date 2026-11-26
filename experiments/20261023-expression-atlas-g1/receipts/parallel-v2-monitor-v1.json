@@ -1,0 +1,150 @@
+{
+  "captured_utc": "2026-10-23T13:51:46.687655+00:00",
+  "status": "RUNNING",
+  "runs": [
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s0",
+      "node": "node-16",
+      "state": "RUNNING",
+      "supervisor_pid": 3709569,
+      "parser_pids": [
+        3709778,
+        3709777,
+        3709775,
+        3709776
+      ],
+      "heartbeat_at": 1792763506.2754376,
+      "latest_checkpoint_metrics": {
+        "at": 1792763282.4326975,
+        "shard_index": 0,
+        "shard_count": 2,
+        "file_workers_per_shard": 4,
+        "completed_files": 7,
+        "total_files": 2247,
+        "completed_bytes": 45533580005,
+        "expected_bytes": 177373052825,
+        "states": {
+          "COMPLETE": 7
+        },
+        "native_id_rows": 1869453,
+        "queue_remaining": 2240,
+        "throughput_files_per_second": 0.638,
+        "throughput_source_bytes_per_second": 2054825007.847,
+        "unit": "source_files_and_bytes"
+      },
+      "free_output_bytes_last_reported": 194168553472
+    },
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s1",
+      "node": "node-3",
+      "state": "RUNNING",
+      "supervisor_pid": 47860,
+      "parser_pids": [
+        48084,
+        48085,
+        48086,
+        48087
+      ],
+      "heartbeat_at": 1792763506.1648831,
+      "latest_checkpoint_metrics": {
+        "at": 1792763282.9252954,
+        "shard_index": 1,
+        "shard_count": 2,
+        "file_workers_per_shard": 4,
+        "completed_files": 11,
+        "total_files": 2249,
+        "completed_bytes": 56436230797,
+        "expected_bytes": 177373052891,
+        "states": {
+          "COMPLETE": 11
+        },
+        "native_id_rows": 2495195,
+        "queue_remaining": 2238,
+        "throughput_files_per_second": 0.741,
+        "throughput_source_bytes_per_second": 1927422989.93,
+        "unit": "source_files_and_bytes"
+      },
+      "free_output_bytes_last_reported": 194169012224
+    }
+  ],
+  "active_progress": [
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s0",
+      "worker": "worker-3709775",
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8142/E-MTAB-8142.aggregated_filtered_normalised_counts.mtx.gz",
+      "active_records_read_rounded_1M": 211000000,
+      "elapsed_seconds": 228.9,
+      "delta_rows_since_start_receipt": 80000000,
+      "delta_seconds": 84.76859498023987
+    },
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s0",
+      "worker": "worker-3709776",
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8142/E-MTAB-8142.aggregated_filtered_counts.mtx.gz",
+      "active_records_read_rounded_1M": 212000000,
+      "elapsed_seconds": 225.53,
+      "delta_rows_since_start_receipt": 70000000,
+      "delta_seconds": 71.96493554115295
+    },
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s0",
+      "worker": "worker-3709777",
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-10283/E-MTAB-10283.aggregated_counts.mtx.gz",
+      "active_records_read_rounded_1M": 208000000,
+      "elapsed_seconds": 225.0,
+      "delta_rows_since_start_receipt": 70000000,
+      "delta_seconds": 73.15093207359314
+    },
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s0",
+      "worker": "worker-3709778",
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-7407/E-MTAB-7407.aggregated_filtered_normalised_counts.mtx.gz",
+      "active_records_read_rounded_1M": 210000000,
+      "elapsed_seconds": 232.22,
+      "delta_rows_since_start_receipt": 80000000,
+      "delta_seconds": 85.13447904586792
+    },
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s1",
+      "worker": "worker-48084",
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8142/E-MTAB-8142.aggregated_counts.mtx.gz",
+      "active_records_read_rounded_1M": 133000000,
+      "elapsed_seconds": 279.67,
+      "delta_rows_since_start_receipt": 49000000,
+      "delta_seconds": 79.59703373908997
+    },
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s1",
+      "worker": "worker-48085",
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-7407/E-MTAB-7407.aggregated_counts.mtx.gz",
+      "active_records_read_rounded_1M": 131000000,
+      "elapsed_seconds": 280.86,
+      "delta_rows_since_start_receipt": 46000000,
+      "delta_seconds": 75.77378392219543
+    },
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s1",
+      "worker": "worker-48086",
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-HCAD-4/E-HCAD-4.aggregated_filtered_normalised_counts.mtx.gz",
+      "active_records_read_rounded_1M": 127000000,
+      "elapsed_seconds": 282.92,
+      "delta_rows_since_start_receipt": 48000000,
+      "delta_seconds": 81.93692994117737
+    },
+    {
+      "run_id": "expression-atlas-human-g1-parallel-v2-8w-s1",
+      "worker": "worker-48087",
+      "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-HCAD-4/E-HCAD-4.aggregated_counts.mtx.gz",
+      "active_records_read_rounded_1M": 129000000,
+      "elapsed_seconds": 284.13,
+      "delta_rows_since_start_receipt": 49000000,
+      "delta_seconds": 83.71182298660278
+    }
+  ],
+  "interval_rows_per_second_approx": {
+    "expression-atlas-human-g1-parallel-v2-8w-s0": 3813057,
+    "expression-atlas-human-g1-parallel-v2-8w-s1": 2393829
+  },
+  "combined_interval_rows_per_second_approx": 6206886,
+  "rate_caveat": "Progress counters rounded to 1,000,000 records; approximate interval throughput across 8 in-flight MatrixMarket files. Not whole-run throughput or source bytes/s."
+}

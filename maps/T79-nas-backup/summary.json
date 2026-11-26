@@ -1,0 +1,38 @@
+{
+ "id": "T79",
+ "title": "新 NAS 的 Scinetics 资产备份",
+ "status": "paused",
+ "status_text": "paused (human, 2026-11-23: overnight quota protection; only essential formal training continues)",
+ "updated": "2026-11-21T19:59:23.584787+00:00",
+ "owner_session": null,
+ "path": "maps/T79-nas-backup/map.md",
+ "tickets": {
+  "open": [],
+  "claimed": [
+   "T79-09",
+   "T79-12",
+   "T79-07",
+   "T79-08"
+  ],
+  "resolved": [
+   "T79-01",
+   "T79-02",
+   "T79-03",
+   "T79-04",
+   "T79-06"
+  ],
+  "other": {
+   "held": [
+    "T79-05"
+   ]
+  }
+ },
+ "driver": null,
+ "blockers": [
+  {
+   "id": "T79-05",
+   "status": "held (human, 2026-11-22: backup/migration frozen pending code review)"
+  }
+ ],
+ "generated_at": "2026-11-24T10:54:16Z"
+}

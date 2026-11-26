@@ -1,0 +1,797 @@
+{
+ "line": "l16",
+ "started_utc": "2026-11-12T11:40:37Z",
+ "workers": 16,
+ "sections": {
+  "segments": {
+   "qc_b3lyp": {
+    "rows": 3507725,
+    "distinct_item_id_hash": 3507725,
+    "text_bytes": 2336858900,
+    "heavy": 49604591,
+    "lines_kept": 49604591,
+    "atoms": 103144710,
+    "truncated_rows": 0,
+    "by_license_id": {
+     "pubchemqc-b3lyp": 3507725
+    },
+    "by_evidence_level": {
+     "3": 3507725
+    },
+    "by_split": {
+     "test": 17532,
+     "train": 3472832,
+     "dev": 17361
+    },
+    "build_ids": [
+     "t9-16-facets-20261112"
+    ]
+   },
+   "ppi_interface": {
+    "rows": 215271,
+    "distinct_item_id_hash": 215271,
+    "text_bytes": 137171768,
+    "heavy": 0,
+    "lines_kept": 1820637,
+    "atoms": 0,
+    "truncated_rows": 5732,
+    "by_license_id": {
+     "ppiref": 215271
+    },
+    "by_evidence_level": {
+     "3": 215271
+    },
+    "by_split": {
+     "train": 213069,
+     "dev": 1111,
+     "test": 1091
+    },
+    "build_ids": [
+     "t9-16-facets-20261112"
+    ]
+   },
+   "plinder_system": {
+    "rows": 149083,
+    "distinct_item_id_hash": 149083,
+    "text_bytes": 232352280,
+    "heavy": 0,
+    "lines_kept": 1125734,
+    "atoms": 0,
+    "truncated_rows": 9010,
+    "by_license_id": {
+     "plinder": 149083
+    },
+    "by_evidence_level": {
+     "3": 149083
+    },
+    "by_split": {
+     "test": 757,
+     "dev": 765,
+     "train": 147561
+    },
+    "build_ids": [
+     "t9-16-facets-20261112"
+    ]
+   },
+   "afdb_train": {
+    "rows": 5686394,
+    "distinct_item_id_hash": 5686394,
+    "text_bytes": 1552385408,
+    "heavy": 0,
+    "lines_kept": 0,
+    "atoms": 0,
+    "truncated_rows": 0,
+    "by_license_id": {
+     "proteina-index": 5686394
+    },
+    "by_evidence_level": {
+     "4": 5686394
+    },
+    "by_split": {
+     "test": 28092,
+     "dev": 27995,
+     "train": 5630307
+    },
+    "build_ids": [
+     "t9-16-facets-20261112"
+    ]
+   },
+   "conformer3d-pubchem-3d": {
+    "rows": 25456217,
+    "distinct_item_id_hash": 25456217,
+    "text_bytes": 19746305899,
+    "heavy": 624496997,
+    "lines_kept": 624496997,
+    "atoms": 1167301230,
+    "truncated_rows": 0,
+    "by_license_id": {
+     "pubchem": 25456217
+    },
+    "by_evidence_level": {
+     "3": 25456217
+    },
+    "by_split": {
+     "train": 25201997,
+     "test": 127133,
+     "dev": 127087
+    },
+    "build_ids": [
+     "t9-16-facets-20261112"
+    ]
+   },
+   "conformer3d-zinc20-3d": {
+    "rows": 27565223,
+    "distinct_item_id_hash": 27565223,
+    "text_bytes": 17990028096,
+    "heavy": 640319472,
+    "lines_kept": 640319472,
+    "atoms": 1287047999,
+    "truncated_rows": 0,
+    "by_license_id": {
+     "zinc20": 27565223
+    },
+    "by_evidence_level": {
+     "3": 27565223
+    },
+    "by_split": {
+     "test": 137577,
+     "train": 27289716,
+     "dev": 137930
+    },
+    "build_ids": [
+     "t9-16-facets-20261112"
+    ]
+   }
+  },
+  "ledger_states": {
+   "qc_b3lyp": {
+    "states": {
+     "1": 3507725,
+     "2": 5,
+     "3": 245434,
+     "4": 7712,
+     "8": 2889,
+     "9": 218650
+    },
+    "ledger_rows": 3982415,
+    "represented_state1": 3507725
+   },
+   "ppi_interface": {
+    "states": {
+     "1": 1820637,
+     "2": 2600,
+     "3": 8153,
+     "4": 353138,
+     "6": 2202262,
+     "7": 157075,
+     "8": 219165
+    },
+    "ledger_rows": 4763030,
+    "represented_state1": 1820637
+   },
+   "plinder_system": {
+    "states": {
+     "1": 1125734,
+     "2": 125,
+     "3": 6236,
+     "4": 584837
+    },
+    "ledger_rows": 1716932,
+    "represented_state1": 1125734
+   },
+   "afdb_train": {
+    "states": {
+     "1": 11262673,
+     "2": 31071059,
+     "3": 5353,
+     "5": 6586239,
+     "8": 4,
+     "10": 18476204
+    },
+    "ledger_rows": 67401532,
+    "represented_state1": 11262673
+   },
+   "conformer3d-pubchem-3d": {
+    "states": {
+     "1": 25456217,
+     "2": 17,
+     "4": 15097,
+     "5": 110321808,
+     "6": 11296470
+    },
+    "ledger_rows": 147089609,
+    "represented_state1": 25456217
+   },
+   "conformer3d-zinc20-3d": {
+    "states": {
+     "1": 27565223,
+     "2": 151,
+     "3": 12037313,
+     "4": 489,
+     "5": 759742663,
+     "6": 11049703
+    },
+    "ledger_rows": 810395542,
+    "represented_state1": 27565223
+   }
+  },
+  "state_codes_note": "state 1 = rendered in all ledgers; other codes differ per ledger (see the builder scripts struct_facets.py, join_cpd.py, conf_select.py); this script reports raw counts, 'represented' = state 1",
+  "group_inventory_T901": {
+   "pubchemqc-jcim2017-b3lyp": 3982424,
+   "ppiref": 4543865,
+   "proteina-training-index": 67401532,
+   "pubchem-3d": 213925294,
+   "zinc20-3d": 1108458842
+  },
+  "licence": {
+   "retag_rows": [
+    {
+     "kind": "afdb_train",
+     "license_id": "proteina-index",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 5686394,
+     "items": 5686394,
+     "bytes": 1552385408
+    },
+    {
+     "kind": "conformer3d-pubchem-3d",
+     "license_id": "pubchem",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 25456217,
+     "items": 25456217,
+     "bytes": 19746305899
+    },
+    {
+     "kind": "conformer3d-zinc20-3d",
+     "license_id": "zinc20",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 27565223,
+     "items": 27565223,
+     "bytes": 17990028096
+    },
+    {
+     "kind": "plinder_system",
+     "license_id": "plinder",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 149083,
+     "items": 149083,
+     "bytes": 232352280
+    },
+    {
+     "kind": "ppi_interface",
+     "license_id": "ppiref",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 215271,
+     "items": 215271,
+     "bytes": 137171768
+    },
+    {
+     "kind": "qc_b3lyp",
+     "license_id": "pubchemqc-b3lyp",
+     "tag_class": "CLEAN_ALLOW",
+     "rows": 3507725,
+     "items": 3507725,
+     "bytes": 2336858900
+    }
+   ],
+   "licence_use_manifest": "internal non-commercial research only",
+   "tags_by_kind": {
+    "qc_b3lyp": {
+     "pubchemqc-b3lyp": 3507725
+    },
+    "ppi_interface": {
+     "ppiref": 215271
+    },
+    "plinder_system": {
+     "plinder": 149083
+    },
+    "afdb_train": {
+     "proteina-index": 5686394
+    },
+    "conformer3d-pubchem-3d": {
+     "pubchem": 25456217
+    },
+    "conformer3d-zinc20-3d": {
+     "zinc20": 27565223
+    }
+   }
+  },
+  "isolation_secrets_sample": {
+   "qc_b3lyp": {
+    "screened": 6848,
+    "hits": {},
+    "ids": []
+   },
+   "ppi_interface": {
+    "screened": 398,
+    "hits": {},
+    "ids": []
+   },
+   "plinder_system": {
+    "screened": 291,
+    "hits": {},
+    "ids": []
+   }
+  },
+  "builder_controls_quoted": {
+   "source": "results/controls2.json (builder), not re-run",
+   "keys": [
+    "item_holds_planted",
+    "hold_lists_by_split",
+    "holds_fired_in_real_builds",
+    "held_cids_with_rows_in_segments",
+    "held_pdb_with_rows_in_segments",
+    "text13_distinct_protected_texts_used",
+    "text13_per_split"
+   ]
+  },
+  "builder_replays": [
+   {
+    "name": "replay_append qc_b3lyp",
+    "script": "16-structure-complex-relations/code/replay_append.py",
+    "args": [
+     "qc_b3lyp",
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112",
+     "500",
+     "20261112"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 185.9,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay_append.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/stats/replay-qc_b3lyp.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/16-structure-complex-relations__replay-qc_b3lyp.json"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "kind": "qc_b3lyp",
+     "n": 500,
+     "identical": 500,
+     "mismatches": [],
+     "seed": "20261112",
+     "reader_catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "env_L1_V3_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    },
+    "really_read": "reader.py with the draft catalog (CATALOG printed by the run)"
+   },
+   {
+    "name": "replay_append conformer3d-pubchem-3d",
+    "script": "16-structure-complex-relations/code/replay_append.py",
+    "args": [
+     "conformer3d-pubchem-3d",
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112",
+     "500",
+     "20261112"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 26.1,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay_append.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/stats/replay-conformer3d-pubchem-3d.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/16-structure-complex-relations__replay-conformer3d-pubchem-3d.json"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "kind": "conformer3d-pubchem-3d",
+     "n": 500,
+     "identical": 500,
+     "mismatches": [],
+     "seed": "20261112",
+     "reader_catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "env_L1_V3_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    },
+    "really_read": "reader.py with the draft catalog (CATALOG printed by the run)"
+   },
+   {
+    "name": "replay_append conformer3d-zinc20-3d",
+    "script": "16-structure-complex-relations/code/replay_append.py",
+    "args": [
+     "conformer3d-zinc20-3d",
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112",
+     "500",
+     "20261112"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 26.7,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay_append.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/stats/replay-conformer3d-zinc20-3d.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/16-structure-complex-relations__replay-conformer3d-zinc20-3d.json"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "kind": "conformer3d-zinc20-3d",
+     "n": 500,
+     "identical": 500,
+     "mismatches": [],
+     "seed": "20261112",
+     "reader_catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "env_L1_V3_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    },
+    "really_read": "reader.py with the draft catalog (CATALOG printed by the run)"
+   },
+   {
+    "name": "replay_struct ppi_interface",
+    "script": "16-structure-complex-relations/code/replay_struct.py",
+    "args": [
+     "ppi_interface",
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112",
+     "400",
+     "20261112"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 32.1,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay_struct.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/stats/replay-ppi_interface.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/16-structure-complex-relations__replay-ppi_interface.json"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "kind": "ppi_interface",
+     "n": 400,
+     "identical": 400,
+     "mismatches": [],
+     "seed": "20261112"
+    },
+    "really_read": "direct read of L1 part files (ppi) and the shared PLINDER copy; env variable set, not used"
+   },
+   {
+    "name": "replay_struct plinder_system",
+    "script": "16-structure-complex-relations/code/replay_struct.py",
+    "args": [
+     "plinder_system",
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112",
+     "400",
+     "20261112"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 14.4,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay_struct.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/stats/replay-plinder_system.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/16-structure-complex-relations__replay-plinder_system.json"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "kind": "plinder_system",
+     "n": 400,
+     "identical": 400,
+     "mismatches": [],
+     "seed": "20261112"
+    },
+    "really_read": "direct read of L1 part files (ppi) and the shared PLINDER copy; env variable set, not used"
+   },
+   {
+    "name": "replay_afdb",
+    "script": "16-structure-complex-relations/code/replay_afdb.py",
+    "args": [
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112",
+     "300",
+     "20261112"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 45.1,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay_afdb.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/stats/replay-afdb_train.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/16-structure-complex-relations__replay-afdb_train.json"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "kind": "afdb_train",
+     "n": 300,
+     "identical": 300,
+     "mismatches": [],
+     "skipped_multi_id_items": 600,
+     "seed": "20261112"
+    },
+    "really_read": "direct read of L1 member files; env variable set, not used"
+   }
+  ]
+ },
+ "catalogs": {
+  "builder_replay": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft (explicit L1_V3_CATALOG for replay_append; replay_struct/afdb read the units/shared copy directly)",
+  "new_checks": "n/a"
+ },
+ "cross_checks": [
+  {
+   "name": "qc_b3lyp rows",
+   "mine": 3507725,
+   "theirs": 3507725,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "qc_b3lyp text_bytes",
+   "mine": 2336858900,
+   "theirs": 2336858900,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "qc_b3lyp heavy",
+   "mine": 49604591,
+   "theirs": 49604591,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "qc_b3lyp lines_kept",
+   "mine": 49604591,
+   "theirs": 49604591,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "qc_b3lyp truncated_rows",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "qc_b3lyp atoms",
+   "mine": 103144710,
+   "theirs": 103144710,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ppi_interface rows",
+   "mine": 215271,
+   "theirs": 215271,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ppi_interface text_bytes",
+   "mine": 137171768,
+   "theirs": 137171768,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ppi_interface heavy",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ppi_interface lines_kept",
+   "mine": 1820637,
+   "theirs": 1820637,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ppi_interface truncated_rows",
+   "mine": 5732,
+   "theirs": 5732,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ppi_interface atoms",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "plinder_system rows",
+   "mine": 149083,
+   "theirs": 149083,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "plinder_system text_bytes",
+   "mine": 232352280,
+   "theirs": 232352280,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "plinder_system heavy",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "plinder_system lines_kept",
+   "mine": 1125734,
+   "theirs": 1125734,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "plinder_system truncated_rows",
+   "mine": 9010,
+   "theirs": 9010,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "plinder_system atoms",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "afdb_train rows",
+   "mine": 5686394,
+   "theirs": 5686394,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "afdb_train text_bytes",
+   "mine": 1552385408,
+   "theirs": 1552385408,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "afdb_train heavy",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "afdb_train lines_kept",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "afdb_train truncated_rows",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "afdb_train atoms",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d rows",
+   "mine": 25456217,
+   "theirs": 25456217,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d text_bytes",
+   "mine": 19746305899,
+   "theirs": 19746305899,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d heavy",
+   "mine": 624496997,
+   "theirs": 624496997,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d lines_kept",
+   "mine": 624496997,
+   "theirs": 624496997,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d truncated_rows",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d atoms",
+   "mine": 1167301230,
+   "theirs": 1167301230,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d rows",
+   "mine": 27565223,
+   "theirs": 27565223,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d text_bytes",
+   "mine": 17990028096,
+   "theirs": 17990028096,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d heavy",
+   "mine": 640319472,
+   "theirs": 640319472,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d lines_kept",
+   "mine": 640319472,
+   "theirs": 640319472,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d truncated_rows",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d atoms",
+   "mine": 1287047999,
+   "theirs": 1287047999,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  }
+ ],
+ "cross_checks_unequal": [],
+ "seconds": 341.2,
+ "finished_utc": "2026-11-12T11:46:19Z",
+ "annotated_after_review": "really_read and superseded_by fields added by refresh/fix_json_notes.py; no measured value changed"
+}

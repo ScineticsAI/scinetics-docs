@@ -1,0 +1,13 @@
+{
+ "ens_transcripts": 669547,
+ "ens_tx_with_hash_hit_in_spill": 221369,
+ "ens_tx_in_link_table": 221353,
+ "hit_pairs_spill": 221369,
+ "link_pairs": 221353,
+ "hit_pairs_not_in_links_total": 16,
+ "hit_pairs_not_in_links_and_not_held": 0,
+ "link_pairs_not_in_spill_hits": 0,
+ "precision_rows_sampled": 400,
+ "precision_sequences_equal": 400,
+ "precision_failures": []
+}

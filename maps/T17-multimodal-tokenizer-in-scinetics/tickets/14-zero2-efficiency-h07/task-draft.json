@@ -1,0 +1,22 @@
+{
+  "owner": "TRAIN-B-zero2_h07",
+  "ticket": "maps/T17-multimodal-tokenizer-in-scinetics/tickets/14-zero2-efficiency-h07/ticket.md",
+  "node": "h07",
+  "gpu_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "cpu_threads": 16,
+  "ram_gib": 512,
+  "storage_domain": "H100T",
+  "model": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-h100-replica",
+  "deadline": "2026-11-18T18:07:04.797836Z",
+  "zero_stage": 2,
+  "ready": false
+}

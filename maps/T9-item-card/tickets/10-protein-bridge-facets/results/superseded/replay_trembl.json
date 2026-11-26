@@ -1,0 +1,13 @@
+{
+ "sampled": 150,
+ "ok": 150,
+ "bad": [],
+ "frag_checked": 2722,
+ "frag_bad": 0,
+ "by_dataset": {
+  "uniprot-trembl": [
+   150,
+   150
+  ]
+ }
+}

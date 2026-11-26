@@ -1,0 +1,528 @@
+{
+ "line": "l19",
+ "started_utc": "2026-11-12T15:44:37Z",
+ "workers": 8,
+ "sections": {
+  "items_rel_pack": {
+   "rows": 498764,
+   "distinct_item_id_hash": 498764,
+   "n_bytes": 3662436597,
+   "n_chars": 3662436597,
+   "withheld_protected": 0,
+   "by_license_verdict": {
+    "CLEAN_ALLOW": 243338,
+    "INTERNAL_RESEARCH_USER_APPROVED": 255426
+   },
+   "by_license_mode": {
+    "t919-registry": 498764
+   },
+   "by_split": {
+    "dev": 3091,
+    "test": 1794,
+    "train": 493879
+   },
+   "by_recipe_version": {
+    "1": 498764
+   },
+   "by_recipe_id": {
+    "rel-pack": 498764
+   },
+   "columns": [
+    "item_id",
+    "logical_id",
+    "item_type",
+    "anchor_ns",
+    "anchor_value",
+    "chunk_idx",
+    "n_chunks",
+    "provenance",
+    "recipe_id",
+    "recipe_version",
+    "template",
+    "recipe_code_sha256",
+    "content_sha256",
+    "n_chars",
+    "n_bytes",
+    "facets_total_by_kind",
+    "facets_kept_by_kind",
+    "facets_truncated",
+    "withheld_protected",
+    "evidence_best",
+    "evidence_worst",
+    "license_id",
+    "license_ids",
+    "license_verdict",
+    "license_mode",
+    "split",
+    "exposure_group",
+    "parent_ids",
+    "build_id",
+    "build_seed",
+    "l1_dataset",
+    "l1_record_id",
+    "n_facets"
+   ]
+  },
+  "items_by_template": {
+   "aseq": [
+    255426,
+    598454105
+   ],
+   "stab": [
+    243338,
+    3063982492
+   ]
+  },
+  "seg": {
+   "ligand_affinity": {
+    "rows": 738348,
+    "distinct_item_id_hash": 738348,
+    "text_bytes": 937191964,
+    "n_kept": 1265484,
+    "n_candidates": 1283893,
+    "truncated_rows": 1983,
+    "by_license_id": {
+     "INTERNAL_RESEARCH_USER_APPROVED": 738348
+    },
+    "by_evidence_level": {
+     "2": 738348
+    },
+    "by_split": {
+     "dev": 3701,
+     "test": 3645,
+     "train": 731002
+    },
+    "by_match_level": {
+     "full": 738348
+    }
+   },
+   "bdb_measure": {
+    "rows": 88820,
+    "distinct_item_id_hash": 88820,
+    "text_bytes": 27623998,
+    "n_kept": 144329,
+    "n_candidates": 196034,
+    "truncated_rows": 4493,
+    "by_license_id": {
+     "INTERNAL_RESEARCH_USER_APPROVED": 88820
+    },
+    "by_evidence_level": {
+     "1": 88820
+    },
+    "by_split": {
+     "dev": 423,
+     "test": 470,
+     "train": 87927
+    },
+    "by_match_level": {
+     "full": 88820
+    }
+   }
+  },
+  "facet_rows": {
+   "aseq": 1705870,
+   "stab": 3497627,
+   "ligand_affinity": 1265484,
+   "bdb_measure": 144329
+  },
+  "ledger": {
+   "states_parquet": {
+    "alias_of_canonical": 3542637,
+    "already_in_t9_05_activity": 1553846,
+    "cid_absent_in_pack": 54613,
+    "cid_key_conflict": 132831,
+    "duplicate_of_t9_05_facet": 159934,
+    "duplicate_row": 10232,
+    "inchikey_absent_in_pack": 16258,
+    "inchikey_multi_cid": 13143,
+    "isolation_hold_item": 11409,
+    "no_domain_key": 6111,
+    "no_id": 3,
+    "no_ligand_key": 13,
+    "no_measurement": 1510,
+    "no_pack_item": 35702,
+    "not_a_table_row": 4,
+    "protected_molecule": 71480,
+    "protected_sequence": 918481,
+    "rendered": 6613310,
+    "stereo_layer_held": 1063289,
+    "truncated_budget": 13054,
+    "truncated_cap": 46866,
+    "zinc_only_no_section": 28674
+   },
+   "rows_parquet": 14293400,
+   "states_builder_json": {
+    "alias_of_canonical": 3542637,
+    "rendered": 6613310,
+    "no_pack_item": 35702,
+    "inchikey_multi_cid": 13143,
+    "zinc_only_no_section": 28674,
+    "protected_molecule": 71480,
+    "truncated_budget": 13054,
+    "truncated_cap": 46866,
+    "no_ligand_key": 13,
+    "protected_sequence": 918481,
+    "duplicate_row": 10232,
+    "no_domain_key": 6111,
+    "not_a_table_row": 4,
+    "source_unreadable_unit": 13,
+    "stereo_layer_held": 1063289,
+    "already_in_t9_05_activity": 1553846,
+    "isolation_hold_item": 11409,
+    "cid_absent_in_pack": 54613,
+    "cid_key_conflict": 132831,
+    "no_measurement": 1510,
+    "duplicate_of_t9_05_facet": 159934,
+    "inchikey_absent_in_pack": 16258,
+    "no_id": 3
+   },
+   "rows_builder_json": 14293413,
+   "per_group": {
+    "jglaser-binding-affinity": {
+     "catalog_records": 3673458,
+     "ledger_records": 3673458,
+     "difference": 0,
+     "represented": 1265484
+    },
+    "open-alphaseq": {
+     "catalog_records": 3411816,
+     "ledger_records": 3411816,
+     "difference": 0,
+     "represented": 1705870
+    },
+    "protein-epistasis": {
+     "catalog_records": 3971087,
+     "ledger_records": 3971087,
+     "difference": 0,
+     "represented": 3497627
+    },
+    "bindingdb": {
+     "catalog_records": 3237052,
+     "ledger_records": 3237052,
+     "difference": 0,
+     "represented": 144329
+    }
+   }
+  },
+  "rebuild_same_seed": {
+   "items": {
+    "joined_rows": 498764,
+    "differing": 0,
+    "only_in_one": 0,
+    "key": "item_id",
+    "compared": "content_sha256"
+   },
+   "seg": {
+    "ligand_affinity": {
+     "joined_rows": 738348,
+     "differing": 0,
+     "only_in_one": 0,
+     "key": "item_id",
+     "compared": "append_sha256"
+    },
+    "bdb_measure": {
+     "joined_rows": 88820,
+     "differing": 0,
+     "only_in_one": 0,
+     "key": "item_id",
+     "compared": "append_sha256"
+    }
+   }
+  },
+  "licence": {
+   "licence_use_manifest": "internal non-commercial research only",
+   "retag_kinds": [
+    [
+     "ligand_affinity",
+     "M03",
+     738348,
+     {
+      "INTERNAL_RESEARCH_USER_APPROVED": 738348
+     }
+    ],
+    [
+     "bdb_measure",
+     "C02",
+     88820,
+     {
+      "INTERNAL_RESEARCH_USER_APPROVED": 88820
+     }
+    ],
+    [
+     "aseq",
+     "M04",
+     255426,
+     {
+      "INTERNAL_RESEARCH_USER_APPROVED": 255426
+     }
+    ],
+    [
+     "stab",
+     "M05",
+     243338,
+     {
+      "CLEAN_ALLOW": 243338
+     }
+    ]
+   ],
+   "items_license_verdict": {
+    "CLEAN_ALLOW": 243338,
+    "INTERNAL_RESEARCH_USER_APPROVED": 255426
+   }
+  },
+  "isolation": {
+   "withheld_protected_sum_items": 0,
+   "ledger_protected_states": {
+    "isolation_hold_item": 11409,
+    "protected_molecule": 71480,
+    "protected_sequence": 918481,
+    "stereo_layer_held": 1063289
+   },
+   "builder_checks_quoted": {
+    "jglaser": "see results/checks_main_jglaser.json",
+    "mol": "see results/checks_main_mol.json",
+    "text": "see results/checks_main_text.json",
+    "aseq": "see results/checks_main_aseq.json",
+    "bytes": "see results/checks_main_bytes.json",
+    "epi": "see results/checks_main_epi.json"
+   },
+   "note": "builder isolation checks (text13, protected-sequence register, held CIDs) are QUOTED from results/checks_main_*.json, not re-run here; the ledger states above are recounted"
+  },
+  "builder_replays": [
+   {
+    "name": "c2_replay (n=400)",
+    "script": "19-relation-measurement-facets/code/c2_replay.py",
+    "args": [
+     "400"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 1,
+    "seconds": 564.1,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT c2_replay.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/19-relation-measurement-facets/results/replay_main_n400.json.tmp1844024 -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/19-relation-measurement-facets__replay_main_n400.json.tmp1844024"
+    ],
+    "stderr_tail": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/19-relation-measurement-facets/code/t919.py\", line 48, in write_json\n    os.replace(tmp, dst)\nFileNotFoundError: [Errno 2] No such file or directory: '/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/19-relation-measurement-facets/code/../results/replay_main_n400.json.tmp1844024' -> '/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/19-relation-measurement-facets/code/../results/replay_main_n400.json'\n"
+   }
+  ]
+ },
+ "catalogs": {
+  "builder_replay": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft (explicit; none of the four groups is in it: the reader serves them by the v2 fallback)",
+  "build": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101 (v2 catalog files, direct reads)"
+ },
+ "cross_checks": [
+  {
+   "name": "ledger state alias_of_canonical",
+   "mine": 3542637,
+   "theirs": 3542637,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state already_in_t9_05_activity",
+   "mine": 1553846,
+   "theirs": 1553846,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state cid_absent_in_pack",
+   "mine": 54613,
+   "theirs": 54613,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state cid_key_conflict",
+   "mine": 132831,
+   "theirs": 132831,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state duplicate_of_t9_05_facet",
+   "mine": 159934,
+   "theirs": 159934,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state duplicate_row",
+   "mine": 10232,
+   "theirs": 10232,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state inchikey_absent_in_pack",
+   "mine": 16258,
+   "theirs": 16258,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state inchikey_multi_cid",
+   "mine": 13143,
+   "theirs": 13143,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state isolation_hold_item",
+   "mine": 11409,
+   "theirs": 11409,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state no_domain_key",
+   "mine": 6111,
+   "theirs": 6111,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state no_id",
+   "mine": 3,
+   "theirs": 3,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state no_ligand_key",
+   "mine": 13,
+   "theirs": 13,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state no_measurement",
+   "mine": 1510,
+   "theirs": 1510,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state no_pack_item",
+   "mine": 35702,
+   "theirs": 35702,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state not_a_table_row",
+   "mine": 4,
+   "theirs": 4,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state protected_molecule",
+   "mine": 71480,
+   "theirs": 71480,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state protected_sequence",
+   "mine": 918481,
+   "theirs": 918481,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state rendered",
+   "mine": 6613310,
+   "theirs": 6613310,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state source_unreadable_unit",
+   "mine": 0,
+   "theirs": 13,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": false,
+   "note": "source_unreadable_unit (13) is only in the builder JSON (records of unreadable units have no row in ledger/final)"
+  },
+  {
+   "name": "ledger state stereo_layer_held",
+   "mine": 1063289,
+   "theirs": 1063289,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state truncated_budget",
+   "mine": 13054,
+   "theirs": 13054,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state truncated_cap",
+   "mine": 46866,
+   "theirs": 46866,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger state zinc_only_no_section",
+   "mine": 28674,
+   "theirs": 28674,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger rows (parquet vs builder JSON total)",
+   "mine": 14293400,
+   "theirs": 14293413,
+   "source": "ledger/ledger.json total",
+   "equal": false,
+   "note": "difference 13 = source_unreadable_unit records"
+  }
+ ],
+ "cross_checks_unequal": [
+  {
+   "name": "ledger state source_unreadable_unit",
+   "mine": 0,
+   "theirs": 13,
+   "source": "ledger/ledger.json states summed over the 4 groups",
+   "equal": false,
+   "note": "source_unreadable_unit (13) is only in the builder JSON (records of unreadable units have no row in ledger/final)"
+  },
+  {
+   "name": "ledger rows (parquet vs builder JSON total)",
+   "mine": 14293400,
+   "theirs": 14293413,
+   "source": "ledger/ledger.json total",
+   "equal": false,
+   "note": "difference 13 = source_unreadable_unit records"
+  }
+ ],
+ "seconds": 564.8,
+ "finished_utc": "2026-11-12T15:54:01Z"
+}

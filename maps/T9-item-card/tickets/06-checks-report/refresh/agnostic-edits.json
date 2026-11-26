@@ -1,0 +1,42 @@
+[
+ [
+  "10-protein-bridge-facets/code/replay_ext.py",
+  "return u, reader.read_record(rid, dataset=u[\"dataset\"])",
+  "rec = reader.read_record(rid, dataset=u[\"dataset\"]); rec.setdefault(\"payload\", reader.payload(rid, dataset=u[\"dataset\"]) if \"payload\" not in rec else None)   # agnostic: v3 typed default row has no pa"
+ ],
+ [
+  "06-checks-report/replay-set/replay_set.py",
+  "rr = reader.read_record(rid, dataset=\"zinc20-2d\")",
+  "rr = reader.read_record(rid, dataset=\"zinc20-2d\", columns=[\"payload\"])"
+ ],
+ [
+  "09-build-long-tail/code/zinc_check.py",
+  "r = reader.read_record(f\"{T[tid]['txt_key']}:v2:{row:012d}\", dataset=\"zinc20-2d\")",
+  "r = reader.read_record(f\"{T[tid]['txt_key']}:v2:{row:012d}\", dataset=\"zinc20-2d\", columns=[\"payload\"])"
+ ],
+ [
+  "09-build-long-tail/review-code/rv_replay.py",
+  "rec = reader.read_record(f\"{unit['key']}:v2:{row['l1_unit_row']:012d}\", dataset=\"zinc20-2d\")",
+  "rec = reader.read_record(f\"{unit['key']}:v2:{row['l1_unit_row']:012d}\", dataset=\"zinc20-2d\", columns=[\"payload\"])"
+ ],
+ [
+  "16-structure-complex-relations/code/replay_append.py",
+  "rec = R.read_record(rid); p = rec.get(\"payload\")",
+  "rec = R.read_record(rid, columns=[\"payload\"]); p = rec.get(\"payload\")"
+ ],
+ [
+  "16-structure-complex-relations/review-20261112/rv_c.py",
+  "rec = RD.read_record(rid); p = rec[\"payload\"]",
+  "rec = RD.read_record(rid, columns=[\"payload\"]); p = rec[\"payload\"]"
+ ],
+ [
+  "16-structure-complex-relations/review-20261112/rv_h.py",
+  "p = RD.read_record(rid)[\"payload\"]; f = RD.read_record(affrid[lid])[\"payload\"]",
+  "p = RD.read_record(rid, columns=[\"payload\"])[\"payload\"]; f = RD.read_record(affrid[lid], columns=[\"payload\"])[\"payload\"]"
+ ],
+ [
+  "07-build-gene-rna-pack/code/final_screen.py",
+  "s = reader.read_record(rid, dataset='nas4-supplemental', columns=None)['payload']['sequence']",
+  "s = reader.read_record(rid, dataset='nas4-supplemental', columns=['payload'])['payload']['sequence']"
+ ]
+]

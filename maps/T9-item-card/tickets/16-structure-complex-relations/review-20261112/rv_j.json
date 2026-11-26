@@ -1,0 +1,9 @@
+{
+ "tested": 65,
+ "equal_all_records": 65,
+ "equal_non_hetatm": 65,
+ "record_types": {
+  "ATOM  ": 65
+ },
+ "mismatch_examples": []
+}

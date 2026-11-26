@@ -1,0 +1,7 @@
+{
+  "time": "2026-11-18T07:03:04.829935+00:00",
+  "command": "python3 -m unittest discover -s maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/night-sequence/migration-gpu-r2-candidate -p 'test_*.py'",
+  "tests": 5,
+  "rc": 0,
+  "scope": "pure CPU phase time arithmetic only; no GPU/runtime save validation"
+}

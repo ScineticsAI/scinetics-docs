@@ -1,0 +1,186 @@
+{
+ "item_holds_planted": {
+  "held-train": {
+   "state": 4,
+   "expected": 4,
+   "ok": true
+  },
+  "held-dev": {
+   "state": 4,
+   "expected": 4,
+   "ok": true
+  },
+  "held-test": {
+   "state": 4,
+   "expected": 4,
+   "ok": true
+  },
+  "clean": {
+   "state": 1,
+   "expected": 1,
+   "ok": true
+  },
+  "nonitem": {
+   "state": 3,
+   "expected": 3,
+   "ok": true
+  },
+  "conflict": {
+   "state": 9,
+   "expected": 9,
+   "ok": true
+  },
+  "protected-key-unheld-item": {
+   "state": 8,
+   "expected": 8,
+   "ok": true
+  }
+ },
+ "hold_lists_by_split": {
+  "compound_pack_train": 38132,
+  "compound_pack_dev_test": {
+   "test": 194,
+   "dev": 185
+  },
+  "struct_pack_pdb": {
+   "train": 1651,
+   "dev": 8,
+   "test": 6
+  }
+ },
+ "holds_fired_in_real_builds": {
+  "qc_b3lyp": {
+   "3": 245434,
+   "4": 7712
+  },
+  "ppi_interface": {
+   "3": 8153,
+   "4": 353138
+  },
+  "plinder_system": {
+   "3": 6236,
+   "4": 584837
+  },
+  "conformer3d-pubchem-3d": {
+   "4": 15097
+  },
+  "conformer3d-zinc20-3d": {
+   "3": 12037313,
+   "4": 489
+  }
+ },
+ "held_cids_with_rows_in_segments": {
+  "qc_b3lyp": 0,
+  "conformer3d-pubchem-3d": 0,
+  "conformer3d-zinc20-3d": 0
+ },
+ "held_pdb_with_rows_in_segments": {
+  "ppi_interface": 0,
+  "plinder_system": 0
+ },
+ "text13_distinct_protected_texts_used": 75,
+ "text13_per_split": {
+  "qc_b3lyp": {
+   "train": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "dev": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "test": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   }
+  },
+  "ppi_interface": {
+   "train": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "dev": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "test": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   }
+  },
+  "plinder_system": {
+   "train": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "dev": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "test": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   }
+  },
+  "afdb_train": {
+   "train": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "dev": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "test": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   }
+  },
+  "conformer3d-pubchem-3d": {
+   "train": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "dev": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "test": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   }
+  },
+  "conformer3d-zinc20-3d": {
+   "train": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "dev": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   },
+   "test": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_distinct_protected_text_appended_hit_exact": 100
+   }
+  }
+ }
+}

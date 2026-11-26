@@ -1,0 +1,27 @@
+table,rows,share_of_group,disposition,reason
+index/annotation_table.parquet,1076340,0.000869,"rendered (plinder_system, systems part)","states: {1: 784667, 2: 30, 3: 3413, 4: 288230} (1 rendered, 2 no item, 3 held, 4 cut by the 32-line cap)"
+index/ligand_affinity.parquet,1076340,0.000869,joined into the annotation lines (cited; affinity text appears only for rows with a value),joined by ligand_id; not a separate ledger state
+index/bindingdb_measurements.parquet,640592,0.000517,"rendered (plinder_system, measurements part)","states: {1: 341067, 2: 95, 3: 2823, 4: 296607}"
+index/entry_chains.parquet,1158876,0.000936,excluded: duplicates struct-pack content,chain sequences and UniProt ids are rendered by struct-pack from the wwPDB entry (seq and uniprot facets); PLINDER adds no new field except chain flags
+index/entry_metadata.parquet,259015,0.000209,excluded: header fields duplicate struct-pack,"method, resolution and dates are in the struct-pack header; validation metrics columns not rendered (no line format)"
+index/entry_sources.parquet,259015,0.000209,excluded: mmCIF revision numbers only,two integer columns per entry
+index/alignment_chain_lookup.parquet,1093677,0.000883,excluded: index of residue positions,"residue index lists used to align chains, no entity content"
+index/entry_biounit_chains.parquet,6113489,0.004936,not built: no line format,"per-biounit chain contact counts, 6.1M rows; blocker: a per-entry summary format and cap"
+index/interface_annotation_table.parquet,3829913,0.003092,not built: no line format,"protein-protein interface contacts and PRODIGY labels, 3.8M rows; blocker: a cap and a join to the ppi_interface lines"
+index/interface_apo_structures.parquet,2719323,0.002196,not built: no line format,"apo structure links with alignment scores, 2.7M rows"
+index/linked_apo_structures.parquet,1003667,0.00081,not built: no line format,"apo structure links per system, 1.0M rows"
+index/ligand_pocket_residues.parquet,16529785,0.013346,not built: per-residue table,16.5M rows of pocket residues; a summary would need a cap per system
+index/ligand_mmp_pairs.parquet,12076377,0.00975,not built: pair table,"12.1M matched molecular pairs of ligands (SMILES pairs); would attach to compounds, not entries"
+index/system_validation.parquet,611929,0.000494,not built: no line format,"ligand/pocket validation statistics, 0.6M rows"
+index/interface_clusters.parquet,3829913,0.003092,excluded: split/cluster machinery,cluster labels used to build PLINDER splits
+index/interface_membership.parquet,3829913,0.003092,excluded: split/cluster machinery,system to representative mapping
+index/interface_representatives.parquet,1407047,0.001136,excluded: split/cluster machinery,representatives of interface clusters
+index/interface_half_representatives.parquet,2753040,0.002223,excluded: split/cluster machinery,half-interface representatives
+index/ligand_clusters.parquet,1076340,0.000869,excluded: split/cluster machinery,ligand cluster labels
+index/ligand_pocket_membership.parquet,796475,0.000643,excluded: split/cluster machinery,pocket cluster membership
+index/ligand_pocket_representatives.parquet,639773,0.000517,excluded: split/cluster machinery,pocket cluster representatives
+interface_sampling,779571274,0.629409,excluded: similarity graph and split sampling,"(query_node, target_node) pair files and cluster labels (schemas read from the footers), 779,571,274 rows"
+ligand_sampling,300531370,0.242643,excluded: similarity graph and split sampling,"same schemas as interface_sampling, 300,531,370 rows"
+ligand_scores,92630480,0.074788,excluded: similarity graph,"(query_ligand_id, target_ligand_id, tanimoto) edges, 92,630,480 rows"
+protein_clusters,2187354,0.001766,excluded: split/cluster machinery,chain cluster tables
+ligand_archives,874870,0.000706,"excluded: duplicate of struct-pack ligand coordinates (provisional, sample check below)","SDF of crystal ligands + pharmacophore features; 874,870 rows"

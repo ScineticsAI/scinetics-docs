@@ -1,0 +1,30 @@
+{
+  "survey_date_utc": "2026-10-15",
+  "baseline_path": "/nas/nas8/users/wzc/docs/scinetics_data_lake/raw.md",
+  "baseline_sha256": "64c0174b1c55d442a2f1d9cdb60551479ecf8b7a734f4ef5ca78e52ba52e8945",
+  "baseline_rows": 36,
+  "baseline_data_rows": 35,
+  "baseline_tool_rows": 1,
+  "candidate_groups": {
+    "新增": 40,
+    "补全": 8,
+    "扩域": 4,
+    "受限": 3
+  },
+  "candidate_total": 55,
+  "selected_9_download_size_approx_GB": 1316.565301028,
+  "selected_capacity_GB": {
+    "OpenAlex JSONL": 745,
+    "STRING relational dumps": 319.3,
+    "PINDER 2024-02 archives": 176.3,
+    "SPICE 2.0.1": 37.5,
+    "COCONUT SQL": 31.91,
+    "ChEMBL 37 SQLite archive": 5.764252857,
+    "MassBank JSON": 0.534488171,
+    "BioGRID All MITAB zip": 0.17721,
+    "BRENDA JSON tar": 0.07935
+  },
+  "qcml_TB_sized_configs_subtotal_TB": 517,
+  "full_NAS_audit": false,
+  "bulk_download_started": false
+}

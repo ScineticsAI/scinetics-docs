@@ -1,0 +1,91 @@
+{
+  "schema": "scinetics-duplicate-export-cleanup-v1",
+  "recorded_utc": "2026-10-22T04:10:45.273120+00:00",
+  "status": "complete",
+  "removed_weight_files": [
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-packed-fa3-v1/model.safetensors",
+      "bytes_before": 8322468560,
+      "kept_identical_file": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-packed-fa3-v1/checkpoint-84858/model.safetensors",
+      "verification": "sudo cmp -s returned exit 0"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-binary-lr5e-7-3ep-node16-v1/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/dpo-qm9-binary-lr5e-7-3ep-node16-v1/checkpoint-2664/model.safetensors",
+      "verification": "sudo cmp -s returned exit 0"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-input-init-inv15-v1/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-input-init-inv15-v1/checkpoint-5985/model.safetensors",
+      "verification": "sudo cmp -s returned exit 0"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-input-init-v1/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-input-init-v1/checkpoint-5090/model.safetensors",
+      "verification": "sudo cmp -s returned exit 0"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-lr5e-5-v1/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-lr5e-5-v1/checkpoint-5090/model.safetensors",
+      "verification": "sudo cmp -s returned exit 0"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-v1/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-5ep-v1/checkpoint-5090/model.safetensors",
+      "verification": "sudo cmp -s returned exit 0"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-pdbbind2020-node7-gpu8-v1/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-pdbbind2020-node7-gpu8-v1/checkpoint-2815/model.safetensors",
+      "verification": "sudo cmp -s returned exit 0"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-qm9-qm40-alchemy-full-3ep-two-node-v1/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-qm9-qm40-alchemy-full-3ep-two-node-v1/checkpoint-21759/model.safetensors",
+      "verification": "sudo cmp -s returned exit 0"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-pdbbind2020-node7-gpu8-v1/epoch-model-1/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": null,
+      "verification": "epoch 5 bytewise cmp to checkpoint-2815; epochs 1-4 are older snapshots"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-pdbbind2020-node7-gpu8-v1/epoch-model-2/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": null,
+      "verification": "epoch 5 bytewise cmp to checkpoint-2815; epochs 1-4 are older snapshots"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-pdbbind2020-node7-gpu8-v1/epoch-model-3/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": null,
+      "verification": "epoch 5 bytewise cmp to checkpoint-2815; epochs 1-4 are older snapshots"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-pdbbind2020-node7-gpu8-v1/epoch-model-4/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": null,
+      "verification": "epoch 5 bytewise cmp to checkpoint-2815; epochs 1-4 are older snapshots"
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-pdbbind2020-node7-gpu8-v1/epoch-model-5/model.safetensors",
+      "bytes_before": 19084242080,
+      "kept_identical_file": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-pdbbind2020-node7-gpu8-v1/checkpoint-2815/model.safetensors",
+      "verification": "epoch 5 bytewise cmp to checkpoint-2815; epochs 1-4 are older snapshots"
+    }
+  ],
+  "removed_older_checkpoint": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-10ep-input-init-v1/checkpoint-9162",
+  "preserved_newer_root_model": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-molecule3d-full-10ep-input-init-v1/model.safetensors",
+  "preserved_root_step": 10180,
+  "completed_utc": "2026-10-22T04:11:14.216679+00:00",
+  "removed_weight_bytes_sum": 237333373520,
+  "nas8_available_bytes_after": 2508733808640
+}

@@ -1,0 +1,75 @@
+{
+ "family-full-v1/prot_go__uniprot_reference": {
+  "sample": 200000,
+  "counts": {
+   "unique:same_anchor": 198867,
+   "HOLD_ISOFORM_REFERENCE_NOT_RESOLVED:ISO": 1133
+  }
+ },
+ "family-full-v1/prot_interpro__uniprot_reference": {
+  "sample": 200000,
+  "counts": {
+   "unique:same_anchor": 200000
+  }
+ },
+ "family-full-v1/prot_pfam__uniprot_reference": {
+  "sample": 200000,
+  "counts": {
+   "unique:same_anchor": 168444,
+   "NOT_FOUND_IN_CHECKED_ANCHOR:NOTFOUND": 31556
+  }
+ },
+ "full-v1/ixn_intact__uniprot": {
+  "sample": 200000,
+  "counts": {
+   "unique:same_anchor": 186264,
+   "AMBIGUOUS_REFERENCE_CANDIDATE:AMBIG": 4765,
+   "NOT_FOUND_IN_CHECKED_ANCHOR:NOTFOUND": 2011,
+   "HOLD_ISOFORM_REFERENCE_NOT_RESOLVED:ISO": 5977,
+   "NOT_FOUND_IN_CHECKED_ANCHOR:NOID": 964,
+   "HOLD_ISOFORM_REFERENCE_NOT_RESOLVED:NOID": 19
+  }
+ },
+ "full-v1/ixn_biogrid__uniprot": {
+  "sample": 200000,
+  "counts": {
+   "unique:same_anchor": 199635,
+   "AMBIGUOUS_REFERENCE_CANDIDATE:AMBIG": 290,
+   "NOT_FOUND_IN_CHECKED_ANCHOR:NOTFOUND": 75
+  }
+ },
+ "full-v1/ixn_reactome_biopax__uniprot": {
+  "sample": 92355,
+  "counts": {
+   "unique:same_anchor": 90324,
+   "NOT_FOUND_IN_CHECKED_ANCHOR:NOTFOUND": 1651,
+   "HOLD_ISOFORM_REFERENCE_NOT_RESOLVED:ISO": 380
+  }
+ },
+ "full-v1/ixn_reactome_graph__uniprot": {
+  "sample": 107639,
+  "counts": {
+   "unique:same_anchor": 103378,
+   "NOT_FOUND_IN_CHECKED_ANCHOR:NOTFOUND": 1776,
+   "HOLD_ISOFORM_REFERENCE_NOT_RESOLVED:ISO": 2383,
+   "NOT_FOUND_IN_CHECKED_ANCHOR:NOID": 75,
+   "AMBIGUOUS_REFERENCE_CANDIDATE:AMBIG": 26,
+   "HOLD_ISOFORM_REFERENCE_NOT_RESOLVED:NOID": 1
+  }
+ },
+ "full-v1/ixn_reactome_sbml__uniprot": {
+  "sample": 200000,
+  "counts": {
+   "NOT_FOUND_IN_CHECKED_ANCHOR:NOTFOUND": 4626,
+   "unique:same_anchor": 195374
+  }
+ },
+ "full-v1/prot_biolip3__uniprot": {
+  "sample": 200000,
+  "counts": {
+   "unique:same_anchor": 198338,
+   "NOT_FOUND_IN_CHECKED_ANCHOR:NOTFOUND": 1661,
+   "AMBIGUOUS_REFERENCE_CANDIDATE:AMBIG": 1
+  }
+ }
+}

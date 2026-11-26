@@ -1,0 +1,167 @@
+{
+  "retired_at": "2026-11-19T04:59:08.979599+00:00",
+  "decision_bus": 3045,
+  "maps": {
+    "maps/T17-multimodal-tokenizer-in-scinetics/map.md": {
+      "driver_session": "01a1e03a-3549-7700-bee5-8d2dcb5fed01",
+      "driver_role": "TRAIN",
+      "driver_state": "awaiting_owner_receipt",
+      "current_ticket": null,
+      "candidate_tickets": [
+        "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+        "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+      ],
+      "jobs": [
+        {
+          "run_id": "t17-12-27b-sft-20261118-r2@h02",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-12-27b-sft-20261118-r2@h03",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-12-27b-sft-20261118-r2@h04",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-12-27b-sft-20261118-r2@h05",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-12-27b-sft-20261118-r2@h06",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-12-27b-sft-20261118-r2@h07",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-12-27b-sft-20261118-r2@h08",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-fp8-2000-2b-20261116-r2@n01 (controller_pid3162768; TRAIN #1281 RUNNING; 64/64rank step32 confirmed by watcher s0009; actual138Float8Linear perrank; not2000complete)",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-fp8-2000-2b-20261116-r1@n01 (FAILED first backward ragged FP8 grad_weight K not divisible16; controller 3073037 naturally exited; all8 guard cleanup confirmed; 0 completed updates; observed9.047345083736GPUh)",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-on-pipeline-20261116-r1@n01 (STOPPED by superseding user request; controller_pid 3006349; Gate5 2x8/8x8 PASS; eight Gate6 guards TERM/final cleanup confirmed by TRAIN)",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-resume-gpu-a1@h03 (FAILED preflight; CUDA invisible; observer 1.606628386s; cleanup confirmed)",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-resume-gpu-a2@h03 (20 updates completed; postcheck padding checker FAIL; cleanup confirmed; 0.207432656862 GPUh)",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-resume-gpu-a3@h03 (PASS load-only complement; 0 new updates; cleanup confirmed; 0.117038291572 GPUh)",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-08-7ed-gpu20-a1@h03 (FAILED; no retry)",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-active-heads-cpu-r1-a1@node-12 (FAILED exit1; supervisor_pid 1383154; 0GPU)",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        },
+        {
+          "run_id": "t17-active-heads-cpu-r2-a1@node-12 (COMPLETE exit0; supervisor_pid 1394604; 0GPU)",
+          "status": "reported-unverified",
+          "evidence": [
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/ticket.md",
+            "maps/T17-multimodal-tokenizer-in-scinetics/tickets/08-1115-3d-10b/ticket.md"
+          ]
+        }
+      ],
+      "next": "按原TRAIN-recovery.md修复monitor phase覆盖并回结果",
+      "completion": "可判定的终点：下列四部分都有结论，即对应票 resolved 且独立 review PASS，或者由用户明确搁置。\n- **A 训练代码**：一个钉住的 scinetics 提交能在 H 池单节点跑 2B/9B/27B，并包含 run1114 的 `schedule_mode: legacy|full`，以及与 LLaMA-Factory 兼容的按步分桶采样器（T28-09 的 (a)–(f) PASS）。\n- **B 训练配方**：一张 stage-1 CPT 配方卡，写明提交、配置、数据清单 SHA 和评测口径，并附同数据、同评测的证据。配方最终怎么取舍由用户定。证据共四项：\n  - (i) 早期高裁剪的原因：有对照证据的因果结论，或已排除候选表加剩余未解项；(ii) 新、旧配方的通用 NLL 与科学 NLL；\n  - (iii) 回放 R0/F20/F30/D30→10 各 arm 的分布外通用 NLL Δ 和科学 NLL Δ；(iv) 评测协议与 science 泄漏审计。\n- **C tokenizer**：统一 tokenizer 带版本和 SHA，按追加兼容契约迭代；CPU 模态（DNA/RNA、蛋白 1D、SMILES、SELFIES）在固定样本上与 v0 参考实现的 token id 不一致数为 0。\n- **D 3D 编码接口**：分子 3D ADT 和蛋白 3D SaProt（[T30](../T30-saprot-protein3d-head/map.md)，独立 map）都是默认关闭的特征头；GCP4096 的 id 260322–264417 留在词表但不再使用（用户作废GCP路线），蛋白3D仅SaProt/文本坐标；给蛋白 desk 的消费接口有书面约定。",
+      "report_to": "01a1ea79-3c8c-79d2-8e93-fb227147a314",
+      "acceptance": {
+        "stage": null,
+        "evidence": null,
+        "as_of": null
+      },
+      "wait_reason": "已业务ACK；待登记当前票与实际监控源",
+      "last_progress_at": null,
+      "last_progress": null,
+      "next_check_at": "2026-11-18T03:05:00+00:00",
+      "execution_contract": null,
+      "response_timeout": 120,
+      "receipt_file": "/nas/nas8/users/wzc/docs/scratch/agents/map-execution-receipts/TRAIN.json",
+      "owner_acceptance": {
+        "status": "accepted",
+        "evidence": "bus:2052 responds to 2050",
+        "as_of": "2026-11-18T02:48:00+00:00"
+      },
+      "observation_file": "/nas/nas8/users/wzc/docs/maps/T17-multimodal-tokenizer-in-scinetics/tickets/12-1117-sft-seven-node/night-sequence/recovery-r2/execution-watch-state.json"
+    }
+  }
+}

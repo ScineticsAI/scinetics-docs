@@ -1,0 +1,15 @@
+{
+ "scope": "T9-08 item layer only; does not edit the T1-19 registry, R6, L1, L2 or any frozen file",
+ "rule": "Desk decision 2026-11-11 (human sleep authorization): a source is ALLOW for internal non-commercial research, tagged 'desk-approved, licence text not verified'; only a source whose RECORDED terms are NC, SA or ND stays HOLD. Revocable: remove the entry and rebuild (items carry the licence id per item and per facet row).",
+ "checked_2026-11-11": "L1 wwpdb-mmcif mmCIF text (first row group of one unit, 15 records: 0 contain the string 'licen'); raw dir /nas/nas2/users/wzc/datasets/wwpdb-mmcif/ has only l1/ and raw-files/parquet; /nas/nas3/users/wzc/datasets/three-pools-v1/license-v1 (T1-19) has per-record rows for text datasets only and none for wwpdb-mmcif (grep of its MANIFEST.json and file listing)",
+ "permitted_internal_noncommercial": [
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:wwpdb",
+   "source_id": "wwpdb",
+   "l1_datasets": ["wwpdb-mmcif"],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (absent in the L1 records, the dataset directory and T1-19)",
+   "note": "none of NC, SA, ND is recorded. The builder reads no registry file at run time: the id is the constant S.LICENSE_ID in code/structlib.py, so a revocation needs a rebuild or a patch."
+  }
+ ]
+}

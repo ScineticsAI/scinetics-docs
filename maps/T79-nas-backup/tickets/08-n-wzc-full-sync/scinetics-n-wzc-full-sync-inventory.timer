@@ -1,0 +1,9 @@
+[Unit]
+Description=T79-08 inventory every 12 hours, no normal model wakeups
+[Timer]
+OnCalendar=*-*-* 00,12:00:00 UTC
+Persistent=true
+AccuracySec=1min
+Unit=scinetics-n-wzc-full-sync-inventory.service
+[Install]
+WantedBy=timers.target

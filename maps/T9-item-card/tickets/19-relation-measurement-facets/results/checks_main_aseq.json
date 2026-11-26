@@ -1,0 +1,20 @@
+{
+ "register_entries": 26813772,
+ "protected_keys": 68639,
+ "seq_open-alphaseq": {
+  "rendered_checked": 1705870,
+  "rendered_register_hits": 0,
+  "held_records": 0,
+  "held_flagged_by_same_check": 0
+ },
+ "seq_planted_control": {
+  "planted": "bf35db0ada4cb78c1d480ec8828c5940faf7f9cd9813bf996182ead4a79a207e",
+  "flagged": true
+ },
+ "screen_states_in_ledgers": {
+  "jglaser-binding-affinity": {},
+  "open-alphaseq": {},
+  "protein-epistasis": {},
+  "bindingdb": {}
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "groups": {
+  "jglaser-binding-affinity": {
+   "records": 3673458,
+   "sampled_rows": 16384,
+   "mean_row_bytes_without_sequence": 299.503173828125,
+   "rows_with_sequence": 16384,
+   "est_bytes_without_sequence": 550106164.9621582,
+   "note": "divided by 2 because the group holds two identical copies (T9-11: copy B equals copy A in every row)"
+  },
+  "open-alphaseq": {
+   "records": 3411816,
+   "sampled_rows": 16384,
+   "mean_row_bytes_without_sequence": 321.64703369140625,
+   "rows_with_sequence": 16357,
+   "est_bytes_without_sequence": 548700247.9504395,
+   "note": "divided by 2 because the group holds two identical copies (T9-11: copy B equals copy A in every row)"
+  },
+  "protein-epistasis": {
+   "records": 3971087,
+   "files": 4490,
+   "largest_unit_records": [
+    1841285,
+    776298,
+    271231,
+    269516,
+    216919
+   ],
+   "sampled_rows": 8489,
+   "kinds": {
+    "csv": 8192,
+    "tsv": 297
+   },
+   "mean_row_bytes_without_long_strings": 822.4888679467546
+  }
+ },
+ "basis": "first row group of the first part of 2-3 units per group",
+ "seconds": 0.58
+}

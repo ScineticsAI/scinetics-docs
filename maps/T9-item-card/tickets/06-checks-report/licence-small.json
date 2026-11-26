@@ -1,0 +1,14 @@
+{
+ "check": "licence",
+ "line": "small",
+ "how": "generic hook: label counts from the item tables",
+ "per_item_label_table_counts": {},
+ "registry_file": "item-license-registry.json",
+ "registry_head": "{'scope': 'T9-11 item layer only; does not edit the T1-19 registry, R6, L1, L2 or any frozen file', 'rule': \"Same rule as T9-05/T9-09 (desk 2026-11-11, human sleep authorization): a source is ALLOW for internal non-commercial research; tagged 'desk-approved, licence text not verified' unless a licence is recorded; a source whose RECORDED terms name NC, SA or ND stays HOLD (code/licreg.py). Revocable by removing the entry and rebuilding.\", 'permitted_internal_noncommercial': [{'class': 'PERMITTED_INTERNAL_NONCOMMERCIAL:lbdd', 'source_id': 'lbdd', 'l1_datasets': ['lbdd'], 'tag': 'desk-approved, licence text not verified', 'recorded_terms': 'unknown (L2 manifest license_id; commercial_use=unknown)', 'evidence': '/nas/nas6/users/wzc/datasets/lbdd/l2/20261105-v1.1/ixn_lbdd/manifest.json', 'l1_records': '', 't1_19_row_quoted_not_edited': \"lbdd: HOLD, registered 'unknown'\", 'note': 'none of NC, SA, ND found; checked on the L2 manifest license_id/commercial_use fields only (L1 record texts were not searched)'}, {'class': 'PERMITTED_INTERNAL_NONCOMMERCIAL:moleculenet', 'source_id': 'moleculenet', 'l1_datasets': ['source-42887feb0c12'], 'tag': 'desk-approved, licence text not verified', 'rec",
+ "label_counts": {
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:lbdd|ALLOW": 296379,
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:moleculenet|ALLOW": 101917
+ },
+ "verdict": "OPEN",
+ "note": "labels listed; whether each is the desk tag, a recorded term or HOLD has to be judged per dataset by hand"
+}

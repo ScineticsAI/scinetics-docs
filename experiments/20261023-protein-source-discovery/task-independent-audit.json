@@ -1,0 +1,78 @@
+{
+  "name": "afdb-object-views-independent-g0-audit-v1",
+  "kind": "cpu",
+  "authorized_nodes": [
+    "node-16"
+  ],
+  "inputs": [
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas8/users/wzc/.local/state/cluster-resource-executor/runs/afdb-objects-current-g0-v1/afdb-original-nas2.jsonl.gz"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas8/users/wzc/.local/state/cluster-resource-executor/runs/afdb-objects-current-g0-v1/afdb-original-nas3.jsonl.gz"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas8/users/wzc/.local/state/cluster-resource-executor/runs/afdb-objects-current-g0-v1/afdb-original-nas4.jsonl.gz"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas8/users/wzc/.local/state/cluster-resource-executor/runs/afdb-objects-current-g0-v1/afdb-restore-view-nas2.jsonl.gz"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas8/users/wzc/.local/state/cluster-resource-executor/runs/afdb-restore-views-34-g0-v1/afdb-restore-view-nas3.jsonl.gz"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas8/users/wzc/.local/state/cluster-resource-executor/runs/afdb-restore-views-34-g0-v1/afdb-restore-view-nas4.jsonl.gz"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas8/users/wzc/docs/experiments/20261023-protein-source-discovery/independent_afdb_g0_audit.py",
+      "sha256": "ee99eda73893ee674917fe709624c9ea479dca4b8088a06a54bb75863b7d8293"
+    }
+  ],
+  "gpus_per_worker": 0,
+  "gpu_memory_mib": 0,
+  "min_cpu_cores": 4,
+  "max_cpu_cores": 4,
+  "memory_gib": 8,
+  "output_mount": "/nas/nas7",
+  "output_reserve_gib": 10,
+  "estimated_output_gib": 1,
+  "workers": 1,
+  "shardable": false,
+  "cwd": "/nas/nas8/users/wzc/docs/experiments/20261023-protein-source-discovery",
+  "argv": [
+    "/nas/nas8/users/wzc/envs/scinetics-data/bin/python",
+    "/nas/nas8/users/wzc/docs/experiments/20261023-protein-source-discovery/independent_afdb_g0_audit.py"
+  ],
+  "max_runtime_seconds": 21600
+}

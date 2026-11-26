@@ -1,0 +1,14 @@
+[Unit]
+Description=T79-08 read-only 12-hour backup inventory
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /nas/nas8/users/wzc/docs/maps/T79-nas-backup/tickets/08-n-wzc-full-sync/full_sync.py inventory
+TimeoutStartSec=15min
+WorkingDirectory=/nas/nas8/users/wzc/docs
+Nice=19
+IOSchedulingClass=idle
+CPUQuota=100%
+MemoryMax=2G
+Environment=PYTHONDONTWRITEBYTECODE=1
+UMask=0077
+

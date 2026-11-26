@@ -1,0 +1,41 @@
+{
+ "integrity": {
+  "items": 67615,
+  "unique": 67615,
+  "side_rows": 1366436,
+  "side_cids": 67615,
+  "max_protein_link_kept": 32,
+  "protein_link_kept_total": 1366436,
+  "side_rows_not_kept": 0
+ },
+ "replay": {
+  "bodies_checked": 3302,
+  "hash_or_section_mismatch": 0,
+  "mismatching_examples": [],
+  "section_equal_to_side": 3302,
+  "dump_rule": "sha256(item_id)[:4] % 20 == 0",
+  "note": "same-code-path determinism plus an independent comparison of the section to the side table; not an independent renderer of the base facets"
+ },
+ "rebuild": {
+  "items_first": 67615,
+  "items_rebuild": 67615,
+  "differing": 0,
+  "only_in_one": 0,
+  "rebuild_files": 360,
+  "rebuild_files_newer_than_all_first_files": 360,
+  "seed_note": "the seed enters only the sha-ordered selection of non-STITCH kinds; the STITCH order is score, reviewed, accession (no seed), so this proves determinism, not seed-independence"
+ },
+ "protected": {
+  "register_keys": 68639,
+  "bodies_scanned": 67615,
+  "bodies_with_protected_key": 0,
+  "unheld_bodies_with_protected_key": 0,
+  "examples": [],
+  "held_in_changed": 638,
+  "held_bodies_with_base_lines": 0,
+  "positive_control": {
+   "planted_body_flagged": true,
+   "held_items_nonempty": true
+  }
+ }
+}

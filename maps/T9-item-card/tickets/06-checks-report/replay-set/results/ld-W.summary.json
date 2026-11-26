@@ -1,0 +1,21 @@
+{
+ "catalog": null,
+ "reader_ops": null,
+ "reader_module": "/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py",
+ "reader_sha256": "f17da37d380c085a062c43e8cd08705f78d5d38b18fc00d58d8cbed05aab7c33",
+ "reader_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog/l1-v3",
+ "seed": 910001,
+ "workers": 6,
+ "threads": "none: one process per worker, pyarrow cpu/io threads = 1",
+ "items": 360,
+ "failed": 0,
+ "seconds": 18.6,
+ "gene_builder_replay": null,
+ "by_group": {
+  "struct|wwpdb-mmcif": {
+   "n": 360,
+   "failed": 0,
+   "errors": {}
+  }
+ }
+}

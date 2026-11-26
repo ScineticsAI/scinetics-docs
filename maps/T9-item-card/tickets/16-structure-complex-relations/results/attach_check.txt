@@ -1,0 +1,91 @@
+main segments rows before vs after attach:
+  afdb_train 5686394 5686394 UNCHANGED
+  conformer3d-pubchem-3d 25456217 25456217 UNCHANGED
+  conformer3d-zinc20-3d 27565223 27565223 UNCHANGED
+  plinder_system 149083 149083 UNCHANGED
+  ppi_interface 215271 215271 UNCHANGED
+  qc_b3lyp 3507725 3507725 UNCHANGED
+band segments: {'conformer3d-pubchem-3d-band1': 25461062, 'conformer3d-pubchem-3d-band2': 25456318, 'conformer3d-pubchem-3d-band3': 25457748, 'conformer3d-zinc20-3d-band1': 27564261}
+segment_tags: {
+"conformer3d-pubchem-3d": {
+"segment_role": "base",
+"segment_tag": "base",
+"license_use": "internal non-commercial research only",
+"license_ids": [
+"pubchem"
+],
+"tag_classes": [
+"INTERNAL_RESEARCH_USER_APPROVED"
+]
+},
+"conformer3d-pubchem-3d-band1": {
+"segment_role": "band",
+"segment_tag": "band:pubchem-3d:mod4=2",
+"license_use": "internal non-commercial research only",
+"license_ids": [
+"pubchem"
+],
+"tag_classes": [
+"INTERNAL_RESEARCH_USER_APPROVED"
+]
+},
+"conformer3d-pubchem-3d-band2": {
+"segment_role": "band",
+"segment_tag": "band:pubchem-3d:mod4=1",
+"license_use": "internal non-commercial research only",
+"license_ids": [
+"pubchem"
+],
+"tag_classes": [
+"INTERNAL_RESEARCH_USER_APPROVED"
+]
+},
+"conformer3d-pubchem-3d-band3": {
+"segment_role": "band",
+"segment_tag": "band:pubchem-3d:mod4=3",
+"license_use": "internal non-commercial research only",
+"license_ids": [
+"pubchem"
+],
+"tag_classes": [
+"INTERNAL_RESEARCH_USER_APPROVED"
+]
+},
+"conformer3d-zinc20-3d": {
+"segment_role": "base",
+"segment_tag": "base",
+"license_use": "internal non-commercial research only",
+"license_ids": [
+"zinc20"
+],
+"tag_classes": [
+"INTERNAL_RESEARCH_USER_APPROVED"
+]
+},
+"conformer3d-zinc20-3d-band1": {
+"segment_role": "band",
+"segment_tag": "band:zinc20-3d:mod16=8",
+"license_use": "internal non-commercial research only",
+"license_ids": [
+"zinc20"
+],
+"tag_classes": [
+"INTERNAL_RESEARCH_USER_APPROVED"
+]
+}
+}
+ledgers duplicate keys: {'afdb_train': 0, 'conformer3d-pubchem-3d': 0, 'conformer3d-pubchem-3d-band1': 0, 'conformer3d-pubchem-3d-band2': 0, 'conformer3d-pubchem-3d-band3': 0, 'conformer3d-zinc20-3d': 0, 'conformer3d-zinc20-3d-band1': 0, 'plinder_system': 0, 'ppi_interface': 0, 'qc_b3lyp': 0, 'REV2:ledger_rev2-pubchem-3d': 0, 'REV2:ledger_rev2-zinc20-3d': 0} {}
+rev2: {'REV2:ledger_rev2-pubchem-3d': (147089609, 101831345), 'REV2:ledger_rev2-zinc20-3d': (810395542, 55129484)}
+band_cross-attached-pubchem-3d.json rows [25456217, 25461062, 25456318, 25457748] pair overlaps {'0-1': 0, '0-2': 0, '0-3': 0, '1-2': 0, '1-3': 0, '2-3': 0} union 101831345 sum 101831345
+band_cross-attached-zinc20-3d.json rows [27565223, 27564261] pair overlaps {'0-1': 0} union 55129484 sum 55129484
+licence strings equal to T9-13: 9 of 9
+afdb_train proteina-index INTERNAL_RESEARCH_USER_APPROVED base base 5686394
+conformer3d-pubchem-3d pubchem INTERNAL_RESEARCH_USER_APPROVED base base 25456217
+conformer3d-pubchem-3d-band1 pubchem INTERNAL_RESEARCH_USER_APPROVED band band:pubchem-3d:mod4=2 25461062
+conformer3d-pubchem-3d-band2 pubchem INTERNAL_RESEARCH_USER_APPROVED band band:pubchem-3d:mod4=1 25456318
+conformer3d-pubchem-3d-band3 pubchem INTERNAL_RESEARCH_USER_APPROVED band band:pubchem-3d:mod4=3 25457748
+conformer3d-zinc20-3d zinc20 INTERNAL_RESEARCH_USER_APPROVED base base 27565223
+conformer3d-zinc20-3d-band1 zinc20 INTERNAL_RESEARCH_USER_APPROVED band band:zinc20-3d:mod16=8 27564261
+plinder_system plinder INTERNAL_RESEARCH_USER_APPROVED base base 149083
+ppi_interface ppiref INTERNAL_RESEARCH_USER_APPROVED base base 215271
+qc_b3lyp pubchemqc-b3lyp CLEAN_ALLOW base base 3507725

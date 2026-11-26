@@ -1,0 +1,31 @@
+{
+  "checked_at": 1794992471.076537,
+  "roots": [
+    2812438,
+    2877463
+  ],
+  "processes": [
+    {
+      "pid": 2812438,
+      "ppid": 1014263,
+      "pgid": 2812438,
+      "sid": 2812438,
+      "tty": "pts/107",
+      "state": "Ss+",
+      "elapsed": "2138",
+      "args": "/bin/bash"
+    },
+    {
+      "pid": 2877463,
+      "ppid": 1014263,
+      "pgid": 2877463,
+      "sid": 2877463,
+      "tty": "pts/110",
+      "state": "Ss+",
+      "elapsed": "1554",
+      "args": "/bin/bash"
+    }
+  ],
+  "r3_gpu_state": "FAILED released; supervisor200593 noapps/locksclosed r3-release.json",
+  "r4_intent": "not launched, prepared scripts only; no p24/p25 command submissions after parent steering"
+}

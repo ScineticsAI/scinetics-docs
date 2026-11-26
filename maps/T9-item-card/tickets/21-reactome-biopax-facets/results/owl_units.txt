@@ -1,0 +1,15 @@
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-107578fda380c9f9d870/records/ Mus_musculus.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-6eb8609219e491319c0b/records/ Xenopus_tropicalis.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-fa99098223b399e7ccf7/records/ Bos_taurus.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-5f1c419538dc387d5c3a/records/ Gallus_gallus.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-a1383399ef109040067c/records/ Canis_familiaris.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-d2a7d3cf083813a34831/records/ Dictyostelium_discoideum.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-958ee357be597fa45b04/records/ Caenorhabditis_elegans.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-48cf51dc7f3f912bc61c/records/ Rattus_norvegicus.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-056bf9551a222af96389/records/ Homo_sapiens.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-420a5d2400b8e5fa1719/records/ Drosophila_melanogaster.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-821eeda16f6c6b34df95/records/ Sus_scrofa.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-14e121dbdf5478edaf54/records/ Danio_rerio.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-a1900dfbcbe2bb021056/records/ Saccharomyces_cerevisiae.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-9ad6b357b46e43245457/records/ Schizosaccharomyces_pombe.owl
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native/input-741061d52246a6e0a0d5/records/ Plasmodium_falciparum.owl

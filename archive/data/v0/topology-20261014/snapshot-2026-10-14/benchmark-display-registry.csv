@@ -1,0 +1,87 @@
+category,task,metrics,evidence,status
+DNA,PD,MCC×100,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+DNA,CPD,MCC×100,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+DNA,SS,MCC×100,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+DNA,TF_H,MCC×100,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+DNA,TF_M,MCC×100,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+DNA,EMP,MCC×100,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+DNA,CV,Macro-F1×100,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Name Conversion-I2F,EM,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Name Conversion-I2S,EM,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Name Conversion-S2F,EM,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Name Conversion-S2I,EM,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Property Prediction-ESOL,RMSE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Property Prediction-Lipo,RMSE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Property Prediction-BBBP,ACC、Precision、Recall,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Property Prediction-ClinTox,ACC、Precision、Recall,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Property Prediction-HIV,ACC、Precision、Recall,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Property Prediction-SIDER,ACC、Precision、Recall,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Captioning,METEOR,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Text-based Molecule Generation,FTS,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Forward Synthesis,EM,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Retrosynthesis,EM,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Editing-AddComp,SR,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Editing-DelComp,SR,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Editing-SubComp,SR,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Customized Molecule Generation-AtomNum,SR,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Customized Molecule Generation-BondNum,SR,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Customized Molecule Generation-FuncNum,SR,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Optimization-logP,SR,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Optimization-MR,SR,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Optimization-QED,SR,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Optimization-qed+,Correct (S),/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Optimization-acceptor+,Correct (S),/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Optimization-donor+,Correct (S),/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Question Answering-Structure,Accuracy,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Question Answering-Source,Accuracy,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Question Answering-Property,Accuracy,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 1D,Molecule Question Answering-Application,Accuracy,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 3D,Unconditional 3D Structure Generation,2D FCD、3D FCD,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 3D,Property-conditioned 3D Structure Generation-dipole moment μ,MAE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 3D,Property-conditioned 3D Structure Generation-polarizability α,MAE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 3D,Property-conditioned 3D Structure Generation-heat capacity Cv,MAE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 3D,Property-conditioned 3D Structure Generation-HOMO energy εHOMO,MAE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 3D,Property-conditioned 3D Structure Generation-LUMO energy εLUMO,MAE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+分子 3D,Property-conditioned 3D Structure Generation-HOMO–LUMO gap Δε,MAE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Sequence Understanding-CLEAN EC Number Price,F1、Precision、Recall,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Sequence Understanding-CLEAN EC Number New,F1、Precision,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Sequence Understanding-Fold Type Prediction,Family Level、SuperFamily Level、Fold Level,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Sequence Understanding-Sub cellular Localization,Hold-Out,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Annotation Prediction-Keywords CASPSimilarSeq,Precision、Recall,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Annotation Prediction-GO terms CASPSimilarSeq,Precision、Recall,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Annotation Prediction-Function CASPSimilarSeq,Rouge-L,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Annotation Prediction-Protein Function,Rouge-L,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Annotation Prediction-Catalytic Activity,Rouge-L,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Annotation Prediction-Domain Motif,Rouge-L,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Annotation Prediction-General Function,Rouge-L,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Knowledge Mining-gSymbol2Tissue,Precision、Recall,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Knowledge Mining-gSymbol2Cancer,Precision、Recall,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白序列,Knowledge Mining-gName2Cancer,Precision、Recall,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白设计,Text-based Protein Design-CAMEO,PPL、Rep、pLDDT、PAE、ProTrek、EvoLlama、Retr. Acc,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白设计,Text-based Protein Design-Molinst-SwissProtCLAP dataset,PPL、Rep、pLDDT、PAE、ProTrek、EvoLlama、Retr. Acc,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白结构,Structure Understanding,Rouge-L,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白结构,Structure Prediction,RMSD、TMscore,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白结构,Inverse Folding,AAR、scTM,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白结构,Sequence–structure Co-generation (structure first),scTM、scRMSD、pLDDT,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白结构,Unconditional Structure Generation (independent),scTM、scRMSD,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白结构,Unconditional Sequence Generation (independent),pLDDT,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白结构,Sequence–structure Co-generation (sequence first),scTM、scRMSD、pLDDT,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白结构,Joint-generation sequence-prefix diagnostic,pLDDT,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+蛋白结构,Joint-generation structure-prefix diagnostic,scTM、scRMSD,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+跨实体,1D Molecule–protein interaction-PDBBindv2019,RMSE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+跨实体,1D Molecule–protein interaction-BindingDB,RMSE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+跨实体,1D Protein–protein Interaction-Yeast,ACC,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+跨实体,1D Protein–protein Interaction-Human,ACC,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+跨实体,1D Protein–protein Interaction-PPI Affinity,RMSE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+跨实体,3D Molecule–protein Interaction-PDBBindv2020,RMSE、Pearson、Spearman,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+RNA,SSP,F1,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+RNA,SSI,Pearson r squared,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+RNA,SPL,Mean acceptor/donor top-k accuracy,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+RNA,APA,Pearson r squared after logit,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+RNA,ncRNA,Accuracy,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+RNA,Modif,Mean AUROC across 12 labels,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+RNA,MRL,Pearson r squared,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+RNA,VDP,MCRMSE,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+RNA,PRS,Mean Pearson r squared across 3 targets,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+RNA,CRI-On,Global Spearman,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping
+RNA,CRI-Off,Global Spearman,/nas/nas8/users/wzc/code/AI4AI/.codex/docs/BENCHMARK_REGISTRY.md,received_registry_not_final_123_mapping

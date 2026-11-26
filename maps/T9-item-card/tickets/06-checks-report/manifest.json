@@ -1,0 +1,125 @@
+{
+ "check": "manifest",
+ "lines": {
+  "A": {
+   "verdict": "PASS",
+   "manifest_file": "manifest.json",
+   "manifest_entries": 95249,
+   "sampled": 150,
+   "seed": 908102,
+   "result": {
+    "ok": 150
+   },
+   "manifest_item_rows": 673544601,
+   "files_in_dir_not_in_manifest_note": "checks.json/relabel_checks.json/final_checks.json are written after the manifest by design (compound)"
+  },
+  "protein": {
+   "verdict": "PASS",
+   "manifest_file": "manifest.json",
+   "manifest_entries": 27526,
+   "sampled": 150,
+   "seed": 908203,
+   "result": {
+    "ok": 150
+   },
+   "manifest_item_rows": 150006383,
+   "files_in_dir_not_in_manifest_note": "checks.json/relabel_checks.json/final_checks.json are written after the manifest by design (compound)"
+  },
+  "compound": {
+   "verdict": "PASS",
+   "manifest_file": "manifest.json",
+   "manifest_entries": 2515,
+   "sampled": 150,
+   "seed": 908304,
+   "result": {
+    "ok": 150
+   },
+   "manifest_item_rows": 0,
+   "files_in_dir_not_in_manifest_note": "checks.json/relabel_checks.json/final_checks.json are written after the manifest by design (compound)"
+  },
+  "gene_rna": {
+   "verdict": "PASS",
+   "manifest_file": "manifest.json",
+   "manifest_entries": 1860,
+   "sampled": 150,
+   "seed": 908405,
+   "result": {
+    "ok": 150
+   },
+   "manifest_item_rows": 0,
+   "files_in_dir_not_in_manifest_note": "checks.json/relabel_checks.json/final_checks.json are written after the manifest by design (compound)"
+  },
+  "struct": {
+   "verdict": "PASS",
+   "manifest_file": "manifest.json",
+   "manifest_entries": 2105,
+   "sampled": 150,
+   "seed": 908506,
+   "result": {
+    "ok": 150
+   },
+   "manifest_item_rows": 259346,
+   "files_in_dir_not_in_manifest_note": "checks.json/relabel_checks.json/final_checks.json are written after the manifest by design (compound)"
+  },
+  "zinc": {
+   "verdict": "PASS",
+   "manifest_file": "manifest.json",
+   "manifest_entries": 18865,
+   "sampled": 150,
+   "seed": 906708,
+   "result": {
+    "ok": 150
+   },
+   "manifest_item_rows": 1884016434,
+   "files_in_dir_not_in_manifest_note": "checks.json/relabel_checks.json/final_checks.json are written after the manifest by design (compound)"
+  },
+  "pmc_oa": {
+   "verdict": "FAIL",
+   "manifest_file": "manifest_r2.json",
+   "manifest_entries": 111,
+   "sampled": 111,
+   "seed": 906809,
+   "result": {
+    "ok": 110,
+    "size": 1
+   },
+   "manifest_item_rows": 0,
+   "files_in_dir_not_in_manifest_note": "checks.json/relabel_checks.json/final_checks.json are written after the manifest by design (compound)"
+  },
+  "small": {
+   "verdict": "PASS",
+   "manifest_file": "manifest.json",
+   "manifest_entries": 44,
+   "sampled": 44,
+   "seed": 906910,
+   "result": {
+    "ok": 44
+   },
+   "manifest_item_rows": 304039,
+   "files_in_dir_not_in_manifest_note": "checks.json/relabel_checks.json/final_checks.json are written after the manifest by design (compound)"
+  },
+  "protv3": {
+   "verdict": "N/A",
+   "manifest_file": "manifest.json",
+   "manifest_entries": 0,
+   "sampled": 0,
+   "result": {
+    "no_file_list": true
+   },
+   "note": "this manifest lists code hashes / inputs only, no file list"
+  },
+  "cellagg": {
+   "verdict": "PASS",
+   "manifest_file": "manifest.json",
+   "manifest_entries": 26,
+   "sampled": 26,
+   "seed": 907013,
+   "result": {
+    "ok": 26
+   },
+   "manifest_item_rows": 0,
+   "files_in_dir_not_in_manifest_note": "checks.json/relabel_checks.json/final_checks.json are written after the manifest by design (compound)"
+  }
+ },
+ "verdict": "FAIL"
+}

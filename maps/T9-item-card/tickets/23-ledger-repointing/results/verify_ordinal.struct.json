@@ -1,0 +1,11 @@
+{
+ "check": "struct",
+ "kind": "ordinal",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 20261112,
+ "n": 700,
+ "record_at_ordinal_equals_old_key": 700,
+ "ranges_ledger_covers_item": 630,
+ "ranges_ledger_ordinal_range_contains_row": 630,
+ "first_problems": []
+}

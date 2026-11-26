@@ -1,0 +1,23 @@
+{
+  "name": "afdb-swissprot-cif-v4-independent-finalizer-v1",
+  "kind": "cpu",
+  "authorized_nodes": ["node-16"],
+  "inputs": [
+    {"storage_domain": "h100-nas", "path": "/nas/nas7/AI4AI/experiments/20261023_afdb_swissprot_cif_v4_v1/input-inventory.jsonl", "sha256": "c7a8dc894a7c5267682a18cc03d010e529b1b432cc62e2cb151bc9de8734f9bf"},
+    {"storage_domain": "h100-nas", "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/swissprot_cif_v4"},
+    {"storage_domain": "h100-nas", "path": "/nas/nas7/AI4AI/experiments/20261023_afdb_swissprot_cif_v4_v1/production-v1"},
+    {"storage_domain": "h100-nas", "path": "/nas/nas7/AI4AI/experiments/20261023_afdb_swissprot_cif_v4_v1/finalize_source_output.py", "sha256": "d332c6159662a1b1127a279acd20b38d992b298984651a77b8b8ed9ceb190379"}
+  ],
+  "gpus_per_worker": 0,
+  "min_cpu_cores": 1,
+  "max_cpu_cores": 1,
+  "memory_gib": 8,
+  "output_mount": "/nas/nas7",
+  "output_reserve_gib": 20,
+  "estimated_output_gib": 0.01,
+  "workers": 1,
+  "shardable": false,
+  "cwd": "/tmp",
+  "argv": ["python3", "/nas/nas7/AI4AI/experiments/20261023_afdb_swissprot_cif_v4_v1/finalize_source_output.py", "--inventory", "/nas/nas7/AI4AI/experiments/20261023_afdb_swissprot_cif_v4_v1/input-inventory.jsonl", "--source-root", "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/swissprot_cif_v4", "--output-dir", "/nas/nas7/AI4AI/experiments/20261023_afdb_swissprot_cif_v4_v1/production-v1", "--expected-inventory-sha256", "c7a8dc894a7c5267682a18cc03d010e529b1b432cc62e2cb151bc9de8734f9bf", "--expected-files", "542378", "--receipt", "/nas/nas7/AI4AI/experiments/20261023_afdb_swissprot_cif_v4_v1/full-receipt-v1.json"],
+  "max_runtime_seconds": 3600
+}

@@ -1,0 +1,173 @@
+{
+ "label": "COUNTERFACTUAL REPLAY of rules 2 and 3 over the same bus window; not a live after-count",
+ "window": {
+  "start": "2026-11-21T00:00Z",
+  "end_exclusive": "2026-11-23T16:00Z",
+  "source": "/nas/nas8/users/wzc/docs/scratch/bus/bulletin.csv",
+  "first_id": "4183",
+  "last_id": "4787",
+  "last_ts": "2026-11-23T15:39Z",
+  "note": "bus ts has minute resolution; last post in file is the last row"
+ },
+ "posts_before": 605,
+ "rule2a_bus_dedupe": {
+  "rule": "bus.py post: identical (from,to,kind,line) within 6h suppressed",
+  "suppressed": 15,
+  "suppressed_by_sender": {
+   "TEAM-WATCH": 15
+  },
+  "ids": [
+   "4240",
+   "4615",
+   "4624",
+   "4627",
+   "4631",
+   "4657",
+   "4661",
+   "4677",
+   "4690",
+   "4696",
+   "4697",
+   "4718",
+   "4723",
+   "4728",
+   "4733"
+  ]
+ },
+ "rule2b_team_watch_event_key": {
+  "team_watch_posts": 42,
+  "with_notify_hook_gave_up_only": {
+   "posts": 0,
+   "removed": 42,
+   "note": "gpu-idle-watch calls the hook without RH_EVENT; patch keeps them in notify.log only"
+  },
+  "with_episode_key_only": {
+   "posts": 8,
+   "removed": 34,
+   "note": "episode = gpu-idle-watch.log span between 'no tick' lines or watcher restarts; key=(pane,map,episode)"
+  },
+  "episodes_in_log": 12
+ },
+ "rule3_resource_status": {
+  "tracked_request_ids": 18,
+  "rule": "post names a resource-service request id; ERROR_WORDS -> replaced by one notices.jsonl line per (request, code); else artifact/decision/finding with a STATE_WORDS token -> not needed (panel reads service-status.json); else kept",
+  "posts_naming_tracked_ids": 65,
+  "status_echo_not_needed_broad": 25,
+  "status_echo_not_needed_strict": 12,
+  "strict_rule": "broad status echo AND sender RESOURCE (the agent whose post relayed service state)",
+  "status_echo_by_sender": {
+   "RESOURCE": 12,
+   "T80": 7,
+   "TRAIN": 3,
+   "PROJECT": 1,
+   "T72": 1,
+   "DATA": 1
+  },
+  "error_or_expiry_posts": 1,
+  "would_be_notices": 1,
+  "kept_resource_posts": 39,
+  "ids": {
+   "status_echo_strict": [
+    "4543",
+    "4545",
+    "4549",
+    "4598",
+    "4609",
+    "4641",
+    "4672",
+    "4731",
+    "4735",
+    "4751",
+    "4779",
+    "4782"
+   ],
+   "status_echo": [
+    "4535",
+    "4540",
+    "4541",
+    "4543",
+    "4545",
+    "4549",
+    "4591",
+    "4592",
+    "4598",
+    "4602",
+    "4609",
+    "4613",
+    "4628",
+    "4641",
+    "4645",
+    "4659",
+    "4668",
+    "4672",
+    "4722",
+    "4731",
+    "4732",
+    "4735",
+    "4751",
+    "4779",
+    "4782"
+   ],
+   "error": [
+    "4729"
+   ],
+   "kept": [
+    "4536",
+    "4538",
+    "4544",
+    "4546",
+    "4547",
+    "4554",
+    "4572",
+    "4593",
+    "4599",
+    "4600",
+    "4601",
+    "4603",
+    "4604",
+    "4608",
+    "4614",
+    "4616",
+    "4618",
+    "4633",
+    "4637",
+    "4638",
+    "4642",
+    "4643",
+    "4646",
+    "4654",
+    "4656",
+    "4664",
+    "4665",
+    "4679",
+    "4681",
+    "4689",
+    "4707",
+    "4730",
+    "4734",
+    "4749",
+    "4753",
+    "4774",
+    "4775",
+    "4778",
+    "4781"
+   ]
+  },
+  "state_words": "ALLOCATED_START_PENDING|STARTED_ACTIVE|RELEASED|WAITING_[A-Z_]+|AWAITING_RELEASE_EVIDENCE|签发|已兑现|终态释放|status=|ALLOCATED|ACCEPTED|分配",
+  "error_words": "\\b(INVALID_[A-Z_]+|[A-Z_]+_MISMATCH|NO_POLICY|POLICY_[A-Z_]+|EXPIRED_UNSTARTED|EXPIRED_START_WINDOW|WAITING_CONFLICT)\\b"
+ },
+ "combined": {
+  "rule": "union of 2a suppressed, all TEAM-WATCH gpu-idle posts (hook patch), rule-3 status echoes",
+  "strict": {
+   "posts_removed": 54,
+   "posts_after": 551,
+   "share_removed": 0.0893
+  },
+  "broad": {
+   "posts_removed": 67,
+   "posts_after": 538,
+   "share_removed": 0.1107
+  },
+  "plus_notice_lines_outside_bus": 1
+ }
+}

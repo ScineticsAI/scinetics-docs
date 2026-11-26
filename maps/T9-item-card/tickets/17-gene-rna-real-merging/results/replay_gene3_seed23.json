@@ -1,0 +1,27 @@
+{
+ "tamper": false,
+ "seed": 23,
+ "catalog_used": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+ "n": 1250,
+ "by_stratum": {
+  "unchanged": {
+   "n": 250,
+   "equal": 250
+  },
+  "candidate_only_changed": {
+   "n": 500,
+   "equal": 500
+  },
+  "changed_new_facet_kind": {
+   "n": 500,
+   "equal": 500
+  }
+ },
+ "equal": 1250,
+ "unequal": 0,
+ "errors": 0,
+ "forced_protein_link_x_genes_in_sample": 40,
+ "forced_rfam_genes_in_sample": 40,
+ "failures_first5": [],
+ "seconds": 406.7
+}

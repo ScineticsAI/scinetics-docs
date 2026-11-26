@@ -1,0 +1,257 @@
+{
+ "items": 124625685,
+ "distinct_item_id": 124625685,
+ "n_bytes": 119051559981,
+ "base_bytes": 96272678851,
+ "ext_bytes": 22778881130,
+ "ext_chars": 22778749411,
+ "trunc_items": 2603132,
+ "ext_withheld_protected_sum": 5507,
+ "by_split": [
+  [
+   "dev",
+   622954,
+   113720136
+  ],
+  [
+   "test",
+   622193,
+   113835185
+  ],
+  [
+   "train",
+   123380538,
+   22551325809
+  ]
+ ],
+ "recipe": [
+  [
+   "cpd-pack",
+   5,
+   124625685
+  ]
+ ],
+ "not_in_t905_items": 0,
+ "base_hash_equal_released": [
+  124625685,
+  124625685
+ ],
+ "facets_by_kind_state": [
+  [
+   "bioassay",
+   "rendered",
+   5153246,
+   5153246
+  ],
+  [
+   "bioassay",
+   "withheld_protected",
+   5,
+   5
+  ],
+  [
+   "chebi",
+   "rendered",
+   175578,
+   175578
+  ],
+  [
+   "chebi",
+   "withheld_protected",
+   2,
+   2
+  ],
+  [
+   "chembl_activity",
+   "rendered",
+   2748959,
+   882180
+  ],
+  [
+   "chembl_activity",
+   "truncated",
+   7453,
+   1164
+  ],
+  [
+   "chembl_activity",
+   "withheld_protected",
+   1,
+   1
+  ],
+  [
+   "chembl_drug",
+   "rendered",
+   2771634,
+   2771634
+  ],
+  [
+   "chembl_drug",
+   "withheld_protected",
+   3,
+   3
+  ],
+  [
+   "np",
+   "rendered",
+   625094,
+   625094
+  ],
+  [
+   "np",
+   "withheld_protected",
+   6,
+   6
+  ],
+  [
+   "pc_date",
+   "rendered",
+   124625675,
+   124625675
+  ],
+  [
+   "pc_date",
+   "withheld_protected",
+   17,
+   17
+  ],
+  [
+   "pc_synonym",
+   "duplicate_of_base",
+   3065430,
+   2687189
+  ],
+  [
+   "pc_synonym",
+   "rendered",
+   103238095,
+   61305886
+  ],
+  [
+   "pc_synonym",
+   "truncated",
+   290911,
+   51052
+  ],
+  [
+   "pc_synonym",
+   "withheld_protected",
+   101,
+   53
+  ],
+  [
+   "pc_title",
+   "rendered",
+   124620292,
+   124620292
+  ],
+  [
+   "pc_title",
+   "withheld_protected",
+   5400,
+   5400
+  ],
+  [
+   "spectra",
+   "rendered",
+   88029,
+   79897
+  ]
+ ],
+ "items_by_kind_rendered": [
+  [
+   "bioassay",
+   5153246
+  ],
+  [
+   "chebi",
+   175578
+  ],
+  [
+   "chembl_activity",
+   882180
+  ],
+  [
+   "chembl_drug",
+   2771634
+  ],
+  [
+   "np",
+   625094
+  ],
+  [
+   "pc_date",
+   124625675
+  ],
+  [
+   "pc_synonym",
+   61305886
+  ],
+  [
+   "pc_title",
+   124620292
+  ],
+  [
+   "spectra",
+   79897
+  ]
+ ],
+ "items_with_n_ext_kinds": [
+  [
+   1,
+   3025
+  ],
+  [
+   2,
+   62776547
+  ],
+  [
+   3,
+   56486861
+  ],
+  [
+   4,
+   2574659
+  ],
+  [
+   5,
+   1849073
+  ],
+  [
+   6,
+   885524
+  ],
+  [
+   7,
+   37606
+  ],
+  [
+   8,
+   9117
+  ],
+  [
+   9,
+   3273
+  ]
+ ],
+ "facet_rows": 367415931,
+ "facet_dup_keys": 0,
+ "stats_sum": {
+  "records": 125234916,
+  "no_ext": 32230,
+  "held_skipped": 6364,
+  "dup_skipped": 570630,
+  "no_base_item": 0,
+  "items": 124625685,
+  "base_mismatch": 0,
+  "text13_drops": 5535,
+  "items_all_facets_dropped": 7,
+  "ext_bytes": 22778881130,
+  "base_bytes": 96272678851,
+  "ext_chars": 22778749411,
+  "dup_of_base": 3065430,
+  "tokens_na": 360
+ },
+ "units_done": 360,
+ "seconds": 43.152087450027466
+}

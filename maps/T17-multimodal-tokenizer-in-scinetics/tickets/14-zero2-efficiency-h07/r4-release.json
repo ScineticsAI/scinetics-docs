@@ -1,0 +1,46 @@
+{
+  "time": 1794995457.3205516,
+  "cpu_seconds": 18776.757444,
+  "cpu_source": "RUSAGE_CHILDREN (torchrun waited)",
+  "gpu_allocation_hours": 6.297752792040507,
+  "locks_closed": true,
+  "compute_processes": "",
+  "outcomes": [
+    {
+      "phase": "bf16-offload-m1",
+      "rc": 0,
+      "timed_out": false,
+      "time": 1794993363.5478585
+    },
+    {
+      "phase": "bf16-offload-m2",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794993735.654318
+    },
+    {
+      "phase": "bf16-gpuadam-m1",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794993942.29067
+    },
+    {
+      "phase": "fp8-offload-m2",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794994178.8450918
+    },
+    {
+      "phase": "saved-best",
+      "rc": 0,
+      "timed_out": false,
+      "time": 1794994960.4374259
+    },
+    {
+      "phase": "restored-best",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794995457.239081
+    }
+  ]
+}

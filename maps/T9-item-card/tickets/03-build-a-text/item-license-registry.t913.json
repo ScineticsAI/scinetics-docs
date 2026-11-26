@@ -1,0 +1,237 @@
+{
+ "pack": "a-20261111-r1",
+ "licence_use": "internal non-commercial research only",
+ "written_utc": "2026-11-12T03:45Z",
+ "basis": "user decision 2026-11-12 (T9-13 ## Decision): CLEAN_ALLOW only where permissive terms were found; everything else INTERNAL_RESEARCH_USER_APPROVED with the string found or 'unverified'",
+ "tag_classes": [
+  "CLEAN_ALLOW",
+  "INTERNAL_RESEARCH_USER_APPROVED"
+ ],
+ "sources": {
+  "T01": {
+   "source": "PubMed baseline/update (pubmed)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "NLM Terms and Conditions: \"Users of the data agree to: acknowledge NLM as the source of the data by including the phrase \"Courtesy of the U.S. National Library of Medicine\" in a clear and conspicuous manner, not indicate or imply that NLM has endorsed its products/services/applications.\" NCBI: \"NLM does not claim the copyright on the abstracts in PubMed ; however, journal publishers or authors may.\"",
+   "evidence": "https://www.nlm.nih.gov/databases/download/terms_and_conditions.html (evidence/pubmed_nlm.raw, retrieved 2026-11-12T02:51:41Z); https://www.ncbi.nlm.nih.gov/home/about/policies/ (evidence/pubchem_policies.raw, retrieved 2026-11-12T02:48:51Z); https://www.nlm.nih.gov/web_policies.html (evidence/pubmed_copyright.raw, retrieved 2026-11-12T02:51:59Z) | local: T1-19 row pubmed HOLD (no per-record field)",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:pubmed (desk tag only)"
+  },
+  "T02": {
+   "source": "bioRxiv abstracts API (biorxiv-abstracts-api-partial)",
+   "tag_class": "per record: CLEAN_ALLOW / INTERNAL_RESEARCH_USER_APPROVED (see class text)",
+   "license_string": "records (license-scan.json): cc_by_nc_nd 171,529; cc_no 136,300; cc_by 100,807; cc_by_nc 41,520; cc_by_nd 25,378; cc0 4,020; cc0_ng 1,140; '' 5; CC-BY-NC-ND 1. bioRxiv FAQ: \"No reuse/adaptation without permission (Anyone who wishes to share, reuse, remix, or adapt this material must obtain permission from the corresponding author.)\"",
+   "evidence": "https://www.biorxiv.org/about/FAQ (evidence/biorxiv_tdm.raw, retrieved 2026-11-12T02:53:06Z) | local: /nas/nas6/users/wzc/datasets/training-items-v1/a-20261111-r1/checks/license-scan.json",
+   "previous_tag": "desk tag; NC/ND held by record"
+  },
+  "T03": {
+   "source": "bioRxiv Europe PMC (biorxiv-europe-pmc)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "unverified; none in the L1 records (license-scan.json: licence_like_columns []). bioRxiv FAQ: \"Authors retain copyright of their manuscripts and can choose from a number of distribution/reuse options\"; T1-19 notes the field as 'absent for 65%' in an earlier source",
+   "evidence": "https://www.biorxiv.org/about/FAQ (evidence/biorxiv_tdm.raw, retrieved 2026-11-12T02:53:06Z) | local: /nas/nas6/users/wzc/datasets/training-items-v1/a-20261111-r1/checks/license-scan.json; /nas/nas8/users/wzc/docs/maps/T1-l3-first-release/tickets/19-license-registry/source_registry.csv",
+   "previous_tag": "desk tag only"
+  },
+  "T04": {
+   "source": "peS2o v3 (pes2o-v3)",
+   "tag_class": "per record: CLEAN_ALLOW / INTERNAL_RESEARCH_USER_APPROVED (see class text)",
+   "license_string": "dataset card (YAML): \"license: - odc-by\"; records (license-scan.json) oa_license: CCBY 6,126,079; None 2,695,167; CCBYNC 1,097,677; CCBYNCND 532,689; CCBYNCSA 331,346; CCBYSA 121,381; implied-oa 40,524; CC0 36,494; publisher-specific author manuscript 24,909; elsevier-specific: oa user license 22,461; acs-specific 11,778; pd 9,608; CCBYND 8,326; unspecified-oa 1,599; publisher-specific-oa 1,156; publisher-specific license 968; other-oa 566; public-domain 458; mit 28; other publisher-specific 68",
+   "evidence": "https://hf-mirror.com/datasets/allenai/peS2o/raw/main/README.md (evidence/pes2o_card.raw, retrieved 2026-11-12T02:55:06Z) | local: /nas/nas6/users/wzc/datasets/training-items-v1/a-20261111-r1/checks/license-scan.json",
+   "previous_tag": "desk tag; NC/SA/ND held by record"
+  },
+  "T05": {
+   "source": "PMC Common Pile (pmc-common-pile)",
+   "tag_class": "CLEAN_ALLOW (BY-SA records INTERNAL_RESEARCH_USER_APPROVED)",
+   "license_string": "records: \"Creative Commons - Attribution - https://creativecommons.org/licenses/by/4.0/\" 3,923,041; \"Creative Commons Zero - Public Domain - https://creativecommons.org/publicdomain/zero/1.0/\" 144,642; \"Creative Commons - Attribution Share-Alike - https://creativecommons.org/licenses/by-sa/4.0/\" 1,184. Card: \"license laundering and inaccurate metadata can cause us to erroneously assign the incorrect license to some documents\"",
+   "evidence": "https://hf-mirror.com/datasets/common-pile/pubmed/raw/main/README.md (evidence/commonpile_card.raw, retrieved 2026-11-12T02:55:16Z) | local: /nas/nas6/users/wzc/datasets/training-items-v1/a-20261111-r1/checks/license-scan.json; /nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/pmc-commonpile-v1/metadata/README.md",
+   "previous_tag": "desk tag; BY-SA held by record"
+  },
+  "T06": {
+   "source": "FineFineWeb (finefineweb)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "dataset card (YAML): \"license: apache-2.0\"; L2 manifest license_id: Apache-2.0",
+   "evidence": "https://hf-mirror.com/datasets/m-a-p/FineFineWeb/raw/main/README.md (evidence/finefineweb_card.raw, retrieved 2026-11-12T02:55:41Z) | local: L2 manifest lit_finefineweb",
+   "previous_tag": "desk tag only"
+  },
+  "T07": {
+   "source": "FineWeb-Edu 10BT sample (fineweb-edu-sample-10bt)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "\"The dataset is released under the **Open Data Commons Attribution License (ODC-By) v1.0** [license](https://opendatacommons.org/licenses/by/1-0/). The use of this dataset is also subject to [CommonCrawl's Terms of Use](https://commoncrawl.org/terms-of-use).\"",
+   "evidence": "https://hf-mirror.com/datasets/HuggingFaceFW/fineweb-edu/raw/main/README.md (evidence/fineweb_edu_card.raw, retrieved 2026-11-12T02:55:40Z) | local: L2 manifest ODC-By-1.0",
+   "previous_tag": "desk tag only"
+  },
+  "T08": {
+   "source": "MolTextNet (moltextnet; HF liuganghuggingface/moltextnet @7034d3bd)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "HF card YAML: \"license: mit\"; API tag \"license:mit\"",
+   "evidence": "https://hf-mirror.com/datasets/liuganghuggingface/moltextnet/raw/main/README.md (evidence/moltextnet_card3.raw, retrieved 2026-11-12T03:02:40Z); https://hf-mirror.com/api/datasets/liuganghuggingface/moltextnet (evidence/moltextnet_api3.raw, retrieved 2026-11-12T03:03:00Z) | local: L2 manifest license_id MIT; commit sha matches the pinned revision 7034d3bdeb2566b9219cf718de55b0ef1e721572",
+   "previous_tag": "desk tag only"
+  },
+  "T09": {
+   "source": "USPTO RXN Interleaved (uspto-rxn-interleaved; HF IDEA-AI4S/USPTO_RXN_Interleaved)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "HF API cardData: {'license': 'mit'}",
+   "evidence": "https://hf-mirror.com/api/datasets/IDEA-AI4S/USPTO_RXN_Interleaved (evidence/uspto_api2.raw, retrieved 2026-11-12T03:02:34Z) | local: L2 manifest license_id MIT",
+   "previous_tag": "desk tag only"
+  },
+  "T10": {
+   "source": "MegaScience (source-ccf889fe6089)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "dataset card YAML: \"license: cc-by-nc-sa-4.0\" (MegaScience/MegaScience on hf-mirror, read now); L2 manifest CC-BY-NC-SA-4.0",
+   "evidence": "https://hf-mirror.com/datasets/MegaScience/MegaScience/raw/main/README.md (evidence/megascience_card.raw, retrieved 2026-11-12T02:55:42Z) | local: /nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1/README.md",
+   "previous_tag": "cc-by-nc-sa-4.0 (card of another copy)"
+  }
+ },
+ "counts_by_tag": {
+  "CLEAN_ALLOW": {
+   "items": 587587054,
+   "chars": 2527116005921
+  },
+  "INTERNAL_RESEARCH_USER_APPROVED": {
+   "items": 85957547,
+   "chars": 225634244664
+  }
+ },
+ "retag_tables": [
+  "license_retag/by_dataset/part.parquet",
+  "license_retag/by_item/{pes2o-v3,biorxiv-abstracts-api-partial,pmc-common-pile}/<unit16>.parquet",
+  "coverage-final-r5/<ds>/<unit16>.parquet (ledger revision)",
+  "checks/license-retag-t913.json"
+ ],
+ "note": "Existing patch/license_hold and license_relabel stay on disk untouched; the retag supersedes them for the default view. coverage-final-r5 = coverage-final-r4 with rows excluded as license_hold moved back to item (isolation_hold, empty_text etc. untouched). Tokens: not stored for A items; chars counted. MegaScience hold was licence-only (see answer).",
+ "source_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-retag-sources.csv",
+ "ticket_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-table.md",
+ "previous_registry": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/03-build-a-text/item-license-registry.json (previous content kept; this file supersedes it for tags)",
+ "per_dataset": [
+  {
+   "l1_dataset": "pubmed",
+   "default_tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "NLM Terms and Conditions: acknowledge NLM as the source (\"Courtesy of the U.S. National Library of Medicine\"); NLM does not claim the copyright on the abstracts, publishers or authors may; permission for the abstracts not cleared per record; T1-19 registry had PubMed as HOLD",
+   "license_basis": "provider terms page (acknowledgement terms only)",
+   "evidence": "https://www.nlm.nih.gov/databases/download/terms_and_conditions.html",
+   "items": 39669514,
+   "items_clean": 0,
+   "items_research": 39669514,
+   "note": "dataset default applies to every item"
+  },
+  {
+   "l1_dataset": "biorxiv-abstracts-api-partial",
+   "default_tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "per record `license` field (see by_item)",
+   "license_basis": "record field",
+   "evidence": "L1 payload.license; bioRxiv FAQ https://www.biorxiv.org/about/FAQ",
+   "items": 480703,
+   "items_clean": 104827,
+   "items_research": 375876,
+   "note": "per-item tag in license_retag/by_item"
+  },
+  {
+   "l1_dataset": "biorxiv-europe-pmc",
+   "default_tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "unverified (no licence field in L1 records)",
+   "license_basis": "none found",
+   "evidence": "checks/license-scan.json",
+   "items": 349026,
+   "items_clean": 0,
+   "items_research": 349026,
+   "note": "dataset default applies to every item"
+  },
+  {
+   "l1_dataset": "pes2o-v3",
+   "default_tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "dataset card: license: odc-by; per record metadata.oa_license where present (see by_item); records with no oa_license (2,695,167 null + S2AG records without the key) are unverified",
+   "license_basis": "dataset card + record field",
+   "evidence": "https://hf-mirror.com/datasets/allenai/peS2o/raw/main/README.md",
+   "items": 59059750,
+   "items_clean": 14752455,
+   "items_research": 44307295,
+   "note": "per-item tag in license_retag/by_item"
+  },
+  {
+   "l1_dataset": "pmc-common-pile",
+   "default_tag_class": "CLEAN_ALLOW",
+   "license_string": "per record metadata.license (see by_item)",
+   "license_basis": "record field",
+   "evidence": "L1 extra_fields_json metadata.license; card in pmc-commonpile-v1/metadata/README.md",
+   "items": 11737825,
+   "items_clean": 11735218,
+   "items_research": 2607,
+   "note": "per-item tag in license_retag/by_item"
+  },
+  {
+   "l1_dataset": "finefineweb",
+   "default_tag_class": "CLEAN_ALLOW",
+   "license_string": "dataset card: license: apache-2.0",
+   "license_basis": "dataset card",
+   "evidence": "https://hf-mirror.com/datasets/m-a-p/FineFineWeb/raw/main/README.md",
+   "items": 546735295,
+   "items_clean": 546735295,
+   "items_research": 0,
+   "note": "dataset default applies to every item"
+  },
+  {
+   "l1_dataset": "fineweb-edu-sample-10bt",
+   "default_tag_class": "CLEAN_ALLOW",
+   "license_string": "ODC-By v1.0 (card); also subject to CommonCrawl Terms of Use",
+   "license_basis": "dataset card",
+   "evidence": "https://hf-mirror.com/datasets/HuggingFaceFW/fineweb-edu/raw/main/README.md",
+   "items": 10195974,
+   "items_clean": 10195974,
+   "items_research": 0,
+   "note": "dataset default applies to every item"
+  },
+  {
+   "l1_dataset": "moltextnet",
+   "default_tag_class": "CLEAN_ALLOW",
+   "license_string": "dataset card: license: mit",
+   "license_basis": "dataset card",
+   "evidence": "https://hf-mirror.com/api/datasets/liuganghuggingface/moltextnet",
+   "items": 2474586,
+   "items_clean": 2474586,
+   "items_research": 0,
+   "note": "dataset default applies to every item"
+  },
+  {
+   "l1_dataset": "uspto-rxn-interleaved",
+   "default_tag_class": "CLEAN_ALLOW",
+   "license_string": "HF cardData license: mit",
+   "license_basis": "dataset card (API record)",
+   "evidence": "https://hf-mirror.com/api/datasets/IDEA-AI4S/USPTO_RXN_Interleaved",
+   "items": 1588699,
+   "items_clean": 1588699,
+   "items_research": 0,
+   "note": "dataset default applies to every item"
+  },
+  {
+   "l1_dataset": "source-ccf889fe6089",
+   "default_tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "cc-by-nc-sa-4.0 (card of another copy; L2 manifest CC-BY-NC-SA-4.0)",
+   "license_basis": "dataset card (other copy) + L2 manifest",
+   "evidence": "https://hf-mirror.com/datasets/MegaScience/MegaScience/raw/main/README.md",
+   "items": 1253229,
+   "items_clean": 0,
+   "items_research": 1253229,
+   "note": "dataset default applies to every item"
+  },
+  {
+   "l1_dataset": "pmc-oa-xml-txt-partial",
+   "default_tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "",
+   "license_basis": "no items",
+   "evidence": "",
+   "items": 0,
+   "items_clean": 0,
+   "items_research": 0,
+   "note": "dataset default applies to every item"
+  }
+ ],
+ "ledger_r5": {
+  "catalog": 682016749,
+  "item_records": 626375033,
+  "excluded": {
+   "isolation_hold": 65070,
+   "lt_64_chars": 5750954,
+   "empty_text": 56740,
+   "alias_of_canonical": 49450283,
+   "out_of_recipe": 318669
+  },
+  "difference": 0
+ }
+}

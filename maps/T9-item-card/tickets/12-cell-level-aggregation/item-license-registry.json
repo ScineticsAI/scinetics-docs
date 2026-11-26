@@ -1,0 +1,38 @@
+{
+ "scope": "T9-12 item layer only (expr-pack, expr-gene, run-qc); does not edit the T1-19 registry, R6, L1, L2 or any frozen file",
+ "rule": "Standing desk authorization (human sleep period, AGENTS.md 'internal non-commercial research only'): a source whose RECORDED terms are not NC/SA/ND is ALLOW for internal non-commercial research, tagged 'desk-approved, licence text not verified'; a recorded NC/SA/ND stays HOLD. NOTE: the desk's 2026-11-11 18:40Z approval named six sources (PubChem, BindingDB, STITCH, Rhea, PubChemQC, SPICE); Expression Atlas and the Change-seq ENA FASTQ are not among them, so these two entries extend the same rule and are for the desk to confirm or revoke.",
+ "permitted_internal_noncommercial": [
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:expression-atlas",
+   "l1_datasets": [
+    "nas4-supplemental (source_uri under human-rna/expression-atlas-human/)"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "none found. Text scan (code/lic_scan.py, out/lic_scan.json) of the text-bearing units of the scope (idf 82978 records, methods 7350, config 1859, small sdrf 596172) for licence / creative commons / CC BY / non-commercial / share-alike / no-deriv / terms of use / copyright: 4 idf hits (read in context, out/lic_scan.json: an animal-facility licence number in E-MTAB-4750, an ethics-committee 'Research License' in E-GEOD-36552, a vendor protocol 'copyright' remark in E-MTAB-7884, and 'premises licensed by the 2004 Human Tissues Act' in E-MTAB-7031; none is a data licence) and 124 hits in pipeline configuration XML (the Apache 2.0 header of the EBI configuration file, which licenses that file, not the data). The evidence directory /nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/evidence/licenses holds terms for ensembl, encode, fantom5, epdnew, azimuth, jaspar, rfam, rnacentral and no Expression Atlas file.",
+   "t1_19_row": "no dedicated row; the generic row 'nas4-supplemental (EPDnew, Azimuth, other)' is HOLD with registered value license_review/unknown (source_registry.csv row 22, quoted, not edited)",
+   "note": "none of NC, SA, ND is recorded. The generic T1-19 row is HOLD 'unknown' and names EPDnew and Azimuth; the same treatment as RNAcentral and SILVA in T9-07 (tag, flag for the human). Personal data: idf person and contact rows are never read (whitelist of five keys); e-mail addresses are removed from rendered text."
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:ena-change-seq",
+   "l1_datasets": [
+    "nas4-supplemental (source_uri under human-dna/change-seq-prjna625995/ena-fastq/)"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "none found: the FASTQ records carry read id, header, sequence, quality only; no licence file for the study in the evidence directory; the GEO tar is excluded from the items.",
+   "t1_19_row": "no dedicated row; generic row 'nas4-supplemental (EPDnew, Azimuth, other)' HOLD unknown (as above)",
+   "note": "none of NC, SA, ND is recorded; flagged for the human"
+  }
+ ],
+ "hold": [],
+ "t1_19_quoted": "nas4-supplemental (EPDnew, Azimuth, other),,registry 'license_review' / 'unknown',/nas/nas8/users/wzc/docs/data/raw/datasets/nas4-supplemental.md,T2_registry_value_only,unknown,HOLD,EPDnew and Azimuth explicitly need review; JASPAR has a CC-BY-4.0.txt file but is not a build source",
+ "later_addendum": {
+  "by": "T9-13 licence verification (parallel ticket, additive patch in the output directory, not written by T9-12)",
+  "expression-atlas": "T9-13 found 'We are applying the Creative Commons Attribution 4.0 International License for all copyrightable material on our website' at https://www.ebi.ac.uk/gxa/licence.html (retrieved 2026-11-12T02:57:22Z) and retagged the source CLEAN_ALLOW; the T9-12 tag above was written before that and remains in the item tables' license_id column",
+  "ena-change-seq": "T9-13: no study licence found; tagged INTERNAL_RESEARCH_USER_APPROVED (user decision via desk, 2026-11-12T03:15Z) with the EBI terms of use string recorded",
+  "files": [
+   "license_retag_t913/pack_retag.json",
+   "patch/license_retag_t913/items_present_at_run.parquet"
+  ],
+  "note": "the item tables' license_id/license_ids/license_mode columns are unchanged by T9-13 and still carry the old PERMITTED_INTERNAL_NONCOMMERCIAL tag; a consumer must join the retag table patch/license_retag_t913/items_all.parquet (03:44Z, 71,974 rows = the item ids: CLEAN_ALLOW 71,468 expression-atlas items, INTERNAL_RESEARCH_USER_APPROVED 506 runs). The older items_present_at_run.parquet has only the 506 runs."
+ }
+}

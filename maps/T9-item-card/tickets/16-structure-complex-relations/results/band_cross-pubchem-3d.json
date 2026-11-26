@@ -1,0 +1,24 @@
+{
+ "dirs": [
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/seg/conformer3d-pubchem-3d",
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-bands-spec-20261112/seg/conformer3d-pubchem-3d-band1",
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-bands-spec-20261112/seg/conformer3d-pubchem-3d-band2",
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-bands-spec-20261112/seg/conformer3d-pubchem-3d-band3"
+ ],
+ "rows": [
+  25456217,
+  25461062,
+  25456318,
+  25457748
+ ],
+ "pair_item_overlap": {
+  "0-1": 0,
+  "0-2": 0,
+  "0-3": 0,
+  "1-2": 0,
+  "1-3": 0,
+  "2-3": 0
+ },
+ "union_items": 101831345,
+ "sum_rows": 101831345
+}

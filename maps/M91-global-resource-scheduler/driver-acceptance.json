@@ -1,0 +1,29 @@
+{
+  "map": "M91",
+  "driver_session": "dbd4c2cb-fb0e-49e8-b9e9-8812d676b122",
+  "agent": "claude (claude-opus-5-5)",
+  "pane": "wK:p32",
+  "tab": "wK:t21",
+  "accepted_at": "2026-11-23T16:19:43Z",
+  "status": "delivered",
+  "claimed_tickets": [
+    "M91-01",
+    "M91-02",
+    "M91-03"
+  ],
+  "current_ticket": "M91-01",
+  "jobs": [],
+  "next_action": "merge worker results, deploy after prod diff+backup, apply user's freeze choice, docs ticket 02",
+  "completion_conditions": "contract.md acceptance A-D; receipt resource-scheduler-receipt.json",
+  "report_to": "user (this session) on completion, real blocker or user decision",
+  "wait_reason": null,
+  "constraints": "no new desk; no bypass of session intake-disable settings; freeze semantics change only after user approves proposal; no training job touched; production diff+backup before deploy",
+  "updated_at": "2026-11-23T16:26:54Z",
+  "workers": {
+    "M91-01": "Claude subagent (background), contract tickets/01-auto-scheduler/worker-contract.md, candidate-only writes",
+    "M91-03": "Claude subagent (background), contract tickets/03-comm-reduction/worker-contract.md"
+  },
+  "single_writer_note": "/root/vnext_resource (Codex native under M84 driver 01a20235) accepted 15:38:53Z; candidate tools unchanged since 11-22 07:35Z and no Codex rollout written after 15:39Z at 16:30Z check; M91 driver is sole writer of resource module",
+  "user_decision": "2026-11-23T16:26:54Z B: full unfreeze in resource service + default policy GPU <=5 GPUh/request",
+  "receipt": "resource-scheduler-receipt.json"
+}

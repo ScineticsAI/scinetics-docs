@@ -1,0 +1,18 @@
+{
+  "state": "CPU_CONVERTED_NOT_GPU_VALIDATED",
+  "source": "/tmp/t17-cpu-fixture-e72695gz/source",
+  "target": "/tmp/t17-cpu-fixture-e72695gz/target",
+  "old_world": 56,
+  "new_world": 48,
+  "groups": 2,
+  "global_steps": 104,
+  "global_samples_preserved": 23296,
+  "passed": true,
+  "parameter_state_equalities": 9,
+  "adam_steps_preserved": 96,
+  "scheduler_states_preserved": 48,
+  "frozen_fragments_verified": 48,
+  "seconds": 2.0091769695281982,
+  "scope": "synthetic CPU fixture; not DeepSpeed engine/GPU or actual27B checkpoint validation",
+  "cursor_fixture": "seed42 prefix672\u219248x4 continuation exact, no consumed position repeated"
+}

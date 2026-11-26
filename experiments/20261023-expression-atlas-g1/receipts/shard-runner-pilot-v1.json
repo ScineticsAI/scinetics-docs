@@ -1,0 +1,23 @@
+{
+  "schema": "expression-atlas-shard-runner-pilot-v1",
+  "observed_utc": "2026-10-23T13:40:00Z",
+  "script_sha256": "e5ab5e03ce20e23dfe3a997cf50e6f71be018136a2d96b4b99b34409907e4d29",
+  "environment": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/venv",
+  "concurrency": {"resource_workers": 1, "local_process_workers": 2, "source_shard_count": 1},
+  "initial_attempt": {"state": "FAILED", "reason": "Pilot harness did not create RESOURCE_RUN_DIR before XML progress tried to write active-progress.json; runner was hardened to mkdir the run directory before parsing."},
+  "retry": {
+    "state": "PASS",
+    "source_files": 2,
+    "source_bytes": 2098,
+    "source_paths": [
+      "raw/human-rna/expression-atlas-human/bulk/E-CURD-115/E-CURD-115-analysis-methods.tsv",
+      "raw/human-rna/expression-atlas-human/bulk/E-CURD-115/E-CURD-115-configuration.xml"
+    ],
+    "parser_states": {"COMPLETE": 2},
+    "native_id_rows": 5,
+    "coverage_pass": true,
+    "files_output_sha256": "1bf0eee62d75ee34a654919a07a2295e963372229cba2fec3ce11bf39746497b",
+    "native_ids_output_sha256": "7da233b5eb97ca242ee26840e8e8ef81cc22c54f638dc8b40fffc77142e98441"
+  },
+  "boundary": "Verifies process-pool execution, serial output commit/checkpoint and resumability on tiny files; does not establish production throughput or scientific identity."
+}

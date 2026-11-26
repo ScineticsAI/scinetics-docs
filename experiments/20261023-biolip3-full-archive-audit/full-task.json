@@ -1,0 +1,39 @@
+{
+  "name": "biolip3-member-full-v1",
+  "kind": "cpu",
+  "authorized_nodes": [
+    "pro5000-4"
+  ],
+  "inputs": [
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files"
+    },
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files/BioLiP.txt.gz",
+      "sha256": "c92229bbc8c55c3bd84a9813c3e278ba62f4cfa44e6315cc98d9bf63ed64b6ec"
+    },
+    {
+      "storage_domain": "pro5000-nas",
+      "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/scan_full.py",
+      "sha256": "8bea0e5d7bac78d257950d4a4e64bb66ce311c6c7163a9631dfaf63211d52458"
+    }
+  ],
+  "gpus_per_worker": 0,
+  "gpu_memory_mib": 0,
+  "min_cpu_cores": 8,
+  "max_cpu_cores": 8,
+  "memory_gib": 32,
+  "output_mount": "/nas/nas8",
+  "output_reserve_gib": 10,
+  "estimated_output_gib": 5,
+  "workers": 1,
+  "shardable": false,
+  "cwd": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1",
+  "argv": [
+    "python3",
+    "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/scan_full.py"
+  ],
+  "max_runtime_seconds": 28800
+}

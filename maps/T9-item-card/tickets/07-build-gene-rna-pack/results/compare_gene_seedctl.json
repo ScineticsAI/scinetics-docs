@@ -1,0 +1,56 @@
+{
+ "a": "main",
+ "b": "seedctl",
+ "ignored_columns": [
+  "build_seed"
+ ],
+ "compared": {
+  "rna_items": {
+   "files": 0,
+   "equal": 0,
+   "rows": 0,
+   "rows_differing": 0
+  },
+  "gene_items": {
+   "files": 1,
+   "equal": 0,
+   "rows": 86346,
+   "rows_differing": 2725
+  },
+  "gene_facets": {
+   "files": 1,
+   "equal": 0,
+   "rows": 1375073,
+   "rows_differing": 95417
+  },
+  "coverage": {
+   "files": 1,
+   "equal": 0,
+   "rows": 1488249,
+   "rows_differing": 0
+  }
+ },
+ "differences": [
+  {
+   "tree": "gene_items",
+   "file": "part-0.parquet",
+   "rows": 86346,
+   "rows_differing": 2725
+  },
+  {
+   "tree": "gene_facets",
+   "file": "part-0.parquet",
+   "rows": 1375073,
+   "rows_differing": 95417
+  },
+  {
+   "tree": "coverage",
+   "file": "gene-pack.parquet",
+   "rows": 1488249,
+   "rows_differing": 0
+  }
+ ],
+ "b_stats_files_from_a_build": 1,
+ "b_build_seconds_sum": 620.0,
+ "all_equal": false
+}

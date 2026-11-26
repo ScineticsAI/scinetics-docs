@@ -1,0 +1,13 @@
+{
+ "sampled": 100,
+ "ok": 100,
+ "bad": [],
+ "frag_checked": 2468,
+ "frag_bad": 0,
+ "by_dataset": {
+  "uniprot-swiss-prot": [
+   100,
+   100
+  ]
+ }
+}

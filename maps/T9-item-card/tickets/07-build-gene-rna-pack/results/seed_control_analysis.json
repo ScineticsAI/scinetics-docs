@@ -1,0 +1,4 @@
+{"what": "gene-pack main (seed 20261111) vs seed control (seed 20261112), same code and inputs; item_ids joined on item_id",
+ "items": 86346, "items_with_different_content_sha256": 2725, "of_which_truncated_under_main": 2725,
+ "truncated_items_under_main": 2744, "truncated_but_unchanged": 19, "non_truncated_items_that_differ": 0,
+ "reading": "the seed moves only the choice of which facets survive truncation (spec rule: evidence, then sha256(seed|item|kind|key)); items without truncation are identical across seeds. Source: pandas join run in the session, 2026-11-11 (numbers also reproducible from items-main and items-seedctl)"}

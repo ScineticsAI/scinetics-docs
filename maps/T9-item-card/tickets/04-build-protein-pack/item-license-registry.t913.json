@@ -1,0 +1,33 @@
+{
+ "pack": "prot-pack-s20261111",
+ "licence_use": "internal non-commercial research only",
+ "written_utc": "2026-11-12T03:45Z",
+ "basis": "user decision 2026-11-12 (T9-13 ## Decision): CLEAN_ALLOW only where permissive terms were found; everything else INTERNAL_RESEARCH_USER_APPROVED with the string found or 'unverified'",
+ "tag_classes": [
+  "CLEAN_ALLOW",
+  "INTERNAL_RESEARCH_USER_APPROVED"
+ ],
+ "sources": {
+  "P01": {
+   "source": "UniProtKB Swiss-Prot / TrEMBL / UniRef50",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "UniProt FTP LICENSE: \"We have chosen to apply the Creative Commons Attribution 4.0 International (CC BY 4.0) License (https://creativecommons.org/licenses/by/4.0/) to all copyrightable parts of our databases. All databases and documents in the UniProt FTP directory may be copied and redistributed freely, without advance permission, provided that this copyright statement is reproduced with each copy.\"; in the L1 records: \"Distributed under the Creative Commons Attribution (CC BY 4.0) License\" (Swiss-Prot 575,748 of 575,748 records; TrEMBL 2,619,469 of 2,619,469 in a 60-of-3,323-part sample)",
+   "evidence": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/LICENSE (evidence/uniprot_ftp_lic.raw, retrieved 2026-11-12T02:54:23Z) | local: 04-build-protein-pack/results/license_probe.json; T1-19 rows uniprot-swiss-prot, uniprot-trembl, uniref50 ALLOW",
+   "previous_tag": "cc-by-4.0"
+  }
+ },
+ "counts_by_tag": {
+  "CLEAN_ALLOW": {
+   "items": 150006383,
+   "bytes": 215016725488
+  },
+  "INTERNAL_RESEARCH_USER_APPROVED": {
+   "items": 0
+  }
+ },
+ "retag_tables": [],
+ "note": "All items CLEAN_ALLOW (UniProt CC BY 4.0); no per-item table needed.",
+ "source_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-retag-sources.csv",
+ "ticket_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-table.md",
+ "previous_registry": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/04-build-protein-pack/item-license-registry.json (previous content kept; this file supersedes it for tags)"
+}

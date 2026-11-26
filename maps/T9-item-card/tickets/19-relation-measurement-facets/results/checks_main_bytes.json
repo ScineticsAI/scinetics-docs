@@ -1,0 +1,50 @@
+{
+ "register_entries": 0,
+ "protected_keys": 68639,
+ "rendered_records_by_split_ligand_affinity": {
+  "train": 1252811,
+  "test": 6321,
+  "dev": 6352
+ },
+ "rendered_records_by_split_bdb_measure": {
+  "train": 142991,
+  "dev": 667,
+  "test": 671
+ },
+ "rendered_records_by_split_aseq": {
+  "train": 1690399,
+  "test": 7536,
+  "dev": 7935
+ },
+ "rendered_records_by_split_stab": {
+  "train": 3463616,
+  "dev": 26916,
+  "test": 7095
+ },
+ "screen_states_in_ledgers": {
+  "jglaser-binding-affinity": {},
+  "open-alphaseq": {},
+  "protein-epistasis": {},
+  "bindingdb": {}
+ },
+ "bytes_ligand_affinity": {
+  "items": 738348,
+  "bytes": 937191964,
+  "lines": 1265484
+ },
+ "bytes_bdb_measure": {
+  "items": 88820,
+  "bytes": 27623998,
+  "lines": 144329
+ },
+ "bytes_aseq": {
+  "items": 255426,
+  "bytes": 598454105,
+  "lines": 1705870
+ },
+ "bytes_stab": {
+  "items": 243338,
+  "bytes": 3063982492,
+  "lines": 3497627
+ }
+}

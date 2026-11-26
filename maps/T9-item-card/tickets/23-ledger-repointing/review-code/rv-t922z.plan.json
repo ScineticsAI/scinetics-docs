@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "created_at": 1794497857.1229467,
+  "task": {
+    "name": "rv-t922z",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-16",
+      "node-12"
+    ],
+    "gpus_per_worker": 0,
+    "min_cpu_cores": 1,
+    "max_cpu_cores": 1,
+    "memory_gib": 16,
+    "output_mount": "/nas/nas6",
+    "output_reserve_gib": 50,
+    "estimated_output_gib": 0.1,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/23-ledger-repointing/review-code",
+    "argv": [
+      "/usr/bin/prlimit",
+      "--as=34359738368",
+      "/nas/nas8/users/wzc/envs/scinetics-data/bin/python",
+      "-I",
+      "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/23-ledger-repointing/review-code/t922x.py"
+    ],
+    "max_runtime_seconds": 7200,
+    "inputs": []
+  },
+  "task_sha256": "aacb2350ec93f6d15ef7996a20076e7487c3fd8c480a0b1a5d64b656c8f1064c",
+  "config_sha256": "920894484eb9f66214154379c41271389ddb0d12960e1d11df787dab259cc2e6",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-12",
+      "hostname": "n03",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 1,
+      "host_memory_gib": 16,
+      "inputs": [],
+      "output_mount": "/nas/nas6",
+      "minimum_output_free_gib": 50.1,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 151,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [
+    {
+      "node": "node-16",
+      "hostname": "n04",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 1,
+      "host_memory_gib": 16,
+      "inputs": [],
+      "output_mount": "/nas/nas6",
+      "minimum_output_free_gib": 50.1,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 132
+    }
+  ],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

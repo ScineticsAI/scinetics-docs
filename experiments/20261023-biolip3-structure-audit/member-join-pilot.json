@@ -1,0 +1,2453 @@
+{
+  "schema": "biolip-member-join-pilot-v1",
+  "created_utc": "2026-10-23T08:54:33Z",
+  "sample_n": 64,
+  "unique_sample_annotation_lines": 64,
+  "annotation_path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files/BioLiP.txt.gz",
+  "annotation_bytes": 78570940,
+  "annotation_sha256": "c92229bbc8c55c3bd84a9813c3e278ba62f4cfa44e6315cc98d9bf63ed64b6ec",
+  "candidate_pairs_path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/protein-small-molecule-v1/category-v1/candidate-pairs.tsv.gz",
+  "candidate_pairs_sha256": "345c653c0b29ae7cf2bfa88919116eecc6b9116609e970b37625fd262321764f",
+  "manifest_path": "/nas/nas7/AI4AI/experiments/20261023_biolip3_member_join_v1/pilot-manifest.jsonl",
+  "manifest_sha256": "e6edc76b447633aa0169ab9039efd05aed58acaf0c967426ec4f435c89caae19",
+  "archives_root": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files",
+  "archive_member_observations": [
+    {
+      "annotation_line": 321800,
+      "side": "ligand",
+      "archive": "ligand_ae.tar.bz2",
+      "member": "ligand/5ae9_OKO_A_1.pdb",
+      "member_size": 2844,
+      "member_sha256": "b3aa6412a8451d27859812e7fd6b2a6fb5d4053906f5f01885bdeb87129f2f24",
+      "tar_header_checksum": 6731,
+      "parse": {
+        "coordinate_records": 36,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          4000
+        ]
+      }
+    },
+    {
+      "annotation_line": 69843,
+      "side": "ligand",
+      "archive": "ligand_ak.tar.bz2",
+      "member": "ligand/2ako_ADP_A_1.pdb",
+      "member_size": 2133,
+      "member_sha256": "1b58eacd906991db0131a9442b53535361e28e5acfd0b563489fad485170cc08",
+      "tar_header_checksum": 6765,
+      "parse": {
+        "coordinate_records": 27,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          852
+        ]
+      }
+    },
+    {
+      "annotation_line": 768132,
+      "side": "ligand",
+      "archive": "ligand_am.tar.bz2",
+      "member": "ligand/8am5_SF4_a_1.pdb",
+      "member_size": 632,
+      "member_sha256": "cecf887570bb9354b5cccc50943bc524009f45da19c0c282b0371c4d80fdd19b",
+      "tar_header_checksum": 6740,
+      "parse": {
+        "coordinate_records": 8,
+        "bad_xyz": 0,
+        "chains": [
+          "a"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          845
+        ]
+      }
+    },
+    {
+      "annotation_line": 127844,
+      "side": "ligand",
+      "archive": "ligand_br.tar.bz2",
+      "member": "ligand/3brk_SO4_X_2.pdb",
+      "member_size": 395,
+      "member_sha256": "b9e84b4092f053b9089b231c1934eef6a54cab1bb813713ae1e9fdf7fd849984",
+      "tar_header_checksum": 6797,
+      "parse": {
+        "coordinate_records": 5,
+        "bad_xyz": 0,
+        "chains": [
+          "X"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          602
+        ]
+      }
+    },
+    {
+      "annotation_line": 75347,
+      "side": "ligand",
+      "archive": "ligand_ci.tar.bz2",
+      "member": "ligand/2cin_PLP_A_1.pdb",
+      "member_size": 1185,
+      "member_sha256": "55e662c0b14733c24a270af489de26a12b27a476b92f9f659aa6c17dab0672fe",
+      "tar_header_checksum": 6787,
+      "parse": {
+        "coordinate_records": 15,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          1450
+        ]
+      }
+    },
+    {
+      "annotation_line": 330035,
+      "side": "ligand",
+      "archive": "ligand_co.tar.bz2",
+      "member": "ligand/5con_52W_B_1.pdb",
+      "member_size": 3239,
+      "member_sha256": "9e5d603272dac42b4fe8a6c02247b2c8df3855ae598686de202d40e632e5d222",
+      "tar_header_checksum": 6764,
+      "parse": {
+        "coordinate_records": 41,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          101
+        ]
+      }
+    },
+    {
+      "annotation_line": 6216,
+      "side": "ligand",
+      "archive": "ligand_cr.tar.bz2",
+      "member": "ligand/1crc_HEC_B_1.pdb",
+      "member_size": 3397,
+      "member_sha256": "e40d511627736d24d29bdcad5bfcbe190142c1dea8f1f50f42726df455123a77",
+      "tar_header_checksum": 6756,
+      "parse": {
+        "coordinate_records": 43,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          105
+        ]
+      }
+    },
+    {
+      "annotation_line": 620733,
+      "side": "ligand",
+      "archive": "ligand_dz.tar.bz2",
+      "member": "ligand/7dz7_CHL_V_4.pdb",
+      "member_size": 3634,
+      "member_sha256": "4e73f3f589b5bab2442597b249131f60e31cbc4a49a02d6977fc8448cd45e167",
+      "tar_header_checksum": 6762,
+      "parse": {
+        "coordinate_records": 46,
+        "bad_xyz": 0,
+        "chains": [
+          "V"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          607
+        ]
+      }
+    },
+    {
+      "annotation_line": 621558,
+      "side": "ligand",
+      "archive": "ligand_e1.tar.bz2",
+      "member": "ligand/7e1q_SF4_A_1.pdb",
+      "member_size": 632,
+      "member_sha256": "c857f199428c91082b632911f650f32151c8aeae8a8c85f3dff9a8220f66521d",
+      "tar_header_checksum": 6713,
+      "parse": {
+        "coordinate_records": 8,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          2001
+        ]
+      }
+    },
+    {
+      "annotation_line": 338753,
+      "side": "ligand",
+      "archive": "ligand_ea.tar.bz2",
+      "member": "ligand/5eai_E6A_K_1.pdb",
+      "member_size": 2054,
+      "member_sha256": "89d46e53a313610db1d4a33e29dfad9dfe9fb8120c5b3097825846e8b912ecff",
+      "tar_header_checksum": 6738,
+      "parse": {
+        "coordinate_records": 26,
+        "bad_xyz": 0,
+        "chains": [
+          "K"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          602
+        ]
+      }
+    },
+    {
+      "annotation_line": 340355,
+      "side": "ligand",
+      "archive": "ligand_ej.tar.bz2",
+      "member": "ligand/5ej9_TPP_H_1.pdb",
+      "member_size": 2054,
+      "member_sha256": "57c64bf28d5ec790b9396a9e6ce0cfcfb14dbeacfdb9ff6bc10cc1f57e6dfa47",
+      "tar_header_checksum": 6751,
+      "parse": {
+        "coordinate_records": 26,
+        "bad_xyz": 0,
+        "chains": [
+          "H"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          602
+        ]
+      }
+    },
+    {
+      "annotation_line": 952357,
+      "side": "ligand",
+      "archive": "ligand_es.tar.bz2",
+      "member": "ligand/9esm_BGC_p_1.pdb",
+      "member_size": 869,
+      "member_sha256": "e27896cba1b07010df6f6712bd237fd8f360acb6c6f836aa9514311c35a7d540",
+      "tar_header_checksum": 6823,
+      "parse": {
+        "coordinate_records": 11,
+        "bad_xyz": 0,
+        "chains": [
+          "p"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": [
+          1
+        ]
+      }
+    },
+    {
+      "annotation_line": 11450,
+      "side": "ligand",
+      "archive": "ligand_f4.tar.bz2",
+      "member": "ligand/1f4f_TP3_A_1.pdb",
+      "member_size": 2291,
+      "member_sha256": "6bf4ccf464f2ea8131fa3ebf54908c901cc3a42d87f1a376fbe84e0484189517",
+      "tar_header_checksum": 6717,
+      "parse": {
+        "coordinate_records": 29,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          701
+        ]
+      }
+    },
+    {
+      "annotation_line": 803671,
+      "side": "ligand",
+      "archive": "ligand_fg.tar.bz2",
+      "member": "ligand/8fg9_H4B_A_1.pdb",
+      "member_size": 1343,
+      "member_sha256": "1a31d5e3d0ffed4f59c3a91488426d5e5279f3f363be316c49354aa4446f9f8e",
+      "tar_header_checksum": 6708,
+      "parse": {
+        "coordinate_records": 17,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          802
+        ]
+      }
+    },
+    {
+      "annotation_line": 629770,
+      "side": "ligand",
+      "archive": "ligand_fi.tar.bz2",
+      "member": "ligand/7fix_CLA_A1_43.pdb",
+      "member_size": 3555,
+      "member_sha256": "ef93e1af5a8bfd3383f1968677fc7a095ae2041c17e2e1c174697d97a1c08144",
+      "tar_header_checksum": 6881,
+      "parse": {
+        "coordinate_records": 45,
+        "bad_xyz": 0,
+        "chains": [
+          "1"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 469239,
+      "side": "ligand",
+      "archive": "ligand_gg.tar.bz2",
+      "member": "ligand/6gg3_ALA_A_1.pdb",
+      "member_size": 474,
+      "member_sha256": "dd73dc8ff58366afda8e13034c8f50312b8a8439cb889482658782a58714723f",
+      "tar_header_checksum": 6704,
+      "parse": {
+        "coordinate_records": 6,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          602
+        ]
+      }
+    },
+    {
+      "annotation_line": 634808,
+      "side": "ligand",
+      "archive": "ligand_h7.tar.bz2",
+      "member": "ligand/7h7n_JO1_A_1.pdb",
+      "member_size": 1185,
+      "member_sha256": "94ab67491f50eabaf67f710ff706901ecf6b3b3d4fe40d87ec374c2d142cdbf8",
+      "tar_header_checksum": 6709,
+      "parse": {
+        "coordinate_records": 15,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          210
+        ]
+      }
+    },
+    {
+      "annotation_line": 85828,
+      "side": "ligand",
+      "archive": "ligand_h8.tar.bz2",
+      "member": "ligand/2h88_TEO_N_1.pdb",
+      "member_size": 711,
+      "member_sha256": "716296140e6a9f2dd3da2af91ade1891833543ea64100fa84d3fd28860e816d6",
+      "tar_header_checksum": 6694,
+      "parse": {
+        "coordinate_records": 9,
+        "bad_xyz": 0,
+        "chains": [
+          "N"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          1002
+        ]
+      }
+    },
+    {
+      "annotation_line": 145176,
+      "side": "ligand",
+      "archive": "ligand_hc.tar.bz2",
+      "member": "ligand/3hca_OTR_A_1.pdb",
+      "member_size": 869,
+      "member_sha256": "c981714c3b106751be1ea6679ef1cc6881e0b512563f97f894f755d0d1d04650",
+      "tar_header_checksum": 6795,
+      "parse": {
+        "coordinate_records": 11,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          401
+        ]
+      }
+    },
+    {
+      "annotation_line": 475246,
+      "side": "ligand",
+      "archive": "ligand_he.tar.bz2",
+      "member": "ligand/6he8_ATP_I_1.pdb",
+      "member_size": 2449,
+      "member_sha256": "7f88db89534bd8f02634ace862b08fc06d3e7b8b27fcbde2d1c9527e02e06898",
+      "tar_header_checksum": 6740,
+      "parse": {
+        "coordinate_records": 31,
+        "bad_xyz": 0,
+        "chains": [
+          "I"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          401
+        ]
+      }
+    },
+    {
+      "annotation_line": 475414,
+      "side": "ligand",
+      "archive": "ligand_hf.tar.bz2",
+      "member": "ligand/6hfy_BMA_F_1.pdb",
+      "member_size": 869,
+      "member_sha256": "f3abbee63b08275717375d7d501fceb1cddb39db3a98d5e5ce9a87edb75294c2",
+      "tar_header_checksum": 6786,
+      "parse": {
+        "coordinate_records": 11,
+        "bad_xyz": 0,
+        "chains": [
+          "F"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          3
+        ]
+      }
+    },
+    {
+      "annotation_line": 20093,
+      "side": "ligand",
+      "archive": "ligand_i4.tar.bz2",
+      "member": "ligand/1i43_PLP_L_1.pdb",
+      "member_size": 1185,
+      "member_sha256": "07b95e4adae538867d1c1807a5e9ae936118eeb66784b76211ff0de9fdcb4a94",
+      "tar_header_checksum": 6686,
+      "parse": {
+        "coordinate_records": 15,
+        "bad_xyz": 0,
+        "chains": [
+          "L"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          500
+        ]
+      }
+    },
+    {
+      "annotation_line": 231301,
+      "side": "ligand",
+      "archive": "ligand_in.tar.bz2",
+      "member": "ligand/4in5_U10_L_1.pdb",
+      "member_size": 1817,
+      "member_sha256": "773d1e551f1d080e1a0d552a41898c2c13d9b514cce45ada972361f1e0b79f9a",
+      "tar_header_checksum": 6705,
+      "parse": {
+        "coordinate_records": 23,
+        "bad_xyz": 0,
+        "chains": [
+          "L"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          304
+        ]
+      }
+    },
+    {
+      "annotation_line": 358246,
+      "side": "ligand",
+      "archive": "ligand_iq.tar.bz2",
+      "member": "ligand/5iqc_GNP_C_1.pdb",
+      "member_size": 2528,
+      "member_sha256": "d1ce04c31a19b7d2a74f98e94a97b658dd4dc5c6f88153fdf12274558e48b8aa",
+      "tar_header_checksum": 6800,
+      "parse": {
+        "coordinate_records": 32,
+        "bad_xyz": 0,
+        "chains": [
+          "C"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          500
+        ]
+      }
+    },
+    {
+      "annotation_line": 830854,
+      "side": "ligand",
+      "archive": "ligand_ir.tar.bz2",
+      "member": "ligand/8irf_PHO_A_2.pdb",
+      "member_size": 5056,
+      "member_sha256": "61174c774aa9b5288dafe62575e964156683a033742c6c4ddda7a48f2d58e863",
+      "tar_header_checksum": 6799,
+      "parse": {
+        "coordinate_records": 64,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          416
+        ]
+      }
+    },
+    {
+      "annotation_line": 637246,
+      "side": "ligand",
+      "archive": "ligand_jg.tar.bz2",
+      "member": "ligand/7jgh_BDP_B_2.pdb",
+      "member_size": 948,
+      "member_sha256": "283e1c0469302b7ba93673e29f5b2ccdc7062c28fa06dc9de003827e79a9bdeb",
+      "tar_header_checksum": 6774,
+      "parse": {
+        "coordinate_records": 12,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          9
+        ]
+      }
+    },
+    {
+      "annotation_line": 367732,
+      "side": "ligand",
+      "archive": "ligand_kf.tar.bz2",
+      "member": "ligand/5kfj_DTP_A_1.pdb",
+      "member_size": 2370,
+      "member_sha256": "9a6b1f9d5d91663a52461ec05c5984fcb7e5b5e39a143bf0402693e2eab882c0",
+      "tar_header_checksum": 6785,
+      "parse": {
+        "coordinate_records": 30,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          507
+        ]
+      }
+    },
+    {
+      "annotation_line": 496995,
+      "side": "ligand",
+      "archive": "ligand_kg.tar.bz2",
+      "member": "ligand/6kgx_PEB_X9_3.pdb",
+      "member_size": 3397,
+      "member_sha256": "86d0012ed4f6da05d5a7aaaa45c9da8a396757c30565baa4efbd6009e73cec9e",
+      "tar_header_checksum": 6869,
+      "parse": {
+        "coordinate_records": 43,
+        "bad_xyz": 0,
+        "chains": [
+          "9"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 370678,
+      "side": "ligand",
+      "archive": "ligand_l6.tar.bz2",
+      "member": "ligand/5l6a_79L_Y_1.pdb",
+      "member_size": 3318,
+      "member_sha256": "fd6b905d03015a000ef7906c95584c9badbf891f7b7e321353adc525e9466a9f",
+      "tar_header_checksum": 6715,
+      "parse": {
+        "coordinate_records": 42,
+        "bad_xyz": 0,
+        "chains": [
+          "Y"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          301
+        ]
+      }
+    },
+    {
+      "annotation_line": 979253,
+      "side": "ligand",
+      "archive": "ligand_mg.tar.bz2",
+      "member": "ligand/9mgw_CHL_b_3.pdb",
+      "member_size": 3713,
+      "member_sha256": "7f5d0227f0d43470b9c360708f62683341fc3645feff66f8657cf1f9cbda5f81",
+      "tar_header_checksum": 6826,
+      "parse": {
+        "coordinate_records": 47,
+        "bad_xyz": 0,
+        "chains": [
+          "b"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          308
+        ]
+      }
+    },
+    {
+      "annotation_line": 658268,
+      "side": "ligand",
+      "archive": "ligand_n8.tar.bz2",
+      "member": "ligand/7n8o_CLA_B_14.pdb",
+      "member_size": 5135,
+      "member_sha256": "76f019a018c8b8d7e37f17f55e1a5af45d7dc2f376532cba2d95d463cec095fc",
+      "tar_header_checksum": 6782,
+      "parse": {
+        "coordinate_records": 65,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          614
+        ]
+      }
+    },
+    {
+      "annotation_line": 665413,
+      "side": "ligand",
+      "archive": "ligand_o4.tar.bz2",
+      "member": "ligand/7o4t_COA_B_2.pdb",
+      "member_size": 3792,
+      "member_sha256": "fde5137013effa7a817071aed9f4c7b742eaa86bbde26692746750a9d12e78ba",
+      "tar_header_checksum": 6730,
+      "parse": {
+        "coordinate_records": 48,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          803
+        ]
+      }
+    },
+    {
+      "annotation_line": 529072,
+      "side": "ligand",
+      "archive": "ligand_pg.tar.bz2",
+      "member": "ligand/6pgo_GDP_A_1.pdb",
+      "member_size": 2212,
+      "member_sha256": "17a1e3f24bdc4085d37c1f97981c14803b84b2d808b9fa5e3e20a4a38e6ee3f2",
+      "tar_header_checksum": 6782,
+      "parse": {
+        "coordinate_records": 28,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          302
+        ]
+      }
+    },
+    {
+      "annotation_line": 528786,
+      "side": "ligand",
+      "archive": "ligand_pg.tar.bz2",
+      "member": "ligand/6pgk_CLA_Z_6.pdb",
+      "member_size": 5135,
+      "member_sha256": "9b38312c2a4d238a8789ea2e3688500eaf574c0ed1841e9aaff1bc3da6ae4899",
+      "tar_header_checksum": 6793,
+      "parse": {
+        "coordinate_records": 65,
+        "bad_xyz": 0,
+        "chains": [
+          "Z"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          806
+        ]
+      }
+    },
+    {
+      "annotation_line": 530077,
+      "side": "ligand",
+      "archive": "ligand_pn.tar.bz2",
+      "member": "ligand/6pnj_CLA_A_36.pdb",
+      "member_size": 3555,
+      "member_sha256": "1163a738a720e3509121f5cce7789a113d5d3ec68f9bb1b3dc006979488219d6",
+      "tar_header_checksum": 6833,
+      "parse": {
+        "coordinate_records": 45,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          1137
+        ]
+      }
+    },
+    {
+      "annotation_line": 855644,
+      "side": "ligand",
+      "archive": "ligand_pn.tar.bz2",
+      "member": "ligand/8pnn_OHX_AC_1.pdb",
+      "member_size": 553,
+      "member_sha256": "1a27a39a74b59add30ac9cd4b9c14a9040e0ef7a4e85c94b080da1ebbb1db845",
+      "tar_header_checksum": 6876,
+      "parse": {
+        "coordinate_records": 7,
+        "bad_xyz": 0,
+        "chains": [
+          "C"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 41660,
+      "side": "ligand",
+      "archive": "ligand_q0.tar.bz2",
+      "member": "ligand/1q0m_SO4_A_1.pdb",
+      "member_size": 395,
+      "member_sha256": "82be6e40a71d76550faebb0d5d5630d20d5b7b0aef95b7d4ec24e9b3bef35141",
+      "tar_header_checksum": 6714,
+      "parse": {
+        "coordinate_records": 5,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          9001
+        ]
+      }
+    },
+    {
+      "annotation_line": 696175,
+      "side": "ligand",
+      "archive": "ligand_rl.tar.bz2",
+      "member": "ligand/7rli_ADP_B_1.pdb",
+      "member_size": 2133,
+      "member_sha256": "9fee054083c15e57dc6def8bbca4e35dc3e68428481b33d09d0a3ef3c7652de1",
+      "tar_header_checksum": 6776,
+      "parse": {
+        "coordinate_records": 27,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          902
+        ]
+      }
+    },
+    {
+      "annotation_line": 696031,
+      "side": "ligand",
+      "archive": "ligand_rl.tar.bz2",
+      "member": "ligand/7rl7_AGS_D_1.pdb",
+      "member_size": 2449,
+      "member_sha256": "8a603f12abe513d2f3f62dfdd8643b3d1f35c428f8df5749acc1856209915548",
+      "tar_header_checksum": 6743,
+      "parse": {
+        "coordinate_records": 31,
+        "bad_xyz": 0,
+        "chains": [
+          "D"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          901
+        ]
+      }
+    },
+    {
+      "annotation_line": 548396,
+      "side": "ligand",
+      "archive": "ligand_sr.tar.bz2",
+      "member": "ligand/6sr3_DO3_A_1.pdb",
+      "member_size": 2212,
+      "member_sha256": "c1ab5b86aa33ec0a94dfe7926ca0fd8635e217c295611e33eb95be99c08d3886",
+      "tar_header_checksum": 6716,
+      "parse": {
+        "coordinate_records": 28,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          204
+        ]
+      }
+    },
+    {
+      "annotation_line": 186809,
+      "side": "ligand",
+      "archive": "ligand_td.tar.bz2",
+      "member": "ligand/3td3_GLY_B_1.pdb",
+      "member_size": 395,
+      "member_sha256": "1fb02ac67452cab1d815460275ae05c461fc4a25342c61198f803fa1fde4f000",
+      "tar_header_checksum": 6747,
+      "parse": {
+        "coordinate_records": 5,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          201
+        ]
+      }
+    },
+    {
+      "annotation_line": 881919,
+      "side": "ligand",
+      "archive": "ligand_th.tar.bz2",
+      "member": "ligand/8thh_LPE_A_6.pdb",
+      "member_size": 1975,
+      "member_sha256": "da26ebf7a61cdbbd1d0d3e7b26f5b6d4429c74901d58ef50ab9ff37620bf27da",
+      "tar_header_checksum": 6805,
+      "parse": {
+        "coordinate_records": 25,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          2017
+        ]
+      }
+    },
+    {
+      "annotation_line": 267795,
+      "side": "ligand",
+      "archive": "ligand_tt.tar.bz2",
+      "member": "ligand/4ttc_IYR_F_1.pdb",
+      "member_size": 1106,
+      "member_sha256": "9f14f51c29a18976f8235ffdfe53b33213988c80648d309844ed13ffac6f16f6",
+      "tar_header_checksum": 6809,
+      "parse": {
+        "coordinate_records": 14,
+        "bad_xyz": 0,
+        "chains": [
+          "F"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          302
+        ]
+      }
+    },
+    {
+      "annotation_line": 883813,
+      "side": "ligand",
+      "archive": "ligand_tw.tar.bz2",
+      "member": "ligand/8twx_VI7_A_1.pdb",
+      "member_size": 1580,
+      "member_sha256": "0d91e687f8667c4091b8dbcb12f85a000cb76aead335bb7cb42c4958adea7814",
+      "tar_header_checksum": 6810,
+      "parse": {
+        "coordinate_records": 20,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          701
+        ]
+      }
+    },
+    {
+      "annotation_line": 189688,
+      "side": "ligand",
+      "archive": "ligand_ua.tar.bz2",
+      "member": "ligand/3ua9_IWR_B_1.pdb",
+      "member_size": 2449,
+      "member_sha256": "2f95f28559a0222315f971b2358f511b00e206b3fed86a5d295592bb1139fc07",
+      "tar_header_checksum": 6753,
+      "parse": {
+        "coordinate_records": 31,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": [
+          1
+        ]
+      }
+    },
+    {
+      "annotation_line": 558543,
+      "side": "ligand",
+      "archive": "ligand_uc.tar.bz2",
+      "member": "ligand/6uc4_ADP_D_1.pdb",
+      "member_size": 2133,
+      "member_sha256": "a638ebd3ccb76c4e4cabc35bf472427418babec00fda84b3610abcad69a96d17",
+      "tar_header_checksum": 6723,
+      "parse": {
+        "coordinate_records": 27,
+        "bad_xyz": 0,
+        "chains": [
+          "D"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          402
+        ]
+      }
+    },
+    {
+      "annotation_line": 191046,
+      "side": "ligand",
+      "archive": "ligand_un.tar.bz2",
+      "member": "ligand/3und_A5P_A_1.pdb",
+      "member_size": 1106,
+      "member_sha256": "45e026ed69298c6cda1937ebde16bba05f7832d5b54e846b94642982a2a55e66",
+      "tar_header_checksum": 6763,
+      "parse": {
+        "coordinate_records": 14,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          301
+        ]
+      }
+    },
+    {
+      "annotation_line": 560476,
+      "side": "ligand",
+      "archive": "ligand_us.tar.bz2",
+      "member": "ligand/6usx_M1R_B_1.pdb",
+      "member_size": 3002,
+      "member_sha256": "8917cbad40774ce04438783032c3680bb80d7671396ec9d2a21425ca9e520b07",
+      "tar_header_checksum": 6813,
+      "parse": {
+        "coordinate_records": 38,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          203
+        ]
+      }
+    },
+    {
+      "annotation_line": 890869,
+      "side": "ligand",
+      "archive": "ligand_ut.tar.bz2",
+      "member": "ligand/8ut1_9Z9_E_1.pdb",
+      "member_size": 3081,
+      "member_sha256": "93a4196f45b74febbca5a59cbc24d421960b5c4a8152dfe033587a9183cfd05a",
+      "tar_header_checksum": 6729,
+      "parse": {
+        "coordinate_records": 39,
+        "bad_xyz": 0,
+        "chains": [
+          "E"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          606
+        ]
+      }
+    },
+    {
+      "annotation_line": 192093,
+      "side": "ligand",
+      "archive": "ligand_uy.tar.bz2",
+      "member": "ligand/3uyl_GLC_B_1.pdb",
+      "member_size": 948,
+      "member_sha256": "5d76969ac7b4b130fe1e750a0e6ea415c0b463471dabd712c049176500222c9c",
+      "tar_header_checksum": 6804,
+      "parse": {
+        "coordinate_records": 12,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          402
+        ]
+      }
+    },
+    {
+      "annotation_line": 561823,
+      "side": "ligand",
+      "archive": "ligand_uz.tar.bz2",
+      "member": "ligand/6uzv_CLA_1_20.pdb",
+      "member_size": 3871,
+      "member_sha256": "4971c3b8293cd1d7f266e01afd6764109d547bb7d3822a7e893e6e40259a0ba9",
+      "tar_header_checksum": 6843,
+      "parse": {
+        "coordinate_records": 49,
+        "bad_xyz": 0,
+        "chains": [
+          "1"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          823
+        ]
+      }
+    },
+    {
+      "annotation_line": 563828,
+      "side": "ligand",
+      "archive": "ligand_v9.tar.bz2",
+      "member": "ligand/6v9v_QT4_C_1.pdb",
+      "member_size": 1659,
+      "member_sha256": "8b3b8d28f6b2c269b83d4288e414cf7d522dab8290c56f04ec6af3cc99f7924e",
+      "tar_header_checksum": 6756,
+      "parse": {
+        "coordinate_records": 21,
+        "bad_xyz": 0,
+        "chains": [
+          "C"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          1201
+        ]
+      }
+    },
+    {
+      "annotation_line": 414909,
+      "side": "ligand",
+      "archive": "ligand_vl.tar.bz2",
+      "member": "ligand/5vlb_IMD_E_2.pdb",
+      "member_size": 395,
+      "member_sha256": "3234d248d8abf1802b641fe3fada03f88ab0b542c8b324fa5660228d8aa5b526",
+      "tar_header_checksum": 6792,
+      "parse": {
+        "coordinate_records": 5,
+        "bad_xyz": 0,
+        "chains": [
+          "E"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          505
+        ]
+      }
+    },
+    {
+      "annotation_line": 724817,
+      "side": "ligand",
+      "archive": "ligand_vo.tar.bz2",
+      "member": "ligand/7vor_BCL_T_1.pdb",
+      "member_size": 5214,
+      "member_sha256": "f0dd3b3ffb6496bb4a0b8a97c0c6e156db06f51155c5ec861c59bb000e37ed4d",
+      "tar_header_checksum": 6820,
+      "parse": {
+        "coordinate_records": 66,
+        "bad_xyz": 0,
+        "chains": [
+          "T"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          101
+        ]
+      }
+    },
+    {
+      "annotation_line": 570748,
+      "side": "ligand",
+      "archive": "ligand_wa.tar.bz2",
+      "member": "ligand/6wa8_ATP_F_1.pdb",
+      "member_size": 2449,
+      "member_sha256": "c56ed745e1e5c08b1cb3a3e1d04e51e8b3aa4b79fd2a34c562f9f9beb486dbbe",
+      "tar_header_checksum": 6746,
+      "parse": {
+        "coordinate_records": 31,
+        "bad_xyz": 0,
+        "chains": [
+          "F"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          501
+        ]
+      }
+    },
+    {
+      "annotation_line": 907525,
+      "side": "ligand",
+      "archive": "ligand_wq.tar.bz2",
+      "member": "ligand/8wql_CLA_AE_1.pdb",
+      "member_size": 3634,
+      "member_sha256": "b1071fb62cffef98915fdabb7ff22f75c0ee60eac0a9e98c739fb93e73c5aff6",
+      "tar_header_checksum": 6864,
+      "parse": {
+        "coordinate_records": 46,
+        "bad_xyz": 0,
+        "chains": [
+          "E"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 574951,
+      "side": "ligand",
+      "archive": "ligand_wt.tar.bz2",
+      "member": "ligand/6wt7_1SY_A_1.pdb",
+      "member_size": 3555,
+      "member_sha256": "c6511a4c4b1b2fe059b477e79ddf548586d1ee7daa42e0a15cc6ff90d6d2caf0",
+      "tar_header_checksum": 6756,
+      "parse": {
+        "coordinate_records": 45,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          501
+        ]
+      }
+    },
+    {
+      "annotation_line": 116470,
+      "side": "ligand",
+      "archive": "ligand_y3.tar.bz2",
+      "member": "ligand/2y37_H4B_A_1.pdb",
+      "member_size": 1343,
+      "member_sha256": "9cf8c630f8a990a638699c982a3850afcf77f0e5a42fc6c627a7ee42ee016c54",
+      "tar_header_checksum": 6655,
+      "parse": {
+        "coordinate_records": 17,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          1502
+        ]
+      }
+    },
+    {
+      "annotation_line": 583307,
+      "side": "ligand",
+      "archive": "ligand_y4.tar.bz2",
+      "member": "ligand/6y45_FES_D_1.pdb",
+      "member_size": 316,
+      "member_sha256": "4a359b7000a5031fd97cdeaac42105c3dfb53578d7bed168dbd198cc01e153ad",
+      "tar_header_checksum": 6693,
+      "parse": {
+        "coordinate_records": 4,
+        "bad_xyz": 0,
+        "chains": [
+          "D"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          402
+        ]
+      }
+    },
+    {
+      "annotation_line": 430861,
+      "side": "ligand",
+      "archive": "ligand_y6.tar.bz2",
+      "member": "ligand/5y6p_PEB_X3_1.pdb",
+      "member_size": 3397,
+      "member_sha256": "19cf27b909a889e0e77dd1c0a86a698f9780a43858aeb354d6f9c09c0979ba1c",
+      "tar_header_checksum": 6817,
+      "parse": {
+        "coordinate_records": 43,
+        "bad_xyz": 0,
+        "chains": [
+          "3"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 748738,
+      "side": "ligand",
+      "archive": "ligand_y7.tar.bz2",
+      "member": "ligand/7y7a_PEB_Mf_1.pdb",
+      "member_size": 3397,
+      "member_sha256": "ccbc012f5327ffece829c1b81db23b8e9e2d340f004aa81f0977fa64e63cd9c7",
+      "tar_header_checksum": 6849,
+      "parse": {
+        "coordinate_records": 43,
+        "bad_xyz": 0,
+        "chains": [
+          "f"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 755813,
+      "side": "ligand",
+      "archive": "ligand_yp.tar.bz2",
+      "member": "ligand/7ypy_DMU_C_1.pdb",
+      "member_size": 2607,
+      "member_sha256": "96b2569363872d55397280ebcd291aee2be0e28cb505e6b46215487a4ee48da9",
+      "tar_header_checksum": 6834,
+      "parse": {
+        "coordinate_records": 33,
+        "bad_xyz": 0,
+        "chains": [
+          "C"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          308
+        ]
+      }
+    },
+    {
+      "annotation_line": 587844,
+      "side": "ligand",
+      "archive": "ligand_yu.tar.bz2",
+      "member": "ligand/6yuf_ADP_A_1.pdb",
+      "member_size": 2133,
+      "member_sha256": "419dd0f03e602a4f94f2e30467f5b2dc79bba1b7a86f27b2d6b422c0c6f91191",
+      "tar_header_checksum": 6793,
+      "parse": {
+        "coordinate_records": 27,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          1302
+        ]
+      }
+    },
+    {
+      "annotation_line": 316467,
+      "side": "ligand",
+      "archive": "ligand_z8.tar.bz2",
+      "member": "ligand/4z82_CYS_A_1.pdb",
+      "member_size": 553,
+      "member_sha256": "9a117a9a98ba68a46e34f16f640cb509e1e370981306b7c9ee7ad3768c4af6f9",
+      "tar_header_checksum": 6694,
+      "parse": {
+        "coordinate_records": 7,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": [
+          302
+        ]
+      }
+    },
+    {
+      "annotation_line": 321800,
+      "side": "receptor",
+      "archive": "receptor_ae.tar.bz2",
+      "member": "receptor/5ae9A.pdb",
+      "member_size": 547079,
+      "member_sha256": "66afb4ad27dae243cf2449b7db690448f5d7b2a7f5f14a0b7f46b3131c5d580d",
+      "tar_header_checksum": 6415,
+      "parse": {
+        "coordinate_records": 6925,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 69843,
+      "side": "receptor",
+      "archive": "receptor_ak.tar.bz2",
+      "member": "receptor/2akoA.pdb",
+      "member_size": 149314,
+      "member_sha256": "85729219b01f57fb7d057b53f136f1d76142d9e6902d31e263a3e16729b32819",
+      "tar_header_checksum": 6469,
+      "parse": {
+        "coordinate_records": 1890,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 768132,
+      "side": "receptor",
+      "archive": "receptor_am.tar.bz2",
+      "member": "receptor/8am5a.pdb",
+      "member_size": 457809,
+      "member_sha256": "e834ea1b87affbdae9169f3bba6c52754857e6d85a040f0576bee6e817103727",
+      "tar_header_checksum": 6460,
+      "parse": {
+        "coordinate_records": 5795,
+        "bad_xyz": 0,
+        "chains": [
+          "a"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 127844,
+      "side": "receptor",
+      "archive": "receptor_br.tar.bz2",
+      "member": "receptor/3brkX.pdb",
+      "member_size": 234950,
+      "member_sha256": "44d742327f54aac15b938551a5922f2b973396e3dabf97aacde6c24215346cd7",
+      "tar_header_checksum": 6506,
+      "parse": {
+        "coordinate_records": 2974,
+        "bad_xyz": 0,
+        "chains": [
+          "X"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 75347,
+      "side": "receptor",
+      "archive": "receptor_ci.tar.bz2",
+      "member": "receptor/2cinA.pdb",
+      "member_size": 264654,
+      "member_sha256": "89263bca1de87dc2a04e18da8a67ec4eeae58c39a00f326c9dae73606ca07f3c",
+      "tar_header_checksum": 6472,
+      "parse": {
+        "coordinate_records": 3350,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 330035,
+      "side": "receptor",
+      "archive": "receptor_co.tar.bz2",
+      "member": "receptor/5conB.pdb",
+      "member_size": 59886,
+      "member_sha256": "7ca32a40ce0f3a5f9c368e65af1ec573691f2562b32a59254fed544a1448a7c3",
+      "tar_header_checksum": 6495,
+      "parse": {
+        "coordinate_records": 758,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 6216,
+      "side": "receptor",
+      "archive": "receptor_cr.tar.bz2",
+      "member": "receptor/1crcB.pdb",
+      "member_size": 65258,
+      "member_sha256": "39b5393e179aa7a96433bfb46fb24c72a169a990d917fd01741748f3ecdb408d",
+      "tar_header_checksum": 6468,
+      "parse": {
+        "coordinate_records": 826,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 620733,
+      "side": "receptor",
+      "archive": "receptor_dz.tar.bz2",
+      "member": "receptor/7dz7V.pdb",
+      "member_size": 143389,
+      "member_sha256": "66cffdd4d2e2da172d348f288caf62d43f0b92a4e107fee6c04580f83aac1355",
+      "tar_header_checksum": 6460,
+      "parse": {
+        "coordinate_records": 1815,
+        "bad_xyz": 0,
+        "chains": [
+          "V"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 621558,
+      "side": "receptor",
+      "archive": "receptor_e1.tar.bz2",
+      "member": "receptor/7e1qA.pdb",
+      "member_size": 222231,
+      "member_sha256": "08d27d499425c4001e5ec54d11597ffdb04733243bb242b49c7bfc4873d66d1b",
+      "tar_header_checksum": 6433,
+      "parse": {
+        "coordinate_records": 2813,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 338753,
+      "side": "receptor",
+      "archive": "receptor_ea.tar.bz2",
+      "member": "receptor/5eaiE.pdb",
+      "member_size": 170249,
+      "member_sha256": "a73919c0e6d9c0211ab697c4ead8cb851301237a0e2443be26a088295e68abc7",
+      "tar_header_checksum": 6461,
+      "parse": {
+        "coordinate_records": 2155,
+        "bad_xyz": 0,
+        "chains": [
+          "E"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 340355,
+      "side": "receptor",
+      "archive": "receptor_ej.tar.bz2",
+      "member": "receptor/5ej9G.pdb",
+      "member_size": 339783,
+      "member_sha256": "cf8a50eec3ff6cd39343c7909719c49d646eaf482353e51dbca4cdb126d328ba",
+      "tar_header_checksum": 6431,
+      "parse": {
+        "coordinate_records": 4301,
+        "bad_xyz": 0,
+        "chains": [
+          "G"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 952357,
+      "side": "receptor",
+      "archive": "receptor_es.tar.bz2",
+      "member": "receptor/9esmI.pdb",
+      "member_size": 99781,
+      "member_sha256": "6a27d82469e0cac58c478f08f21ea0fed27f960cc248701c7056773b3fcb066a",
+      "tar_header_checksum": 6493,
+      "parse": {
+        "coordinate_records": 1263,
+        "bad_xyz": 0,
+        "chains": [
+          "I"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 11450,
+      "side": "receptor",
+      "archive": "receptor_f4.tar.bz2",
+      "member": "receptor/1f4fA.pdb",
+      "member_size": 168985,
+      "member_sha256": "e11bcde1880a1016a40aaac240f29789ef765fee9bab939b48f52bbd70b6a173",
+      "tar_header_checksum": 6409,
+      "parse": {
+        "coordinate_records": 2139,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 803671,
+      "side": "receptor",
+      "archive": "receptor_fg.tar.bz2",
+      "member": "receptor/8fg9A.pdb",
+      "member_size": 266550,
+      "member_sha256": "c3d0327e673a67b94c6e1078c35caea2b7c883fe8b7d89538e83a4272d3d5eb9",
+      "tar_header_checksum": 6427,
+      "parse": {
+        "coordinate_records": 3374,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 629770,
+      "side": "receptor",
+      "archive": "receptor_fi.tar.bz2",
+      "member": "receptor/7fixA1.pdb",
+      "member_size": 448408,
+      "member_sha256": "eecb10a6c4cfb1eb0c459de05d72c90e79f3b77172aff000d6969af809f446b1",
+      "tar_header_checksum": 6532,
+      "parse": {
+        "coordinate_records": 5676,
+        "bad_xyz": 0,
+        "chains": [
+          "1"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 469239,
+      "side": "receptor",
+      "archive": "receptor_gg.tar.bz2",
+      "member": "receptor/6gg3A.pdb",
+      "member_size": 313871,
+      "member_sha256": "d1a3af2ba44b0c4dd7be15ed4aab64a19d5542aa9b5aa05894e92fd55941326c",
+      "tar_header_checksum": 6416,
+      "parse": {
+        "coordinate_records": 3973,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 634808,
+      "side": "receptor",
+      "archive": "receptor_h7.tar.bz2",
+      "member": "receptor/7h7nA.pdb",
+      "member_size": 98438,
+      "member_sha256": "06bf40bfe14299bded55d0a541d2232cec4e5476d3df26b8bb813d389a8748b3",
+      "tar_header_checksum": 6420,
+      "parse": {
+        "coordinate_records": 1246,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 85828,
+      "side": "receptor",
+      "archive": "receptor_h8.tar.bz2",
+      "member": "receptor/2h88N.pdb",
+      "member_size": 373358,
+      "member_sha256": "9606683119f9dd6b990e012aaf19c350aee7c9119396a6fa35b17ece83ee1eb6",
+      "tar_header_checksum": 6382,
+      "parse": {
+        "coordinate_records": 4726,
+        "bad_xyz": 0,
+        "chains": [
+          "N"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 145176,
+      "side": "receptor",
+      "archive": "receptor_hc.tar.bz2",
+      "member": "receptor/3hcaA.pdb",
+      "member_size": 159584,
+      "member_sha256": "5b0454ccf708c3081903bba6eccf9e36552b35ae185a7dfae19769200cb9504c",
+      "tar_header_checksum": 6472,
+      "parse": {
+        "coordinate_records": 2020,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 475246,
+      "side": "receptor",
+      "archive": "receptor_he.tar.bz2",
+      "member": "receptor/6he8J.pdb",
+      "member_size": 244904,
+      "member_sha256": "074fba726ce062e302ec6efa89b57fe8d4ebfa16a27c299f4be20113b1a8f81a",
+      "tar_header_checksum": 6433,
+      "parse": {
+        "coordinate_records": 3100,
+        "bad_xyz": 0,
+        "chains": [
+          "J"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 475414,
+      "side": "receptor",
+      "archive": "receptor_hf.tar.bz2",
+      "member": "receptor/6hfyC.pdb",
+      "member_size": 237715,
+      "member_sha256": "35957ddb5a91a5165f5391bf39d730e6e33eba06740de07eabbd6bb138e4d248",
+      "tar_header_checksum": 6487,
+      "parse": {
+        "coordinate_records": 3009,
+        "bad_xyz": 0,
+        "chains": [
+          "C"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 20093,
+      "side": "receptor",
+      "archive": "receptor_i4.tar.bz2",
+      "member": "receptor/1i43L.pdb",
+      "member_size": 238821,
+      "member_sha256": "d328a4f191c144a03eab85b6178502486160baa347c9e4cff7ea1a0497bef0f1",
+      "tar_header_checksum": 6375,
+      "parse": {
+        "coordinate_records": 3023,
+        "bad_xyz": 0,
+        "chains": [
+          "L"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 231301,
+      "side": "receptor",
+      "archive": "receptor_in.tar.bz2",
+      "member": "receptor/4in5L.pdb",
+      "member_size": 176332,
+      "member_sha256": "16d91819950adec9f72119c94f62076fb2e592f44f9ffb7be400d4e68d916ec8",
+      "tar_header_checksum": 6439,
+      "parse": {
+        "coordinate_records": 2232,
+        "bad_xyz": 0,
+        "chains": [
+          "L"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 358246,
+      "side": "receptor",
+      "archive": "receptor_iq.tar.bz2",
+      "member": "receptor/5iqcC.pdb",
+      "member_size": 193001,
+      "member_sha256": "a3835c61d64aeec54d5fd39355dd0e951178ebc5b39ec3ccca46f97cd702748f",
+      "tar_header_checksum": 6492,
+      "parse": {
+        "coordinate_records": 2443,
+        "bad_xyz": 0,
+        "chains": [
+          "C"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 830854,
+      "side": "receptor",
+      "archive": "receptor_ir.tar.bz2",
+      "member": "receptor/8irfD.pdb",
+      "member_size": 215358,
+      "member_sha256": "06b7a941f98aecccc0b4e8ab4d702acaaf9b39514b6ae657b13bfb45485cc6aa",
+      "tar_header_checksum": 6503,
+      "parse": {
+        "coordinate_records": 2726,
+        "bad_xyz": 0,
+        "chains": [
+          "D"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 637246,
+      "side": "receptor",
+      "archive": "receptor_jg.tar.bz2",
+      "member": "receptor/7jghA.pdb",
+      "member_size": 924541,
+      "member_sha256": "26c1281eda3d9a2cf003d0f4c23b85bec36228740f0ac43c8546c7f4db623bb0",
+      "tar_header_checksum": 6482,
+      "parse": {
+        "coordinate_records": 11703,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 367732,
+      "side": "receptor",
+      "archive": "receptor_kf.tar.bz2",
+      "member": "receptor/5kfjA.pdb",
+      "member_size": 265918,
+      "member_sha256": "488418f64554ac36340831770ea5d3e313674d62cda3b592aa8118e0bdb0d472",
+      "tar_header_checksum": 6476,
+      "parse": {
+        "coordinate_records": 3366,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 496995,
+      "side": "receptor",
+      "archive": "receptor_kg.tar.bz2",
+      "member": "receptor/6kgxX9.pdb",
+      "member_size": 98754,
+      "member_sha256": "3d19d7b00637d5fb8e00c2bade9705d4bf0f95bfdfd109344bac72042f8da10c",
+      "tar_header_checksum": 6559,
+      "parse": {
+        "coordinate_records": 1250,
+        "bad_xyz": 0,
+        "chains": [
+          "9"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 370678,
+      "side": "receptor",
+      "archive": "receptor_l6.tar.bz2",
+      "member": "receptor/5l6aZ.pdb",
+      "member_size": 139360,
+      "member_sha256": "304f2ee980248491d7a6601dbdd1085d82070e7a0bdab4066999e52677ad83b6",
+      "tar_header_checksum": 6429,
+      "parse": {
+        "coordinate_records": 1764,
+        "bad_xyz": 0,
+        "chains": [
+          "Z"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 979253,
+      "side": "receptor",
+      "archive": "receptor_mg.tar.bz2",
+      "member": "receptor/9mgwb.pdb",
+      "member_size": 134857,
+      "member_sha256": "440eaae3ac1e2c2f81b827c1280744b6372716f79e89cea83db96375db85459a",
+      "tar_header_checksum": 6531,
+      "parse": {
+        "coordinate_records": 1707,
+        "bad_xyz": 0,
+        "chains": [
+          "b"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 658268,
+      "side": "receptor",
+      "archive": "receptor_n8.tar.bz2",
+      "member": "receptor/7n8oB.pdb",
+      "member_size": 310869,
+      "member_sha256": "7d9a6583659fc3553f85d56872e7fdfe0e1093c4e6270e1678788d388438812d",
+      "tar_header_checksum": 6442,
+      "parse": {
+        "coordinate_records": 3935,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 665413,
+      "side": "receptor",
+      "archive": "receptor_o4.tar.bz2",
+      "member": "receptor/7o4tB.pdb",
+      "member_size": 426762,
+      "member_sha256": "dd05ee2ea5682b93b084615126a898b01145ee08b3f2ce868eb8b25770263e4e",
+      "tar_header_checksum": 6431,
+      "parse": {
+        "coordinate_records": 5402,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 528786,
+      "side": "receptor",
+      "archive": "receptor_pg.tar.bz2",
+      "member": "receptor/6pgke.pdb",
+      "member_size": 23783,
+      "member_sha256": "615f639c2ea10becb6e81eb604d50f07ec856daa9e9f7009415806716592f607",
+      "tar_header_checksum": 6514,
+      "parse": {
+        "coordinate_records": 301,
+        "bad_xyz": 0,
+        "chains": [
+          "e"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 529072,
+      "side": "receptor",
+      "archive": "receptor_pg.tar.bz2",
+      "member": "receptor/6pgoA.pdb",
+      "member_size": 100966,
+      "member_sha256": "6bb131e57f86a8e665be5248e1cfa06f79c1bca3d9dd15acfe5d6cc13118e4d6",
+      "tar_header_checksum": 6479,
+      "parse": {
+        "coordinate_records": 1278,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 855644,
+      "side": "receptor",
+      "archive": "receptor_pn.tar.bz2",
+      "member": "receptor/8pnnAC.pdb",
+      "member_size": 34290,
+      "member_sha256": "7229ddab62b6fbed74276d9440e327865e25cc62a4553a495faae9798dbf6a27",
+      "tar_header_checksum": 6558,
+      "parse": {
+        "coordinate_records": 434,
+        "bad_xyz": 0,
+        "chains": [
+          "C"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 530077,
+      "side": "receptor",
+      "archive": "receptor_pn.tar.bz2",
+      "member": "receptor/6pnjA.pdb",
+      "member_size": 466578,
+      "member_sha256": "899c2786af2185782461a9008e6e5549407edef85c0d165d24eee38651bdd09e",
+      "tar_header_checksum": 6480,
+      "parse": {
+        "coordinate_records": 5906,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 41660,
+      "side": "receptor",
+      "archive": "receptor_q0.tar.bz2",
+      "member": "receptor/1q0mA.pdb",
+      "member_size": 73553,
+      "member_sha256": "f21c539ef63d848710d4631a47f5b9b88ac342b750e48e4042a5c3ee21678dd3",
+      "tar_header_checksum": 6419,
+      "parse": {
+        "coordinate_records": 931,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 696031,
+      "side": "receptor",
+      "archive": "receptor_rl.tar.bz2",
+      "member": "receptor/7rl7D.pdb",
+      "member_size": 455123,
+      "member_sha256": "288c11d2bc691d3e7c4d0fe41d55767fa60bb1df6327176d794e32b0c7cb6050",
+      "tar_header_checksum": 6447,
+      "parse": {
+        "coordinate_records": 5761,
+        "bad_xyz": 0,
+        "chains": [
+          "D"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 696175,
+      "side": "receptor",
+      "archive": "receptor_rl.tar.bz2",
+      "member": "receptor/7rliB.pdb",
+      "member_size": 454728,
+      "member_sha256": "6610c19e553a10fa427211e23273d625e5332b6192277d2d362a8c7e9ea8d3aa",
+      "tar_header_checksum": 6477,
+      "parse": {
+        "coordinate_records": 5756,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 548396,
+      "side": "receptor",
+      "archive": "receptor_sr.tar.bz2",
+      "member": "receptor/6sr3A.pdb",
+      "member_size": 78372,
+      "member_sha256": "1682f696a851d161d8ca05018d3d9062a045562d9b20983fee3dcebac11a555f",
+      "tar_header_checksum": 6429,
+      "parse": {
+        "coordinate_records": 992,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 186809,
+      "side": "receptor",
+      "archive": "receptor_td.tar.bz2",
+      "member": "receptor/3td3B.pdb",
+      "member_size": 75370,
+      "member_sha256": "aeb3f0847844ae83b6ab4ca6d88069cef0245b1d557a9e6d6dfe290563c6f6b4",
+      "tar_header_checksum": 6427,
+      "parse": {
+        "coordinate_records": 954,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 881919,
+      "side": "receptor",
+      "archive": "receptor_th.tar.bz2",
+      "member": "receptor/8thhA.pdb",
+      "member_size": 810702,
+      "member_sha256": "dc0189785e412f02911c7ead2774a308ba1c3872df77326818cdf40fa39d4183",
+      "tar_header_checksum": 6489,
+      "parse": {
+        "coordinate_records": 10262,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 267795,
+      "side": "receptor",
+      "archive": "receptor_tt.tar.bz2",
+      "member": "receptor/4ttcE.pdb",
+      "member_size": 140624,
+      "member_sha256": "3cd08fdaaf1b5e2a5104534cbaccacc90cb67ce039e3c088be3e23dbdf2a782b",
+      "tar_header_checksum": 6483,
+      "parse": {
+        "coordinate_records": 1780,
+        "bad_xyz": 0,
+        "chains": [
+          "E"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 883813,
+      "side": "receptor",
+      "archive": "receptor_tw.tar.bz2",
+      "member": "receptor/8twxA.pdb",
+      "member_size": 382680,
+      "member_sha256": "a4f342549394d1e76627155a03843564dd96951da7febbd00f6535e8709099d0",
+      "tar_header_checksum": 6513,
+      "parse": {
+        "coordinate_records": 4844,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 189688,
+      "side": "receptor",
+      "archive": "receptor_ua.tar.bz2",
+      "member": "receptor/3ua9B.pdb",
+      "member_size": 131855,
+      "member_sha256": "df7db09ad5db5011310b3d6cb1d65e84b3641b10a70e8238dea32ca854bfb96a",
+      "tar_header_checksum": 6426,
+      "parse": {
+        "coordinate_records": 1669,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 558543,
+      "side": "receptor",
+      "archive": "receptor_uc.tar.bz2",
+      "member": "receptor/6uc4D.pdb",
+      "member_size": 220019,
+      "member_sha256": "607de1227ddb0a1368c355e18e747640da0caa4d3525e2718c9870672f46d167",
+      "tar_header_checksum": 6439,
+      "parse": {
+        "coordinate_records": 2785,
+        "bad_xyz": 0,
+        "chains": [
+          "D"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 191046,
+      "side": "receptor",
+      "archive": "receptor_un.tar.bz2",
+      "member": "receptor/3undA.pdb",
+      "member_size": 166378,
+      "member_sha256": "3eda7717baef846fc9926ff665c7dc6e582727f6262ceffa567b7a94a67dd3cf",
+      "tar_header_checksum": 6492,
+      "parse": {
+        "coordinate_records": 2106,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 560476,
+      "side": "receptor",
+      "archive": "receptor_us.tar.bz2",
+      "member": "receptor/6usxB.pdb",
+      "member_size": 106575,
+      "member_sha256": "ad135f730a0a134331e8f0caa36060fc4c012e85134e71346f40d79d41e15801",
+      "tar_header_checksum": 6510,
+      "parse": {
+        "coordinate_records": 1349,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 890869,
+      "side": "receptor",
+      "archive": "receptor_ut.tar.bz2",
+      "member": "receptor/8ut1E.pdb",
+      "member_size": 251303,
+      "member_sha256": "6ba17c62f73a4f8774d0f8d014a730d69fc81985835852c73be41316b55bfacd",
+      "tar_header_checksum": 6465,
+      "parse": {
+        "coordinate_records": 3181,
+        "bad_xyz": 0,
+        "chains": [
+          "E"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 192093,
+      "side": "receptor",
+      "archive": "receptor_uy.tar.bz2",
+      "member": "receptor/3uylB.pdb",
+      "member_size": 217886,
+      "member_sha256": "bdaadf720e5eb1b6d6a498916ae7a6b36c6e16bf4c1182e6a690fbe2eee7e7ed",
+      "tar_header_checksum": 6509,
+      "parse": {
+        "coordinate_records": 2758,
+        "bad_xyz": 0,
+        "chains": [
+          "B"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 561823,
+      "side": "receptor",
+      "archive": "receptor_uz.tar.bz2",
+      "member": "receptor/6uzv1.pdb",
+      "member_size": 457177,
+      "member_sha256": "a6dd48e6271c520c56497b0227d446666eb5366948147dd45e09dc56db7ffb4a",
+      "tar_header_checksum": 6510,
+      "parse": {
+        "coordinate_records": 5787,
+        "bad_xyz": 0,
+        "chains": [
+          "1"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 563828,
+      "side": "receptor",
+      "archive": "receptor_v9.tar.bz2",
+      "member": "receptor/6v9vC.pdb",
+      "member_size": 373042,
+      "member_sha256": "8df9292ecb5e46fcac72087927a76578a4a8cd3cbdd53c6d0f19c5e67ab1e616",
+      "tar_header_checksum": 6455,
+      "parse": {
+        "coordinate_records": 4722,
+        "bad_xyz": 0,
+        "chains": [
+          "C"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 414909,
+      "side": "receptor",
+      "archive": "receptor_vl.tar.bz2",
+      "member": "receptor/5vlbF.pdb",
+      "member_size": 259914,
+      "member_sha256": "871ab09192093d812e0f23c70065a36b1e579e3993ec0ff601c9349b6a9c26f7",
+      "tar_header_checksum": 6500,
+      "parse": {
+        "coordinate_records": 3290,
+        "bad_xyz": 0,
+        "chains": [
+          "F"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 724817,
+      "side": "receptor",
+      "archive": "receptor_vo.tar.bz2",
+      "member": "receptor/7vorT.pdb",
+      "member_size": 27180,
+      "member_sha256": "f93c45262a51432088617717cb07a787d827adad3d086c468c97a2b60dfe1594",
+      "tar_header_checksum": 6529,
+      "parse": {
+        "coordinate_records": 344,
+        "bad_xyz": 0,
+        "chains": [
+          "T"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 570748,
+      "side": "receptor",
+      "archive": "receptor_wa.tar.bz2",
+      "member": "receptor/6wa8F.pdb",
+      "member_size": 259124,
+      "member_sha256": "3623e9186c637df7b4ef4eb462bbdeaea3c2c6ca07853034758cfaeb6901edc4",
+      "tar_header_checksum": 6441,
+      "parse": {
+        "coordinate_records": 3280,
+        "bad_xyz": 0,
+        "chains": [
+          "F"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 907525,
+      "side": "receptor",
+      "archive": "receptor_wq.tar.bz2",
+      "member": "receptor/8wqlAE.pdb",
+      "member_size": 205878,
+      "member_sha256": "1cf2f1c676f0c0803aac58d5dd11a0516aa78150b0998eda9cd98d4c1416c1dd",
+      "tar_header_checksum": 6574,
+      "parse": {
+        "coordinate_records": 2606,
+        "bad_xyz": 0,
+        "chains": [
+          "E"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 574951,
+      "side": "receptor",
+      "archive": "receptor_wt.tar.bz2",
+      "member": "receptor/6wt7A.pdb",
+      "member_size": 209828,
+      "member_sha256": "0befd55bc1c87a01e0a2cda49ed265d6bfca2792f0b0547a6b15856e913592ac",
+      "tar_header_checksum": 6450,
+      "parse": {
+        "coordinate_records": 2656,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 116470,
+      "side": "receptor",
+      "archive": "receptor_y3.tar.bz2",
+      "member": "receptor/2y37A.pdb",
+      "member_size": 265128,
+      "member_sha256": "1a4a9f3a48d41268aea6c4619529a14a69612c8588129ecae5bded699016681e",
+      "tar_header_checksum": 6373,
+      "parse": {
+        "coordinate_records": 3356,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 583307,
+      "side": "receptor",
+      "archive": "receptor_y4.tar.bz2",
+      "member": "receptor/6y45D.pdb",
+      "member_size": 87852,
+      "member_sha256": "b78695aae2917d4877ba6c3619b608dbbd1b2fa303745200e95e0940f4bf2513",
+      "tar_header_checksum": 6390,
+      "parse": {
+        "coordinate_records": 1112,
+        "bad_xyz": 0,
+        "chains": [
+          "D"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 430861,
+      "side": "receptor",
+      "archive": "receptor_y6.tar.bz2",
+      "member": "receptor/5y6pX3.pdb",
+      "member_size": 101598,
+      "member_sha256": "d5961b2069bd772332a6cf5928ed3e50959520aba8227c4da5bebe5073b4fc78",
+      "tar_header_checksum": 6519,
+      "parse": {
+        "coordinate_records": 1286,
+        "bad_xyz": 0,
+        "chains": [
+          "3"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 748738,
+      "side": "receptor",
+      "archive": "receptor_y7.tar.bz2",
+      "member": "receptor/7y7aMf.pdb",
+      "member_size": 144969,
+      "member_sha256": "92d20cb80db727e3133d7c7420da6a5505bbb6b84b262efecb16d35bcb12486f",
+      "tar_header_checksum": 6537,
+      "parse": {
+        "coordinate_records": 1835,
+        "bad_xyz": 0,
+        "chains": [
+          "f"
+        ],
+        "expected_chain_present": false,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 755813,
+      "side": "receptor",
+      "archive": "receptor_yp.tar.bz2",
+      "member": "receptor/7ypyC.pdb",
+      "member_size": 166694,
+      "member_sha256": "a2b1f535ce917db857197fba9311e1bd23fd01e6517c25b971e7c0a919782e0b",
+      "tar_header_checksum": 6521,
+      "parse": {
+        "coordinate_records": 2110,
+        "bad_xyz": 0,
+        "chains": [
+          "C"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 587844,
+      "side": "receptor",
+      "archive": "receptor_yu.tar.bz2",
+      "member": "receptor/6yufA.pdb",
+      "member_size": 240717,
+      "member_sha256": "9182b0db1d8487b6b45dda299f4f0b968db84aaf98c4f198dc1dead9b91279bb",
+      "tar_header_checksum": 6501,
+      "parse": {
+        "coordinate_records": 3047,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    },
+    {
+      "annotation_line": 316467,
+      "side": "receptor",
+      "archive": "receptor_z8.tar.bz2",
+      "member": "receptor/4z82A.pdb",
+      "member_size": 119452,
+      "member_sha256": "0149b9deac32b4630147b275b04a95b21e967c8cce61fca6ee4e05b3c8fae459",
+      "tar_header_checksum": 6377,
+      "parse": {
+        "coordinate_records": 1512,
+        "bad_xyz": 0,
+        "chains": [
+          "A"
+        ],
+        "expected_chain_present": true,
+        "ligand_serials_for_component": []
+      }
+    }
+  ],
+  "errors": [],
+  "counters": {
+    "annotation_fields_match": 64,
+    "annotation_fields_mismatch": 0,
+    "archives_opened": 122,
+    "ligand_member_found": 64,
+    "ligand_parsed_nonempty": 64,
+    "ligand_bad_xyz": 0,
+    "ligand_identity_key_present": 2,
+    "ligand_member_missing": 0,
+    "receptor_member_found": 64,
+    "receptor_parsed_nonempty": 64,
+    "receptor_bad_xyz": 0,
+    "receptor_identity_key_present": 58,
+    "receptor_member_missing": 0
+  },
+  "elapsed_seconds": 150.91529631614685
+}

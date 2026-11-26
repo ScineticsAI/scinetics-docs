@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "created_at": 1792761694.6490743,
+  "task": {
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-3"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas8/users/wzc/docs/experiments/20261023-expression-atlas-g1/reader-benchmark-inputs.json",
+        "sha256": "601d5e58ef75b9dc9e0c9850b0ae055352576b3142943879c955aee8f85a3e44"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas8/users/wzc/docs/experiments/20261023-expression-atlas-g1/reader_benchmark.py",
+        "sha256": "8f60f959eb99e4d599881eaa63a59cef1b27d01e7cade370b23108a2e66d0537"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "gpu_memory_mib": 0,
+    "memory_gib": 8,
+    "output_mount": "/nas/nas7",
+    "output_reserve_gib": 151,
+    "estimated_output_gib": 0.01,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/nas/nas8/users/wzc/docs/experiments/20261023-expression-atlas-g1",
+    "max_runtime_seconds": 240,
+    "name": "expression-atlas-reader-benchmark-2cpu-v1",
+    "min_cpu_cores": 2,
+    "max_cpu_cores": 2,
+    "argv": [
+      "/usr/bin/python3",
+      "/nas/nas8/users/wzc/docs/experiments/20261023-expression-atlas-g1/reader_benchmark.py",
+      "--manifest",
+      "/nas/nas8/users/wzc/docs/experiments/20261023-expression-atlas-g1/reader-benchmark-inputs.json",
+      "--trial",
+      "2",
+      "--rows-per-file",
+      "30000000"
+    ]
+  },
+  "task_sha256": "9ff5bc6fd126b91e5ab0397f40aaca24a4f9c7156adfb8d865e296046fee43f8",
+  "config_sha256": "a6e71ca9146ef83b8a45f9163eb8acbf8b58b652e4cb87e04acfb52805616b29",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-3",
+      "hostname": "host-10-200-1-3",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 2,
+      "host_memory_gib": 8,
+      "inputs": [
+        {
+          "path": "/nas/nas8/users/wzc/docs/experiments/20261023-expression-atlas-g1/reader-benchmark-inputs.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/docs/experiments/20261023-expression-atlas-g1/reader-benchmark-inputs.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 2173,
+            "mtime_ns": 1792761679381994980,
+            "device": 58,
+            "inode": 117640113,
+            "is_file": true
+          },
+          "expected_sha256": "601d5e58ef75b9dc9e0c9850b0ae055352576b3142943879c955aee8f85a3e44",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/docs/experiments/20261023-expression-atlas-g1/reader_benchmark.py",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/docs/experiments/20261023-expression-atlas-g1/reader_benchmark.py",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4963,
+            "mtime_ns": 1792761658754418691,
+            "device": 58,
+            "inode": 117640086,
+            "is_file": true
+          },
+          "expected_sha256": "8f60f959eb99e4d599881eaa63a59cef1b27d01e7cade370b23108a2e66d0537",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1790314024462838967,
+            "device": 54,
+            "inode": 102105090,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        }
+      ],
+      "output_mount": "/nas/nas7",
+      "minimum_output_free_gib": 151.01,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 148,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

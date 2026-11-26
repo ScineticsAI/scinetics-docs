@@ -1,0 +1,42 @@
+{
+ "a": "/nas/nas6/users/wzc/datasets/training-items-v1/struct-pack-s20261111",
+ "b": "/nas/nas6/users/wzc/datasets/training-items-v1/struct-pack-s20261111-check1",
+ "tables": {
+  "items/B/struct-pack-v1": {
+   "files_a": 200,
+   "files_b": 200,
+   "same_names": true,
+   "rows": 259346,
+   "equal_files": 200,
+   "differing_files": [],
+   "differing_columns": {}
+  },
+  "facets/B/struct-pack-v1": {
+   "files_a": 200,
+   "files_b": 200,
+   "same_names": true,
+   "rows": 2945888,
+   "equal_files": 200,
+   "differing_files": [],
+   "differing_columns": {}
+  },
+  "coverage": {
+   "files_a": 200,
+   "files_b": 200,
+   "same_names": true,
+   "rows": 9191,
+   "equal_files": 200,
+   "differing_files": [],
+   "differing_columns": {}
+  },
+  "seqkeys": {
+   "files_a": 200,
+   "files_b": 200,
+   "same_names": true,
+   "rows": 604476,
+   "equal_files": 200,
+   "differing_files": [],
+   "differing_columns": {}
+  }
+ }
+}

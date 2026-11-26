@@ -1,0 +1,218 @@
+{
+  "schema": "biolip3-independent-audit-v1",
+  "at_utc": "2026-10-23T10:15:05Z",
+  "worker_summary_sha256": "5c359326ee46ccb07757189e523557f2b621beacbb5283b89486dbc87fc695e1",
+  "archive_rows": 1976,
+  "source_archive_count": 1976,
+  "source_stat_diff_count": 0,
+  "member_manifest_rows_reloaded": 1225093,
+  "member_manifest_sha256": "b41941922a8b7fbfcde2e51fb4072cc0825cb8d5cb92466a02449000bf00a0ce",
+  "audit_sqlite_local_path": "/tmp/biolip3-member-audit-v2.sqlite",
+  "annotation_rows_rejoined": 989058,
+  "annotation_sha256": "c92229bbc8c55c3bd84a9813c3e278ba62f4cfa44e6315cc98d9bf63ed64b6ec",
+  "annotation_join_status_counts": {
+    "both_unique": 989058,
+    "both_missing": 0,
+    "one_or_ambiguous": 0,
+    "malformed": 0
+  },
+  "independent_full_sha_sample_n": 32,
+  "independent_full_sha_sample_pass": 32,
+  "sample": [
+    {
+      "archive": "receptor_u4.tar.bz2",
+      "expected_sha256": "72dc22b68066901634a78f148a8b4453995de9aa1e9776d0fd7037b13f0ea149",
+      "observed_sha256": "72dc22b68066901634a78f148a8b4453995de9aa1e9776d0fd7037b13f0ea149",
+      "pass": true
+    },
+    {
+      "archive": "ligand_gp.tar.bz2",
+      "expected_sha256": "e33e85da58fe29c6f37c78713b461dde7d26c77782431df45262e5fa378d5312",
+      "observed_sha256": "e33e85da58fe29c6f37c78713b461dde7d26c77782431df45262e5fa378d5312",
+      "pass": true
+    },
+    {
+      "archive": "ligand_v9.tar.bz2",
+      "expected_sha256": "a3b9bfabbae780bf0cc576de67ddb2ea9f43368cb2d9aee5d8e679dbe06436c3",
+      "observed_sha256": "a3b9bfabbae780bf0cc576de67ddb2ea9f43368cb2d9aee5d8e679dbe06436c3",
+      "pass": true
+    },
+    {
+      "archive": "receptor_vi.tar.bz2",
+      "expected_sha256": "66f9dfd14e14dc6ef78ef859795669f148db6b4d16c67e2da98aedc7f696416d",
+      "observed_sha256": "66f9dfd14e14dc6ef78ef859795669f148db6b4d16c67e2da98aedc7f696416d",
+      "pass": true
+    },
+    {
+      "archive": "ligand_ix.tar.bz2",
+      "expected_sha256": "6bf279da46f0b78267b69d2c461e33b17f3767004d3d21069db586f65ee00a1a",
+      "observed_sha256": "6bf279da46f0b78267b69d2c461e33b17f3767004d3d21069db586f65ee00a1a",
+      "pass": true
+    },
+    {
+      "archive": "receptor_xt.tar.bz2",
+      "expected_sha256": "96eef1c1d0a47f08f645bf9d1463969be7e08b01822c8aa44dec1b2e8019c6d2",
+      "observed_sha256": "96eef1c1d0a47f08f645bf9d1463969be7e08b01822c8aa44dec1b2e8019c6d2",
+      "pass": true
+    },
+    {
+      "archive": "receptor_wp.tar.bz2",
+      "expected_sha256": "2b1eeba4a8cce8b112f91b1a16a4c55b3972edbc0018d05cdf12b1b73495a297",
+      "observed_sha256": "2b1eeba4a8cce8b112f91b1a16a4c55b3972edbc0018d05cdf12b1b73495a297",
+      "pass": true
+    },
+    {
+      "archive": "receptor_sw.tar.bz2",
+      "expected_sha256": "e559e3b54500bb2367a2c4c030389b65623096453223bae3cad99908b8a8608b",
+      "observed_sha256": "e559e3b54500bb2367a2c4c030389b65623096453223bae3cad99908b8a8608b",
+      "pass": true
+    },
+    {
+      "archive": "receptor_p2.tar.bz2",
+      "expected_sha256": "042d9e412077dea8950dceb0827544441438d3f97f62ff87cd441a552a413922",
+      "observed_sha256": "042d9e412077dea8950dceb0827544441438d3f97f62ff87cd441a552a413922",
+      "pass": true
+    },
+    {
+      "archive": "ligand_qz.tar.bz2",
+      "expected_sha256": "4a6d7b7ea5d1a831a1c5ea7231db34e6c6aa07c55a8d4dabaa6d0ccf986cd8da",
+      "observed_sha256": "4a6d7b7ea5d1a831a1c5ea7231db34e6c6aa07c55a8d4dabaa6d0ccf986cd8da",
+      "pass": true
+    },
+    {
+      "archive": "ligand_k5.tar.bz2",
+      "expected_sha256": "cc65b8b26c4ded218c869061d2569e1368f01ce4b54ec8f8f18d3cd00acc260b",
+      "observed_sha256": "cc65b8b26c4ded218c869061d2569e1368f01ce4b54ec8f8f18d3cd00acc260b",
+      "pass": true
+    },
+    {
+      "archive": "ligand_wu.tar.bz2",
+      "expected_sha256": "b2a7837f9996da6e8b162d4df34bfb2ee6e0ab3373f505816bb09665351f6c98",
+      "observed_sha256": "b2a7837f9996da6e8b162d4df34bfb2ee6e0ab3373f505816bb09665351f6c98",
+      "pass": true
+    },
+    {
+      "archive": "receptor_cx.tar.bz2",
+      "expected_sha256": "962ae48eaea315f4892962fc4fc261086a0a17a0cfa7b51e422e9d3e390ac1f5",
+      "observed_sha256": "962ae48eaea315f4892962fc4fc261086a0a17a0cfa7b51e422e9d3e390ac1f5",
+      "pass": true
+    },
+    {
+      "archive": "ligand_wy.tar.bz2",
+      "expected_sha256": "25b70bf1002046fbb1ee83e19df3fd26bc0d095807ef200b96c486207a6a099e",
+      "observed_sha256": "25b70bf1002046fbb1ee83e19df3fd26bc0d095807ef200b96c486207a6a099e",
+      "pass": true
+    },
+    {
+      "archive": "ligand_x5.tar.bz2",
+      "expected_sha256": "da76947d626bc3088a4a714a72b73b18c191b28728b5380bc0f334e51aa7c6ed",
+      "observed_sha256": "da76947d626bc3088a4a714a72b73b18c191b28728b5380bc0f334e51aa7c6ed",
+      "pass": true
+    },
+    {
+      "archive": "receptor_yf.tar.bz2",
+      "expected_sha256": "3efee9e45b18b5f29d59b72d0a45eb758c726c3d52ab9de41abbf869d0f248b7",
+      "observed_sha256": "3efee9e45b18b5f29d59b72d0a45eb758c726c3d52ab9de41abbf869d0f248b7",
+      "pass": true
+    },
+    {
+      "archive": "ligand_qr.tar.bz2",
+      "expected_sha256": "ccb9f9bd51a83087a78367c43bbbbabfcec65be01aca9a2beec036f5015f5625",
+      "observed_sha256": "ccb9f9bd51a83087a78367c43bbbbabfcec65be01aca9a2beec036f5015f5625",
+      "pass": true
+    },
+    {
+      "archive": "ligand_ic.tar.bz2",
+      "expected_sha256": "61777c7c4e0d83869ea7e909b346dfcf5a23d3336617f56697fd69ab0962d0ca",
+      "observed_sha256": "61777c7c4e0d83869ea7e909b346dfcf5a23d3336617f56697fd69ab0962d0ca",
+      "pass": true
+    },
+    {
+      "archive": "ligand_dk.tar.bz2",
+      "expected_sha256": "80857349ee78020887f9a7e0f622eb0c78e26a4551fd72691f64520e79539d20",
+      "observed_sha256": "80857349ee78020887f9a7e0f622eb0c78e26a4551fd72691f64520e79539d20",
+      "pass": true
+    },
+    {
+      "archive": "receptor_ff.tar.bz2",
+      "expected_sha256": "0ce65c333e27840aa82df8ab1efde3dc01c68de209da90f444123d8d8869b2b4",
+      "observed_sha256": "0ce65c333e27840aa82df8ab1efde3dc01c68de209da90f444123d8d8869b2b4",
+      "pass": true
+    },
+    {
+      "archive": "receptor_je.tar.bz2",
+      "expected_sha256": "b9742e821cd273a6c058a8a2586ac17f0bf4f9831eb6271b12f8568482496db4",
+      "observed_sha256": "b9742e821cd273a6c058a8a2586ac17f0bf4f9831eb6271b12f8568482496db4",
+      "pass": true
+    },
+    {
+      "archive": "receptor_c1.tar.bz2",
+      "expected_sha256": "ff73b3c23550003b1540be6f5bb9c1eccf5ab781f63b9f1509044f7130092044",
+      "observed_sha256": "ff73b3c23550003b1540be6f5bb9c1eccf5ab781f63b9f1509044f7130092044",
+      "pass": true
+    },
+    {
+      "archive": "ligand_ad.tar.bz2",
+      "expected_sha256": "b81bdd2dce0387d450b4a5a2143d6046fd3148fe70fa68c306f7de33ad1092d6",
+      "observed_sha256": "b81bdd2dce0387d450b4a5a2143d6046fd3148fe70fa68c306f7de33ad1092d6",
+      "pass": true
+    },
+    {
+      "archive": "ligand_o5.tar.bz2",
+      "expected_sha256": "059b4a483d252c3d67204202279c0105b15f53650705bcfcf3b321f6cbfc01c1",
+      "observed_sha256": "059b4a483d252c3d67204202279c0105b15f53650705bcfcf3b321f6cbfc01c1",
+      "pass": true
+    },
+    {
+      "archive": "receptor_w1.tar.bz2",
+      "expected_sha256": "ce3a1e5c3e4cc27a6457b8cb3727ee297fa18abc2e4875b09a3d1128efba3500",
+      "observed_sha256": "ce3a1e5c3e4cc27a6457b8cb3727ee297fa18abc2e4875b09a3d1128efba3500",
+      "pass": true
+    },
+    {
+      "archive": "receptor_z9.tar.bz2",
+      "expected_sha256": "d8568ca178108c712251f2813b591c0e797242226cead7133d96b8675d18d5db",
+      "observed_sha256": "d8568ca178108c712251f2813b591c0e797242226cead7133d96b8675d18d5db",
+      "pass": true
+    },
+    {
+      "archive": "receptor_xb.tar.bz2",
+      "expected_sha256": "9da959b655d9f39beeaba267d90c39be57773da6343afaa95c2f0885318ed263",
+      "observed_sha256": "9da959b655d9f39beeaba267d90c39be57773da6343afaa95c2f0885318ed263",
+      "pass": true
+    },
+    {
+      "archive": "ligand_h9.tar.bz2",
+      "expected_sha256": "b3d7e055dd3c6e0e63385044570fc5ec641ddfc81f50e7645e1a0ac38e223a77",
+      "observed_sha256": "b3d7e055dd3c6e0e63385044570fc5ec641ddfc81f50e7645e1a0ac38e223a77",
+      "pass": true
+    },
+    {
+      "archive": "ligand_nt.tar.bz2",
+      "expected_sha256": "401ded31ec92011ac5a3f892d3d20c13c9909aae449335476bb78d931eea5403",
+      "observed_sha256": "401ded31ec92011ac5a3f892d3d20c13c9909aae449335476bb78d931eea5403",
+      "pass": true
+    },
+    {
+      "archive": "ligand_my.tar.bz2",
+      "expected_sha256": "05c489ed9228b803621410124a10ca3889e1575b76159a9fd2dbca00290539b3",
+      "observed_sha256": "05c489ed9228b803621410124a10ca3889e1575b76159a9fd2dbca00290539b3",
+      "pass": true
+    },
+    {
+      "archive": "receptor_v9.tar.bz2",
+      "expected_sha256": "e16d930799eaa0fb99d0cd43789821c215478a92e460befefb254a1eddd9ca2f",
+      "observed_sha256": "e16d930799eaa0fb99d0cd43789821c215478a92e460befefb254a1eddd9ca2f",
+      "pass": true
+    },
+    {
+      "archive": "receptor_bg.tar.bz2",
+      "expected_sha256": "560534b0a73cfe8a0d2239a233cfa308926ad997bab713912e7d425ffbee0c5b",
+      "observed_sha256": "560534b0a73cfe8a0d2239a233cfa308926ad997bab713912e7d425ffbee0c5b",
+      "pass": true
+    }
+  ],
+  "join_mismatch_count": 0,
+  "elapsed_seconds": 22.969,
+  "pass": true
+}

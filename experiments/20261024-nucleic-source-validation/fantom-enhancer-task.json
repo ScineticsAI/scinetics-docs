@@ -1,0 +1,33 @@
+{
+  "name": "fantom5-enhancer-matrix-g1",
+  "kind": "cpu",
+  "authorized_nodes": [
+    "node-16"
+  ],
+  "inputs": [
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/fantom5-2019-12-20-human-hg19/Enhancers/human_permissive_enhancers_phase_1_and_2_expression_tpm_matrix.txt.gz",
+      "sha256": "085563c6dfa2288ade0fb42a64a133fcdaff63cecd21675eab7828c3399c4542"
+    }
+  ],
+  "gpus_per_worker": 0,
+  "min_cpu_cores": 2,
+  "max_cpu_cores": 4,
+  "memory_gib": 8,
+  "output_mount": "/nas/nas1",
+  "output_reserve_gib": 3000,
+  "estimated_output_gib": 0.2,
+  "workers": 1,
+  "shardable": false,
+  "cwd": "/nas/nas8/users/wzc/docs",
+  "argv": [
+    "/usr/bin/python3",
+    "/nas/nas8/users/wzc/docs/experiments/20261024-nucleic-source-validation/fantom_expression_g1.py",
+    "--kind",
+    "enhancer",
+    "--out",
+    "/nas/nas1/shared/wzc-nucleic-source-validation-20261024/fantom-enhancer-full-a1"
+  ],
+  "max_runtime_seconds": 36000
+}

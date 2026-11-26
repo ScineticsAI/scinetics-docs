@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "created_at": 1792781129.7778616,
+  "task": {
+    "name": "foldcomp-afdb-v4-d21m-payload-pilot-1cpu",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-3"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/source-manifest-v1.json",
+        "sha256": "0868d1d8c83057bcd2f896ee9b82002c36376efdc9a49d5a2eabb3c89a70b7ad"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/payload_reader-v1.py",
+        "sha256": "afc6051b8c42cf853ac90c6d30c278e32c76b85a99e51ab9056576a79caadd0c"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/pilot-1cpu-files.json"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "min_cpu_cores": 1,
+    "max_cpu_cores": 1,
+    "memory_gib": 8,
+    "output_mount": "/nas/nas1",
+    "output_reserve_gib": 200,
+    "estimated_output_gib": 1,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023",
+    "argv": [
+      "/nas/nas8/users/wzc/envs/scinetics-data/bin/python",
+      "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/payload_reader-v1.py",
+      "--file-list-json",
+      "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/pilot-1cpu-files.json",
+      "--output-root",
+      "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/pilot-1cpu-output"
+    ],
+    "max_runtime_seconds": 7200
+  },
+  "task_sha256": "b02f8ef8751a267f0fbf24149972285421c07f285d20089de1d6a84991e8a8db",
+  "config_sha256": "a6e71ca9146ef83b8a45f9163eb8acbf8b58b652e4cb87e04acfb52805616b29",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-3",
+      "hostname": "host-10-200-1-3",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 1,
+      "host_memory_gib": 8,
+      "inputs": [
+        {
+          "path": "/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1792339662488298859,
+            "device": 59,
+            "inode": 15597579,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/source-manifest-v1.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/source-manifest-v1.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 316324,
+            "mtime_ns": 1792780980684339862,
+            "device": 66304,
+            "inode": 64563745,
+            "is_file": true
+          },
+          "expected_sha256": "0868d1d8c83057bcd2f896ee9b82002c36376efdc9a49d5a2eabb3c89a70b7ad",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/payload_reader-v1.py",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/payload_reader-v1.py",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 9225,
+            "mtime_ns": 1792781107209085032,
+            "device": 66304,
+            "inode": 64569214,
+            "is_file": true
+          },
+          "expected_sha256": "afc6051b8c42cf853ac90c6d30c278e32c76b85a99e51ab9056576a79caadd0c",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/pilot-1cpu-files.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas1/shared/wzc-foldcomp-afdb-v4-g1-20261023/pilot-1cpu-files.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 53,
+            "mtime_ns": 1792781107229084519,
+            "device": 66304,
+            "inode": 64569215,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        }
+      ],
+      "output_mount": "/nas/nas1",
+      "minimum_output_free_gib": 201,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 105,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

@@ -1,0 +1,80 @@
+{
+ "v1_items": 46813945,
+ "v1_chars": 41071833726,
+ "v1_bytes": 41071833726,
+ "v1_seq_chars": 38213046903,
+ "v2_entries_seq_truncated_in_body": 1930,
+ "v1_unchanged_items_seq_truncated_in_body": 94619,
+ "entries_total": 3088495,
+ "exact_members_whose_rep_body_is_truncated": 0,
+ "v2_chars": 4333547174,
+ "v2_bytes": 4333547174,
+ "v1_chars_removed_members": 8532820376,
+ "v1_chars_replaced_reps": 3180789817,
+ "rna_chars_after": 33691770707,
+ "rna_chars_after_over_L1_sequence_chars": 0.8816823948250762,
+ "v1_chars_over_L1_sequence_chars": 1.0748118000183744,
+ "bridge_by_status_and_dr": [
+  [
+   "candidate_ambiguous_xref",
+   false,
+   "none",
+   333
+  ],
+  [
+   "candidate_ambiguous_xref",
+   true,
+   "false",
+   23201
+  ],
+  [
+   "candidate_ambiguous_xref",
+   true,
+   "true",
+   18047
+  ],
+  [
+   "candidate_conflict_with_dr_ensembl",
+   true,
+   "false",
+   32
+  ],
+  [
+   "merged",
+   false,
+   "none",
+   617
+  ],
+  [
+   "merged",
+   true,
+   "true",
+   133879
+  ]
+ ],
+ "new_merged_pairs": 617,
+ "genes_with_protein_link_in_v3_facets": 20354,
+ "genes_with_protein_link_x_in_v3_facets": 603,
+ "genes_with_either": 20851,
+ "genes_with_both": 106,
+ "t907_bridge_genes_with_merged_row": 20357,
+ "t907_bridge_merged_genes_without_ensembl_116_item": 3,
+ "candidate_rows_v3": 28459,
+ "candidate_rows_t907_main": 11446,
+ "genes_total": 86346,
+ "changed_genes": 61912,
+ "changed_genes_with_new_kind": 60062,
+ "changed_genes_only_candidate_or_derived_rows": 1850,
+ "rfam_bytes_f": 1380633,
+ "rfam_items_f": 4227,
+ "rfam_tokens_f": 548654,
+ "rna_bytes_after": 33691770707,
+ "gene_v3_bytes": 645926041,
+ "total_bytes_after": 34339077381,
+ "total_bytes_before": 41702999423,
+ "total_bytes_reduction_frac": 0.17658015355937817,
+ "bytes_difference_explained": "earlier hand total used rfam 1385709 (tag main, 0 nt bug) in the sum of parts; final rfam-family f has 1380633",
+ "rna_tokens_estimate_after": 16629589122.851234,
+ "tokens_per_L1_sequence_char_after_estimate": 0.4351809256420663,
+ "tokens_per_L1_sequence_char_v1_estimate": 0.5345039081491376
+}

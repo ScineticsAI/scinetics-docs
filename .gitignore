@@ -10,3 +10,15 @@ __pycache__/
 !.env.example
 .feishu-user.json
 feishu-mapping.local.json
+
+# Local editor/runtime state; source and curated evidence remain versioned.
+artifacts/
+worker.lock
+worker.lock-*
+*.log
+
+# Proxy runtime credentials stay under protected system paths.
+server/network/config.yaml
+server/network/subscription.url
+server/network/*.key
+server/network/*.bak*

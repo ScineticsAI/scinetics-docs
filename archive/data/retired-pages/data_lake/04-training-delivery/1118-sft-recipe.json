@@ -1,0 +1,52 @@
+{
+  "recipe_id": "1118-t65-sft-align-then-joint-v1",
+  "kind": "l4_sft_recipe_proposal",
+  "execution_status": "held",
+  "model_init_receipt": "../../maps/T65-1118-dual3d-sft/tickets/01-official-expanded-init/expanded-init-receipt-v260376.json",
+  "vocab_contract_id": "t65-1118-v260376-no-structure-codes-v1",
+  "mapping_version": "t65-drop-s4096-v1",
+  "three_lane_subset_snapshot_h": "/mnt/n/wzc/nas6/users/wzc/datasets/l4-1118-t65-compact-vocab-20261119-r1/snapshot.json",
+  "structure_binding_schema": "t65-frozen-feature-bindings-v1",
+  "admitted_structure_bindings": null,
+  "supervision": "producer_final_assistant_labels",
+  "frozen_in_both_stages": ["qwen_visual", "external_adt_encoder", "external_saprot_encoder"],
+  "stages": [
+    {
+      "id": "align",
+      "start_from": "official_expanded_init",
+      "selections": [
+        {"source": "aqsoldb_observed_properties", "task": "routine_molecular_property_understanding", "required_feature": "adt"},
+        {"source": "T55_r5", "task": "routine_structure_understanding", "required_feature": "saprot"}
+      ],
+      "selection_requires": ["admitted_train_row", "answer_depends_on_input", "same_row_feature_positions_and_mask"],
+      "sampling": {
+        "row_ratio_adt_to_saprot": [1, 1],
+        "order_within_source": "frozen",
+        "replacement": false,
+        "stop": "last_complete_paired_batch_before_either_source_exhausts"
+      },
+      "trainable": ["input_embedding_observed_new_modality_input_ids", "lm_head_observed_new_modality_target_ids", "adt_adaptor", "saprot_adaptor"],
+      "exclude_vocab_ids": "original_named_tokens_padding_and_reserved",
+      "require_real_features_each_global_update": ["adt", "saprot"],
+      "complete_when": ["planned_batches_consumed", "both_adaptors_updated", "frozen_rows_unchanged", "token_coverage_recorded", "stage_end_checkpoint_saved"]
+    },
+    {
+      "id": "joint",
+      "start_from": "align_end_checkpoint_weights",
+      "optimizer_on_stage_entry": "initialize_for_joint_parameter_groups",
+      "candidate_inventory": "../../scratch/agents/night-plan-20261118/D18-frozen-inputs-r1.json",
+      "candidate_inventory_records": 26958712,
+      "additional_candidates_pending_lane_admission": ["T44", "SwissProt_name_keyword", "SwissProt_GO", "Dolci"],
+      "compact_vocab_verified_subset_lanes": ["aqsoldb_observed_properties", "general_gsm", "general_no_robots"],
+      "full_admitted_compact_vocab_manifest": null,
+      "require_before_execution": ["full_admitted_compact_vocab_manifest", "per_lane_admission_and_exposure_budget"],
+      "attach_features_to_existing_rows": ["adt"],
+      "additional_admitted_rows": ["T55_r5_routine_structure_understanding_with_saprot"],
+      "trainable": ["qwen_language_backbone", "full_input_embedding", "full_lm_head", "adt_adaptor", "saprot_adaptor"],
+      "sampling": {"allocation": "per_lane_exposure_budget_in_full_admitted_manifest"},
+      "require_real_features_each_global_update": ["adt", "saprot"],
+      "on_insufficient_structure_coverage": "hold_and_report_batch_shortfall",
+      "complete_when": ["entire_admitted_plan_consumed", "stage_end_checkpoint_saved"]
+    }
+  ]
+}

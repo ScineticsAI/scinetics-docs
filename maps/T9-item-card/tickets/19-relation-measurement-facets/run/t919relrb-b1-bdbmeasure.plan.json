@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "created_at": 1794507171.1781807,
+  "task": {
+    "name": "t919relrb-b1-bdbmeasure",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-16",
+      "node-7",
+      "node-3",
+      "node-12"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/manifest.json"
+      }
+    ],
+    "min_cpu_cores": 4,
+    "max_cpu_cores": 8,
+    "memory_gib": 40,
+    "output_mount": "/nas/nas6",
+    "output_reserve_gib": 500,
+    "estimated_output_gib": 20,
+    "workers": 1,
+    "shardable": false,
+    "honors_shard_env": false,
+    "cwd": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/19-relation-measurement-facets/code",
+    "env": {
+      "T919_OUT": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-19-relmeas-20261112-released-rebuild",
+      "T919_REL": "1"
+    },
+    "argv": [
+      "bash",
+      "-c",
+      "/nas/nas8/users/wzc/envs/scinetics-data/bin/python -I b1_build.py bdb_measure"
+    ],
+    "max_runtime_seconds": 14400
+  },
+  "task_sha256": "010d53c8c23c556acac1a0d19cf64225556f26fd1dd4784bb3782bab8e0b3f41",
+  "config_sha256": "920894484eb9f66214154379c41271389ddb0d12960e1d11df787dab259cc2e6",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-12",
+      "hostname": "n03",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 8,
+      "host_memory_gib": 40,
+      "inputs": [
+        {
+          "path": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/manifest.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/manifest.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 2319,
+            "mtime_ns": 1793621606005710579,
+            "device": 60,
+            "inode": 111037427,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        }
+      ],
+      "output_mount": "/nas/nas6",
+      "minimum_output_free_gib": 520,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 172,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [
+    {
+      "node": "node-16",
+      "hostname": "n04",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 8,
+      "host_memory_gib": 40,
+      "inputs": [
+        {
+          "path": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/manifest.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/manifest.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 2319,
+            "mtime_ns": 1793621606005710579,
+            "device": 66305,
+            "inode": 111037427,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        }
+      ],
+      "output_mount": "/nas/nas6",
+      "minimum_output_free_gib": 520,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 166
+    },
+    {
+      "node": "node-3",
+      "hostname": "n01",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 8,
+      "host_memory_gib": 40,
+      "inputs": [
+        {
+          "path": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/manifest.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/manifest.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 2319,
+            "mtime_ns": 1793621606005710579,
+            "device": 50,
+            "inode": 111037427,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        }
+      ],
+      "output_mount": "/nas/nas6",
+      "minimum_output_free_gib": 520,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 131
+    },
+    {
+      "node": "node-7",
+      "hostname": "n02",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 8,
+      "host_memory_gib": 40,
+      "inputs": [
+        {
+          "path": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/manifest.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/manifest.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 2319,
+            "mtime_ns": 1793621606005710579,
+            "device": 51,
+            "inode": 111037427,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        }
+      ],
+      "output_mount": "/nas/nas6",
+      "minimum_output_free_gib": 520,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 139
+    }
+  ],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

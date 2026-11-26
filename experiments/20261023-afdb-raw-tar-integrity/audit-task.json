@@ -1,0 +1,18 @@
+{
+  "name":"afdb-original-tar-sha-independent-audit",
+  "kind":"cpu","authorized_nodes":["node-16"],
+  "inputs":[
+    {"storage_domain":"h100-nas","path":"/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"},
+    {"storage_domain":"h100-nas","path":"/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"},
+    {"storage_domain":"h100-nas","path":"/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects"},
+    {"storage_domain":"h100-nas","path":"/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/source-manifest-v1.json","sha256":"211a175611cc0fb4e88137ab087179c838c983c904426749300b1e78c01f4316"},
+    {"storage_domain":"h100-nas","path":"/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/production-v1/shards/shard-00/summary.json"},
+    {"storage_domain":"h100-nas","path":"/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/independent_audit-v1.py","sha256":"47eb5c340212a22751ed91f7d6217431d9c80c64eb138a874b33ba274bc8f68b"}
+  ],
+  "gpus_per_worker":0,"min_cpu_cores":4,"max_cpu_cores":4,"memory_gib":16,
+  "output_mount":"/nas/nas1","output_reserve_gib":200,"estimated_output_gib":1,
+  "workers":1,"shardable":false,
+  "cwd":"/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023",
+  "argv":["/nas/nas8/users/wzc/envs/scinetics-data/bin/python","/nas/nas1/shared/wzc-afdb-raw-tar-integrity-20261023/independent_audit-v1.py"],
+  "max_runtime_seconds":7200
+}

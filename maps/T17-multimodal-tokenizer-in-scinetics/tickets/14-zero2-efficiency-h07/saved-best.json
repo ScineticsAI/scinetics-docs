@@ -1,0 +1,47 @@
+{
+  "name": "saved-best",
+  "model": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-h100-replica",
+  "micro": 1,
+  "ga": 2,
+  "precision": "bf16",
+  "liger": true,
+  "zero": {
+    "bf16": {
+      "enabled": true
+    },
+    "zero_optimization": {
+      "stage": 2,
+      "overlap_comm": false,
+      "contiguous_gradients": true,
+      "reduce_bucket_size": 5000000,
+      "allgather_bucket_size": 5000000,
+      "reduce_scatter": true,
+      "offload_optimizer": {
+        "device": "cpu",
+        "pin_memory": false
+      }
+    },
+    "optimizer": {
+      "type": "AdamW",
+      "params": {
+        "lr": 1e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0
+      }
+    },
+    "train_micro_batch_size_per_gpu": 1,
+    "gradient_accumulation_steps": 2,
+    "train_batch_size": 16,
+    "gradient_clipping": 1.0,
+    "steps_per_print": 1000000,
+    "wall_clock_breakdown": false
+  },
+  "steps": 3,
+  "timeout_seconds": 2400,
+  "select_best": true,
+  "save": true
+}

@@ -1,0 +1,115 @@
+{
+  "run_id": "expression-atlas-size-format-pilot-v2",
+  "node": "node-16",
+  "storage_domain": "h100-nas",
+  "supervisor_pid": 3547781,
+  "supervisor_start": "304814455",
+  "started_at": 1792754095.183199,
+  "state": "FAILED",
+  "resources": {
+    "node": "node-16",
+    "hostname": "host-10-200-1-16",
+    "pool": "h100",
+    "storage_domain": "h100-nas",
+    "gpus": [],
+    "cpu_cores": 1,
+    "host_memory_gib": 24,
+    "inputs": [
+      {
+        "path": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human",
+        "storage_domain": "h100-nas",
+        "expected_stat": {
+          "path": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human",
+          "exists": true,
+          "readable": true,
+          "size_bytes": 4096,
+          "mtime_ns": 1790314024462838967,
+          "device": 57,
+          "inode": 102105090,
+          "is_file": false
+        },
+        "expected_sha256": null,
+        "sha256_check": "not_supplied_stat_binding_only"
+      },
+      {
+        "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/nas4-content-hash-v2/file-hashes.sqlite",
+        "storage_domain": "h100-nas",
+        "expected_stat": {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/nas4-content-hash-v2/file-hashes.sqlite",
+          "exists": true,
+          "readable": true,
+          "size_bytes": 6135808,
+          "mtime_ns": 1792749935181599212,
+          "device": 66304,
+          "inode": 189543109,
+          "is_file": true
+        },
+        "expected_sha256": "6ba2801471f9f07aa4e9ac7bbe771b6fb67a8e667b24bf6bf7d4556b168d239e",
+        "sha256_check": "required_at_launch"
+      },
+      {
+        "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-fileplan.json",
+        "storage_domain": "h100-nas",
+        "expected_stat": {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-fileplan.json",
+          "exists": true,
+          "readable": true,
+          "size_bytes": 526424,
+          "mtime_ns": 1792749355914398373,
+          "device": 66304,
+          "inode": 189543062,
+          "is_file": true
+        },
+        "expected_sha256": "0205b7cf92d7281b5dc0f48aae8f8b333122e004eecf530c039f55a72e72552b",
+        "sha256_check": "required_at_launch"
+      },
+      {
+        "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/nas4-attempt01/raw-files.jsonl",
+        "storage_domain": "h100-nas",
+        "expected_stat": {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/nas4-attempt01/raw-files.jsonl",
+          "exists": true,
+          "readable": true,
+          "size_bytes": 4720325,
+          "mtime_ns": 1792748195700003413,
+          "device": 66304,
+          "inode": 189542312,
+          "is_file": true
+        },
+        "expected_sha256": "b43120bffb748f8481823804da9fecfed0c6a55dc91defc21601b3fc851abbfa",
+        "sha256_check": "required_at_launch"
+      },
+      {
+        "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/parse_expression_atlas_pilot_v2.py",
+        "storage_domain": "h100-nas",
+        "expected_stat": {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/parse_expression_atlas_pilot_v2.py",
+          "exists": true,
+          "readable": true,
+          "size_bytes": 11607,
+          "mtime_ns": 1792754078581926527,
+          "device": 66304,
+          "inode": 189547292,
+          "is_file": true
+        },
+        "expected_sha256": "d152ce833bb4b5e678f9506dfdcafd326c4e7685959e46fcb6ca95612a2b5105",
+        "sha256_check": "required_at_launch"
+      }
+    ],
+    "output_mount": "/nas/nas7",
+    "minimum_output_free_gib": 151.2,
+    "preference_match": false,
+    "observed_idle_cpu_cores": 124,
+    "shard_index": 0,
+    "shard_count": 1
+  },
+  "pid": 3547945,
+  "process_start": "304815218",
+  "cpu_affinity": [
+    2
+  ],
+  "execution_started_at": 1792754102.7551897,
+  "heartbeat_at": 1792754102.755976,
+  "exit_code": 1,
+  "finished_at": 1792754103.89813
+}

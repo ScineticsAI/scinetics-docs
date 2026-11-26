@@ -1,0 +1,189 @@
+{
+ "reader_module": "/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py",
+ "reader_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+ "env_L1_V3_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+ "n": 20,
+ "seconds": 16.2,
+ "results": [
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:911360006",
+   "hash_of": "rendered_item_body",
+   "want": "93cbb357c11e53be5de9844e5087bebc8c30a149997d6bfadcc7587c1c4c4732",
+   "ok": true,
+   "got": "93cbb357c11e53be5de9844e5087bebc8c30a149997d6bfadcc7587c1c4c4732",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:161149579",
+   "hash_of": "rendered_item_body",
+   "want": "d1abc6cfb5da5a3542c5a953de912209598b39e786d5b201aa9d1287593a8ae3",
+   "ok": true,
+   "got": "d1abc6cfb5da5a3542c5a953de912209598b39e786d5b201aa9d1287593a8ae3",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:1819046196",
+   "hash_of": "rendered_item_body",
+   "want": "0910cb9959e7c7085bb4cd3dfc66bf810ad16db49cc4df70a865b10f441afa0d",
+   "ok": true,
+   "got": "0910cb9959e7c7085bb4cd3dfc66bf810ad16db49cc4df70a865b10f441afa0d",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:1674386912",
+   "hash_of": "rendered_item_body",
+   "want": "36d9f7e94b78801aff01b3190e99d8b870746d1eaa7f6ca96edc776a6ea4b99f",
+   "ok": true,
+   "got": "36d9f7e94b78801aff01b3190e99d8b870746d1eaa7f6ca96edc776a6ea4b99f",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:776503851",
+   "hash_of": "rendered_item_body",
+   "want": "9ea2e58398380787a0093ed2eb2d0cde90a43aa8bca899ecc86dd67f8e1a59b9",
+   "ok": true,
+   "got": "9ea2e58398380787a0093ed2eb2d0cde90a43aa8bca899ecc86dd67f8e1a59b9",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:69854960",
+   "hash_of": "rendered_item_body",
+   "want": "267205c16ed6e520b78d6c43eb10d4f4d3799b4a154219ef7ece35b679ddad3e",
+   "ok": true,
+   "got": "267205c16ed6e520b78d6c43eb10d4f4d3799b4a154219ef7ece35b679ddad3e",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:2271330",
+   "hash_of": "rendered_item_body",
+   "want": "e31beeffae99a7528ce630969b916a69ea773a7bb4768863427ce6fd199d1864",
+   "ok": true,
+   "got": "e31beeffae99a7528ce630969b916a69ea773a7bb4768863427ce6fd199d1864",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:331391072",
+   "hash_of": "rendered_item_body",
+   "want": "9e0ac53b9e3383b63ac74bb0c24755205e874d4735b17da35e7fe40b8ae4308e",
+   "ok": true,
+   "got": "9e0ac53b9e3383b63ac74bb0c24755205e874d4735b17da35e7fe40b8ae4308e",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:19758221",
+   "hash_of": "rendered_item_body",
+   "want": "dde4f7495c0dbe3a6bf406d1502a77145a8e3454e16da471feeacf787a6075ac",
+   "ok": true,
+   "got": "dde4f7495c0dbe3a6bf406d1502a77145a8e3454e16da471feeacf787a6075ac",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:1082235779",
+   "hash_of": "rendered_item_body",
+   "want": "a7043e98ed0a70d14ad74b84edc343257ba7c85f0fa336917c30059a1544b621",
+   "ok": true,
+   "got": "a7043e98ed0a70d14ad74b84edc343257ba7c85f0fa336917c30059a1544b621",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:2325897490",
+   "hash_of": "rendered_item_body",
+   "want": "2b93f10dfa8080b2f1c0765f72b1e907df75a4f1cdadf89817f77991a9cd86c8",
+   "ok": true,
+   "got": "2b93f10dfa8080b2f1c0765f72b1e907df75a4f1cdadf89817f77991a9cd86c8",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:307651184",
+   "hash_of": "rendered_item_body",
+   "want": "62b1564a08f5327fd01de9f4bd87013faba075d4c399aa3f3a7d165ff1ebdc44",
+   "ok": true,
+   "got": "62b1564a08f5327fd01de9f4bd87013faba075d4c399aa3f3a7d165ff1ebdc44",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:2112202916",
+   "hash_of": "rendered_item_body",
+   "want": "26461082d1b4d686bb1d86baab2d29a668b68b156b0195cffcfa0243daa254c6",
+   "ok": true,
+   "got": "26461082d1b4d686bb1d86baab2d29a668b68b156b0195cffcfa0243daa254c6",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:160175691",
+   "hash_of": "rendered_item_body",
+   "want": "01eee58c970363365b64cf5460792ce3aa94c1104f2a9920435a58d6525ee5e9",
+   "ok": true,
+   "got": "01eee58c970363365b64cf5460792ce3aa94c1104f2a9920435a58d6525ee5e9",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:587953333",
+   "hash_of": "rendered_item_body",
+   "want": "e44597222b6acee9b6680dfd8b54fc884926f45f46a93a713cef7511d4ee875d",
+   "ok": true,
+   "got": "e44597222b6acee9b6680dfd8b54fc884926f45f46a93a713cef7511d4ee875d",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:2385587986",
+   "hash_of": "rendered_item_body",
+   "want": "30d40ae5adb648ea6acc73887b36c9251e39a5fbef5ec52e9264a594499bcac1",
+   "ok": true,
+   "got": "30d40ae5adb648ea6acc73887b36c9251e39a5fbef5ec52e9264a594499bcac1",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:586924346",
+   "hash_of": "rendered_item_body",
+   "want": "fb0381688f857a76db8c85f0d215cdb7c6e02d0e0e25083eda9445474a44e918",
+   "ok": true,
+   "got": "fb0381688f857a76db8c85f0d215cdb7c6e02d0e0e25083eda9445474a44e918",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:560548328",
+   "hash_of": "rendered_item_body",
+   "want": "92e9724c3787cd49ad321e46e1be0f2d88f6346bca31d0e0a473f779f75a79f3",
+   "ok": true,
+   "got": "92e9724c3787cd49ad321e46e1be0f2d88f6346bca31d0e0a473f779f75a79f3",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:929140685",
+   "hash_of": "rendered_item_body",
+   "want": "99a338a281ab9471d60c71d51fab9756ebd1e5cbc8d82d8d8091b26db40335fd",
+   "ok": true,
+   "got": "99a338a281ab9471d60c71d51fab9756ebd1e5cbc8d82d8d8091b26db40335fd",
+   "err": ""
+  },
+  {
+   "dataset": "zinc20-2d",
+   "item_id": "zinc:2224424279",
+   "hash_of": "rendered_item_body",
+   "want": "c3995fa81c51d3f91828fb0e846299f77d98242046b9b49df42aa1dd1ac5365d",
+   "ok": true,
+   "got": "c3995fa81c51d3f91828fb0e846299f77d98242046b9b49df42aa1dd1ac5365d",
+   "err": ""
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "created_at": 1794908999.1046548,
+  "task": {
+    "name": "dzh-dna-report-archive",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-3"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas8/users/wzc/dzh-stage1-review.zip"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "min_cpu_cores": 1,
+    "max_cpu_cores": 2,
+    "memory_gib": 8,
+    "output_mount": "/nas/nas6",
+    "output_reserve_gib": 20,
+    "estimated_output_gib": 2,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/nas/nas8/users/wzc/docs/assignment/tasks/B-20261117-06/archive-collection",
+    "argv": [
+      "python3",
+      "/nas/nas8/users/wzc/docs/assignment/tasks/B-20261117-06/archive-collection/collect.py",
+      "/nas/nas6/users/wzc/datasets/dzh-dna-report-archive/20261117T094738Z"
+    ],
+    "max_runtime_seconds": 3600
+  },
+  "task_sha256": "720444fab60cb35d616fd6ad575e26ec0585bf1310647875494b72e5684c9a1a",
+  "config_sha256": "920894484eb9f66214154379c41271389ddb0d12960e1d11df787dab259cc2e6",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-3",
+      "hostname": "n01",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 2,
+      "host_memory_gib": 8,
+      "inputs": [
+        {
+          "path": "/nas/nas8/users/wzc/dzh-stage1-review.zip",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/dzh-stage1-review.zip",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 303248,
+            "mtime_ns": 1794834393983578615,
+            "device": 50,
+            "inode": 110779597,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        }
+      ],
+      "output_mount": "/nas/nas6",
+      "minimum_output_free_gib": 22,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 165,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

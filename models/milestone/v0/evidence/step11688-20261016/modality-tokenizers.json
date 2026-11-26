@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-10-16T06:22:14.436839+00:00",
+  "scope": "current tokenizer metadata and local upstream codec reference files; no claim all training shards bind these weights",
+  "files": [
+    {
+      "path": "/nas/nas8/users/wzc/code/BioMatrix/molstructok/pipeline.py",
+      "sha256": "8ba2f2f5a5fdad892855a298550eb848c89c6af107ef11ce1a45392d1420e954",
+      "bytes": 12513
+    },
+    {
+      "path": "/nas/nas8/users/wzc/code/BioMatrix/molstructok/vqvae.py",
+      "sha256": "b5a3c448cf1347861f20b76ac3f8e6d41c4c3512db3bab91b844d0a43e3d3f0c",
+      "bytes": 32742
+    },
+    {
+      "path": "/nas/nas8/users/wzc/code/BioMatrix/molstructok/checkpoints/molstructok_vqvae.bin",
+      "sha256": "22e66bd72c08c7bc98f964050dc8f9a8045cd4c29d568ccfd07fd06efdb7ffc6",
+      "bytes": 556118
+    },
+    {
+      "path": "/nas/nas8/users/wzc/code/BioMatrix/gcp_vqvae/encode.py",
+      "sha256": "ef3b98776cd25982161e3e67d93028dd694e2024787d06733137526042b467d5",
+      "bytes": 14817
+    },
+    {
+      "path": "/nas/nas8/users/wzc/code/BioMatrix/gcp_vqvae/decode.py",
+      "sha256": "977e72aaf170fc3ae09131a1e4e010a6a93d298321dcebc581c23d4d78bab7bf",
+      "bytes": 7971
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/models/Qwen3.5-9B-BioMatrix-DNA-RNA-init-v1/biomatrix-token-map.json",
+      "sha256": "9fe73f2e74948ad78e9bad129a02f37c824cc767cd2677d5b70feac9a5cbd46f",
+      "bytes": 1680239
+    },
+    {
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v2/tokenizer.json",
+      "sha256": "a317c62f56c56b5b9659b8aba34822825437430d9e81a819cbff32fc7d6fb05d",
+      "bytes": 23014218
+    }
+  ],
+  "gcp_expected_checkpoint_sha256_from_reference_code": "7d1d43950a29834e7f702409bf957e9ffb75eb3cb3952074ba4c545bb4130eaf",
+  "gcp_checkpoint_rehashed": false,
+  "all_training_shards_codec_binding_verified": false
+}

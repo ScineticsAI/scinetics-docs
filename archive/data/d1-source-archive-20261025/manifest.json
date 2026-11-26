@@ -1,0 +1,27 @@
+{
+  "schema": "scinetics.d1-source-archive-doc-move.v1",
+  "moved_utc": "2026-10-25",
+  "files": [
+    {
+      "old_path": "data_lake/01-source-archive/20261024-source-classification.md",
+      "archive_path": "archive/data/d1-source-archive-20261025/20261024-source-classification.md",
+      "old_sha256": "a42f587ea1c990a749726aaf311ada7d2c67076298bae82bcb8ebf93895bdce3",
+      "archive_sha256": "22f0b26fb1724e8507408c4f78f966b4b27438b121f96ff629b41bc3bdde3382",
+      "note": "Markdown relative links adjusted after archival; content statements retained."
+    },
+    {
+      "old_path": "data_lake/01-source-archive/20261024-nonprotein-source-path-index.md",
+      "archive_path": "archive/data/d1-source-archive-20261025/20261024-nonprotein-source-path-index.md",
+      "old_sha256": "277d4375ac9173b87c1c25cd81bf4d8618e8f7c3d17adcba1194bccc04a56f0e",
+      "archive_sha256": "d71c807ea88365008f7d6151fac24b5a6a94f62f64be199ee9118c1a40d1f36e",
+      "note": "Markdown relative links adjusted after archival; content statements retained."
+    },
+    {
+      "old_path": "data_lake/01-source-archive/20261025-source-status.md",
+      "archive_path": "archive/data/d1-source-archive-20261025/20261025-source-status.md",
+      "old_sha256": "13c68f3f826da830c5ea52d2d54ac96138d820ff49e7405024e6a12cce58cd10",
+      "archive_sha256": "716739ae3276a39b7ba4ad921dfeca65ca27d8bc53524888639f4dbe0dc8b1b6",
+      "note": "Markdown relative links adjusted after archival; content statements retained."
+    }
+  ]
+}

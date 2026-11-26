@@ -1,0 +1,1 @@
+atoms 150 heavy 99 kept 64 sql kept 64 identical text: True heavy>64: True tail example: (35 more heavy atoms omitted)

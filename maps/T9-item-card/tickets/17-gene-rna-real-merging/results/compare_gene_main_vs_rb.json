@@ -1,0 +1,14 @@
+{
+ "gene_items": {
+  "rows_a": 86346,
+  "rows_b": 86346,
+  "a_minus_b": 0,
+  "b_minus_a": 0
+ },
+ "gene_facets": {
+  "rows_a": 1558926,
+  "rows_b": 1558926,
+  "a_minus_b": 162122,
+  "b_minus_a": 162122
+ }
+}

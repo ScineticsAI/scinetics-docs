@@ -1,0 +1,22 @@
+{
+ "check": "isolation",
+ "line": "small",
+ "how": "generic hook: hold counts per split only",
+ "hold_items": 294,
+ "hold_rows_by_split": {
+  "train": 292,
+  "dev": 1,
+  "test": 1
+ },
+ "verdict": "PARTLY_QUOTED",
+ "note": "hold item count recomputed from the patch tables (counted); the screen results (exact/neighbour hits on samples) are quoted from the builder's Answer and its review, not re-run here",
+ "quoted_from_ticket_answer_and_review": {
+  "hold_items": null,
+  "registered_protected_rows_held": 314,
+  "full_inchikey_hits_in_final_bodies": "0 and 0 (main, patch)",
+  "text13": "not run by the builder",
+  "note": "T9-11 Answer; qm9 patch items (94,257) are flagged in patch/qm9_reference_candidates, hold/release is an open decision for the human",
+  "label": "QUOTED: not re-run by T9-06"
+ },
+ "hold_counts_equal_quoted": true
+}

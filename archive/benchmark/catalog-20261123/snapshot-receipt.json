@@ -1,0 +1,11 @@
+{
+  "version": "scientific-v1",
+  "date": "2026-10-20",
+  "status": "INPUT_SNAPSHOT_ONLY_NO_NEW_SCORES",
+  "inventory_rows": 123,
+  "bytes": 852127349,
+  "endpoint_counts": {
+    "GUE": 28,
+    "BEACON": 13
+  }
+}

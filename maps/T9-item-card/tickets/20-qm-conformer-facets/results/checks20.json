@@ -1,0 +1,186 @@
+{
+ "A_ledger_vs_L1": {
+  "pcqm4mv2": {
+   "l1_catalog_records": 3378606,
+   "ledger_rows": 3378606,
+   "ledger_distinct": 3378606,
+   "difference": 0
+  },
+  "lbdd": {
+   "l1_catalog_records": 1585751,
+   "ledger_rows": 1585751,
+   "ledger_distinct": 1585751,
+   "difference": 0
+  },
+  "spice": {
+   "l1_catalog_records": 113986,
+   "ledger_rows": 113986,
+   "ledger_distinct": 113986,
+   "difference": 0
+  }
+ },
+ "A_ledger_states": {
+  "pcqm4mv2": {
+   "1": 797260,
+   "2": 209517,
+   "3": 471878,
+   "5": 1886663,
+   "6": 8453,
+   "9": 4802,
+   "11": 33
+  },
+  "lbdd": {
+   "1": 412789,
+   "2": 90388,
+   "3": 42448,
+   "5": 1039585,
+   "6": 276,
+   "9": 265
+  },
+  "spice": {
+   "1": 1812,
+   "2": 837,
+   "3": 508,
+   "5": 25574,
+   "6": 48,
+   "9": 297,
+   "11": 2,
+   "12": 84908
+  }
+ },
+ "A_ledger_ids_equal_raw_ids": {
+  "pcqm4mv2": 0,
+  "lbdd": 0,
+  "spice": 0
+ },
+ "B_segment_rows": {
+  "lbdd": 412789,
+  "pcqm4mv2": 797260,
+  "spice": 1812
+ },
+ "B_item_ids_unique": true,
+ "B_segment_record_ids_equal_ledger_state1": 0,
+ "B_intersection_with_existing_geometry_sections_by_item_id": 0,
+ "B_existing_sections_checked": [
+  "conformer3d-pubchem-3d",
+  "conformer3d-pubchem-3d-band1",
+  "conformer3d-pubchem-3d-band2",
+  "conformer3d-pubchem-3d-band3",
+  "conformer3d-zinc20-3d",
+  "conformer3d-zinc20-3d-band1",
+  "qc_b3lyp"
+ ],
+ "B_splits": {
+  "lbdd/dev": 2016,
+  "lbdd/test": 2131,
+  "lbdd/train": 408642,
+  "pcqm4mv2/dev": 4000,
+  "pcqm4mv2/test": 3992,
+  "pcqm4mv2/train": 789268,
+  "spice/dev": 8,
+  "spice/test": 8,
+  "spice/train": 1796
+ },
+ "C_protected_register_keys": 68639,
+ "C_held_cids": 38511,
+ "C_segment_rows_without_key": 0,
+ "C_segment_rows_with_protected_key": 0,
+ "C_segment_rows_on_held_cid": 0,
+ "C_control_records_stopped_by_protected_key": {
+  "pcqm4mv2": 4802,
+  "lbdd": 265,
+  "spice": 297
+ },
+ "C_control_planted_protected_key_flagged": 5,
+ "C_text13_all_segment_texts": {
+  "texts": 1211861,
+  "hit_exact": 0
+ },
+ "C_text13_distinct_protected_texts_used": 75,
+ "C_text13_controls": {
+  "pcqm4mv2": {
+   "train": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_protected_text_appended_hit": 100
+   },
+   "dev": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_protected_text_appended_hit": 100
+   },
+   "test": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_protected_text_appended_hit": 100
+   }
+  },
+  "lbdd": {
+   "train": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_protected_text_appended_hit": 100
+   },
+   "dev": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_protected_text_appended_hit": 100
+   },
+   "test": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_protected_text_appended_hit": 100
+   }
+  },
+  "spice": {
+   "train": {
+    "sections": 100,
+    "real_hits": 0,
+    "with_protected_text_appended_hit": 100
+   },
+   "dev": {
+    "sections": 8,
+    "real_hits": 0,
+    "with_protected_text_appended_hit": 8
+   },
+   "test": {
+    "sections": 8,
+    "real_hits": 0,
+    "with_protected_text_appended_hit": 8
+   }
+  }
+ },
+ "D_coverage": {
+  "pcqm4mv2": {
+   "rows": 797260,
+   "atoms_in_rendered_conformers": 26655160,
+   "heavy_in_rendered": 11751847,
+   "heavy_lines_shown": 11751847,
+   "appended_bytes": 367697405,
+   "group_ok_records": 3378573,
+   "group_atoms_first_conformer_all_records": 99627033,
+   "group_atoms_all_conformations": 99627033
+  },
+  "lbdd": {
+   "rows": 412789,
+   "atoms_in_rendered_conformers": 16549856,
+   "heavy_in_rendered": 8865063,
+   "heavy_lines_shown": 8865063,
+   "appended_bytes": 250974113,
+   "group_ok_records": 1585751,
+   "group_atoms_first_conformer_all_records": 62838862,
+   "group_atoms_all_conformations": 62838862
+  },
+  "spice": {
+   "rows": 1812,
+   "atoms_in_rendered_conformers": 68382,
+   "heavy_in_rendered": 38898,
+   "heavy_lines_shown": 38898,
+   "appended_bytes": 1202744,
+   "group_ok_records": 29076,
+   "group_atoms_first_conformer_all_records": 5642472,
+   "group_atoms_all_conformations": 70421552
+  }
+ },
+ "C_control_protected_key_join_finds_NONE_on_real_segment_expected_0": 0
+}

@@ -1,0 +1,2218 @@
+{
+  "status": "COMPLETE",
+  "collected_at": "2026-11-17T09:50:07.160647+00:00",
+  "roots": [
+    "/nas/nas8/users/dzh/work/benchmarks",
+    "/nas/nas8/users/dzh/work/chatnt-training-data",
+    "/nas/nas8/users/dzh/work/dna-training-data",
+    "/nas/nas8/users/dzh/work/finedna-training-data",
+    "/nas/nas8/users/dzh/work/genome-cpt-data",
+    "/nas/nas8/users/dzh/work/gue-training-data",
+    "/nas/nas8/users/dzh/work/shared-dna-task",
+    "/nas/nas8/users/dzh/work/stage1-closeout-20261117",
+    "/nas/nas8/users/dzh/work/stage1-delivery",
+    "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117",
+    "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs"
+  ],
+  "files": [
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/data-validation.json",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/data-validation.json",
+      "bytes": 1482,
+      "source_mtime_ns": 1794814694790733915
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/download-status.json",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/download-status.json",
+      "bytes": 6547,
+      "source_mtime_ns": 1794814679335023046
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/IFEval/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/IFEval/README.md",
+      "bytes": 5523,
+      "source_mtime_ns": 1794814668427227061
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/IFEval/download-manifest.json",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/IFEval/download-manifest.json",
+      "bytes": 998,
+      "source_mtime_ns": 1794814670483188610
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/official-pinned/GenomeQA/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/official-pinned/GenomeQA/README.md",
+      "bytes": 14021,
+      "source_mtime_ns": 1794814940959832154
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/public-originals/BioReason-Coding/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/public-originals/BioReason-Coding/README.md",
+      "bytes": 2733,
+      "source_mtime_ns": 1794814667963235739
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/public-originals/BioReason-Coding/download-manifest.json",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/public-originals/BioReason-Coding/download-manifest.json",
+      "bytes": 1809,
+      "source_mtime_ns": 1794814679263024393
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/public-originals/BioReason-Non-SNV/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/public-originals/BioReason-Non-SNV/README.md",
+      "bytes": 1981,
+      "source_mtime_ns": 1794814668059233944
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/public-originals/BioReason-Non-SNV/download-manifest.json",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/public-originals/BioReason-Non-SNV/download-manifest.json",
+      "bytes": 1164,
+      "source_mtime_ns": 1794814671295173424
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/public-originals/GenomeQA/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/public-originals/GenomeQA/README.md",
+      "bytes": 14176,
+      "source_mtime_ns": 1794814667867237534
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/public-originals/GenomeQA/download-manifest.json",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/public-originals/GenomeQA/download-manifest.json",
+      "bytes": 1465,
+      "source_mtime_ns": 1794814674539112751
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/source/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/source/README.md",
+      "bytes": 1138,
+      "source_mtime_ns": 1794814636603822086
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/source/carbon-x/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/source/carbon-x/README.md",
+      "bytes": 2135,
+      "source_mtime_ns": 1794814636611821936
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/source/carbon-x/data/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/source/carbon-x/data/README.md",
+      "bytes": 2769,
+      "source_mtime_ns": 1794814636611821936
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/source/carbon-x/evaluation/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/source/carbon-x/evaluation/README.md",
+      "bytes": 4090,
+      "source_mtime_ns": 1794814636619821786
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/source/carbon-x/evaluation/midtraining/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/source/carbon-x/evaluation/midtraining/README.md",
+      "bytes": 4155,
+      "source_mtime_ns": 1794814636619821786
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/source/carbon-x/src/carbon_x/dna_skills/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/source/carbon-x/src/carbon_x/dna_skills/README.md",
+      "bytes": 650,
+      "source_mtime_ns": 1794814636635821487
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/source/carbon-x/training/midtraining/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/source/carbon-x/training/midtraining/README.md",
+      "bytes": 13163,
+      "source_mtime_ns": 1794814636643821338
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/Carbon-X/source/carbon-x/training/posttraining/README.md",
+      "archive_path": "dzh/work/benchmarks/Carbon-X/source/carbon-x/training/posttraining/README.md",
+      "bytes": 3271,
+      "source_mtime_ns": 1794814636655821113
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/README.md",
+      "archive_path": "dzh/work/benchmarks/GUE/README.md",
+      "bytes": 4321,
+      "source_mtime_ns": 1794820552186208127
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/archive-manifest.json",
+      "archive_path": "dzh/work/benchmarks/GUE/archive-manifest.json",
+      "bytes": 17428,
+      "source_mtime_ns": 1794820481795228331
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/inventory.json",
+      "archive_path": "dzh/work/benchmarks/GUE/inventory.json",
+      "bytes": 59691,
+      "source_mtime_ns": 1794820501206947888
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/preview-validation.json",
+      "archive_path": "dzh/work/benchmarks/GUE/preview-validation.json",
+      "bytes": 272,
+      "source_mtime_ns": 1794820568381972175
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/summary.json",
+      "archive_path": "dzh/work/benchmarks/GUE/summary.json",
+      "bytes": 515,
+      "source_mtime_ns": 1794820501214947772
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/executor/config.json",
+      "archive_path": "dzh/work/benchmarks/GUE/executor/config.json",
+      "bytes": 286,
+      "source_mtime_ns": 1794820352241079988
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/executor/plan-v2.json",
+      "archive_path": "dzh/work/benchmarks/GUE/executor/plan-v2.json",
+      "bytes": 2399,
+      "source_mtime_ns": 1794820473719344791
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/executor/plan.json",
+      "archive_path": "dzh/work/benchmarks/GUE/executor/plan.json",
+      "bytes": 2406,
+      "source_mtime_ns": 1794820361628947092
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/executor/plan.log",
+      "archive_path": "dzh/work/benchmarks/GUE/executor/plan.log",
+      "bytes": 2406,
+      "source_mtime_ns": 1794820361632947035
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/executor/task-v2.json",
+      "archive_path": "dzh/work/benchmarks/GUE/executor/task-v2.json",
+      "bytes": 699,
+      "source_mtime_ns": 1794820469531405134
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/executor/task.json",
+      "archive_path": "dzh/work/benchmarks/GUE/executor/task.json",
+      "bytes": 807,
+      "source_mtime_ns": 1794820352241079988
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/benchmarks/GUE/source/README.md",
+      "archive_path": "dzh/work/benchmarks/GUE/source/README.md",
+      "bytes": 9791,
+      "source_mtime_ns": 1794820293885901001
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/README.md",
+      "archive_path": "dzh/work/chatnt-training-data/README.md",
+      "bytes": 1616,
+      "source_mtime_ns": 1794823511837495836
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/executor/build-plan.json",
+      "archive_path": "dzh/work/chatnt-training-data/executor/build-plan.json",
+      "bytes": 2574,
+      "source_mtime_ns": 1794823331344796687
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/executor/build-status.json",
+      "archive_path": "dzh/work/chatnt-training-data/executor/build-status.json",
+      "bytes": 1429,
+      "source_mtime_ns": 1794823468855150879
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/executor/build-task.json",
+      "archive_path": "dzh/work/chatnt-training-data/executor/build-task.json",
+      "bytes": 968,
+      "source_mtime_ns": 1794823326932987800
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/executor/build-task.log",
+      "archive_path": "dzh/work/chatnt-training-data/executor/build-task.log",
+      "bytes": 7433,
+      "source_mtime_ns": 1794823467927187135
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/executor/config.json",
+      "archive_path": "dzh/work/chatnt-training-data/executor/config.json",
+      "bytes": 286,
+      "source_mtime_ns": 1794823098803950263
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/executor/profile-plan-v2.json",
+      "archive_path": "dzh/work/chatnt-training-data/executor/profile-plan-v2.json",
+      "bytes": 2488,
+      "source_mtime_ns": 1794823200926758095
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/executor/profile-plan.json",
+      "archive_path": "dzh/work/chatnt-training-data/executor/profile-plan.json",
+      "bytes": 2485,
+      "source_mtime_ns": 1794823103571696016
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/executor/profile-task-v2.json",
+      "archive_path": "dzh/work/chatnt-training-data/executor/profile-task-v2.json",
+      "bytes": 865,
+      "source_mtime_ns": 1794823196818957278
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/executor/profile-task.json",
+      "archive_path": "dzh/work/chatnt-training-data/executor/profile-task.json",
+      "bytes": 862,
+      "source_mtime_ns": 1794823098807950048
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/source/0b44d80063c454fced739eadda26555a735c1d9d/LICENSE.md",
+      "archive_path": "dzh/work/chatnt-training-data/source/0b44d80063c454fced739eadda26555a735c1d9d/LICENSE.md",
+      "bytes": 8977,
+      "source_mtime_ns": 1794823041555103612
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/source/0b44d80063c454fced739eadda26555a735c1d9d/README.md",
+      "archive_path": "dzh/work/chatnt-training-data/source/0b44d80063c454fced739eadda26555a735c1d9d/README.md",
+      "bytes": 8929,
+      "source_mtime_ns": 1794823040671153816
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/source/0b44d80063c454fced739eadda26555a735c1d9d/manifest.json",
+      "archive_path": "dzh/work/chatnt-training-data/source/0b44d80063c454fced739eadda26555a735c1d9d/manifest.json",
+      "bytes": 48170,
+      "source_mtime_ns": 1794823212378206803
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/LICENSE.md",
+      "archive_path": "dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/LICENSE.md",
+      "bytes": 8977,
+      "source_mtime_ns": 1794823464487321738
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/README.md",
+      "archive_path": "dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/README.md",
+      "bytes": 3672,
+      "source_mtime_ns": 1794823464491321582
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/manifest.json",
+      "archive_path": "dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/manifest.json",
+      "bytes": 6789,
+      "source_mtime_ns": 1794823467903188073
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/metrics.json",
+      "archive_path": "dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/metrics.json",
+      "bytes": 130,
+      "source_mtime_ns": 1794823464491321582
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/sample-replay.json",
+      "archive_path": "dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/sample-replay.json",
+      "bytes": 114533,
+      "source_mtime_ns": 1794823408893542521
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/source-manifest.json",
+      "archive_path": "dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/source-manifest.json",
+      "bytes": 17021,
+      "source_mtime_ns": 1794823464487321738
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/validation.json",
+      "archive_path": "dzh/work/chatnt-training-data/versions/chatnt-dna-classification-20261116-v1/validation.json",
+      "bytes": 13567,
+      "source_mtime_ns": 1794823464487321738
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/README.md",
+      "archive_path": "dzh/work/dna-training-data/README.md",
+      "bytes": 4356,
+      "source_mtime_ns": 1794818879700871765
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/delivery-manifest.json",
+      "archive_path": "dzh/work/dna-training-data/delivery-manifest.json",
+      "bytes": 4612,
+      "source_mtime_ns": 1794818879708871822
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/evidence/manifest.json",
+      "archive_path": "dzh/work/dna-training-data/evidence/manifest.json",
+      "bytes": 2344,
+      "source_mtime_ns": 1794817096660637251
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/evidence/nt-revised-card.md",
+      "archive_path": "dzh/work/dna-training-data/evidence/nt-revised-card.md",
+      "bytes": 7143,
+      "source_mtime_ns": 1794817094004673747
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/evidence/promoter-description.md",
+      "archive_path": "dzh/work/dna-training-data/evidence/promoter-description.md",
+      "bytes": 443,
+      "source_mtime_ns": 1794817094832662378
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/executor/config.json",
+      "archive_path": "dzh/work/dna-training-data/executor/config.json",
+      "bytes": 286,
+      "source_mtime_ns": 1794817899351183637
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/executor/status.json",
+      "archive_path": "dzh/work/dna-training-data/executor/status.json",
+      "bytes": 1421,
+      "source_mtime_ns": 1794817935178517219
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/executor/task.json",
+      "archive_path": "dzh/work/dna-training-data/executor/task.json",
+      "bytes": 940,
+      "source_mtime_ns": 1794817899351183637
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/executor/task.log",
+      "archive_path": "dzh/work/dna-training-data/executor/task.log",
+      "bytes": 1240,
+      "source_mtime_ns": 1794817933994539291
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/full/dna-full-20261116T083139Z/RESULTS.md",
+      "archive_path": "dzh/work/dna-training-data/full/dna-full-20261116T083139Z/RESULTS.md",
+      "bytes": 2020,
+      "source_mtime_ns": 1794817933514548238
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/full/dna-full-20261116T083139Z/manifest.json",
+      "archive_path": "dzh/work/dna-training-data/full/dna-full-20261116T083139Z/manifest.json",
+      "bytes": 6664,
+      "source_mtime_ns": 1794817933886541304
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/full/dna-full-20261116T083139Z/metrics.json",
+      "archive_path": "dzh/work/dna-training-data/full/dna-full-20261116T083139Z/metrics.json",
+      "bytes": 202,
+      "source_mtime_ns": 1794817933514548238
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/full/dna-full-20261116T083139Z/progress.json",
+      "archive_path": "dzh/work/dna-training-data/full/dna-full-20261116T083139Z/progress.json",
+      "bytes": 1399,
+      "source_mtime_ns": 1794817929690619496
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/full/dna-full-20261116T083139Z/sample-replay.json",
+      "archive_path": "dzh/work/dna-training-data/full/dna-full-20261116T083139Z/sample-replay.json",
+      "bytes": 13553,
+      "source_mtime_ns": 1794817933510548312
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/dna-training-data/full/dna-full-20261116T083139Z/validation.json",
+      "archive_path": "dzh/work/dna-training-data/full/dna-full-20261116T083139Z/validation.json",
+      "bytes": 2396,
+      "source_mtime_ns": 1794817933510548312
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/README.md",
+      "archive_path": "dzh/work/finedna-training-data/README.md",
+      "bytes": 551,
+      "source_mtime_ns": 1794823038519276233
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/executor/build-plan.json",
+      "archive_path": "dzh/work/finedna-training-data/executor/build-plan.json",
+      "bytes": 2571,
+      "source_mtime_ns": 1794822958696029032
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/executor/build-status.json",
+      "archive_path": "dzh/work/finedna-training-data/executor/build-status.json",
+      "bytes": 1427,
+      "source_mtime_ns": 1794822973543112394
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/executor/build-task.json",
+      "archive_path": "dzh/work/finedna-training-data/executor/build-task.json",
+      "bytes": 965,
+      "source_mtime_ns": 1794822954504270826
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/executor/build-task.log",
+      "archive_path": "dzh/work/finedna-training-data/executor/build-task.log",
+      "bytes": 1185,
+      "source_mtime_ns": 1794822972487177072
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/executor/config.json",
+      "archive_path": "dzh/work/finedna-training-data/executor/config.json",
+      "bytes": 286,
+      "source_mtime_ns": 1794822776484156509
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/executor/inspect-task-v2.json",
+      "archive_path": "dzh/work/finedna-training-data/executor/inspect-task-v2.json",
+      "bytes": 765,
+      "source_mtime_ns": 1794822816015288389
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/executor/inspect-task.json",
+      "archive_path": "dzh/work/finedna-training-data/executor/inspect-task.json",
+      "bytes": 748,
+      "source_mtime_ns": 1794822776632153252
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/executor/plan-v2.json",
+      "archive_path": "dzh/work/finedna-training-data/executor/plan-v2.json",
+      "bytes": 2484,
+      "source_mtime_ns": 1794822820167197402
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/executor/plan.json",
+      "archive_path": "dzh/work/finedna-training-data/executor/plan.json",
+      "bytes": 2453,
+      "source_mtime_ns": 1794822780724063238
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/source/e918c3649ffc614684d10e46e1eb5ba41170e7f9/README.md",
+      "archive_path": "dzh/work/finedna-training-data/source/e918c3649ffc614684d10e46e1eb5ba41170e7f9/README.md",
+      "bytes": 20842,
+      "source_mtime_ns": 1794822719609411633
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/source/e918c3649ffc614684d10e46e1eb5ba41170e7f9/manifest.json",
+      "archive_path": "dzh/work/finedna-training-data/source/e918c3649ffc614684d10e46e1eb5ba41170e7f9/manifest.json",
+      "bytes": 688,
+      "source_mtime_ns": 1794822719613411544
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/README.md",
+      "archive_path": "dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/README.md",
+      "bytes": 2521,
+      "source_mtime_ns": 1794822972295188839
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/manifest.json",
+      "archive_path": "dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/manifest.json",
+      "bytes": 1658,
+      "source_mtime_ns": 1794822972467178298
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/metrics.json",
+      "archive_path": "dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/metrics.json",
+      "bytes": 115,
+      "source_mtime_ns": 1794822972291189084
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/sample-replay.json",
+      "archive_path": "dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/sample-replay.json",
+      "bytes": 4567,
+      "source_mtime_ns": 1794822972291189084
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/source-manifest.json",
+      "archive_path": "dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/source-manifest.json",
+      "bytes": 805,
+      "source_mtime_ns": 1794822972291189084
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/validation.json",
+      "archive_path": "dzh/work/finedna-training-data/versions/finedna-classification-20261116-v1/validation.json",
+      "bytes": 1275,
+      "source_mtime_ns": 1794822972291189084
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/README.md",
+      "archive_path": "dzh/work/genome-cpt-data/README.md",
+      "bytes": 4220,
+      "source_mtime_ns": 1794901721063588762
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/progress.json",
+      "archive_path": "dzh/work/genome-cpt-data/progress.json",
+      "bytes": 136,
+      "source_mtime_ns": 1794901700044149086
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/run-v2-status.json",
+      "archive_path": "dzh/work/genome-cpt-data/run-v2-status.json",
+      "bytes": 154,
+      "source_mtime_ns": 1794901700160145982
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/executor/build-plan.json",
+      "archive_path": "dzh/work/genome-cpt-data/executor/build-plan.json",
+      "bytes": 3465,
+      "source_mtime_ns": 1794887194403477034
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/executor/build-task.json",
+      "archive_path": "dzh/work/genome-cpt-data/executor/build-task.json",
+      "bytes": 1169,
+      "source_mtime_ns": 1794887173231877600
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/executor/config.json",
+      "archive_path": "dzh/work/genome-cpt-data/executor/config.json",
+      "bytes": 285,
+      "source_mtime_ns": 1794886314187048705
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/executor/metadata-plan.json",
+      "archive_path": "dzh/work/genome-cpt-data/executor/metadata-plan.json",
+      "bytes": 2477,
+      "source_mtime_ns": 1794901570591697705
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/executor/metadata-task.json",
+      "archive_path": "dzh/work/genome-cpt-data/executor/metadata-task.json",
+      "bytes": 860,
+      "source_mtime_ns": 1794901569119739122
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/executor/pilot-plan.json",
+      "archive_path": "dzh/work/genome-cpt-data/executor/pilot-plan.json",
+      "bytes": 2539,
+      "source_mtime_ns": 1794886986291341828
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/executor/pilot-task.json",
+      "archive_path": "dzh/work/genome-cpt-data/executor/pilot-task.json",
+      "bytes": 942,
+      "source_mtime_ns": 1794886314187048705
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/executor/v2-plan.json",
+      "archive_path": "dzh/work/genome-cpt-data/executor/v2-plan.json",
+      "bytes": 5041,
+      "source_mtime_ns": 1794899568693713162
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/executor/v2-task.json",
+      "archive_path": "dzh/work/genome-cpt-data/executor/v2-task.json",
+      "bytes": 1486,
+      "source_mtime_ns": 1794899567289737549
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/pilot/genome-cpt-acgt90-pilot-20261117-v2/manifest.json",
+      "archive_path": "dzh/work/genome-cpt-data/pilot/genome-cpt-acgt90-pilot-20261117-v2/manifest.json",
+      "bytes": 1700,
+      "source_mtime_ns": 1794899595349249269
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/pilot/genome-cpt-acgt90-pilot-20261117-v2/recipe.json",
+      "archive_path": "dzh/work/genome-cpt-data/pilot/genome-cpt-acgt90-pilot-20261117-v2/recipe.json",
+      "bytes": 805,
+      "source_mtime_ns": 1794899589653348533
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/pilot/genome-cpt-acgt90-pilot-20261117-v2/samples.json",
+      "archive_path": "dzh/work/genome-cpt-data/pilot/genome-cpt-acgt90-pilot-20261117-v2/samples.json",
+      "bytes": 59048,
+      "source_mtime_ns": 1794899595341249408
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/pilot/genome-cpt-acgt90-pilot-20261117-v2/source-manifest.json",
+      "archive_path": "dzh/work/genome-cpt-data/pilot/genome-cpt-acgt90-pilot-20261117-v2/source-manifest.json",
+      "bytes": 1199,
+      "source_mtime_ns": 1794899595345249339
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/pilot/genome-cpt-acgt90-pilot-20261117-v2/validation.json",
+      "archive_path": "dzh/work/genome-cpt-data/pilot/genome-cpt-acgt90-pilot-20261117-v2/validation.json",
+      "bytes": 883,
+      "source_mtime_ns": 1794899595345249339
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/pilot/genome-cpt-pilot-20261117-v1/manifest.json",
+      "archive_path": "dzh/work/genome-cpt-data/pilot/genome-cpt-pilot-20261117-v1/manifest.json",
+      "bytes": 1239,
+      "source_mtime_ns": 1794887121224855087
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/pilot/genome-cpt-pilot-20261117-v1/recipe.json",
+      "archive_path": "dzh/work/genome-cpt-data/pilot/genome-cpt-pilot-20261117-v1/recipe.json",
+      "bytes": 708,
+      "source_mtime_ns": 1794886994803187322
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/pilot/genome-cpt-pilot-20261117-v1/samples.json",
+      "archive_path": "dzh/work/genome-cpt-data/pilot/genome-cpt-pilot-20261117-v1/samples.json",
+      "bytes": 58908,
+      "source_mtime_ns": 1794887121220855162
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/pilot/genome-cpt-pilot-20261117-v1/source-manifest.json",
+      "archive_path": "dzh/work/genome-cpt-data/pilot/genome-cpt-pilot-20261117-v1/source-manifest.json",
+      "bytes": 1199,
+      "source_mtime_ns": 1794887121220855162
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/pilot/genome-cpt-pilot-20261117-v1/validation.json",
+      "archive_path": "dzh/work/genome-cpt-data/pilot/genome-cpt-pilot-20261117-v1/validation.json",
+      "bytes": 411,
+      "source_mtime_ns": 1794887121224855087
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/runs/genome-cpt-10gbp-acgt90-20261117-v2.md",
+      "archive_path": "dzh/work/genome-cpt-data/runs/genome-cpt-10gbp-acgt90-20261117-v2.md",
+      "bytes": 2908,
+      "source_mtime_ns": 1794901721067588657
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/source-metadata/carbon-pretraining-corpus.md",
+      "archive_path": "dzh/work/genome-cpt-data/source-metadata/carbon-pretraining-corpus.md",
+      "bytes": 9934,
+      "source_mtime_ns": 1794886141610823547
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/source-metadata/opengenome2.md",
+      "archive_path": "dzh/work/genome-cpt-data/source-metadata/opengenome2.md",
+      "bytes": 6390,
+      "source_mtime_ns": 1794886139342873324
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-20261117-v1/recipe.json",
+      "archive_path": "dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-20261117-v1/recipe.json",
+      "bytes": 902,
+      "source_mtime_ns": 1794887203175310647
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-20261117-v1/source-manifest.json",
+      "archive_path": "dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-20261117-v1/source-manifest.json",
+      "bytes": 10903,
+      "source_mtime_ns": 1794888493445497485
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/README.md",
+      "archive_path": "dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/README.md",
+      "bytes": 2524,
+      "source_mtime_ns": 1794901700152146196
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/manifest.json",
+      "archive_path": "dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/manifest.json",
+      "bytes": 6171,
+      "source_mtime_ns": 1794901700040149192
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/metadata-inventory.json",
+      "archive_path": "dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/metadata-inventory.json",
+      "bytes": 7463,
+      "source_mtime_ns": 1794901598194925755
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/metadata-inventory.md",
+      "archive_path": "dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/metadata-inventory.md",
+      "bytes": 1373,
+      "source_mtime_ns": 1794901629094071906
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/recipe.json",
+      "archive_path": "dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/recipe.json",
+      "bytes": 999,
+      "source_mtime_ns": 1794899595489246828
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/samples.json",
+      "archive_path": "dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/samples.json",
+      "bytes": 577418,
+      "source_mtime_ns": 1794901700032149406
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/source-manifest.json",
+      "archive_path": "dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/source-manifest.json",
+      "bytes": 13646,
+      "source_mtime_ns": 1794901700036149299
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/validation.json",
+      "archive_path": "dzh/work/genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2/validation.json",
+      "bytes": 4083,
+      "source_mtime_ns": 1794901700040149192
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/README.md",
+      "archive_path": "dzh/work/gue-training-data/README.md",
+      "bytes": 1734,
+      "source_mtime_ns": 1794821950575723472
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/executor/config.json",
+      "archive_path": "dzh/work/gue-training-data/executor/config.json",
+      "bytes": 286,
+      "source_mtime_ns": 1794821848710490139
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/executor/plan.json",
+      "archive_path": "dzh/work/gue-training-data/executor/plan.json",
+      "bytes": 2498,
+      "source_mtime_ns": 1794821853242364260
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/executor/status.json",
+      "archive_path": "dzh/work/gue-training-data/executor/status.json",
+      "bytes": 1411,
+      "source_mtime_ns": 1794821894561229005
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/executor/task.json",
+      "archive_path": "dzh/work/gue-training-data/executor/task.json",
+      "bytes": 901,
+      "source_mtime_ns": 1794821848710490139
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/executor/task.log",
+      "archive_path": "dzh/work/gue-training-data/executor/task.log",
+      "bytes": 4774,
+      "source_mtime_ns": 1794821893897247075
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/README.md",
+      "archive_path": "dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/README.md",
+      "bytes": 2622,
+      "source_mtime_ns": 1794821892653280947
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/manifest.json",
+      "archive_path": "dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/manifest.json",
+      "bytes": 5667,
+      "source_mtime_ns": 1794821893889247293
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/metrics.json",
+      "archive_path": "dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/metrics.json",
+      "bytes": 128,
+      "source_mtime_ns": 1794821892653280947
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/sample-replay.json",
+      "archive_path": "dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/sample-replay.json",
+      "bytes": 52983,
+      "source_mtime_ns": 1794821879569638368
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/source-manifest.json",
+      "archive_path": "dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/source-manifest.json",
+      "bytes": 16828,
+      "source_mtime_ns": 1794821861818126809
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/validation.json",
+      "archive_path": "dzh/work/gue-training-data/versions/gue-train-20261116T093728Z/validation.json",
+      "bytes": 7836,
+      "source_mtime_ns": 1794821892649281056
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/shared-dna-task/B-20261116-01-dna-training-data.backup-20261117T062815945052Z.md",
+      "archive_path": "dzh/work/shared-dna-task/B-20261116-01-dna-training-data.backup-20261117T062815945052Z.md",
+      "bytes": 20703,
+      "source_mtime_ns": 1794819841371840893
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/shared-dna-task/B-20261116-01-dna-training-data.md",
+      "archive_path": "dzh/work/shared-dna-task/B-20261116-01-dna-training-data.md",
+      "bytes": 7251,
+      "source_mtime_ns": 1794897642765517743
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/shared-dna-task/B-20261116-01/procedure.backup-20261117T062830591578Z.md",
+      "archive_path": "dzh/work/shared-dna-task/B-20261116-01/procedure.backup-20261117T062830591578Z.md",
+      "bytes": 4831,
+      "source_mtime_ns": 1794815368452279559
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/shared-dna-task/B-20261116-01/procedure.md",
+      "archive_path": "dzh/work/shared-dna-task/B-20261116-01/procedure.md",
+      "bytes": 6647,
+      "source_mtime_ns": 1794896910584140041
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/shared-dna-task/B-20261116-01/technical-reference.md",
+      "archive_path": "dzh/work/shared-dna-task/B-20261116-01/technical-reference.md",
+      "bytes": 4012,
+      "source_mtime_ns": 1794897666228996773
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/README.md",
+      "archive_path": "dzh/work/stage1-closeout-20261117/README.md",
+      "bytes": 2076,
+      "source_mtime_ns": 1794901721067588657
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/classification-coverage.md",
+      "archive_path": "dzh/work/stage1-closeout-20261117/classification-coverage.md",
+      "bytes": 3063,
+      "source_mtime_ns": 1794897209639802882
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/classification-task-counts.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/classification-task-counts.json",
+      "bytes": 1793,
+      "source_mtime_ns": 1794889169412561764
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/coverage-build.log",
+      "archive_path": "dzh/work/stage1-closeout-20261117/coverage-build.log",
+      "bytes": 3275,
+      "source_mtime_ns": 1794897075351372109
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/coverage.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/coverage.json",
+      "bytes": 12399,
+      "source_mtime_ns": 1794897075247374972
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/cpt-inventory.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/cpt-inventory.json",
+      "bytes": 30700,
+      "source_mtime_ns": 1794889098578226586
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/cpt-inventory.md",
+      "archive_path": "dzh/work/stage1-closeout-20261117/cpt-inventory.md",
+      "bytes": 4631,
+      "source_mtime_ns": 1794897465953543032
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/finedna-family-tags.jsonl",
+      "archive_path": "dzh/work/stage1-closeout-20261117/finedna-family-tags.jsonl",
+      "bytes": 3073460,
+      "source_mtime_ns": 1794897075347372219
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/function-link-samples.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/function-link-samples.json",
+      "bytes": 46579,
+      "source_mtime_ns": 1794897043772249142
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/function-links.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/function-links.json",
+      "bytes": 1231,
+      "source_mtime_ns": 1794897043768249254
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/package-summary.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/package-summary.json",
+      "bytes": 95,
+      "source_mtime_ns": 1794897505472626443
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/personal-import-inventory.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/personal-import-inventory.json",
+      "bytes": 7953,
+      "source_mtime_ns": 1794897465953543032
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/status.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/status.json",
+      "bytes": 1045,
+      "source_mtime_ns": 1794901721063588762
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/cpt-replay-check/manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/cpt-replay-check/manifest.json",
+      "bytes": 1101,
+      "source_mtime_ns": 1794897249706781921
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/cpt-replay-check/samples.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/cpt-replay-check/samples.json",
+      "bytes": 28036,
+      "source_mtime_ns": 1794897249706781921
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/cpt-replay-check/validation.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/cpt-replay-check/validation.json",
+      "bytes": 1101,
+      "source_mtime_ns": 1794897249706781921
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/cpt-sample-ensembl97-mt-v1/manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/cpt-sample-ensembl97-mt-v1/manifest.json",
+      "bytes": 1101,
+      "source_mtime_ns": 1794889098674224317
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/cpt-sample-ensembl97-mt-v1/samples.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/cpt-sample-ensembl97-mt-v1/samples.json",
+      "bytes": 28036,
+      "source_mtime_ns": 1794889098670224411
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/cpt-sample-ensembl97-mt-v1/validation.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/cpt-sample-ensembl97-mt-v1/validation.json",
+      "bytes": 1101,
+      "source_mtime_ns": 1794889098670224411
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/evidence/1a3d7aef12b9-ingest_ensembl_summary.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/evidence/1a3d7aef12b9-ingest_ensembl_summary.json",
+      "bytes": 117,
+      "source_mtime_ns": 1794889098562226964
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/evidence/95aa345f4a52-summary.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/evidence/95aa345f4a52-summary.json",
+      "bytes": 1687,
+      "source_mtime_ns": 1794889098510228192
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/evidence/a74d042dad54-local_parent_overlay_fill_summary.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/evidence/a74d042dad54-local_parent_overlay_fill_summary.json",
+      "bytes": 8734,
+      "source_mtime_ns": 1794889098566226869
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/evidence/c6143d3f0c21-ensembl_legacy_chromosome_manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/evidence/c6143d3f0c21-ensembl_legacy_chromosome_manifest.json",
+      "bytes": 98620,
+      "source_mtime_ns": 1794889098558227058
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/executor/config.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/executor/config.json",
+      "bytes": 285,
+      "source_mtime_ns": 1794889110337948975
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/executor/package-plan.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/executor/package-plan.json",
+      "bytes": 2519,
+      "source_mtime_ns": 1794889130697469527
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/executor/package-task.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/executor/package-task.json",
+      "bytes": 888,
+      "source_mtime_ns": 1794889110341948880
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/executor/verify-plan.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/executor/verify-plan.json",
+      "bytes": 2668,
+      "source_mtime_ns": 1794889239206937278
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/executor/verify-task.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/executor/verify-task.json",
+      "bytes": 1018,
+      "source_mtime_ns": 1794889224375281275
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/README.md",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/README.md",
+      "bytes": 2878,
+      "source_mtime_ns": 1794897370691800193
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/classification-coverage.md",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/classification-coverage.md",
+      "bytes": 3063,
+      "source_mtime_ns": 1794897249762780508
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/coverage.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/coverage.json",
+      "bytes": 12399,
+      "source_mtime_ns": 1794897249762780508
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/cpt-inventory.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/cpt-inventory.json",
+      "bytes": 30700,
+      "source_mtime_ns": 1794897249774780204
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/cpt-inventory.md",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/cpt-inventory.md",
+      "bytes": 4631,
+      "source_mtime_ns": 1794897505416627735
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/finedna-family-tags.jsonl",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/finedna-family-tags.jsonl",
+      "bytes": 3073460,
+      "source_mtime_ns": 1794897249770780305
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/function-link-samples.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/function-link-samples.json",
+      "bytes": 46579,
+      "source_mtime_ns": 1794897249778780104
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/function-links.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/function-links.json",
+      "bytes": 1231,
+      "source_mtime_ns": 1794897249774780204
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/manifest.json",
+      "bytes": 31645,
+      "source_mtime_ns": 1794889169408561858
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/personal-import-inventory.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/personal-import-inventory.json",
+      "bytes": 7953,
+      "source_mtime_ns": 1794897505416627735
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/status.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/status.json",
+      "bytes": 626,
+      "source_mtime_ns": 1794897249806779396
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/cpt-sample-ensembl97-mt-v1/manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/cpt-sample-ensembl97-mt-v1/manifest.json",
+      "bytes": 1101,
+      "source_mtime_ns": 1794889098674224317
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/cpt-sample-ensembl97-mt-v1/samples.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/cpt-sample-ensembl97-mt-v1/samples.json",
+      "bytes": 28036,
+      "source_mtime_ns": 1794889098670224411
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/cpt-sample-ensembl97-mt-v1/validation.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/cpt-sample-ensembl97-mt-v1/validation.json",
+      "bytes": 1101,
+      "source_mtime_ns": 1794889098670224411
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/LICENSE.md",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/LICENSE.md",
+      "bytes": 8977,
+      "source_mtime_ns": 1794889151188988431
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/README.md",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/README.md",
+      "bytes": 3672,
+      "source_mtime_ns": 1794889151184988525
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/manifest.json",
+      "bytes": 6789,
+      "source_mtime_ns": 1794889151184988525
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/metrics.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/metrics.json",
+      "bytes": 130,
+      "source_mtime_ns": 1794889151184988525
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/sample-replay.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/sample-replay.json",
+      "bytes": 114533,
+      "source_mtime_ns": 1794889151184988525
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/source-manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/source-manifest.json",
+      "bytes": 17021,
+      "source_mtime_ns": 1794889151180988619
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/validation.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/chatnt/validation.json",
+      "bytes": 13567,
+      "source_mtime_ns": 1794889151188988431
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/README.md",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/README.md",
+      "bytes": 2521,
+      "source_mtime_ns": 1794889150393007092
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/manifest.json",
+      "bytes": 1658,
+      "source_mtime_ns": 1794889150397006998
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/metrics.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/metrics.json",
+      "bytes": 115,
+      "source_mtime_ns": 1794889150397006998
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/sample-replay.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/sample-replay.json",
+      "bytes": 4567,
+      "source_mtime_ns": 1794889150393007092
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/source-manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/source-manifest.json",
+      "bytes": 805,
+      "source_mtime_ns": 1794889150393007092
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/validation.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/finedna/validation.json",
+      "bytes": 1275,
+      "source_mtime_ns": 1794889150397006998
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/gue/README.md",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/gue/README.md",
+      "bytes": 2622,
+      "source_mtime_ns": 1794889142873183495
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/gue/manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/gue/manifest.json",
+      "bytes": 5667,
+      "source_mtime_ns": 1794889142873183495
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/gue/metrics.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/gue/metrics.json",
+      "bytes": 128,
+      "source_mtime_ns": 1794889142877183401
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/gue/sample-replay.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/gue/sample-replay.json",
+      "bytes": 52983,
+      "source_mtime_ns": 1794889142869183589
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/gue/source-manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/gue/source-manifest.json",
+      "bytes": 16828,
+      "source_mtime_ns": 1794889142869183589
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/gue/validation.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/gue/validation.json",
+      "bytes": 7836,
+      "source_mtime_ns": 1794889142877183401
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/RESULTS.md",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/RESULTS.md",
+      "bytes": 2020,
+      "source_mtime_ns": 1794889140701234481
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/manifest.json",
+      "bytes": 6664,
+      "source_mtime_ns": 1794889140697234575
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/metrics.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/metrics.json",
+      "bytes": 202,
+      "source_mtime_ns": 1794889140697234575
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/progress.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/progress.json",
+      "bytes": 1399,
+      "source_mtime_ns": 1794889140701234481
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/sample-replay.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/sample-replay.json",
+      "bytes": 13553,
+      "source_mtime_ns": 1794889140697234575
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/validation.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/data/promoter-nt/validation.json",
+      "bytes": 2396,
+      "source_mtime_ns": 1794889140705234387
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/evidence/1a3d7aef12b9-ingest_ensembl_summary.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/evidence/1a3d7aef12b9-ingest_ensembl_summary.json",
+      "bytes": 117,
+      "source_mtime_ns": 1794889098562226964
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/evidence/95aa345f4a52-summary.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/evidence/95aa345f4a52-summary.json",
+      "bytes": 1687,
+      "source_mtime_ns": 1794889098510228192
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/evidence/a74d042dad54-local_parent_overlay_fill_summary.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/evidence/a74d042dad54-local_parent_overlay_fill_summary.json",
+      "bytes": 8734,
+      "source_mtime_ns": 1794889098566226869
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-closeout-20261117/receiver-package/evidence/c6143d3f0c21-ensembl_legacy_chromosome_manifest.json",
+      "archive_path": "dzh/work/stage1-closeout-20261117/receiver-package/evidence/c6143d3f0c21-ensembl_legacy_chromosome_manifest.json",
+      "bytes": 98620,
+      "source_mtime_ns": 1794889098558227058
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-delivery/HANDOFF.md",
+      "archive_path": "dzh/work/stage1-delivery/HANDOFF.md",
+      "bytes": 3658,
+      "source_mtime_ns": 1794901721059588869
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-delivery/README.md",
+      "archive_path": "dzh/work/stage1-delivery/README.md",
+      "bytes": 7204,
+      "source_mtime_ns": 1794901744882958576
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-delivery/manifest.json",
+      "archive_path": "dzh/work/stage1-delivery/manifest.json",
+      "bytes": 6722,
+      "source_mtime_ns": 1794829418825156906
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/stage1-delivery/preview/README.md",
+      "archive_path": "dzh/work/stage1-delivery/preview/README.md",
+      "bytes": 409,
+      "source_mtime_ns": 1794899420752254793
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/PLAN.md",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/PLAN.md",
+      "bytes": 1366,
+      "source_mtime_ns": 1794898565850251906
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/README.md",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/README.md",
+      "bytes": 6119,
+      "source_mtime_ns": 1794901744882958576
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/executor/config.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/executor/config.json",
+      "bytes": 285,
+      "source_mtime_ns": 1794898916820235015
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/executor/observed-request.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/executor/observed-request.json",
+      "bytes": 3274,
+      "source_mtime_ns": 1794899070597950685
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/executor/observed-status.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/executor/observed-status.json",
+      "bytes": 2690,
+      "source_mtime_ns": 1794899070597950685
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/executor/plan.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/executor/plan.json",
+      "bytes": 4372,
+      "source_mtime_ns": 1794898918448211777
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/executor/task.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/executor/task.json",
+      "bytes": 1411,
+      "source_mtime_ns": 1794898916824234958
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1.md",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1.md",
+      "bytes": 3458,
+      "source_mtime_ns": 1794899070597950685
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-baseline.log",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-baseline.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794898951727731964
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-stream.log",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-stream.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794898953103711935
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-baseline.log",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-baseline.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794898954947685070
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-stream.log",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-stream.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794898953891700458
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-baseline.log",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-baseline.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794898955767673114
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-stream.log",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-stream.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794898956675659869
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-resumed-resume.log",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-resumed-resume.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794898963891554385
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-resumed.log",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-resumed.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794898963199564518
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-uninterrupted.log",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-uninterrupted.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794898963039566861
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/results.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/results.json",
+      "bytes": 36179,
+      "source_mtime_ns": 1794898963899554268
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-baseline/metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-baseline/metrics.json",
+      "bytes": 1419,
+      "source_mtime_ns": 1794898951699732372
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-baseline/read-metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-baseline/read-metrics.json",
+      "bytes": 1654,
+      "source_mtime_ns": 1794898951839730335
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-baseline/l1/manifest.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-baseline/l1/manifest.json",
+      "bytes": 5717,
+      "source_mtime_ns": 1794898951479735573
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-baseline/l1/verification.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-baseline/l1/verification.json",
+      "bytes": 416,
+      "source_mtime_ns": 1794898951695732430
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-stream/metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-stream/metrics.json",
+      "bytes": 1403,
+      "source_mtime_ns": 1794898953075712343
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-stream/read-metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-stream/read-metrics.json",
+      "bytes": 1652,
+      "source_mtime_ns": 1794898953167711003
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-stream/l1/manifest.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-stream/l1/manifest.json",
+      "bytes": 5717,
+      "source_mtime_ns": 1794898952859715488
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-stream/l1/verification.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r1-stream/l1/verification.json",
+      "bytes": 416,
+      "source_mtime_ns": 1794898953071712401
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-baseline/metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-baseline/metrics.json",
+      "bytes": 1426,
+      "source_mtime_ns": 1794898954923685419
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-baseline/read-metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-baseline/read-metrics.json",
+      "bytes": 1655,
+      "source_mtime_ns": 1794898955015684078
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-baseline/l1/manifest.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-baseline/l1/manifest.json",
+      "bytes": 5717,
+      "source_mtime_ns": 1794898954795687285
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-baseline/l1/verification.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-baseline/l1/verification.json",
+      "bytes": 416,
+      "source_mtime_ns": 1794898954919685478
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-stream/metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-stream/metrics.json",
+      "bytes": 1395,
+      "source_mtime_ns": 1794898953871700749
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-stream/read-metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-stream/read-metrics.json",
+      "bytes": 1655,
+      "source_mtime_ns": 1794898953971699293
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-stream/l1/manifest.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-stream/l1/manifest.json",
+      "bytes": 5717,
+      "source_mtime_ns": 1794898953679703545
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-stream/l1/verification.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r2-stream/l1/verification.json",
+      "bytes": 416,
+      "source_mtime_ns": 1794898953867700807
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-baseline/metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-baseline/metrics.json",
+      "bytes": 1419,
+      "source_mtime_ns": 1794898955747673405
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-baseline/read-metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-baseline/read-metrics.json",
+      "bytes": 1655,
+      "source_mtime_ns": 1794898955831672181
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-baseline/l1/manifest.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-baseline/l1/manifest.json",
+      "bytes": 5717,
+      "source_mtime_ns": 1794898955623675213
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-baseline/l1/verification.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-baseline/l1/verification.json",
+      "bytes": 416,
+      "source_mtime_ns": 1794898955743673464
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-stream/metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-stream/metrics.json",
+      "bytes": 1397,
+      "source_mtime_ns": 1794898956655660160
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-stream/read-metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-stream/read-metrics.json",
+      "bytes": 1652,
+      "source_mtime_ns": 1794898956751658760
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-stream/l1/manifest.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-stream/l1/manifest.json",
+      "bytes": 5717,
+      "source_mtime_ns": 1794898956503662378
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-stream/l1/verification.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/csv-r3-stream/l1/verification.json",
+      "bytes": 416,
+      "source_mtime_ns": 1794898956651660219
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-resumed/resume-metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-resumed/resume-metrics.json",
+      "bytes": 1398,
+      "source_mtime_ns": 1794898963867554737
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-resumed/l1/manifest.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-resumed/l1/manifest.json",
+      "bytes": 5717,
+      "source_mtime_ns": 1794898963731556728
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-resumed/l1/verification.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-resumed/l1/verification.json",
+      "bytes": 416,
+      "source_mtime_ns": 1794898963867554737
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-uninterrupted/metrics.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-uninterrupted/metrics.json",
+      "bytes": 1400,
+      "source_mtime_ns": 1794898963019567154
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-uninterrupted/l1/manifest.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-uninterrupted/l1/manifest.json",
+      "bytes": 5717,
+      "source_mtime_ns": 1794898962879569203
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-uninterrupted/l1/verification.json",
+      "archive_path": "dzh/work/streaming-l1-pilot-20261117/runs/v1/gzip-uninterrupted/l1/verification.json",
+      "bytes": 416,
+      "source_mtime_ns": 1794898963019567154
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/latest-metrics.json",
+      "bytes": 116,
+      "source_mtime_ns": 1794823459583514171
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/metrics.json",
+      "bytes": 130,
+      "source_mtime_ns": 1794823464491321582
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/request.json",
+      "bytes": 1909,
+      "source_mtime_ns": 1794823331472791153
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/status.json",
+      "bytes": 1429,
+      "source_mtime_ns": 1794823468855150879
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794823331472791153
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-dna-classification-20261116-v1/task.log",
+      "bytes": 7433,
+      "source_mtime_ns": 1794823467927187135
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-20261116/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-20261116/latest-metrics.json",
+      "bytes": 116,
+      "source_mtime_ns": 1794823140861749035
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-20261116/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-20261116/request.json",
+      "bytes": 1833,
+      "source_mtime_ns": 1794823103695689419
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-20261116/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-20261116/status.json",
+      "bytes": 1433,
+      "source_mtime_ns": 1794823166344459140
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-20261116/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-20261116/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794823103695689419
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-20261116/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-20261116/task.log",
+      "bytes": 1749,
+      "source_mtime_ns": 1794823165196516564
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-v2-20261116/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-v2-20261116/latest-metrics.json",
+      "bytes": 116,
+      "source_mtime_ns": 1794823209146361801
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-v2-20261116/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-v2-20261116/request.json",
+      "bytes": 1833,
+      "source_mtime_ns": 1794823201314739325
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-v2-20261116/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-v2-20261116/status.json",
+      "bytes": 1440,
+      "source_mtime_ns": 1794823213554150518
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-v2-20261116/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-v2-20261116/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794823201314739325
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-v2-20261116/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/chatnt-profile-v2-20261116/task.log",
+      "bytes": 14892,
+      "source_mtime_ns": 1794823212414205079
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/latest-metrics.json",
+      "bytes": 115,
+      "source_mtime_ns": 1794817919454810069
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/metrics.json",
+      "bytes": 202,
+      "source_mtime_ns": 1794817933514548238
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/request.json",
+      "bytes": 1885,
+      "source_mtime_ns": 1794817911730953711
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/status.json",
+      "bytes": 1421,
+      "source_mtime_ns": 1794817935178517219
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794817911734953637
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/dna-full-20261116T083139Z/task.log",
+      "bytes": 1240,
+      "source_mtime_ns": 1794817933994539291
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/latest-metrics.json",
+      "bytes": 116,
+      "source_mtime_ns": 1794822966123568510
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/metrics.json",
+      "bytes": 115,
+      "source_mtime_ns": 1794822972295188839
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/request.json",
+      "bytes": 1906,
+      "source_mtime_ns": 1794822958820021310
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/status.json",
+      "bytes": 1427,
+      "source_mtime_ns": 1794822973543112394
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794822958820021310
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-classification-20261116-v1/task.log",
+      "bytes": 1185,
+      "source_mtime_ns": 1794822972487177072
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-20261116/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-20261116/latest-metrics.json",
+      "bytes": 115,
+      "source_mtime_ns": 1794822788455893252
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-20261116/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-20261116/request.json",
+      "bytes": 1802,
+      "source_mtime_ns": 1794822780848060511
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-20261116/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-20261116/status.json",
+      "bytes": 1419,
+      "source_mtime_ns": 1794822789675866442
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-20261116/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-20261116/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794822780848060511
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-20261116/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-20261116/task.log",
+      "bytes": 753,
+      "source_mtime_ns": 1794822788627889472
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-v2-20261116/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-v2-20261116/latest-metrics.json",
+      "bytes": 116,
+      "source_mtime_ns": 1794822827383039352
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-v2-20261116/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-v2-20261116/request.json",
+      "bytes": 1832,
+      "source_mtime_ns": 1794822820291194685
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-v2-20261116/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-v2-20261116/status.json",
+      "bytes": 1435,
+      "source_mtime_ns": 1794822829602990750
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-v2-20261116/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-v2-20261116/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794822820291194685
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-v2-20261116/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/finedna-inspect-v2-20261116/task.log",
+      "bytes": 4869,
+      "source_mtime_ns": 1794822828443016144
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/latest-metrics.json",
+      "bytes": 357,
+      "source_mtime_ns": 1794888561095712199
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/metrics.json",
+      "bytes": 228,
+      "source_mtime_ns": 1794888569691479135
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/request.json",
+      "bytes": 2586,
+      "source_mtime_ns": 1794887194595473395
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/status.json",
+      "bytes": 2070,
+      "source_mtime_ns": 1794888573747369431
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794887194595473395
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-20261117-v1/task.log",
+      "bytes": 4628,
+      "source_mtime_ns": 1794888573371379594
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/latest-metrics.json",
+      "bytes": 359,
+      "source_mtime_ns": 1794901673008875860
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/metrics.json",
+      "bytes": 136,
+      "source_mtime_ns": 1794901700044149086
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/request.json",
+      "bytes": 3747,
+      "source_mtime_ns": 1794899579613523319
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/status.json",
+      "bytes": 3254,
+      "source_mtime_ns": 1794901701356113994
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794899579613523319
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-10gbp-acgt90-20261117-v2/task.log",
+      "bytes": 10217,
+      "source_mtime_ns": 1794901700160145982
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-metadata-20261117-v2/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-metadata-20261117-v2/latest-metrics.json",
+      "bytes": 117,
+      "source_mtime_ns": 1794901586979238338
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-metadata-20261117-v2/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-metadata-20261117-v2/request.json",
+      "bytes": 1825,
+      "source_mtime_ns": 1794901576871521296
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-metadata-20261117-v2/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-metadata-20261117-v2/status.json",
+      "bytes": 1438,
+      "source_mtime_ns": 1794901599262896066
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-metadata-20261117-v2/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-metadata-20261117-v2/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794901576871521296
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-metadata-20261117-v2/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-metadata-20261117-v2/task.log",
+      "bytes": 136,
+      "source_mtime_ns": 1794901598238924532
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v1/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v1/request.json",
+      "bytes": 1869,
+      "source_mtime_ns": 1794886333802621058
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v1/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v1/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794886333802621058
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/latest-metrics.json",
+      "bytes": 344,
+      "source_mtime_ns": 1794887115196967755
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/metrics.json",
+      "bytes": 130,
+      "source_mtime_ns": 1794887121228855012
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/request.json",
+      "bytes": 1869,
+      "source_mtime_ns": 1794886986463338709
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/status.json",
+      "bytes": 1410,
+      "source_mtime_ns": 1794887122440832342
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794886986463338709
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/genome-cpt-pilot-20261117-v2/task.log",
+      "bytes": 1492,
+      "source_mtime_ns": 1794887121260854413
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-inspect-20261116T091232Z/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-inspect-20261116T091232Z/latest-metrics.json",
+      "bytes": 115,
+      "source_mtime_ns": 1794820400636392642
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-inspect-20261116T091232Z/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-inspect-20261116T091232Z/request.json",
+      "bytes": 1754,
+      "source_mtime_ns": 1794820361780944939
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-inspect-20261116T091232Z/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-inspect-20261116T091232Z/status.json",
+      "bytes": 1421,
+      "source_mtime_ns": 1794820425960030838
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-inspect-20261116T091232Z/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-inspect-20261116T091232Z/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794820361780944939
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-inspect-20261116T091232Z/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-inspect-20261116T091232Z/task.log",
+      "bytes": 40747,
+      "source_mtime_ns": 1794820424860046583
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-inspect-schema-v2/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-inspect-schema-v2/latest-metrics.json",
+      "bytes": 116,
+      "source_mtime_ns": 1794820481275235833
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-inspect-schema-v2/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-inspect-schema-v2/request.json",
+      "bytes": 1747,
+      "source_mtime_ns": 1794820473839343061
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-inspect-schema-v2/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-inspect-schema-v2/status.json",
+      "bytes": 1414,
+      "source_mtime_ns": 1794820501522943317
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-inspect-schema-v2/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-inspect-schema-v2/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794820473839343061
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-inspect-schema-v2/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-inspect-schema-v2/task.log",
+      "bytes": 45492,
+      "source_mtime_ns": 1794820501222947657
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/latest-metrics.json",
+      "bytes": 116,
+      "source_mtime_ns": 1794821891329317017
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/metrics.json",
+      "bytes": 128,
+      "source_mtime_ns": 1794821892653280947
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/request.json",
+      "bytes": 1834,
+      "source_mtime_ns": 1794821853374360597
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/status.json",
+      "bytes": 1411,
+      "source_mtime_ns": 1794821894561229005
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794821853374360597
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/gue-train-20261116T093728Z/task.log",
+      "bytes": 4774,
+      "source_mtime_ns": 1794821893897247075
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-package-20261117-v1/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-package-20261117-v1/latest-metrics.json",
+      "bytes": 117,
+      "source_mtime_ns": 1794889140653235608
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-package-20261117-v1/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-package-20261117-v1/request.json",
+      "bytes": 1867,
+      "source_mtime_ns": 1794889130905464636
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-package-20261117-v1/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-package-20261117-v1/status.json",
+      "bytes": 1456,
+      "source_mtime_ns": 1794889170236542498
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-package-20261117-v1/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-package-20261117-v1/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794889130905464636
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-package-20261117-v1/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-package-20261117-v1/task.log",
+      "bytes": 212,
+      "source_mtime_ns": 1794889169420561577
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-verify-20261117-v1/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-verify-20261117-v1/latest-metrics.json",
+      "bytes": 117,
+      "source_mtime_ns": 1794889247806738104
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-verify-20261117-v1/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-verify-20261117-v1/request.json",
+      "bytes": 1998,
+      "source_mtime_ns": 1794889239402932737
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-verify-20261117-v1/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-verify-20261117-v1/status.json",
+      "bytes": 1470,
+      "source_mtime_ns": 1794889257202520730
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-verify-20261117-v1/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-verify-20261117-v1/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794889239402932737
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-verify-20261117-v1/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/stage1-receiver-verify-20261117-v1/task.log",
+      "bytes": 302,
+      "source_mtime_ns": 1794889256874528315
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/streaming-l1-pilot-20261117-v1/latest-metrics.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/streaming-l1-pilot-20261117-v1/latest-metrics.json",
+      "bytes": 117,
+      "source_mtime_ns": 1794898949343766633
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/streaming-l1-pilot-20261117-v1/request.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/streaming-l1-pilot-20261117-v1/request.json",
+      "bytes": 3274,
+      "source_mtime_ns": 1794898940487895020
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/streaming-l1-pilot-20261117-v1/status.json",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/streaming-l1-pilot-20261117-v1/status.json",
+      "bytes": 2690,
+      "source_mtime_ns": 1794898964779541376
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/streaming-l1-pilot-20261117-v1/supervisor.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/streaming-l1-pilot-20261117-v1/supervisor.log",
+      "bytes": 0,
+      "source_mtime_ns": 1794898940487895020
+    },
+    {
+      "original_path": "/nas/nas8/users/dzh/.local/state/cluster-resource-executor/runs/streaming-l1-pilot-20261117-v1/task.log",
+      "archive_path": "dzh/.local/state/cluster-resource-executor/runs/streaming-l1-pilot-20261117-v1/task.log",
+      "bytes": 208,
+      "source_mtime_ns": 1794898963923553917
+    }
+  ],
+  "errors": [],
+  "directory_links": [
+    {
+      "path": "/nas/nas8/users/dzh/work/chatnt-training-data/latest",
+      "target": "versions/chatnt-dna-classification-20261116-v1"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/dna-training-data/full-latest",
+      "target": "full/dna-full-20261116T083139Z"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/finedna-training-data/latest",
+      "target": "versions/finedna-classification-20261116-v1"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/genome-cpt-data/latest",
+      "target": "versions/genome-cpt-10gbp-acgt90-20261117-v2"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/gue-training-data/latest",
+      "target": "versions/gue-train-20261116T093728Z"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/stage1-delivery/data/chatnt",
+      "target": "../../chatnt-training-data/versions/chatnt-dna-classification-20261116-v1"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/stage1-delivery/data/finedna",
+      "target": "../../finedna-training-data/versions/finedna-classification-20261116-v1"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/stage1-delivery/data/genome-cpt",
+      "target": "../../genome-cpt-data/versions/genome-cpt-10gbp-acgt90-20261117-v2"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/stage1-delivery/data/gue",
+      "target": "../../gue-training-data/versions/gue-train-20261116T093728Z"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/stage1-delivery/data/promoter-nt",
+      "target": "../../dna-training-data/full/dna-full-20261116T083139Z"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/stage1-delivery/reproduce/chatnt",
+      "target": "../../chatnt-training-data"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/stage1-delivery/reproduce/finedna",
+      "target": "../../finedna-training-data"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/stage1-delivery/reproduce/genome-cpt",
+      "target": "../../genome-cpt-data"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/stage1-delivery/reproduce/gue",
+      "target": "../../gue-training-data"
+    },
+    {
+      "path": "/nas/nas8/users/dzh/work/stage1-delivery/reproduce/promoter-nt",
+      "target": "../../dna-training-data"
+    }
+  ],
+  "selection": "All Markdown/RST and logs; named report/manifest/validation/metrics/coverage/inventory/receipt/configuration JSON/CSV/TXT and report annotations; training payloads/models/code excluded. Links are recorded without walking shared data.",
+  "report_files": 353,
+  "bytes": 8830370,
+  "archive": "/nas/nas6/users/wzc/datasets/dzh-dna-report-archive/20261117T094738Z/dna-reports.zip",
+  "archive_bytes": 1005271,
+  "earlier_submissions": [
+    {
+      "original_path": "/nas/nas8/users/wzc/dzh-stage1-review.zip",
+      "archive_path": "/nas/nas6/users/wzc/datasets/dzh-dna-report-archive/20261117T094738Z/earlier-dzh-stage1-review.zip",
+      "bytes": 303248
+    },
+    {
+      "original_path": "/nas/nas8/users/wzc/dzh-stage1-README.md",
+      "archive_path": "/nas/nas6/users/wzc/datasets/dzh-dna-report-archive/20261117T094738Z/earlier-dzh-stage1-README.md",
+      "bytes": 4826
+    }
+  ],
+  "zip_entries": 354
+}

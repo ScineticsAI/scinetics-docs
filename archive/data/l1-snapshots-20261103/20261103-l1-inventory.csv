@@ -1,0 +1,56 @@
+dataset_id,name,status,status_code,inventory_inputs,catalog_units,catalog_records,scope_note,evidence
+alphafold-47-proteomes,AlphaFold 47 蛋白组,已退出,RETIRED,769,0,0,按用户要求退出；两组对应四处工作目录均已删除，当前目录索引已撤下。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+alphafold-original-archives,AlphaFold 原始归档分片,已退出,RETIRED,142,0,0,按用户要求退出；两组对应四处工作目录均已删除，当前目录索引已撤下。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+bern2,BERN2 资源包,未完成,INCOMPLETE,1,5,322784,仍有 JAR、词典等包成员待分类和适配；不能把软件资源都计为科学记录。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+bindingdb,BindingDB,完成·专项验收,GROUP_PASS,2,1,3237052,登记范围由专项整组 PASS 闭合；当前目录单元数与回执一致。,/nas/nas8/users/wzc/audits/l1-bindingdb-closure-20261102/group-verification.json
+biolip3,BioLiP3,未完成,INCOMPLETE,1,0,0,"导入清单 12,092 文件；部分表格通过，1,979 个归档及其他成员未闭合，当前目录未发布。",/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+biorxiv-abstracts-api-partial,bioRxiv 官方 API 摘要快照,未完成,INCOMPLETE,308,0,0,308 个旧登记路径缺失；内容与下方混合批次有交叉，须按来源哈希恢复并完成 JSON 记录适配。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+biorxiv-europe-pmc,bioRxiv / Europe PMC,完成·专项验收,GROUP_PASS,3,700,349422,登记范围由专项整组 PASS 闭合；当前目录单元数与回执一致。,/nas/nas8/users/wzc/audits/l1-biorxiv-epmc-20261102/group-verification.json
+biorxiv-europepmc-benchmark-probe,Europe PMC bioRxiv API 基准探针,未完成,INCOMPLETE,1,0,0,1 个批次内 23 个 JSON/控制成员未闭合；这是同源基准视图。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+crossdocked2020-v1-3,CrossDocked2020 v1.3,未完成,INCOMPLETE,5257,3188684,48791823,"旧队列 5,217 个部分批次、1 个 HOLD，另 39 个待适配输入；gninatypes 等二进制成员未闭合。",/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+crossdocked2020-v1-3--ppiref,CrossDocked + PPIRef 混合批次,未完成,INCOMPLETE,32,166476,293510,32 个混合批次全部部分完成；需成员级归属和适配，不算新增独立科学来源。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+finefineweb,FineFineWeb,未完成,INCOMPLETE,5220,5218,521577947,"5,218/5,220 输入通过；剩余 2 个输入路径缺失，尚未找回有效来源。",/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+fineweb-edu-sample-10bt,FineWeb-Edu sample-10BT,完成·继承旧验收,INHERITED_PASS,14,14,9672101,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+jglaser-binding-affinity,jglaser/binding_affinity,完成·继承旧验收,INHERITED_PASS,2,2,3673458,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+lbdd,LBDD,未完成,INCOMPLETE,1,0,0,导入 10 文件，2 个 CSV 转换通过；另外 8 个文件尚需分类/适配，未整体发布。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+moltextnet,MolTextNet,完成·继承旧验收,INHERITED_PASS,2,1,2474584,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+nas4-supplemental,NAS4 核酸补充来源（聚合组）,未完成,INCOMPLETE,19415,9036,332483187,"旧队列仅覆盖 11,469/19,415 输入；恢复已有增量，仍有 FASTQ/H5AD/矩阵及异常来源，不能以部分表格成功代表聚合组完成。",/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+open-alphaseq,Open-AlphaSeq,完成·继承旧验收,INHERITED_PASS,18,18,3411816,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+pcqm4mv2,PCQM4Mv2,完成·专项验收,GROUP_PASS,2,1,3378606,登记范围由专项整组 PASS 闭合；当前目录单元数与回执一致。,/nas/nas8/users/wzc/audits/l1-pcqm4mv2-closure-20261102/group-verification.json
+pdbbind,PDBbind v2020,完成·专项验收,GROUP_PASS,1,77796,595652,登记范围由专项整组 PASS 闭合；当前目录单元数与回执一致。,/nas/nas8/users/wzc/audits/l1-pdbbind-index-20261102/group-verification.json
+pes2o-v3,PES2O-v3,完成·专项验收,GROUP_PASS,137,196,45200821,登记范围由专项整组 PASS 闭合；当前目录单元数与回执一致。,/nas/nas8/users/wzc/audits/l1-pes2o-closure-20261102/group-verification.json
+pmc-common-pile,PMC / Common Pile,完成·继承旧验收,INHERITED_PASS,34,34,8137734,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+pmc-oa-xml-txt-partial,PMC OA XML/TXT 部分采集,未完成,INCOMPLETE,17,0,0,17 个批次均部分完成；XML、正文 TXT 等成员仍待记录适配，当前统一目录无该组。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+ppiref,PPIRef,未完成,INCOMPLETE,231,4087555,4087555,231 个批次仍部分完成；结构记录已发布，.noppi 等辅助状态成员的覆盖未闭合。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+protein-epistasis,Protein Epistasis,未完成,INCOMPLETE,1,0,0,"导入 1,050 文件；已转换大量 PDB/CSV，但归档、非通用格式及全目录发布未闭合。",/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+proteina-training-index,Proteina 官方训练索引,完成·专项验收,GROUP_PASS,1,5,67401532,登记范围由专项整组 PASS 闭合；当前目录单元数与回执一致。,/nas/nas8/users/wzc/audits/l1-proteina-closure-20261102/group-verification.json
+pubchem-2d-sdf,PubChem 全量 2D SDF,未完成,INCOMPLETE,703,719,249610697,旧队列 698/703 输入通过；1 个部分批次和 4 个直接输入仍待处理，恢复队列曾有进程失败。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+pubchem-3d,PubChem 3D 单构象,未完成,INCOMPLETE,8987,14910,213918163,"旧队列 8,980/8,987 输入通过；6 个部分批次含未完成下载等成员，另 1 个输入缺失。",/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+pubchem-cid,PubChem CID 辅助表,转换通过·未闭合发布,CONVERTED_NOT_CLOSED,12,1,51878601,12/12 登记输入有成功回执；当前目录仅覆盖 1 个，11 个恢复输入未发布。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+pubchem-description-text,PubChem 描述文本,完成·专项验收,GROUP_PASS,2,431,430202,登记范围由专项整组 PASS 闭合；当前目录单元数与回执一致。,/nas/nas8/users/wzc/audits/l1-pubchem-description-20261102/group-verification.json
+pubchem-monthly-sdf,PubChem 月度 SDF,完成·继承旧验收,INHERITED_PASS,245,484,318528,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+pubchemqc-jcim2017-b3lyp,PubChemQC JCIM2017 B3LYP,未完成,INCOMPLETE,76,0,0,4 个批次部分完成，另 72 个输入待适配；PostgreSQL 物理文件需数据库恢复后按记录导出。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+pubmed,PubMed,完成·专项验收,GROUP_PASS,2596,3232,90762832,登记范围由专项整组 PASS 闭合；当前目录单元数与回执一致。,/nas/nas8/users/wzc/audits/l1-pubmed-closure-20261102/group-verification.json
+rna-ensembles,RNA Ensembles,未完成,INCOMPLETE,1,0,0,导入 123 文件；仅部分恢复输入通过，33 个归档及其他文件未闭合，未统一发布。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+source-0975d15c28a0,Pfam 38.2,完成·专项验收,GROUP_PASS,7,7,129443437,登记范围由专项整组 PASS 闭合；当前目录单元数与回执一致。,/nas/nas8/users/wzc/audits/l1-pfam-20261102/group-verification.json
+source-10e11a844d41,BioGRID MITAB 5.0.262,完成·专项验收,GROUP_PASS,1,1,2950299,登记范围由专项整组 PASS 闭合；当前目录单元数与回执一致。,/nas/nas8/users/wzc/audits/l1-biogrid-20261102/group-verification.json
+source-1b5a15586ce7,InterPro,未完成,INCOMPLETE,2,0,0,2 个输入：原生 XML 适配待完成，另有压缩数据解码错误。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+source-1fd0ec1af2eb,IntAct,未完成,INCOMPLETE,2,0,0,2 个归档未闭合；大 MITAB 成员需流式回放，其他成员需适配。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+source-2057c99a8d47,BioMatrix SFT 原生来源,完成·继承旧验收,INHERITED_PASS,47,47,23592042,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+source-3361f6950cf1,PLINDER,完成·继承旧验收,INHERITED_PASS,2891,2891,1238576187,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+source-42887feb0c12,bioRxiv API + MoleculeNet 混合批次,未完成,INCOMPLETE,1,11,169591,"16,110 个来源成员的混合批次仍部分完成；主要是 bioRxiv JSON，MoleculeNet 的恢复成功不能代替整批完成。",/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+source-541cbb704438,ProteinGym,未完成,INCOMPLETE,37,7733,11307651,37 个登记输入；旧队列 6/21 通过，15 个部分完成，另 16 个待适配；后续单项修复未整组验收。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+source-545bc49813eb,GO / GOA,未完成,INCOMPLETE,5,0,0,5 个登记输入；部分恢复输入通过，另有压缩损坏及其他表示待适配，目录未整组发布。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+source-88504af8f2ce,BioMatrix / MegaScience 等 11 来源混合批次,未完成,INCOMPLETE,1,4,4363,30 个原始成员的混合批次；旧回执仍有 12 个 HOLD，含 SPICE 分段元数据、PLINDER HOLDOUT 等。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+source-995e05b92c35,SPICE 补充目录,未完成,INCOMPLETE,16,0,0,16 个登记输入待适配；HDF5 分段重组与记录导出尚未闭合。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+source-ccf889fe6089,MegaScience,完成·继承旧验收,INHERITED_PASS,1,1,1253230,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+source-d5915ab673d7,Reactome,未完成,INCOMPLETE,3,0,0,3 个归档未闭合；SBML/BioPAX/数据库表示需要相应记录适配。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+stitch,STITCH,未完成,INCOMPLETE,8,4,369195200,8 个输入中旧版 4 个通过、化学别名 2 个恢复通过；蛋白—化合物大表在 NAS2 重建，尚无整组 PASS。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+uniprot-swiss-prot,UniProt Swiss-Prot,完成·继承旧验收,INHERITED_PASS,2,2,1151496,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+uniprot-trembl,UniProt TrEMBL,完成·继承旧验收,INHERITED_PASS,22,22,298861270,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+uniref50,UniRef50,完成·继承旧验收,INHERITED_PASS,2,2,77680054,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+uspto-rxn-interleaved,USPTO RXN Interleaved,完成·继承旧验收,INHERITED_PASS,5,4,1588709,全库存登记输入已验收；本轮核对父输入、成员、辅助文件及当前目录通过。,/nas/nas8/users/wzc/audits/l1-global-20261103/inherited-unit-checks.json
+w1-nonprotein,W1 非蛋白来源（聚合组）,未完成,INCOMPLETE,166,27920,260946768,"166 个登记输入，旧队列只含 146 个；新增 60 个单元已发布，仍有 1,981 个嵌套 BioAssay ZIP、ChEMBL、SPICE 等未闭合。",/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+wwpdb-mmcif,wwPDB mmCIF,完成·专项验收,GROUP_PASS,186,259351,268332,登记范围由专项整组 PASS 闭合；当前目录单元数与回执一致。,/nas/nas8/users/wzc/audits/l1-wwpdb-closure-20261102/group-verification.json
+zinc20-2d,ZINC20 2D,转换通过·未闭合发布,CONVERTED_NOT_CLOSED,749,303,1815122067,749/749 登记输入有成功回执；当前目录覆盖 303 个，446 个恢复输入未发布。,/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json
+zinc20-3d,ZINC20 3D,未完成,INCOMPLETE,10252,52779,1108458840,"旧队列 10,250/10,252 输入通过；1 个输入缺失，1 个部分批次含 2 个空来源待判定。",/nas/nas8/users/wzc/audits/l1-global-20261103/snapshot.json

@@ -1,0 +1,67 @@
+{
+ "pcqm4mv2": {
+  "ledger_rows": 3378606,
+  "ledger_rows_rebuild": 3378606,
+  "ledger_except_both_ways": [
+   0,
+   0
+  ],
+  "segment_rows": 797260,
+  "segment_rows_rebuild": 797260,
+  "segment_except_both_ways": [
+   0,
+   0
+  ],
+  "raw_rows_except_both_ways": [
+   0,
+   0
+  ],
+  "rebuild_raw_files": 338,
+  "build_raw_files": 338
+ },
+ "lbdd": {
+  "ledger_rows": 1585751,
+  "ledger_rows_rebuild": 1585751,
+  "ledger_except_both_ways": [
+   0,
+   0
+  ],
+  "segment_rows": 412789,
+  "segment_rows_rebuild": 412789,
+  "segment_except_both_ways": [
+   0,
+   0
+  ],
+  "raw_rows_except_both_ways": [
+   0,
+   0
+  ],
+  "rebuild_raw_files": 79,
+  "build_raw_files": 79
+ },
+ "spice": {
+  "ledger_rows": 113986,
+  "ledger_rows_rebuild": 113986,
+  "ledger_except_both_ways": [
+   0,
+   0
+  ],
+  "segment_rows": 1812,
+  "segment_rows_rebuild": 1812,
+  "segment_except_both_ways": [
+   0,
+   0
+  ],
+  "raw_rows_except_both_ways": [
+   0,
+   0
+  ],
+  "rebuild_raw_files": 144,
+  "build_raw_files": 144
+ },
+ "rebuild_dirs": [
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-20-qm-facets-20261112-rebuild",
+  "/nas/nas5/users/wzc/datasets/_t9-20-work-rebuild"
+ ],
+ "seed_note": "seed 20261112 enters no rule (keys, ranks and ties are deterministic): this shows determinism, not seed sensitivity"
+}

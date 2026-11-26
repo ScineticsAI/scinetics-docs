@@ -1,0 +1,347 @@
+{
+  "time": "2026-11-18T06:54:14.337581+00:00",
+  "run_id": "t17-48rank-native-gate-20261118-r074-a2",
+  "rank_count": 48,
+  "receipts": [
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    },
+    {
+      "global_step": 104,
+      "optimizer_samples_equal": true,
+      "scheduler_equal": true,
+      "rng_policy": "newrank r restored oldrank r",
+      "cursor": 23296
+    }
+  ],
+  "validated_before_receipt": "adapter compares both Adamgroups/moment first64/step, fp32master first64 andpartition shapes, frozen ds_tensor first64/shapes, complete scheduler state, exactCPU/CUDARNG arrays afterload",
+  "sampling_limit": "parameter/moments are deterministic samples, not fullmodel equality",
+  "cursor": "configured23296 and sampler selected; actual first-row equality executes beforeforward, separate consumption records prove exposure",
+  "scope": "native104 restore only, no106save/native106resume/108 completion claim"
+}

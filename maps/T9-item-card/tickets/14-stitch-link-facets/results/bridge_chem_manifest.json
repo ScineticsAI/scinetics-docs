@@ -1,0 +1,80 @@
+{
+ "rows_in_inchikeys_unit": 68373241,
+ "anchor_cids": 124664203,
+ "anchor_cids_with_conflicting_keys": 0,
+ "resolution_cid_in_pack_key_agree_stereo_free": [
+  [
+   false,
+   null,
+   false,
+   3808995
+  ],
+  [
+   false,
+   null,
+   true,
+   9334396
+  ],
+  [
+   true,
+   false,
+   false,
+   5300
+  ],
+  [
+   true,
+   false,
+   true,
+   2660
+  ],
+  [
+   true,
+   true,
+   false,
+   13586899
+  ],
+  [
+   true,
+   true,
+   true,
+   41634991
+  ]
+ ],
+ "e1_stereo_ids": 55221890,
+ "e2_flat_ids": 35646115,
+ "candidates": [
+  [
+   "cid_key_not_equal",
+   "stitch_flat_id",
+   4618
+  ],
+  [
+   "cid_key_not_equal",
+   "stitch_stereo_id",
+   7960
+  ],
+  [
+   "cid_not_in_pack",
+   "stitch_flat_id",
+   10578872
+  ],
+  [
+   "cid_not_in_pack",
+   "stitch_stereo_id",
+   13143391
+  ],
+  [
+   "flat_id_several_cids",
+   "stitch_flat_id",
+   4138099
+  ],
+  [
+   "flat_id_stated_key_has_stereo_layer",
+   "stitch_flat_id",
+   1257170
+  ]
+ ],
+ "seconds": 98.29699277877808,
+ "code_sha256": "2e988a9ec53d59444aa61c3eb760ca14b5e09d77172dd3a9e3320d912de60aea",
+ "unit": "/nas/nas5/users/wzc/datasets/stitch/l1/20261101-slim-v1/input-8954b3de285d090f"
+}

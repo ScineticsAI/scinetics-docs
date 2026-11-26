@@ -1,0 +1,23 @@
+{
+  "fork_path": "/nas/nas8/users/xux/code/evalscope-scinetics",
+  "branch": "scinetics-local",
+  "commit": "2da294fb035f12f57f94e3f4cd841203dea13c68",
+  "python": "/nas/nas8/users/xux/envs/evalscope-scinetics-1.13.0/bin/python",
+  "dependency_source": "NAS7 read-only EvalScope 1.13.0 environment via .pth",
+  "evalscope_source": "/nas/nas8/users/xux/code/evalscope-scinetics/evalscope/__init__.py",
+  "general_quick": {
+    "mmlu_pro": 280,
+    "ifeval": 128,
+    "math_500": 100,
+    "gpqa_diamond": 198
+  },
+  "h3": {
+    "scinetics_gue_h3": 1497
+  },
+  "cpu_fixture": {
+    "benchmark": "math_500",
+    "reviews": 100,
+    "m92_field_check": "passed",
+    "model_evaluated": false
+  }
+}

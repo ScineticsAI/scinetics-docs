@@ -1,0 +1,7 @@
+{
+  "user_authorization": "bus2401",
+  "scope": "48GPU1800s24GPUh native validation only",
+  "resource_allocation": "R102",
+  "new_window_requires_fresh_lease": false,
+  "state": "completed_released"
+}

@@ -1,0 +1,866 @@
+# Scinetics：数据与样本格式
+
+[工作规则](../Agents.md) · [数据](DATA.md) · [模型与训练](MODELS_AND_TRAINING.md) · [实验结果](EXPERIMENT_RESULTS.md)
+
+整理日期：2026-10-16。集中维护来源、规模、采样、划分、数据路径、编码模板与数据验收入口。以下迁入内容保留原第3–6节编号，以便继续理解既有交叉引用；数字及科学口径没有因迁移改变。
+
+## 维护方式
+
+新增或变更数据时，在对应模态／阶段记录版本、来源、原始与清洗后行数、实际曝光、tokenizer及tokens口径、划分、处理路径和验收凭据。路径别名须在使用范围内定义；未核实项保留待确认，不猜测填充。模型和运行参数在[模型与训练](MODELS_AND_TRAINING.md)维护，性能结论在[实验结果](EXPERIMENT_RESULTS.md)维护。
+
+
+流程阅读入口：[CPT完整筛选流程](#5a-cpt-数据筛选全流程执行事实验收边界与后续完善)（第5A节，2026-10-16更新）。覆盖来源登记、标准化、质量过滤、融合去重、划分隔离、视图、预算、计数、发布与后续维护；已执行与待完善分别标注。
+
+## 3. CPT 与 SFT 数据语料
+
+### 3.1 五模态训练语料总览
+
+版本日期：2026-10-14
+
+
+当前 CPT 共 **69.2B** 训练语料 tokens，SFT 共 **10B** 训练语料 tokens。
+
+## 4. CPT 数据模板与真实样例
+
+每个样本末尾一个`<|endoftext|>`（EOS）；没有chat角色包装。模板中的`{…}`为占位符。以下“真实节选”里的`…`只用于缩短展示，**不在训练数据中**；完整解码和来源见[真实样例附录](handoff-v2/EXAMPLES.md)。
+
+### 4.1 Text：原文＋EOS
+
+```text
+{原始text字段全文}<|endoftext|>
+```
+
+真实节选（FineWeb-Edu；中间省略）：
+
+```text
+How to sanitize and disinfect surfaces in childcare environments
+…
+Publication Type: Care guideline<|endoftext|>
+```
+
+### 4.2 Protein：基础主属性＋可选性质注释
+
+> 2026-10-16范围澄清：下段50%／25%／25%适用于A组额外注释复合实例的模态选择；生产中的基础序列／结构／联合视图按组构造完整bundle，不是每个蛋白随机三选一。详见第5A.8节。保留原简写以便追溯。
+
+**1D FASTA序列和3D结构是蛋白质的主属性**，对于一条蛋白质数据，我们模态按序列／结构／两者 50%／25%／25%的概率选择（无结构时仅序列）。
+
+其他可选注释真实匹配注释中抽字段并打乱块顺序。
+
+一条protein数据具体表示为：
+
+```text
+<|prot_aa_start|>{AA符号}<|prot_aa_end|><|endoftext|>
+<|prot_3d_start|>{结构码}<|prot_3d_end|><|endoftext|>
+{序列块、结构块或两者}
+Protein name: {名称}
+Function: {功能}
+Catalytic activity: {催化活性}
+EC number: {EC编号}
+GO molecular function: {GO功能}
+Subcellular location: {定位}
+Organism: {物种}
+Keywords: {关键词}<|endoftext|>
+```
+
+真实复合样本节选（序列中后段省略）：
+
+```text
+Organism: Clostridium butyricum.
+Protein name: Putative sensor histidine kinase (Fragment)
+<|prot_aa_start|><A I><A N><A I><A I><A S><A S><A L><A M>…<|prot_aa_end|><|endoftext|>
+```
+
+### 4.3 Molecule：基础主属性＋可选性质注释
+
+**1D SMILES序列和3D结构是分子的主属性**，对于一条分子数据，我们SMILES／SELFIES／两者40%／40%／20%选1D，再抽可用3D、名称、属性和描述，打乱块顺序
+
+一条分子数据具体表示为：
+
+```text
+<|mol_smi_start|>{严格isomeric SMILES}<|mol_smi_end|>
+<|mol_sfi_start|>{SELFIES}<|mol_sfi_end|>
+<|mol_3d_start|>{joint SELFIES/VQ结构码}<|mol_3d_end|>
+IUPAC name: {名称}
+{属性名}: {有效数值与单位}
+Description: {描述}<|endoftext|>
+```
+
+真实完整样本（仅抽中名称与SMILES，65 tokens）：
+
+```text
+IUPAC name: 1-phenyl-3-[(4S)-4,5,6,7-tetrahydrobenzofuran-4-yl]urea
+<|mol_smi_start|>O=C(Nc1ccccc1)N[C@H]1CCCc2occc21<|mol_smi_end|><|endoftext|
+```
+
+### 4.4 DNA：基础碱基序列＋可选实验活性注释
+
+**碱基序列是DNA的主属性**。DNA数据包括基因组背景窗口、转录起始位点（TSS）窗口、调控区域，以及带实验活性标签的序列。
+
+序列使用DNA专用碱基token表示，例如`<|dna_A|>`、`<|dna_C|>`、`<|dna_G|>`、`<|dna_T|>`，并由专用边界token包围。染色体、坐标、方向及来源等信息保存在metadata中，不要求全部写入训练正文。
+
+基础序列样本表示为：
+
+```text
+<|dna_seq_start|>{DNA碱基专用token序列}<|dna_seq_end|><|endoftext|>
+```
+
+真实基础样本节选（中间省略）：
+
+```text
+<|dna_seq_start|><|dna_C|><|dna_T|><|dna_A|><|dna_A|><|dna_C|><|dna_C|>…<|dna_seq_end|><|endoftext|>
+```
+
+带实验活性标签的样本，在序列块后附加对应实验的结构化注释：
+
+```text
+<|dna_seq_start|>{DNA碱基专用token序列}<|dna_seq_end|>
+DNA activity: {实验活性、标签版本、来源、物种及数值变换说明的JSON对象}<|endoftext|>
+```
+
+真实DeepSTARR样本节选（序列中间省略）：
+
+```text
+<|dna_seq_start|><|dna_G|><|dna_C|><|dna_T|><|dna_T|><|dna_A|><|dna_A|>…<|dna_seq_end|>
+DNA activity: {"activity": {"Dev_log2_enrichment": "1.6638694375944", "Hk_log2_enrichment": "2.30500930140155"}, "label_variant": "raw", "source": "Zenodo5502060", "species": "Drosophila melanogaster", "transformation": "identity: retain published log2-enrichment numeric strings, no additional scaling/log/quantile transform"}<|endoftext|>
+```
+
+其中两个数值分别对应developmental和housekeeping活性。保留来源发布的log2-enrichment数值，不再额外进行缩放、取对数或分位数变换；这些标签描述对应实验条件下的活性。
+
+### 4.5 RNA：基础碱基序列＋可选转录本注释
+
+**碱基序列是RNA的主属性**。RNA数据包含纯序列样本和带可靠注释的复合样本。
+
+序列使用RNA专用碱基token表示，例如`<|rna_A|>`、`<|rna_C|>`、`<|rna_G|>`、`<|rna_U|>`。来源FASTA中以T保存的RNA序列，在模型表示中统一转换为U，原始序列和来源信息保留用于追溯。
+
+基础序列样本表示为：
+
+```text
+<|rna_seq_start|>{RNA碱基专用token序列}<|rna_seq_end|><|endoftext|>
+```
+
+真实基础样本节选（中间省略）：
+
+```text
+<|rna_seq_start|><|rna_C|><|rna_C|><|rna_U|><|rna_G|><|rna_G|><|rna_U|>…<|rna_seq_end|><|endoftext|>
+```
+
+存在可靠的转录本注释时，在序列块后附加结构化注释：
+
+```text
+<|rna_seq_start|>{RNA碱基专用token序列}<|rna_seq_end|>
+RNA annotation: {证据、基因、物种、转录本类型及转录本ID等字段的JSON对象}<|endoftext|>
+```
+
+真实复合样本节选（序列中间省略）：
+
+```text
+<|rna_seq_start|><|rna_A|><|rna_G|><|rna_A|><|rna_G|><|rna_G|><|rna_G|>…<|rna_seq_end|>
+RNA annotation: {"evidence": "Ensembl116 exact genomic splice match", "gene_id": "ENSG00000304685", "gene_name": null, "organism": "Homo sapiens", "taxon_id": 9606, "transcript_biotype": "lncRNA", "transcript_id": "ENST00000805433"}<|endoftext|>
+```
+
+注释必须与实际序列对应，缺失字段不补造；例如上述样本的`gene_name`保留为`null`。当前这版RNA CPT以序列和注释为主要视图，没有将RNA家族的共识二级结构直接作为每条RNA的真实结构写入样本。
+
+
+### 4.6 Cross-entity：交互配对与交错文本
+
+当前cross-entity主要涉及：1D 分子-1D蛋白，3D 分子-3D蛋白，1D分子-1D蛋白-文本
+
+#### ① 1D分子-蛋白交互
+
+```text
+<|mol_smi_start|>{SMILES}<|mol_smi_end|><|mol_sfi_start|>{SELFIES}<|mol_sfi_end|><|prot_aa_start|>{AA符号}<|prot_aa_end|><|endoftext|>
+```
+
+BindingDB/STITCH/jglaser为蛋白–分子；AlphaSeq为两个蛋白AA块。两实体顺序可交换；不额外加入亲和力、关系标签或功能注释。真实节选：
+
+```text
+<|prot_aa_start|><A M><A R><A L><A P><A G><A A><A M><A P>…<|prot_aa_end|><|mol_smi_start|>O=C1Nc2ncnc(Nc3ccc(F)c(Cl)c3)c2/C1=C/c1ccc[nH]1<|mol_smi_end|><|mol_sfi_start|>[O][=C][N][C][=N][C][=N][C]…<|mol_sfi_end|><|endoftext|>
+```
+
+#### ② 3D分子-蛋白交互
+
+每个实体带1D＋3D，两个实体合成一条样本。CrossDocked另有构象质量前缀；PPIRef为两套蛋白AA＋结构块，无该前缀。真实CrossDocked节选：
+
+排版一致
+
+```text
+<|mol_smi_start|>O=c1[nH]ccc2oc(-c3cccc(C(F)(F)F)c3)cc12<|mol_smi_end|>
+<|mol_sfi_start|>[O][=C][NH1][C][=C][C][O][C]…<|mol_sfi_end|>
+<|mol_3d_start|>[H 3][N 26][C 91][=C 201][C 59][=C 105][Branch2 -1][Ring1 -1]…<|mol_3d_end|>
+<|prot_aa_start|><A A><A E><A A><A G><A I><A T><A G><A T>…<|prot_aa_end|>
+<|prot_3d_start|><S 2941><S 3460><S 3759><S 1609><S 1250><S 2165><S 3935><S 562>…<|prot_3d_end|><|endoftext|>
+Docking pose (computational). 
+Source pose label: 0. 
+Pose RMSD range: 2-4 angstrom.
+```
+
+前缀表示**计算对接质量，不是实验结合阳性**。各实体独立结构编码不保证保留实体间相对对接姿态。长蛋白可含`Protein segment N:`块。
+
+#### ③ 1D分子-1D蛋白-文本 Interleaved Text
+
+在原文实体提及后插入已可靠链接的1D表示；保留提及文字，不插入3D，不凭名称猜序列。
+
+```text
+{原文}{实体提及}{分子SMILES＋SELFIES块或蛋白AA块}{后续原文}<|endoftext|>
+```
+
+来源为PubMed、bioRxiv、peS2o全文／摘要和USPTO。真实节选（保留一个实体的插入，省略其余正文）：
+
+```text
+Concentrations of 20 mug of sulfadiazine<|mol_smi_start|>Nc1ccc(S(=O)(=O)Nc2ncccn2)cc1<|mol_smi_end|><|mol_sfi_start|>[N][C][=C][C]…<|mol_sfi_end|>…<|endoftext|>
+```
+
+## 5. CPT 数据来源与采样策略
+分子按同一严格分子身份融合序列、结构、名称、属性和描述。因此按数据库来源列行，不再把同一批融合文档分别登记为三份独立的“1D／3D／性质”语料。
+
+### 5.1 分子
+
+| 数据模态 | Source | Tokens | CPT 数据条数 | 原始数据条数 | 采样方法 | 原始数据路径 | 处理后数据路径 |
+|---|---|---:|---:|---|---|---|---|
+| 分子 | PubChem 2D† | 11,953,118,855 | 86,992,153 文档 | 124,664,206 记录 | 严格分子键融合；普通候选按固定哈希阈值进入，再按分层及骨架权重选择 | `R/pubchem/compound-full-2026-09-11/SDF` | `M`，来源位 `8` |
+| 分子 | PubChem 3D† | 9,634,052,354 | 68,052,419 文档 | 101,868,033 记录 | 同一严格键最多保留一个构象；可用普通 3D 块抽取概率 0.5 | `R/pubchem/compound-3d-01conf-2026-09-12/SDF` | `M`，来源位 `1` |
+| 分子 | PCQM4Mv2 train† | 408,614,176 | 3,250,551 文档 | 3,378,606 记录 | 保留该源严格键候选；优先有效 DFT 几何，最终受全局预算约束 | `F/raw/pcqm4mv2` | `M`，来源位 `2` |
+| 分子 | PubChemQC† | 442,477,736 | 3,547,827 文档 | 3,982,415 记录 | 保留该源严格键候选；身份、几何及单位证据合格后融合 | `R/pubchemqc/b3lyp-jcim2017` | `M`，来源位 `4` |
+| 分子 | MolTextNet† | 1,569,167,873 | 2,474,394 文档 | 2,474,584 记录 | 保留该源严格键候选，优先合格原生描述；整篇选择 | `F/raw/moltextnet` | `M`，来源位 `16` |
+| **分子合计，去除来源重叠** | 五来源融合 | **15,000,000,648** | **113,472,831 文档** | 五源共 236,367,844 记录，存在跨源重叠 | 全局按实际 tokens 选完整文档，不重复补量 | 上述五源 | `M` |
+
+分子最终文档的 token 分量为：**1D 6,287,433,265；3D 3,433,666,435；其他 5,278,900,948**。这三个数字可相加得到分子总量，但不是三个独立来源。PubChem 名称、属性和描述已包含在融合文档中，不另加一份语料。
+
+### 5.2 蛋白质
+
+| 数据模态 | Source | Tokens | CPT 数据条数 | 原始数据条数 | 采样方法 | 原始数据路径 | 处理后数据路径 |
+|---|---|---:|---|---|---|---|---|
+| 蛋白 | UniRef50† | 7,706,258,208 | 19,674,026 实例；12,191,371 实体 | 38,840,027 代表序列 | 按实际来源交集和 A–D 分组选择；纯序列增量排除已选实体 | `F/public-batch2/raw/uniref50` | `P/A`–`P/D`；关联来源索引筛选 |
+| 蛋白 | AFDB† | 9,987,760,423 | 23,100,360 实例；6,774,795 实体 | 37,866,790 已编码记录，非 AFDB 全库原始总量 | 复用结构码；按序列／结构可用性和簇约束选实体，构造多视图 | `F/afdb-v4-full/stream-v1/encoded`；原包见备注 | `P/A`–`P/D`；关联来源索引筛选 |
+| 蛋白 | TrEMBL† | 12,107,447,871 | 27,928,928 实例；13,409,698 实体 | 149,430,635 记录 | 按完整序列关联真实注释，选择有信息量的注释并随机组合字段 | `F/trembl-taxonomic-2026_03-v1/raw` | `P/A`–`P/D`；关联来源索引筛选 |
+| 蛋白 | Swiss-Prot† | 104,138,312 | 177,866 实例；69,872 实体 | 575,748 记录 | 优先可靠注释，按实际结构与注释可用性分组，控制重复曝光 | `F/public-batch2/raw/swissprot` | `P/A`–`P/D`；关联来源索引筛选 |
+| 蛋白 | RCSB／wwPDB | 13,374,912 | 51,126 实例；17,042 实体 | 259,351 文件；259,350 已解析、1 暂缓 | 完整链质量与净增量选择；每实体生成序列、结构、联合三视图 | `F/public-batch2/raw/pdb-mmcif` | `P/E` |
+| **蛋白合计，去除来源重叠** | 五来源 | **14,999,999,868** | **36,406,749 实例；17,124,137 实体** | 各来源计数单位不同，不直接相加 | A–E 分层预算、实体及已知簇约束，按完整实例组选择 | 上述来源 | `P` |
+
+蛋白来源覆盖统计通过最终 `selection-manifest.parquet` 与来源索引关联得到，A–D 的 **17,107,095 个入选实体全部匹配成功**。来源覆盖不等于该来源的注释或结构块一定出现在每个实例中。AFDB 补回原包位于 `/nas/nas{2,3,4}/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1`。
+
+### 5.3 DNA 与 RNA
+
+| 数据模态 | Source | Tokens | CPT 数据条数 | 原始数据条数 | 采样方法 | 原始数据路径 | 处理后数据路径 |
+|---|---|---:|---:|---|---|---|---|
+| DNA 背景 | Ensembl 116 / GRCh38 | 2,878,854,957 | 702,332 | 194 条参考序列 | 按窗口、划分及质量规则选择；背景每碱基曝光上限 1 | `N/ensembl-116-human-grch38/fasta/homo_sapiens/dna` | `D/dna-shards-v1/background` |
+| DNA 调控区域 | ENCODE SCREEN v4 | 499,999,978 | 1,851,025 | 2,348,854 区间 | 按参考坐标构造调控窗口；去重及功能视图曝光约束 | `N/encode-screen-registry-v4-grch38/GRCh38-cCREs.bed` | `D/dna-shards-v1/regulatory_element` |
+| DNA TSS | Ensembl 116 GTF | 245,553,924 | 119,724 | 646,577 transcript 特征；非唯一 TSS 数 | 按转录本 TSS 构造窗口，应用实体划分、去重和曝光约束 | `N/ensembl-116-human-grch38/gtf/homo_sapiens` | `D/dna-shards-v1/tss_window_of_transcript` |
+| DNA 实验序列 | DeepSTARR | 74,822,576 | 201,146 | train 402,296；全 split 484,052 | 保留作者 split，仅 train 进入 CPT，按冻结选择结果取样 | 历史交付源 `deepstarr-zenodo-5502060`；保留候选在 `D/deepstarr-v1` | `D/deepstarr-shards-v1/train` |
+| **DNA 合计** | 四类 | **3,699,231,435** | **2,874,227** | 原始单位不同，不直接相加 | 最终有效 train 清单 | 上述来源 | `D/catalog-final-v1/catalog.json` |
+| RNA 纯序列 | RNAcentral 27.0 | 8,619,647,966 | 17,724,358 | 46,210,324 FASTA 记录 | 跨源精确去重，按来源／类型／长度分层，长序列分段；应用最终排除表 | `N/rnacentral-27.0/sequences/rnacentral_active.fasta.gz` | `D/rna-shards-v1`，`source=rnacentral` |
+| RNA 纯序列 | Ensembl cDNA | 1,182,726,338 | 537,987 | 465,769 序列 | 按实体划分与长度分层；长母序列可产生多条片段 | `N/ensembl-116-human-grch38/fasta/homo_sapiens/cdna` | `D/rna-shards-v1`，`source=ensembl_cdna` |
+| RNA 纯序列 | Ensembl ncRNA | 179,796,052 | 183,176 | 203,778 序列 | 跨源精确去重、实体划分和分层选择 | `N/ensembl-116-human-grch38/fasta/homo_sapiens/ncrna` | `D/rna-shards-v1`，`source=ensembl_ncrna` |
+| RNA 纯序列 | SILVA SSU | 599,999,346 | 410,792 | 510,508 序列 | 跨源去重并控制高丰度 rRNA 预算，保留真实来源分类 | `N/silva-138.1/SILVA_138.1_SSURef_NR99_tax_silva.fasta.gz` | `D/rna-shards-v1`，`source=silva_ssu` |
+| RNA 纯序列 | SILVA LSU | 159,997,031 | 54,752 | 95,286 序列 | 跨源去重、分层选择及 rRNA 预算约束 | `N/silva-138.1/SILVA_138.1_LSURef_NR99_tax_silva.fasta.gz` | `D/rna-shards-v1`，`source=silva_lsu` |
+| RNA 注释 | Ensembl 序列及注释 | 199,999,022 | 124,923 | 复用上述 Ensembl 序列和 GTF，非新增独立原库 | 序列—注释证据匹配，保持实体划分，选择完整文档 | `N/ensembl-116-human-grch38` | `D/rna-annotation-shards-v1` |
+| **RNA 合计** | 序列＋注释 | **10,942,165,755** | **19,035,988** | 来源记录有重叠，不直接相加 | 已应用最终 mandatory row filter | 上述来源 | `D/catalog-final-v1/catalog.json` |
+
+RNA 纯序列五个来源的数量已扣除最终排除行，合计 **18,911,065 文档／10,742,166,733 tokens**。读取物理分片时必须应用最终 catalog 的过滤表。
+
+### 5.4 文本
+
+| 数据模态 | Source | Tokens | CPT 数据条数 | 原始数据条数 | 采样方法 | 原始数据路径 | 处理后数据路径 |
+|---|---|---:|---:|---|---|---|---|
+| 文本 | FineWeb-Edu | 2,000,000,737 | 1,947,979 | 9,672,101 文档 | 候选池精确去重，固定种子按约 2B 预算选完整文档 | `F/public-batch2/raw/fineweb-edu-10bt` | `T/finewebedu` |
+| 文本 | FineFineWeb Biology | 1,000,001,769 | 1,005,929 | 86,359,301 文档 | 跨领域精确去重，固定归属，按约 1B 预算选完整文档 | `F/public-batch2/raw/finefineweb/biology` | `T/biology` |
+| 文本 | FineFineWeb Chemistry | 1,000,000,742 | 1,157,216 | 34,015,312 文档 | 同上 | `F/public-batch2/raw/finefineweb/chemistry` | `T/chemistry` |
+| 文本 | FineFineWeb Medical | 1,000,000,403 | 1,160,918 | 160,389,012 文档 | 同上 | `F/public-batch2/raw/finefineweb/medical` | `T/medical` |
+| 文本 | FineFineWeb Health | 1,000,000,634 | 1,217,012 | 241,014,322 文档 | 同上 | `F/public-batch2/raw/finefineweb/health` | `T/health` |
+| 文本 | PMC / Common Pile | 9,000,010,275 | 851,407 | 4,068,867 记录；4,052,175 有正文 | DOI／PMCID／UID 主视图，隔离已知验证 DOI；去重后按约 9B 选完整文档 | `F/pmc-commonpile-v1/raw` | `T/pmc` |
+| **文本合计** | 六来源 | **15,000,014,560** | **7,340,461** | 原始来源存在重叠 | 每篇一个 EOS，不截断尾文档、不重复补量 | 上述来源 | `T` |
+
+### 5.5 跨实体关系
+
+| 数据模态 | Source | Tokens | CPT 数据条数 | 原始数据条数 | 采样方法 | 原始数据路径 | 处理后数据路径 |
+|---|---|---:|---:|---|---|---|---|
+| Cross-entity 1D | BindingDB | 2,107,447,537 | 2,446,523 | 3,237,052 个生产源输入项，按物理行处理；非完整科学记录普查 | 保留完整靶链组，严格分子／蛋白对去重，按靶标身份加权无放回选择 | `F/public-batch2/raw/bindingdb` | `C/one-d/shards`，按 source 筛选 |
+| Cross-entity 1D | STITCH | 1,611,880,613 | 3,874,723 | 约 7.002B 关联行，历史抽样估计，非精确普查值 | score≥700；显式 ID 映射，实验来源优先，仅补充去重后增量 | `F/public-batch2/raw/stitch` | `C/one-d/shards`，按 source 筛选 |
+| Cross-entity 1D | JGLASER binding_affinity | 80,798,701 | 126,664 | 1,836,729 记录 | 完整分子—蛋白配对，与其他实验来源严格去重 | `F/raw/jglaser-binding-affinity` | `C/one-d/shards`，按 source 筛选 |
+| Cross-entity 1D | Open-AlphaSeq | 178,708,509 | 497,063 | 1,705,908 记录 | 双完整序列；背景、重复观测及有限 affinity 条件过滤；无方向 pair 去重 | `F/raw/open-alphaseq` | `C/one-d/shards`，按 source 筛选 |
+| Cross-entity 3D | CrossDocked 扩展版 | 1,799,999,706 | 2,060,092 | 冻结源索引 22,566,449 行；非唯一配对数 | 质量筛选、实体／视图去重；最多 45 个不同视图／pair，零完全相同视图重复 | `R/crossdocked/CrossDocked2020-v1.3` | `C/three-d/expansion-v1/materialization-v1/shards` |
+| Cross-entity 3D | PPIRef | 199,999,974 | 185,249 | 6Å：745,501；10Å：823,042；REDO：553,650 个 `.pdb` 成员，版本间重叠 | 质量与父结构精确匹配，按无方向 pair 去重，最多 3 次曝光 | `F/public-batch2/raw/ppiref` | `C/three-d/shards`，仅 `source=PPIRef` |
+| Cross-entity Interleaved | PubMed 标题／摘要 | 1,199,998,892 | 665,553 | 41,088,825 记录；29,323,474 可用标题／摘要 | 实体识别、标准化及关联，按窗口／文档去重和预算选择 | `F/public-batch2/raw/pubmed` | `C/interleaved`，按 source 筛选 |
+| Cross-entity Interleaved | bioRxiv | 149,997,515 | 58,423 | 遍历 349,072；可用 348,845 | 实体识别与关联，按来源预算选择交错实例 | `F/europepmc-biorxiv-v1` | `C/interleaved`，按 source 筛选 |
+| Cross-entity Interleaved | peS2o 全文 | 899,999,630 | 182,323 | 11,063,281 文档 | 实体识别、窗口化、去重和完整实例预算选择 | `/nas/nas3/jiaxianyan/RSI-BioMatrix-data/pes2o-v3` | `C/interleaved`，按 source 筛选 |
+| Cross-entity Interleaved | peS2o 摘要 | 149,997,694 | 52,107 | 34,137,540 文档 | 实体识别与关联、去重和来源预算选择 | `/nas/nas3/jiaxianyan/RSI-BioMatrix-data/pes2o-v3` | `C/interleaved`，按 source 筛选 |
+| Cross-entity Interleaved | USPTO | 599,999,946 | 1,366,653 | 1,588,709 记录 | 校验原有交错实体表示，去重后按预算选择 | `R/uspto/USPTO_RXN_Interleaved/Interleaved` | `C/interleaved`，按 source 筛选 |
+| **旧 Cross-entity 合计** | 1D＋3D＋Interleaved | **8,978,828,717** | **11,515,373** | 不同来源及计数单位，不直接相加 | 新 CrossDocked 替换旧版；PPIRef 保留来源过滤 | 上述来源 | `C/catalog-v1.json` |
+| DNA–RNA Cross | Ensembl DNA—转录本关系 | 499,998,988 | 293,669 | 复用 Ensembl 序列／GTF，非新增原始记录库 | 完整 DNA–RNA pair 去重，保持实体划分，按关系预算选完整实例 | `N/ensembl-116-human-grch38` | `D/cross-shards-v1` |
+
+**统计备注**
+
+1. † 分子、蛋白的来源覆盖行不可直接相加。分子按 `source_mask` 汇总；蛋白按最终实体清单关联来源索引，再累加该实体实际保存的实例及 tokens。
+2. 原始数据条数保留单位：记录、序列、区间、文件、接口成员和物理行不相互等价。
+3. PPIRef 的三个原始数量来自 ZIP 中 `.pdb` 成员计数，不能相加后声称是唯一接口数；最终入选对应 **77,137 个唯一 pair／185,249 次实例曝光**。
+4. STITCH 使用当前 Swiss-Prot 显式 STRING ID 映射，保留跨快照标记，不声称已验证与历史 STRING v10 序列完全一致。
+5. DNA/RNA 原始路径 N 当前在 node-12 不可见；最终训练产物和清单仍可读取。DeepSTARR 原始目录的当前位置仍需恢复定位，不能用候选目录冒充原件。
+6. 本表为语料交付来源表；若用于 Qwen3.5-9B step11688 的实际训练回顾，还应另列统一 tokenizer、train 划分和各训练阶段实际曝光量。
+
+## 5A. CPT 数据筛选全流程：执行事实、验收边界与后续完善
+
+更新：2026-10-16。本节根据现有来源表、生产代码、验收回执及服务器五模态 catalog 整理，作为第5节来源表的流程说明。不是重新筛选的执行指令；本次没有重跑生产、去重、相似度搜索或训练，没有修改已验收数据。参考图中的“50T原始数据→8–15T训练集”为未获本项目清单支持的规划数字，不能作为现有规模。
+
+### 5A.1 阅读约定与整体流程
+
+- **已执行**：有对应实现和既有产物／验收依据；不代表本次重跑验证。
+- **部分执行**：只覆盖指定来源、候选池、划分或重复类型，不能外推到全库。
+- **待完善**：建议的新报告、审计或实验；尚未实施，也不因此改变当前冻结选择。
+- **版本边界**：来源交付、tokenizer转换、训练集划分、实际训练曝光分别记账。历史回执的“尚未开训”等字段仅描述发布时状态，当前训练进度另查模型与实验文档。
+
+逻辑流程如下。实际流水线允许为效率调整工程顺序，但不能绕过已冻结的科学规则：
+
+```text
+来源登记与版本冻结
+  → 来源／模态／实体关系路由
+  → 解析、标准化与身份建立
+  → 来源特定的质量过滤及证据匹配
+  → 跨源融合、精确去重、已有簇／视图重复控制
+  → 已知验证／测试与评测对象隔离（注明覆盖范围）
+  → 构造训练视图与注释模板
+  → 实际token成本、分层预算与完整实例选择
+  → 分片、索引、过滤表及catalog发布
+  → 按catalog执行过滤、划分和训练接入验收
+  → 更新来源计数、实验结果及缺口台账
+```
+
+其中：身份和split应约束该实体的所有派生视图；分窗后仍需检查新产生的片段重复；实体已去重不代表交错文本、关系视图与单实体语料之间没有再次曝光。预算依赖实际序列化成本，不能先拍定最终条数再用平均长度冒充tokens。
+
+### 5A.2 Stage 0：来源登记与版本冻结
+
+**当前事实**：来源及实际用量见第5.1–5.5节；分子、蛋白、文本、跨实体与核酸分别保留生产manifest和验收回执。下载过的来源不自动计入本版训练语料，源文件路径可见也不等于处理完成。
+
+**统一登记字段（后续维护要求，非声称全部历史记录已补齐）**：
+
+| 字段组 | 记录内容 | 核对目的 |
+|---|---|---|
+| 身份 | 数据集名称、发布版本／revision、快照日期、来源链接、来源内部ID | 区分同名不同快照 |
+| 使用条件 | 许可或使用限制的证据入口、是否有访问限制；未知项明确标记 | 避免把可下载等同于任意用途许可 |
+| 输入定位 | 原始路径、文件清单、大小、已有校验值、解析器版本 | 确认这次处理的具体输入 |
+| 科学含义 | 实验／预测／计算／文本注释、物种或领域、标签单位、缺失值含义 | 不混用不同证据等级和计量口径 |
+| 计数 | 文件数、源记录数、唯一实体数、视图数、tokens分别记录 | 避免不同单位相加 |
+| 派生关系 | 父来源ID、转换版本、输出manifest、最终验收入口 | 可从训练文档反查来源 |
+
+**输出**：冻结输入清单和来源台账。原始文件保留；剔除或隔离发生在派生选择中。已有完整校验可通过绑定回执复用，不为更新文档重复全库读取。
+
+**已知缺口**：没有统一tokenizer口径的“50T原始科学数据”总账；部分核酸原始路径在node-12不可见，不能用候选目录代替原件。缺失路径与缺失数据应分别记录。
+
+### 5A.3 Stage 1：分类、路由与统一身份
+
+采用“五种基础模态＋跨实体关系”描述现有体系。结构是分子／蛋白的可用表示，不另算一批与这些实体互斥的原始数据。
+
+| 路由 | 主要输入与身份 | 主要输出 | 必须避免的混淆 |
+|---|---|---|---|
+| Text | 正文、论文标识、来源ID、规范化内容指纹 | 文档候选与来源信息 | PubMed摘要、PMC全文、peS2o不混称同一来源 |
+| Molecule | 原始化学记录、严格canonical isomeric SMILES | 同一严格身份的融合候选 | 不用名称或未核实CID直接拼接属性 |
+| Protein | 实际完整存储序列、来源ID、结构映射、已有簇标签 | 序列—结构—注释候选 | “完整存储序列”不保证等于完整天然蛋白 |
+| DNA | 参考版本、坐标、链方向、来源实体及已有split | 背景／功能窗口候选 | 相同坐标但不同参考版本不能直接视为同一记录 |
+| RNA | 来源序列、父转录本／母序列、类型与已有split | 序列、片段和注释候选 | 来源优先级不等于真实RNA类型 |
+| Cross-entity | 分子—蛋白、蛋白—蛋白、实体—文本、DNA—RNA关系 | 配对／交错文档候选 | 关系实例数不等于独立实体数 |
+
+实体ID、文档ID、视图ID和pair ID应分别理解。一个实体可有多种视图；相同实体参与不同关系不一定属于错误重复，但必须记录曝光。
+
+### 5A.4 Stage 2：标准化、解析与表示校验
+
+| 路由 | 当前实现与检查 | 不可据此声称 |
+|---|---|---|
+| Text | 文档身份及正文回取；规范化内容指纹；有限正文质量规则；原文编码并追加EOS | 已完成统一论文结构抽取、语义纠错或全文近重复清理 |
+| Molecule | 严格身份保留立体、同位素、电荷和片段区别；SELFIES严格图往返；3D表示与身份／几何映射检查 | 已统一成InChIKey去重、互变异构体被合并或全部3D表示保留完整立体信息 |
+| Protein | 序列、结构码和残基映射相符；真实注释记录与序列核对；PDB候选检查完整链和有效骨架 | 仅凭accession或同簇即可混接结构／功能注释 |
+| DNA／RNA | 序列合法性及来源／实体绑定；RNA训练表示T转U；DNA坐标与参考关系校验；缺失注释保留缺失 | 不同来源缺失字段已被补全，或所有序列都有人工作用验证 |
+| Cross-entity | 组成实体身份与来源映射；关系、结构或文本实体链接校验；无法可靠链接的对象不凭名称猜测 | 所有关系都是实验阳性，或独立实体结构码保留复合物相对坐标 |
+
+**输出**：可进入后续步骤的候选、失败／跳过原因、转换版本及来源映射。应区分“整条记录拒绝”和“某个表示块不可用”；后者是否保留其余表示由该版本实现决定，不自行补写统一规则。
+
+**维护要求**：原始值、规范化值与生成的训练表示区分保存；不同tokenizer的特殊标记及ID从对应冻结版本读取，不沿用旧版本常量。
+
+### 5A.5 Stage 3：领域质量过滤与证据优先级
+
+当前主要采用可追溯的规则、来源优先级和可用性检查。不能将其统称为“训练好的领域质量评分器”。
+
+| 类别 | 当前选择原则 | 质量解释边界 |
+|---|---|---|
+| 文本 | 非空及有限质量检查；过滤不合格控制字符／特殊控制标记等；来源预算约束 | FineWeb-Edu等上游筛选不等于本项目重新训练了统一分类器；没有统一文献影响力分数 |
+| 分子 | 优先合格原生描述与实际有效DFT几何；数值和单位有证据才写入正文 | 计算几何不是实验结构；没有单位证据的数值不推测补齐 |
+| 蛋白 | 优先适用可靠注释；实际序列、结构和注释一致；PDB完整链质量检查 | reviewed不等于每条功能结论均有实验验证；不存在已证明覆盖所有来源的统一分辨率／pLDDT门槛 |
+| 核酸 | 合格序列、可靠来源／注释匹配、既有split及窗口规则；保留原标签含义 | 不能把家族共识结构当作每条RNA的实测结构；活性标签仅对应其原实验条件 |
+| 关系 | 实验关系优先；STITCH高置信关联补充增量；CrossDocked使用既定构象质量条件 | 对接构象与实验结合阳性不同，跨快照ID映射不等于历史序列完全一致已验证 |
+
+**待完善**：将每个来源实际启用的字段、规则、阈值、拒绝原因、缺失比例与冻结配置建立对应表。缺失质量指标应标记unknown，不自动当优质或劣质。若未来引入评分器，应单独保存训练／验证范围、模型版本与选前选后分布，不能追溯性地宣称本版已经过该评分。
+
+### 5A.6 Stage 4：融合、去重与重复曝光控制
+
+去重必须回答四个问题：比较对象是什么、覆盖范围是什么、保留哪个代表、排除如何落实到读取。不同层级不能互相替代。
+
+| 层级 | 当前已做内容 | 当前边界 |
+|---|---|---|
+| 论文身份 | PMC按可靠DOI／PMCID／UID归组，同身份选择主视图 | 标识缺失、冲突和跨全文／摘要关系不自动全部解决 |
+| 文本内容 | 候选池规范化内容精确去重；跨来源归属优先PMC、其次Edu，其余固定规则决定 | 不是全库MinHash、段落级或语义近重复去重 |
+| 严格分子身份 | 同一严格canonical SMILES融合五来源；每键最多一个复合文档和一个构象 | 骨架加权是分布控制，不等于近似分子都删除 |
+| 蛋白序列／簇 | 完整存储序列融合；已有AFDB50／UniRef50标签及PDB簇控制；预算组排除已选身份 | 不同簇namespace未统一，不宣称全局同源隔离或TM-align结构去重 |
+| RNA母序列／片段 | 跨源精确去重；分段后再次核对相同片段，最终排除表落实到catalog | 不等于子串、近同源或家族隔离 |
+| 关系pair／视图 | 严格分子—蛋白pair、无方向蛋白pair及CrossDocked不同视图控制；DNA—RNA按完整pair去重 | 不同关系共享一个实体可以保留，需另算实体曝光 |
+| 跨训练流曝光 | 各子流已有部分排除、预算及身份约束 | 未证明Text与Interleaved、单实体与关系流之间已做统一全局曝光控制 |
+
+**已有核酸收尾结果**：RNA纯序列切片产生的12,075个重复组通过过滤排除18,997条／57,815,924 tokens；有效纯RNA精确片段重复组为0。实际片段与候选holdout检查覆盖20,297,083行，1,406组跨划分相同片段对应的validation 701个、test 693个母体从候选索引排除。零精确重复只适用于该验收范围。
+
+**曝光口径**：同时记录唯一实体、唯一pair、训练文档、多视图数量和token曝光。DNA背景每碱基≤1、功能视图≤2是对应组件规则，不适用于全部Cross关系叠加；既有验收记录DNA＋Cross局部最高196次，不能宣称全局每碱基也≤2。
+
+**待完善**：先形成跨流身份／重复覆盖矩阵和既有重复统计，再决定是否需要新的近重复审计。核酸此前明确停止的heavy相似度队列保持停止，旧局部命中不得自动作为删除清单；本节不重新授权启动该工作。
+
+### 5A.7 Stage 5：划分与benchmark污染隔离
+
+需要分别说明：内部验证留出、外部benchmark去污染、近同源／结构／时间外推。任意一项成立都不能代替另外两项。
+
+| 范围 | 已有事实 | 仍不能得出的结论 |
+|---|---|---|
+| 文本 | PMC已知验证DOI隔离；既有train／validation segment | 所有问答benchmark及其出处全文都已排除 |
+| 蛋白／分子 | 已有训练划分、身份去重及局部簇控制 | CASP、MoleculeNet等全部完成实体／同源／结构层面去污染 |
+| CrossDocked | 扩展版继承原受体holdout，未知受体不直接加入 | 所有Docking benchmark或PDBbind时间隔离都已统一验证 |
+| DNA／RNA | 共享实体split、部分精确片段冲突排除；DeepSTARR保持官方split | 全局近同源隔离，或所有下游核酸benchmark均无CPT重叠 |
+| SFT及后续分支 | 见6.6–6.7：内部划分、任务视图与若干排除有记录 | 只检查CPT就能证明最终SFT模型无污染 |
+
+**建议新增的benchmark对照台账（待实施）**：每项保存benchmark名称／版本、官方split、目标评测协议、可用身份字段、对照的CPT／SFT／回放版本、已执行匹配层级、覆盖数量、重叠数量、处置决定、证据路径、未解决限制。没有执行的项目写“未核对”，不写“0污染”。
+
+**协议区别**：有的任务允许训练中出现同一实体但要求标签隔离；有的要求实体、关系、家族、骨架或时间外推。应先说明要证明的能力，再定义隔离单位，不能把所有同实体曝光一律认定为标签泄漏，也不能把不同标签当作实体独立。
+
+**处理原则**：验证集可用于选择方案，测试集不可据结果反复调参。发现重叠时保留原版本与审计，明确是补充暴露说明、建立新训练版本还是建立独立评测集合；清除当前CPT条目不能抹去父模型已发生的训练曝光。
+
+**已有边界**：Human DNA／RNA候选holdout主要是索引，不能冒充已物化token验证集；DeepSTARR官方validation／test已有分片。SFT PDBbind专项现有记录缺少完整ID／年份，严格时间隔离未验证。
+
+### 5A.8 Stage 6：视图构造、注释融合与计费单位
+
+模板全文见第4节。本节强调筛选与模板之间的关系：可用字段决定视图，视图决定token成本，成本再参与最终选择。
+
+- **Text**：原文＋EOS，不加chat角色包装；保留完整文档，预算跨界时不以截断正文补齐。
+- **Molecule**：同一严格身份最多一条复合文档；随机组合可用1D、3D、名称、属性及描述。不把同一文档的1D／3D／其他token分量算成三个独立来源。
+- **Protein**：生产选择以完整实例组bundle计费。A组四实例、B组三实例、C组两实例、D组一实例、E组本轮三实例。三种基础视图为序列、结构、联合；A／C另有注释复合视图。**50%／25%／25%指A组额外注释复合实例中的序列／结构／联合选择，不是对所有蛋白随机三选一。** 第4.2节的简写须按本范围理解，不能据其重新实现生产模板。
+- **DNA／RNA**：父实体split继承到片段和注释视图；长序列分段后仍保留父身份与区间。原始全序列、片段文档和注释复合文档分别计数。
+- **Cross-entity**：关系实例和单实体实例分开；不同构象计视图曝光，不能当成不同pair。计算对接质量前缀、实体块和EOS位置以冻结序列化器为准，文档中的展示换行不作为编码规范。
+
+**缺失与冲突**：没有注释不凭空补齐；多个来源不一致时保留来源与冲突，不能把不同记录的字段集合拼成一个未经证实的实体。保留原结论的否定、概率和适用条件。
+
+### 5A.9 Stage 7：分层选择、token预算与混合
+
+**当前实际策略**：
+
+| 组件 | 已执行选择方法 | 配额与边界 |
+|---|---|---|
+| Text | 固定候选预选、精确去重、按稳定顺序和实际成本选择完整文档 | 原参考token预算Edu 2B、四网页领域各1B、PMC 9B；尾篇完整保留 |
+| Molecule | 严格身份融合；特定来源候选保留，其余固定hash预选；分层及有界骨架权重 | 原参考15B；1D／3D／其他是校准目标，不是三份独立硬配额 |
+| Protein | E→A→C→B→D；实际已选实体／已知簇约束；完整bundle选择 | 原参考15B；E未用额度按冻结规则转B，其他不足不能自行复制补齐 |
+| RNA | 来源／可靠类型／长度分层、固定随机排序及母序列曝光控制 | 以最终catalog有效数量为准，不用早期供给估算冒充实际产量 |
+| DNA | 背景、TSS、调控及实验序列分别选择，保持坐标／split和组件曝光规则 | 实际供给不足如实保留，不通过重复样本凑预算 |
+| Cross-entity | 按来源与关系组件预算；pair覆盖和不同视图控制 | 原CrossDocked最多45不同视图／pair；PPIRef为独立曝光规则；DNA–RNA另列 |
+
+**最终计费**：实际训练文本编码后统计，包含边界、注释、分隔和EOS；不以原始字符数、碱基数或原库宣称tokens替代。选择尾差、实例组不可分割和供应不足分别记录。
+
+**当前混合性质**：五模态catalog声明每个有效训练文档每遍消费一次，保留旧split并应用新过滤，没有在该目录组装阶段新增重采样、复制或课程权重。它不证明后续每次训练都消费完整一遍；实际曝光仍取对应训练记录。
+
+**待验证设想**：scaling law小模型配比实验、分阶段课程、退火高质量上采样目前不能标为已执行。若以后实施，须独立记录对照、固定预算、真实曝光、评测协议及收益／退化，不把学习率退火等同于数据质量上采样。
+
+### 5A.10 Stage 8：版本计数与规模守恒
+
+以下以2026-10-16读取的服务器五模态catalog为依据，不改写旧来源表的原tokenizer计数。
+
+| 口径 | tokens | 说明 |
+|---|---:|---|
+| 原四类参考token交付 | 53,978,843,793 | 原tokenizer；Text／Protein／Molecule／Cross来源表口径 |
+| 转换后旧语料全split | 54,064,300,690 | Qwen3.5版本，含validation，不全是训练量 |
+| 其中旧validation | 56,177,885 | 由catalog旧组件validation相加 |
+| 转换后旧train | 54,008,122,805 | 全split减旧validation |
+| 新DNA／RNA／DNA–RNA有效train | 15,141,396,178 | 已应用最终排除过滤 |
+| **五模态有效train** | **69,149,518,983** | **54,008,122,805＋15,141,396,178** |
+| 新DeepSTARR validation＋test | 15,205,362 | 7,545,326＋7,660,036；不进入train |
+| 全部已物化split | 69,220,902,230 | train＋旧validation＋上述新holdout |
+
+有效train为190,770,112文档、1,167组物理引用；引用组数不是唯一来源数。约69.15B是语料目录的有效训练量，不是50T原始量、8–15T最终量，也不是多轮训练累计曝光。
+
+**检查等式**：
+
+- 按来源／split汇总必须等于对应manifest总计。
+- 有效行＝物理行－本版本唯一排除行；有重叠原因时排除数不能重复相加。
+- 原始记录→解析合格→候选→融合实体→训练视图是不同单位，只有同单位阶段才直接算保留率。
+- 记录加权分布与token加权分布分别报告，避免少量超长文档主导训练而在条数表里不可见。
+- 选中语料tokens、实际训练消费tokens、padding及监督tokens分别记账；CPT与SFT的监督口径不同。
+
+### 5A.11 Stage 9：产物发布、读取过滤与验收
+
+**已有产物体系**：token分片、offset、文档元数据、分片receipt、选择manifest／catalog；核酸另有强制排除表和绑定读取器。具体文件名以各版本manifest为准，不强行统一重命名。
+
+| 验收维度 | 必须回答的问题 | 已有证据的边界 |
+|---|---|---|
+| 输入与版本 | 读的是哪个来源／tokenizer／模板／选择版本？ | 路径存在不等于版本匹配 |
+| 文件与编码 | 大小、SHA、offset、EOS、词表范围、行数是否一致？ | 工程一致性不等于科学质量全部合格 |
+| 身份与选择 | 元数据是否对应选中实体／pair／视图？分片是否漏行、重行或错序？ | 局部唯一性不能扩大成全域近重复已清除 |
+| 划分与过滤 | split和排除表是否实际应用？ | 只保存排除名单但读取器忽略，筛选就没有生效 |
+| 计数守恒 | 各来源／split／过滤前后数量是否可对账？ | 物理文件规模不能代替有效训练量 |
+| 完成状态 | 是否有最终验收与精确作业退出证据？ | 历史pending可被后续最终验收取代，须明确绑定版本 |
+
+**强制读取约束**：核酸必须通过catalog绑定的读取器应用`mandatory_row_filter`；不能glob底层分片绕过排除。旧四类语料使用其segment中的train／validation边界。Cross旧目录中只按规定引用PPIRef，不能把被新CrossDocked替代的旧部分再次拼入。
+
+**训练接入另行验收**：packing、长度处理、EOS／PAD、attention和loss mask、跨文档边界及shuffle应按该训练版本记录。原语料保留完整文档不代表训练端不分窗；packing本身不是去重。发布语料验收也不能替代训练入口验收。
+
+### 5A.12 Stage 10：每次筛选更新的记录模板
+
+以下是维护模板，不是要求重新扫描全部已完成数据。优先引用已有计数与回执，缺项明确标记。
+
+| 项目 | 填写内容 |
+|---|---|
+| 版本与目的 | 本次要解决什么问题；父数据版本；是否改变科学定义 |
+| 输入 | 来源manifest／revision／校验绑定；统计单位 |
+| 标准化 | 实际使用的解析器、身份规则及变化 |
+| 质量 | 启用规则、缺失字段处理、拒绝原因与计数 |
+| 去重 | 比较单位、覆盖范围、代表保留规则、排除计数 |
+| 隔离 | benchmark／split版本、匹配层级、完成覆盖与未知项 |
+| 模板 | 视图、字段、父子关系、标签单位、tokenizer及EOS |
+| 选择 | 分层、seed、预算、完整实例约束、实际尾差与来源分布 |
+| 结果 | 原始／合格／候选／唯一实体／文档／有效tokens，不能混用 |
+| 验收 | manifest／receipt／过滤读取器及最终验收位置 |
+| 结论 | 改善了什么、代价是什么、不能证明什么 |
+| 后续 | 未完成项及下一步理由；计划不自动等于已授权执行 |
+
+更新位置：数据规则与计数写本文件；模型、训练配置与消费写`MODELS_AND_TRAINING.md`；效果、对照、失败和迭代结论写`EXPERIMENT_RESULTS.md`。普通运行进度不堆回`AGENTS.md`。
+
+### 5A.13 待完善事项与完成判据
+
+| 优先级 | 待完善事项 | 何时才可标为完成 |
+|---|---|---|
+| P0 | 统一版本、split和token计数口径 | 来源表与对应catalog可对账，旧参考tokens不与新tokenizer直接混加 |
+| P0 | benchmark污染覆盖台账 | 每个目标评测集有版本、隔离协议、检查范围、重叠与处置证据；未知项不伪装成零 |
+| P0 | 训练读取落实过滤 | 训练入口绑定正确catalog／split／过滤文件并有接入验证，而非只在文档提及 |
+| P1 | 各来源质量拒绝原因与保留率 | 能解释每层筛选损失，并区分无效记录与预算未选中 |
+| P1 | 跨流重复与曝光审计 | 区分实体、pair、多视图、正文复用；明确已有控制及未覆盖范围 |
+| P1 | 分布与代表性报告 | 来源、长度、可用质量及可靠分类的选前／选后分布，按记录和tokens两种口径展示 |
+| P2 | 有针对性的近重复／相似度审计 | 单独定义目标与覆盖范围，评估误删风险；不恢复已停止任务或自动删除旧语料 |
+| P2 | 配比、课程和质量评分实验 | 独立对照与结果证明收益及代价；没有结果时维持“待验证” |
+
+本次完成的是流程文档与口径核对；该表不是宣称全部工作已完成，也不是新训练／全库审计的启动授权。
+
+### 5A.14 依据与阅读入口
+
+服务器证据入口：
+
+- 五模态catalog：`/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/five-modality-catalog-v1/catalog.json`。本次核对其分组／split汇总与有效训练量。
+- 核酸最终catalog：`/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/catalog-final-v1/catalog.json`。过滤表与读取器按其中绑定引用使用。
+- 原四类转换manifest：`/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/cpt-selected-v1/manifest.json`。
+
+本地项目根：`/Users/jiaxianyan/Documents/ChatGPT/RSI-BioMatrix`。下列路径均相对此本地根，不是服务器相对路径：
+
+| 内容 | 本地阅读入口 |
+|---|---|
+| 已执行采样与原四类交付 | `data-preparation/CPT_CORPUS_PROCESSING_GUIDE.md` |
+| 蛋白身份、bundle和注释概率 | `data-preparation/CPT_CORPUS_PROCESSING_REFERENCE.md` 第2–3节 |
+| 分子身份融合、模板和最终验收 | `data-preparation/MOLECULE_DATA_USAGE.md` |
+| Text／Protein代码映射与冻结版本说明 | `data-preparation/CPT_PIPELINE_CODE_INDEX.md` |
+| 文本精确去重和验证DOI隔离实现 | `data-preparation/text-tokenize-v1/code-v2/prepare.py` |
+| PDB完整链与质量字段实现 | `data-preparation/protein-tokenize-v1/code/pdb_source.py` |
+| CrossDocked原holdout继承 | `data-preparation/cross9b-v1/three-d/expansion-v1/encode_candidates_v3.py` |
+| 核酸过滤、重复计数和holdout边界 | `data-preparation/dna-rna-qwen35-v1/final-audit-v1/README.md` |
+| 五模态组成及split计数实现 | `data-preparation/dna-rna-qwen35-v1/model-initialization-v1/build_mixture_catalog.py` |
+| 本次读取的catalog快照与发布校验 | `outputs/data-screening-review-20261016/` |
+
+以上历史说明中的运行中、待开训和资源状态均按原日期理解；当前工作状态不由本次文档审阅刷新。
+
+
+## 6. SFT 来源与模板
+
+> 本节补充日期：2026-10-16。统计来自既有数据审计、训练清单和准备回执；本次没有重新处理或扫描全部训练数据。原有DNA/RNA说明完整保留。
+
+### 6.1 范围、阶段与统计口径
+
+SFT由“BioMatrix七子集＋MegaScience”的通用底座、首次五模态SFT的核酸任务、GUE/BEACON续训及独立专项分支组成。后续回放和专项复用不是新增独立来源，不能把各阶段行数直接相加作为去重语料规模。
+
+| 阶段／用途 | 原始或保留样本 | 实际训练曝光／视图 | 输入＋答案 tokens | 参与loss的答案 tokens |
+|---|---:|---:|---:|---:|
+| 通用底座：BioMatrix七子集＋MegaScience | 原始24,845,272；去空输出后24,845,002 | 32,585,472（重采样并含92条历史对齐重复） | 7,381,646,841（首次9B实际复用口径） | 当前汇总未单列 |
+| 首次9B增加的DNA/RNA任务 | 清洗后训练1,012,419 | 重采样1,187,502 | 687,206,915 | 31,022,529 |
+| **首次9B SFT合计** | 上述两部分 | **33,772,974** | **8,068,853,756** | 不用核酸部分替代整体监督量 |
+| GUE/BEACON新增训练视图 | 4096长度视图1,361,494 | 1,361,494 | 372,512,782 | 141,827,721 |
+| 同轮旧五模态回放 | 从旧训练集合抽取 | 3,126,584 | 745,025,565 | 282,186,022（整轮减新增） |
+| **step11688续训合计** | 新增＋旧回放 | **4,488,078** | **1,117,538,347** | **424,013,743** |
+
+原始记录数、清洗后行数、任务视图、重采样曝光和唯一实体是不同计数。tokens随tokenizer、模板、截断和训练阶段变化；未有分项回执时不按样本比例估算。首次SFT与核酸续训两阶段共9,186,392,103输入＋答案tokens；第3节保留的“10B”是原概览口径，额外专项曝光另列，不据此替换原文数字。
+
+### 6.2 通用底座：来源、规模与路径
+
+三模态（分子、蛋白、文本）sft数据来源和模版可直接参考Huggingface https://huggingface.co/datasets/QizhiPei/BioMatrix-SFT
+
+BioMatrix固定revision：`846118569f08c0f58006d0a5f2956f62d651a5be`；MegaScience固定revision：`8df5586005374acba25aecc4f5469ce30fec605c`。以下以项目实际文件计数为准，不用上游数据卡的约数替代。
+
+本节路径别名（仅用于缩短表格）：
+
+- `S` = `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1`
+- `G` = `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1`
+- `E` = `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-adaptation-v1-frozen`
+- `N` = `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-dnarna-v1`
+- `C9` = `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control`
+
+| 数据子集 | 原始行数 | 去空输出后行数（划分／重采样前） | 任务范围 | 原始路径 | 处理后路径 |
+|---|---:|---:|---|---|---|
+| molecule_1d_smiles | 9,407,182 | 9,407,047 | SMILES性质、名称／描述互转、反应、编辑和优化 | `S/molecule_1d_smiles/train-*.parquet` | `E/train`、`E/validation`（混合编码） |
+| molecule_1d_selfies | 9,425,897 | 9,425,762 | 上述分子任务的SELFIES表示 | `S/molecule_1d_selfies/train-*.parquet` | `E/train`、`E/validation`（混合编码） |
+| molecule_3d | 390,928 | 390,928 | QM9无条件与六类性质条件3D生成 | `S/molecule_3d/train-*.parquet` | `E/train`、`E/validation`（混合编码） |
+| protein_1d | 3,009,742 | 3,009,742 | 功能／注释预测、知识问答、文本条件序列任务 | `S/protein_1d/train-*.parquet` | `E/train`、`E/validation`（混合编码） |
+| protein_3d | 1,272,911 | 1,272,911 | 结构问答、折叠、逆折叠、序列—结构联合任务 | `S/protein_3d/train-*.parquet` | `E/train`、`E/validation`（混合编码） |
+| interaction_1d | 67,369 | 67,369 | 分子—蛋白亲和力、蛋白—蛋白相互作用 | `S/interaction_1d/train-*.parquet` | `E/train`、`E/validation`（混合编码） |
+| interaction_3d | 18,013 | 18,013 | PDBbind v2020结构条件亲和力 | `S/interaction_3d/train-*.parquet` | `E/train`、`E/validation`（混合编码） |
+| MegaScience | 1,253,230 | 1,253,230 | 多学科科学问答 | `G/data/*.parquet` | `E/train`、`E/validation`（混合编码） |
+| **合计** | **24,845,272** | **24,845,002** | BioMatrix七子集23,592,042条，另加MegaScience | 上述路径 | 重采样训练32,585,472；验证12,551 |
+
+SMILES与SELFIES是平行表示，不等于两批互斥分子。通用底座在首次9B训练中复用已有Qwen3.5编码及权重，未再次重采样旧数据；最终9B混合索引为 `C9/sft-task-balanced-v2/task-balanced-shuffle.arrow`。1.7B早期编码另存于 `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/unified-sft-1p7b-v1-frozen`，不能与Qwen3.5编码互换。
+
+### 6.3 通用底座的实际子来源
+
+下表直接汇总已保存审计中的 `source` 字段，行数为去除空输出后、划分与重采样前的记录。它描述项目实际使用的内容，不将上游论文提到但未在此审计中独立出现的来源擅自补入。各子来源tokens未独立汇总，底座整体见6.1。
+
+#### 6.3.1 分子1D
+
+| source | SMILES行数 | SELFIES行数 | 主要用途 |
+|---|---:|---:|---|
+| `chebi_20` | 52,814 | 52,806 | 分子描述与文本条件生成 |
+| `uspto_50k` | 20,519 | 40,008 | 反应正向／逆向任务 |
+| `moleculeqa` | 49,993 | 49,993 | 分子问答 |
+| `knowmol` | 499,995 | 499,995 | 分子描述与文本条件任务 |
+| `tomg_bench_xlarge` | 1,200,000 | 1,199,258 | 分子编辑、约束／定制任务；细分以instruction为准 |
+| `guacamol` | 1,260,532 | 1,260,508 | 无条件分子生成 |
+| `molopt` | 1,181,830 | 1,181,830 | 分子优化 |
+| `moses` | 1,936,962 | 1,936,962 | 无条件分子生成 |
+| `smolinstruct` | 3,204,402 | 3,204,402 | 名称转换、性质、描述、反应等多任务 |
+
+#### 6.3.2 分子3D、蛋白与交互
+
+| 数据子集／source | 清洗后记录数 | 任务与来源说明 |
+|---|---:|---|
+| `interaction_1d/ppi_affinity` | 2,421 | 蛋白—蛋白亲和力 |
+| `interaction_1d/bindingdb` | 7,900 | BindingDB分子—蛋白亲和力 |
+| `interaction_1d/yeast` | 4,945 | Yeast蛋白相互作用 |
+| `interaction_1d/pdbbind` | 16,434 | PDBbind 1D表示亲和力 |
+| `interaction_1d/human` | 35,669 | Human蛋白相互作用 |
+| `interaction_3d/pdbbind_v2020` | 18,013 | PDBbind v2020结构条件亲和力 |
+| `molecule_3d/qm9_cond` | 293,094 | QM9六类性质条件3D生成 |
+| `molecule_3d/qm9_uncond` | 97,834 | QM9无条件3D生成 |
+| `protein_1d/opi` | 1,615,660 | Open Protein Instructions：序列理解与知识任务 |
+| `protein_1d/prodva_molinst_swissprotclap` | 712,248 | Molinst／SwissProtCLAP文本条件蛋白任务 |
+| `protein_1d/mol_instructions` | 289,901 | 功能、催化、GO等蛋白注释任务 |
+| `protein_1d/prodva_cameo` | 391,933 | CAMEO来源文本条件蛋白任务 |
+| `protein_3d/dplm` | 881,140 | DPLM来源序列／结构互转及联合任务 |
+| `protein_3d/pfud` | 391,771 | PFUD结构理解与问答 |
+
+这里的PFUD计数391,771是公开SFT子集中的记录数，不等于另一份原始PFUD train/valid/test清单的计数。
+
+#### 6.3.3 MegaScience
+
+| subject | 清洗后记录数 |
+|---|---:|
+| medicine | 81,638 |
+| math | 424,044 |
+| biology | 52,850 |
+| cs | 17,737 |
+| physics | 41,410 |
+| chemistry | 32,150 |
+| economics | 1,296 |
+| 空字段／未指定学科 | 602,105 |
+
+保留完整 `answer` 作为目标，不用 `reference_answer` 替换；空学科字段保持原样，不猜测分类。
+
+### 6.4 统一格式、监督范围与各模态模板
+
+BioMatrix源字段为 `instruction / input / output / history / source`；`history`是JSON字符串，先解析为历史对话。当前user由instruction和非空input拼接，assistant使用output。MegaScience将question映射到user、完整answer映射到assistant。
+
+```text
+源记录：
+ instruction: {任务说明，可已包含实体块}
+ input: {补充输入，可为空}
+ output: {目标回答}
+ history: {历史轮次JSON，可为空}
+ source: {原始子来源}
+
+逻辑对话：
+ {可选历史消息}
+ user: {instruction}{非空input}
+ assistant: {output}
+```
+
+Qwen3.5使用原生 `qwen3_5_nothink` 模板。历史、当前prompt和padding不计loss，只有最终回答参与监督。对话结束标记为 `<|im_end|>`（248046）；不要用CPT的 `<|endoftext|>`（248044）替换。实际角色头、换行和特殊标记由冻结模板生成，上图是字段关系示意。
+
+以下为模板示意，`{…}`是占位符；不表示每条原始记录都把实体放在input中，实际样例经常将它直接放在instruction。
+
+| 子集／任务方向 | user内容模板 | assistant目标模板 |
+|---|---|---|
+| 分子1D理解 | `{任务说明} <|mol_smi_start|>{SMILES}<|mol_smi_end|>`，或SELFIES对应块 | `{性质数值／类别／名称／描述／问答答案}` |
+| 分子1D生成与编辑 | `{描述／反应物／编辑条件}`，必要时含输入分子块 | `<|mol_smi_start|>{目标SMILES}<|mol_smi_end|>` 或SELFIES块 |
+| 分子3D生成 | `{QM9等来源分布说明＋可选性质条件}` | `<|mol_3d_start|>{joint SELFIES/VQ结构码}<|mol_3d_end|>` |
+| 蛋白1D理解 | `{任务说明} <|prot_aa_start|>{AA符号}<|prot_aa_end|>` | `{功能／GO／关键词／定位／其他答案}` |
+| 文本条件蛋白任务 | `{文本条件与任务说明}` | `<|prot_aa_start|>{AA符号}<|prot_aa_end|>` |
+| 蛋白折叠 | `{任务说明＋AA块}` | `<|prot_3d_start|>{结构码}<|prot_3d_end|>` |
+| 蛋白逆折叠 | `{任务说明＋结构块}` | `<|prot_aa_start|>{AA符号}<|prot_aa_end|>` |
+| 蛋白联合任务 | `{联合任务说明，约定输出顺序}` | `{AA块＋结构块，或约定的反向顺序}` |
+| PFUD结构问答 | `{结构输入＋问题＋可选历史}` | `{问答文本}` |
+| interaction_1d | `{分子块＋蛋白AA块，或两个蛋白AA块＋任务说明}` | `{亲和力数值或交互类别}` |
+| interaction_3d | `Ligand: {分子3D块} Protein: {蛋白AA／结构块} {任务说明}` | `{源记录的亲和力数值字符串}` |
+| MegaScience | `{question}` | `{完整answer}` |
+
+#### 真实样例节选
+
+以下复用已保存的源样例；`【展示截断】`仅为文档展示，不会写入训练数据。源标签照录，不在此重新推导数值。
+
+**interaction_1d** — 原文件 `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1/interaction_1d/train-00000-of-00001.parquet`，位置 `{"row_group": 0, "row": 0}`。
+
+```json
+{
+  "instruction": "Predict the binding affinity (pKd value) between the following two proteins. Return a numerical value.",
+  "input": "Protein A: <|prot_aa_start|><A F><A P><A T><A I><A P><A L><A S><A R><A L><A F><A D><A N><A A><A M><A L><A R><A A><A H><A R><A L><A H><A Q><A L><A A><A F><A D><A T><A Y><A Q><A E><A F><A E><A E><A A><A Y><A I><A P><A K><A E><A Q><A K><A Y><A S><A F><A L><A Q><A N><A P><A Q><A T><A S><A L><A C><A F><A【展示截断】",
+  "output": "-12.2937",
+  "history": "",
+  "source": "ppi_affinity"
+}
+```
+
+**interaction_3d** — 原文件 `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1/interaction_3d/train-00000-of-00001.parquet`，位置 `{"row_group": 0, "row": 0}`。
+
+```json
+{
+  "instruction": "Ligand：<|mol_3d_start|>[H 3][C 0][Branch1 -1][C -1][H 304][Branch2 -1][Ring1 -1][O -1][C 122][Branch1 -1][C -1][H 366][Branch1 -1][C -1][H 397][C 49][Branch1 -1][C -1][H 71][Branch1 -1][=Branch1 -1][C 35][=Branch1 -1][C -1][=O 66][O-1 222][N+1 168][Branch1 -1][C -1][H 15][Branch1 -1][C -1][H 50][H 1【展示截断】",
+  "input": "",
+  "output": "2.00",
+  "history": "",
+  "source": "pdbbind_v2020"
+}
+```
+
+**molecule_1d_selfies** — 原文件 `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1/molecule_1d_selfies/train-00000-of-00011.parquet`，位置 `{"row_group": 0, "row": 0}`。
+
+```json
+{
+  "instruction": "Generate a molecule that fulfills the requirement: The molecule is an epoxy(hydroxy)icosatrienoate that is the conjugate base of 11 hydroxy-(14R,15S)-epoxy-(5Z,8Z,12E)-icosatrienoic acid, obtained by deprotonation of the carboxy group; major species at pH 7.3. It is a conjugate base of an 11 hydroxy【展示截断】",
+  "input": "",
+  "output": "<|mol_sfi_start|>[C][C][C][C][C][C][O][C][Ring1][Ring1][C][=C][C][Branch1][C][O][C][C][=C][C][C][=C][C][C][C][C][=Branch1][C][=O][O-1]<|mol_sfi_end|>",
+  "history": "",
+  "source": "chebi_20"
+}
+```
+
+**molecule_1d_smiles** — 原文件 `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1/molecule_1d_smiles/train-00000-of-00007.parquet`，位置 `{"row_group": 0, "row": 0}`。
+
+```json
+{
+  "instruction": "I need a brief explanation of the molecule denoted in this SMILES notation. <|mol_smi_start|>CCCCCC1OC1C=CC(O)CC=CCC=CCCCC(=O)[O-]<|mol_smi_end|>",
+  "input": "",
+  "output": "The molecule is an epoxy(hydroxy)icosatrienoate that is the conjugate base of 11 hydroxy-(14R,15S)-epoxy-(5Z,8Z,12E)-icosatrienoic acid, obtained by deprotonation of the carboxy group; major species at pH 7.3. It is a conjugate base of an 11 hydroxy-(14R,15S)-epoxy-(5Z,8Z,12E)-icosatrienoic acid.",
+  "history": "",
+  "source": "chebi_20"
+}
+```
+
+**molecule_3d** — 原文件 `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1/molecule_3d/train-00000-of-00001.parquet`，位置 `{"row_group": 0, "row": 0}`。
+
+```json
+{
+  "instruction": "Generate a molecule 3D structure under QM9-2014 distribution with dipole moment (mu) = -1.4450.",
+  "input": "",
+  "output": "<|mol_3d_start|>[H 3][C 0][=Branch1 -1][P -1][=N 5][C 75][Branch1 -1][C -1][H 128][Branch1 -1][C -1][H 182][C 75][Branch1 -1][C -1][H 50][Branch1 -1][C -1][H 95][H 158][N 129][Branch1 -1][C -1][H 369][C 64][=Branch1 -1][C -1][=O 96][O 129][C 159][Branch1 -1][C -1][H 77][Branch1 -1][C -1][H 158][H 50【展示截断】",
+  "history": "",
+  "source": "qm9_cond"
+}
+```
+
+**protein_1d** — 原文件 `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1/protein_1d/train-00000-of-00015.parquet`，位置 `{"row_group": 0, "row": 0}`。
+
+```json
+{
+  "instruction": "Can you generate a list of UniProtKB keywords that describe the function of the protein sequence?\n<|prot_aa_start|><A M><A A><A R><A D><A D><A V><A I><A E><A V><A D><A G><A K><A V><A I><A E><A A><A L><A P><A N><A A><A T><A F><A K><A V><A E><A L><A D><A N><A K><A H><A V><A V><A L><A C><A R><A I><A S>【展示截断】",
+  "input": "",
+  "output": "Cytoplasm; Initiation factor; Protein biosynthesis; Reference proteome; RNA-binding; rRNA-binding",
+  "history": "",
+  "source": "opi"
+}
+```
+
+**protein_3d** — 原文件 `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1/protein_3d/train-00000-of-00011.parquet`，位置 `{"row_group": 0, "row": 0}`。
+
+```json
+{
+  "instruction": "Design a protein by jointly generating its amino acid sequence and 3D structure. Output the sequence first, then the structure (sequence and structure in that order).",
+  "input": "",
+  "output": "<|prot_aa_start|><A V><A E><A N><A E><A K><A S><A W><A E><A K><A Y><A F><A A><A E><A Y><A K><A V><A E><A G><A C><A F><A L><A F><A N><A N><A S><A Q><A G><A T><A F><A K><A V><A Y><A N><A L><A E><A R><A S><A Q><A Q><A R><A F><A L><A P><A A><A S><A T><A F><A I><A F><A N><A S><A L><A V><A G><A L><A E><A 【展示截断】",
+  "history": "",
+  "source": "dplm"
+}
+```
+
+### 6.5 DNA／RNA：首次加入与后续benchmark补充
+
+DNA，RNA数据来源：
+
+第一批为首次五模态 SFT 使用的数据。Tokens 统计采用**清洗后、任务再平衡前的训练集**，包含完整输入和答案；受监督 tokens 仅计算参与 loss 的答案。
+
+第一批统一使用专用 DNA/RNA token 表示、非思考对话模板，仅监督答案。最长 4096 tokens，超长样本明确排除，不截断。任务再平衡后，实际进入首次 9B SFT 的 DNA/RNA 部分为 **687,206,915 输入＋答案 tokens／31,022,529 受监督 tokens**。
+
+第二批为 **step11688 续训新增的 GUE／BEACON**。以下 tokens 对应实际采用的 4096 长度视图，未包含旧数据回放。
+
+step11688 续训另外加入 **3,126,584 条旧数据回放／745,025,565 tokens**，与新增数据按输入＋答案 tokens 约 **2∶1** 混合。最终训练共 **4,488,078 条／1,117,538,347 tokens／424,013,743 受监督 tokens**。
+
+#### 6.5.1 首批核酸任务明细
+
+| 任务族 | 来源 | 原始train任务行 | 清洗后训练视图 | 清洗后输入＋答案tokens | 首次9B重采样曝光 |
+|---|---|---:|---:|---:|---:|
+| D01 | Nucleotide Transformer revised：18项分类 | 443,918 | 437,162 | 347,767,140 | 587,200 |
+| D03 | DeepSTARR：developmental／housekeeping | 804,592 | 402,292 | 125,314,975 | 402,292 |
+| D04 | MPRA Saturation Mutagenesis＋GRCh38窗口 | 30,374 | 30,374 | 33,069,293 | 36,219 |
+| R01 | multimolecule/bprna：二级结构 | 81,854 | 56,672 | 30,031,752 | 56,672 |
+| R02 | BEACON mean-ribosome-loading：MRL | 76,319 | 76,319 | 8,760,590 | 76,319 |
+| R03 | OpenVaccine：5个测量通道 | 1,920 | 9,600 | 5,936,196 | 28,800 |
+
+以上token列为再平衡前；合计550,879,946输入＋答案tokens、21,735,379监督tokens。R03原始1,920条产生五通道9,600个任务视图；D03同一序列有两种活性任务，不能当作互斥实体。原始D01等采用已有train/val/test视图，清洗排除精确重叠、重复实体及不合格序列；不宣称统一近同源隔离。
+
+原始任务版本路径及发布来源以 `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/sft-dnarna-v4/data-acceptance.json` 对应清单为准；编码路径为 `N/{task}/train` 和 `N/{task}/val`。D04本节仅引用既有统计，不重新访问受限原始数据。
+
+#### 6.5.2 GUE／BEACON续训的实际视图
+
+| 来源套件 | 实际训练视图数 | 输入＋答案tokens | 监督tokens | 处理后路径 |
+|---|---:|---:|---:|---|
+| GUE | 542,127 | 115,458,261 | 1,626,381 | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/gue-beacon-sft-v1/train/GUE/…/train.jsonl` |
+| BEACON | 819,367 | 257,054,521 | 140,201,340 | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/gue-beacon-sft-v1/train/BEACON/…/train.jsonl` |
+
+这批使用明文核苷酸字符串与任务JSON答案，而非首批的专用碱基tokens。编码产物在 `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/gue-beacon-continuation-encode-v1`，新旧混合采样清单在 `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/gue-beacon-continuation-data-v1`。训练范围以实际视图清单为准，后续评测排除CMP/DMP不意味着训练视图自动同步删除。
+
+### 6.6 清洗、采样与训练／验证划分
+
+1. **通用底座清洗**：24,845,272条源记录中移除270条空输出，保留24,845,002条；不以数据库名称去重不同任务视图。
+2. **内部验证**：采用确定性哈希约0.1%、每组最多64条的内部划分，底座验证12,551条。相同输入／历史控制划分，自由文本用完整样本；不因此声称实体、近同源或benchmark污染全部隔离。
+3. **任务再平衡**：按来源与任务组使用 `max(1,min(3,sqrt(50000/n)))`。底座形成32,585,472条训练曝光，含92条历史batch对齐重复。常见instruction归组，自由问题按来源汇总；组数不等于独立科学任务数。
+4. **首次9B混合**：保留底座已有权重，不二次重采样；首批核酸从1,012,419训练视图重采样至1,187,502曝光。其权重的n采用已验收train＋validation计数，但只从train采样。最终训练33,772,974，验证123,163＝12,551＋110,612。
+5. **续训回放**：新GUE/BEACON与旧五模态按有效输入＋答案tokens约1∶2；不能把回放数据当作新增来源。test不进入此次采样和提示选择。
+6. **长度与packing**：旧1.7B和最初2B底座编码沿用2048截断／答案优先规则；首次9B的4096 packing不会恢复已在旧编码阶段截去的内容。首批核酸4096超长排除、不截断；后续GUE/BEACON采用明确的4096训练视图。专项分支的长度规则见各自清单。
+
+### 6.7 后续专项SFT数据：复用与新增分别登记
+
+下表为独立专项分支，不反向计入step87951或step11688的原训练数据。多轮训练、全参／LoRA及初始化实验复用同一数据时，只增加曝光，不新增唯一来源。偏好训练的chosen/rejected数据也不与普通SFT行数混算。
+
+| 专项来源／版本 | 原始规模 | 实际专项训练行／视图 | 监督tokens（一轮） | 来源／采样说明与处理路径 |
+|---|---:|---:|---:|---|
+| QM9原有3D子集复用 | 390,928公开记录 | 390,543 | 16,152,831 | 原数据的训练划分；不是新QM9采集。`C9/sft-molecule3d-full-5ep-input-init-v1/data` |
+| QM40新增 | 162,954源记录；162,676结构编码通过 | 1,138,732＝162,676×7 | 119,314,909 | 每结构无条件＋六种性质条件视图；全部接受记录进入train。`/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/qm40-sft-v1/final-v2` |
+| Alchemy新增（修正后训练版） | 202,579源记录；179,410结构编码通过 | 初交付1,255,870；训练采用1,255,856 | 64,241,604 | 原交付基础上剔除2个与QM9重叠结构的14条视图。原交付在 `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/alchemy-sft-v1/final-v1`；实际采用下行修正版 |
+| **QM9＋QM40＋Alchemy修正版** | 初合并2,785,145条 | **2,785,131** | **199,709,344** | 输入＋答案297,714,963 tokens；无截断。`C9/sft-qm9-qm40-alchemy-full-3ep-v1/data/qm9-qm40-alchemy-train.parquet` 与同目录Arrow／索引 |
+| PDBbind v2020专项复用 | 18,013公开SFT记录 | 18,013／轮 | 90,453 | 与interaction_3d同源；5轮方案，不算新增独立记录。`C9/sft-pdbbind2020-node7-gpu8-v1` 的run-plan及数据准备记录 |
+
+QM40与Alchemy均使用无条件及mu、alpha、Cv、homo、lumo、gap七种任务视图；性质沿用已冻结的单位变换与归一化，不能把条件值直接解释为未经变换的物理量。Alchemy保留源重原子坐标，氢坐标是经授权重建，并非源DFT氢坐标。对应专项的模型效果应独立报告。
+
+合并修正版的三轮计划监督曝光为599,128,032 tokens；这是配方计数，不据此声明所有计划更新均已完成。437,519个canonical nonstereo SMILES是该版已保存的唯一性统计，不等于严格立体身份数或构象数。
+
+PDBbind专项保留最长10,786 tokens，不截断；这与通用底座2048编码不同。现有训练行缺少完整PDB ID／年份元数据，严格时间隔离未验证，父模型可能已见这些记录。测试363条中359条可用是评测覆盖率，不计入训练行数。
+
+### 6.8 本节统计依据与后续更新
+
+| 依据 | 记录内容 | 位置 |
+|---|---|---|
+| 通用底座审计 | 去空输出后每source／subject计数、截断与分组说明 | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/sft-adaptation-v1/mixture-audit.json`；本次采用项目保存的同名审计副本 |
+| 首次9B数据验收 | 旧／新曝光、tokens、权重和验证规模 | `C9/sft-task-balanced-v2/data-acceptance.json` |
+| 首批核酸验收 | 各任务清洗、序列有效性和训练／验证统计 | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/sft-dnarna-v4/data-acceptance.json` |
+| 新核酸准备与混合清单 | GUE／BEACON视图、回放和实际编码 | `C9/gue-beacon-continuation-data-v1`、`C9/gue-beacon-continuation-encode-v1` |
+| 三来源专项最终训练清单 | 14条排除、最终来源计数及token量 | `C9/sft-qm9-qm40-alchemy-full-3ep-v1/data/data-report.json`、`acceptance.json` |
+| PDBbind专项计划 | 18,013行、监督量、长度和划分限制 | `C9/sft-pdbbind2020-node7-gpu8-v1/run-plan.json` |
+
+以后新增SFT来源时，继续在本节登记“源版本／原始行数／清洗后视图／重采样曝光／input＋answer tokens／监督tokens／划分／路径／使用阶段”。没有现成计数时注明缺项，不以原始数据量冒充实际训练量。已保存的原始记录保留，不用未核实数字替代可追溯清单。

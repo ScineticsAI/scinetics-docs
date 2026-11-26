@@ -1,0 +1,10 @@
+{
+ "n": 3000,
+ "seed": 908511,
+ "population": 1884016434,
+ "mismatches": 0,
+ "bytes": 881877,
+ "seconds": 631.2424139976501,
+ "via": "ops/l1_v3/reader.py read_record, two replays each",
+ "bad_examples": []
+}

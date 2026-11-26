@@ -1,0 +1,56 @@
+{
+ "events": {
+  "nucleotide:HIT_EXACT": 814,
+  "nucleotide:HIT_NEIGHBOR": 1798,
+  "parent_pdb:HIT_EXACT": 1665,
+  "pdb_id_own:HIT_EXACT": 1665,
+  "text13:HIT_EXACT": 57,
+  "text13:HIT_NEIGHBOR": 122
+ },
+ "items_by_channel": {
+  "nucleotide": 814,
+  "parent_pdb": 1665,
+  "pdb_id_own": 1665,
+  "seq:A_beacon_gue": 814,
+  "seq:B_proteingym_prot_line": 7306,
+  "seq:PG_proteingym_norm": 7789,
+  "text13": 57
+ },
+ "hit_items": 10296,
+ "hit_items_by_split": {
+  "train": 10177,
+  "dev": 64,
+  "test": 55
+ },
+ "all_items": 259346,
+ "seq_summary": {
+  "entity_sequences": 604476,
+  "protein": 556323,
+  "nucleic_or_other": 48153,
+  "registries": {
+   "A_beacon_gue": {
+    "registry_size": 151224,
+    "hits": 876,
+    "positive_control_ok": true
+   },
+   "DS_deepstarr_valtest": {
+    "registry_size": 81756,
+    "hits": 0,
+    "positive_control_ok": true
+   },
+   "PG_proteingym_norm": {
+    "registry_size": 42131278,
+    "hits": 11295,
+    "positive_control_ok": true
+   },
+   "B_proteingym_prot_line": {
+    "registry_size": 26813772,
+    "hits": 10648,
+    "positive_control_ok": true
+   }
+  },
+  "hit_entities": 22819,
+  "hit_items": 8587,
+  "seconds": 32.7
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "check": "pmc",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 7919,
+ "n_target": 600,
+ "unit_ok": 600,
+ "digest_equal": 600,
+ "n": 600,
+ "first_problems": []
+}

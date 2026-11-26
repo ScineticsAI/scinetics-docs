@@ -1,0 +1,31 @@
+{
+  "name": "rfam-silva-explicit-accession-candidates",
+  "kind": "cpu",
+  "authorized_nodes": [
+    "node-16"
+  ],
+  "inputs": [
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/nucleic-native-v2/rfam_regions.receipt.json",
+      "sha256": "4c0f03d72f6e7eed77a75a6ba0c01e0f85520f2ede098df50c7db0a80a051f26"
+    }
+  ],
+  "gpus_per_worker": 0,
+  "min_cpu_cores": 2,
+  "max_cpu_cores": 4,
+  "memory_gib": 8,
+  "output_mount": "/nas/nas1",
+  "output_reserve_gib": 3000,
+  "estimated_output_gib": 0.5,
+  "workers": 1,
+  "shardable": false,
+  "cwd": "/nas/nas8/users/wzc/docs",
+  "argv": [
+    "/usr/bin/python3",
+    "/nas/nas8/users/wzc/docs/experiments/20261024-nucleic-source-validation/rfam_silva_candidates.py",
+    "--out",
+    "/nas/nas1/shared/wzc-nucleic-source-validation-20261024/rfam-silva-full-a1"
+  ],
+  "max_runtime_seconds": 36000
+}

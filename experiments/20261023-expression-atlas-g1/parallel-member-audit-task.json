@@ -1,0 +1,17 @@
+{
+  "name":"expression-atlas-native-id-three-gzip-member-audit",
+  "kind":"cpu","authorized_nodes":["node-16"],
+  "inputs":[
+    {"storage_domain":"h100-nas","path":"/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-v1/native-ids.jsonl.gz"},
+    {"storage_domain":"h100-nas","path":"/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-00/native-ids.jsonl.gz"},
+    {"storage_domain":"h100-nas","path":"/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-01/native-ids.jsonl.gz"},
+    {"storage_domain":"h100-nas","path":"/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-final-v1/summary.json"},
+    {"storage_domain":"h100-nas","path":"/nas/nas1/shared/wzc-expression-atlas-g1-audit-20261023/audit_three_members.py","sha256":"4d930fed424fa93ede7fe46bda31123f5adee5b1d78a41aa4f0281c370c15b40"}
+  ],
+  "gpus_per_worker":0,"min_cpu_cores":3,"max_cpu_cores":3,"memory_gib":8,
+  "output_mount":"/nas/nas1","output_reserve_gib":100,"estimated_output_gib":1,
+  "workers":1,"shardable":false,
+  "cwd":"/nas/nas1/shared/wzc-expression-atlas-g1-audit-20261023",
+  "argv":["/nas/nas8/users/wzc/envs/scinetics-data/bin/python","/nas/nas1/shared/wzc-expression-atlas-g1-audit-20261023/audit_three_members.py"],
+  "max_runtime_seconds":7200
+}

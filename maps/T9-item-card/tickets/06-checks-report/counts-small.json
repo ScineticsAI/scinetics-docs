@@ -1,0 +1,24 @@
+{
+ "check": "counts",
+ "line": "small",
+ "how": "generic hook: item tables + catalog bytes",
+ "ledger_revision": "coverage-v2.parquet",
+ "item_rows": 398296,
+ "body_bytes": 129995178,
+ "extra_column_sums": {},
+ "item_table_bytes": 36417343,
+ "split": {
+  "train": 394347,
+  "dev": 1942,
+  "test": 2007
+ },
+ "l1_v3_bytes_of_datasets": 1033774001,
+ "tokens_in_table": {
+  "sum": 0,
+  "n_items": 0,
+  "of": 398296,
+  "label": "counted if n_items == item_rows, otherwise a sample; the builder's tokenizer, not the L4-bound one"
+ },
+ "verdict": "INFO",
+ "note": "items are counted from the item tables as written (patch/hold rows are not subtracted; line-specific)"
+}

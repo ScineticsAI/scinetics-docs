@@ -1,0 +1,108 @@
+{
+ "members_dirs": [
+  "3c8147d143b7dbd9b928",
+  "911cc6c769ed49c20c64",
+  "b73b8ea8334826ef4518",
+  "d51ed0e10d5d7f8da9ce",
+  "d51ed0e10d5d7f8da9ce.building.quarantined-20261102",
+  "fc016778fe1725130505"
+ ],
+ "d21_rows": [
+  20874485,
+  20874485,
+  20874485
+ ],
+ "fs_rows": [
+  588318,
+  588318,
+  588318
+ ],
+ "af_id_shapes": [
+  [
+   true,
+   20874485
+  ]
+ ],
+ "distinct_ids_union": 21358710,
+ "items": [
+  150006383,
+  150006383
+ ],
+ "how": {
+  "ambiguous": 2,
+  "not_item": 15660661,
+  "secondary": 13202,
+  "primary": 5684845
+ },
+ "items_with_facet_before_hold": 5688164,
+ "items_with_facet_not_nosec": 5686394,
+ "items_with_more_than_one_af_id(folded, only min id printed)": 8756,
+ "seg_rows": [
+  5686394,
+  5686394,
+  5686394
+ ],
+ "seg_base_split_ok": 5686394,
+ "seg_sha_ok": 5686394,
+ "seg_on_nosec_items": 0,
+ "seg_line1_matches_my_anchoring": 5686394,
+ "seg_flags_match(single-id items)": 5677644,
+ "seg_single_id_items": 5677644,
+ "seg_split": {
+  "train": 5630307,
+  "dev": 27995,
+  "test": 28092
+ },
+ "seg_bytes": [
+  1551550755,
+  291
+ ],
+ "seg_license_ev": [
+  [
+   "proteina-index",
+   4,
+   5686394
+  ]
+ ],
+ "secret_hits": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "not_item_shape": [
+  [
+   "6-char",
+   1564350
+  ],
+  [
+   "10-char",
+   14008207
+  ],
+  [
+   "swissprot-like OPQ",
+   88104
+  ]
+ ],
+ "item_shape_for_comparison_of_primary": [
+  [
+   "6-char",
+   1025646
+  ],
+  [
+   "10-char",
+   4659199
+  ]
+ ],
+ "sample_not_item_found_in_L1_uniprot_keys": {
+  "n": 219,
+  "found": 0,
+  "namespace": "uniprot"
+ },
+ "control_primary_found_in_L1_keys": {
+  "n": 27,
+  "found": 27
+ },
+ "sample_not_item_found_as_uniparc_or_uniref": null,
+ "seconds": 496.2
+}

@@ -1,0 +1,21 @@
+{
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+ "reader_ops": null,
+ "reader_module": "/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py",
+ "reader_sha256": "67f523f79ce42f776b079a4114cddefb7ca330c56842328a824300d559942b35",
+ "reader_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+ "seed": 910001,
+ "workers": 6,
+ "threads": "none: one process per worker, pyarrow cpu/io threads = 1",
+ "items": 3000,
+ "failed": 0,
+ "seconds": 60.4,
+ "gene_builder_replay": null,
+ "by_group": {
+  "zinc|zinc20-2d": {
+   "n": 3000,
+   "failed": 0,
+   "errors": {}
+  }
+ }
+}

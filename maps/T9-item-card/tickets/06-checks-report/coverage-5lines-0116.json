@@ -1,0 +1,1925 @@
+{
+ "check": "coverage",
+ "lines": {
+  "A": {
+   "verdict": "PASS",
+   "ledger_revision": "coverage-final-r4",
+   "ledger_written_utc": "2026-11-11T22:52:13Z",
+   "older_revisions": [
+    "coverage-final",
+    "coverage-final-r2",
+    "coverage-final-r3"
+   ],
+   "ledger_files": 9435,
+   "ledger_runs": 9652014,
+   "ledger_total": 682016749,
+   "catalog_total": 682016749,
+   "catalog": "L1 catalog l1-20261101 (v2 catalog the builder read), sum of `records` of the 11 A groups",
+   "per_unit_check": null,
+   "difference": 0,
+   "referenced": 622790858,
+   "referenced_pct": 91.3161,
+   "structure": {
+    "runs": 9652014,
+    "gaps": 0,
+    "overlaps": 0,
+    "bad_start": 0,
+    "neg": 0
+   },
+   "per_dataset": {
+    "pubmed": {
+     "ledger_records": 90762832,
+     "catalog_records": 90762832,
+     "difference": 0,
+     "referenced": 39669328,
+     "excluded": {
+      "alias_of_canonical": 45381416,
+      "lt_64_chars": 5672290,
+      "empty_text": 39697,
+      "isolation_hold": 101
+     },
+     "item_rows_in_ledger": 39669328,
+     "referenced_with_reason_tag": {}
+    },
+    "biorxiv-abstracts-api-partial": {
+     "ledger_records": 480700,
+     "catalog_records": 480700,
+     "difference": 0,
+     "referenced": 242269,
+     "excluded": {
+      "license_hold": 238428,
+      "lt_64_chars": 2,
+      "isolation_hold": 1
+     },
+     "item_rows_in_ledger": 242269,
+     "referenced_with_reason_tag": {}
+    },
+    "biorxiv-europe-pmc": {
+     "ledger_records": 349422,
+     "catalog_records": 349422,
+     "difference": 0,
+     "referenced": 349023,
+     "excluded": {
+      "empty_text": 351,
+      "lt_64_chars": 47,
+      "isolation_hold": 1
+     },
+     "item_rows_in_ledger": 349023,
+     "referenced_with_reason_tag": {}
+    },
+    "pes2o-v3": {
+     "ledger_records": 45200821,
+     "catalog_records": 45200821,
+     "difference": 0,
+     "referenced": 43108133,
+     "excluded": {
+      "license_hold": 2091419,
+      "isolation_hold": 1269
+     },
+     "item_rows_in_ledger": 43108133,
+     "referenced_with_reason_tag": {}
+    },
+    "pmc-common-pile": {
+     "ledger_records": 8137734,
+     "catalog_records": 8137734,
+     "difference": 0,
+     "referenced": 3972353,
+     "excluded": {
+      "alias_of_canonical": 4068867,
+      "empty_text": 16692,
+      "isolation_hold": 37,
+      "license_hold": 1181,
+      "lt_64_chars": 78604
+     },
+     "item_rows_in_ledger": 3972353,
+     "referenced_with_reason_tag": {}
+    },
+    "finefineweb": {
+     "ledger_records": 521777947,
+     "catalog_records": 521777947,
+     "difference": 0,
+     "referenced": 521718373,
+     "excluded": {
+      "isolation_hold": 59574
+     },
+     "item_rows_in_ledger": 521718373,
+     "referenced_with_reason_tag": {}
+    },
+    "fineweb-edu-sample-10bt": {
+     "ledger_records": 9672101,
+     "catalog_records": 9672101,
+     "difference": 0,
+     "referenced": 9671464,
+     "excluded": {
+      "isolation_hold": 637
+     },
+     "item_rows_in_ledger": 9671464,
+     "referenced_with_reason_tag": {}
+    },
+    "moltextnet": {
+     "ledger_records": 2474584,
+     "catalog_records": 2474584,
+     "difference": 0,
+     "referenced": 2471223,
+     "excluded": {
+      "isolation_hold": 3361
+     },
+     "item_rows_in_ledger": 2471223,
+     "referenced_with_reason_tag": {}
+    },
+    "source-ccf889fe6089": {
+     "ledger_records": 1253230,
+     "catalog_records": 1253230,
+     "difference": 0,
+     "referenced": 0,
+     "excluded": {
+      "license_hold": 1253147,
+      "isolation_hold": 82,
+      "lt_64_chars": 1
+     },
+     "item_rows_in_ledger": 0,
+     "referenced_with_reason_tag": {}
+    },
+    "uspto-rxn-interleaved": {
+     "ledger_records": 1588709,
+     "catalog_records": 1588709,
+     "difference": 0,
+     "referenced": 1588692,
+     "excluded": {
+      "isolation_hold": 7,
+      "lt_64_chars": 10
+     },
+     "item_rows_in_ledger": 1588692,
+     "referenced_with_reason_tag": {}
+    },
+    "pmc-oa-xml-txt-partial": {
+     "ledger_records": 318669,
+     "catalog_records": 318669,
+     "difference": 0,
+     "referenced": 0,
+     "excluded": {
+      "out_of_recipe": 318669
+     },
+     "item_rows_in_ledger": 0,
+     "referenced_with_reason_tag": {}
+    }
+   },
+   "excluded_by_reason": {
+    "alias_of_canonical": 49450283,
+    "empty_text": 56740,
+    "isolation_hold": 65070,
+    "license_hold": 3584175,
+    "lt_64_chars": 5750954,
+    "out_of_recipe": 318669
+   }
+  },
+  "protein": {
+   "verdict": "PASS",
+   "ledger_revision": "coverage-final",
+   "ledger_written_utc": "2026-11-11T18:04:05Z",
+   "older_revisions": [],
+   "ledger_files": 1,
+   "ledger_runs": 91142,
+   "ledger_total": 150006383,
+   "catalog_total": 150006383,
+   "catalog": "L1 v3 unit catalog /nas/nas3/users/wzc/datasets/_catalog/l1-v3/units.parquet, sum of `records` of the line's datasets",
+   "per_unit_check": null,
+   "difference": 0,
+   "referenced": 150006383,
+   "referenced_pct": 100.0,
+   "structure": {
+    "runs": 91142,
+    "gaps": 0,
+    "overlaps": 0,
+    "bad_start": 0,
+    "neg": 0
+   },
+   "per_dataset": {
+    "uniprot-swiss-prot": {
+     "ledger_records": 575748,
+     "catalog_records": 575748,
+     "difference": 0,
+     "referenced": 575748,
+     "excluded": {},
+     "item_rows_in_ledger": 0,
+     "referenced_with_reason_tag": {
+      "seq_withheld": 4662
+     }
+    },
+    "uniprot-trembl": {
+     "ledger_records": 149430635,
+     "catalog_records": 149430635,
+     "difference": 0,
+     "referenced": 149430635,
+     "excluded": {},
+     "item_rows_in_ledger": 0,
+     "referenced_with_reason_tag": {
+      "seq_withheld": 38874
+     }
+    }
+   },
+   "excluded_by_reason": {}
+  },
+  "compound": {
+   "verdict": "PASS",
+   "ledger_revision": "coverage-final.parquet",
+   "ledger_written_utc": "2026-11-11T19:49:04Z",
+   "older_revisions": [],
+   "ledger_files": 1,
+   "ledger_runs": 51401,
+   "ledger_total": 125234916,
+   "catalog_total": 125234916,
+   "catalog": "L1 v3 unit catalog /nas/nas3/users/wzc/datasets/_catalog/l1-v3/units.parquet, sum of `records` of the line's datasets",
+   "per_unit_check": null,
+   "difference": 0,
+   "referenced": 124637872,
+   "referenced_pct": 99.5233,
+   "structure": {
+    "runs": 51401,
+    "gaps": 0,
+    "overlaps": 0,
+    "bad_start": 0,
+    "neg": 0
+   },
+   "per_dataset": {
+    "pubchem-2d-sdf": {
+     "ledger_records": 125234916,
+     "catalog_records": 125234916,
+     "difference": 0,
+     "referenced": 124637872,
+     "excluded": {
+      "core_withheld": 26331,
+      "missing_core": 3,
+      "dup_cid": 570710
+     },
+     "item_rows_in_ledger": 124637872,
+     "referenced_with_reason_tag": {}
+    }
+   },
+   "excluded_by_reason": {
+    "core_withheld": 26331,
+    "dup_cid": 570710,
+    "missing_core": 3
+   }
+  },
+  "gene_rna": {
+   "verdict": "PASS",
+   "ledger_revision": "coverage-final-r2",
+   "ledger_written_utc": "2026-11-11T23:00:56Z",
+   "older_revisions": [
+    "coverage-final"
+   ],
+   "ledger_files": 1,
+   "ledger_runs": 1498862,
+   "ledger_total": 86571640,
+   "catalog_total": 86571640,
+   "catalog": "v2 catalog l1-20261101 nas4-supplemental.parquet, `records` summed over exactly the 54 unit keys the ledger names (scope of the line vs the inventory is checked in the global split)",
+   "per_unit_check": {
+    "ledger_units": 54,
+    "units_not_in_catalog": 0,
+    "units_with_record_mismatch": 0
+   },
+   "difference": 0,
+   "referenced": 57071356,
+   "referenced_pct": 65.9238,
+   "structure": {
+    "runs": 1498862,
+    "gaps": 0,
+    "overlaps": 0,
+    "bad_start": 0,
+    "neg": 0
+   },
+   "per_dataset": {
+    "nas4-supplemental": {
+     "ledger_records": 86571640,
+     "catalog_records": 86571640,
+     "difference": 0,
+     "referenced": 57071356,
+     "excluded": {
+      "alias_of_canonical": 14838048,
+      "out_of_recipe": 10793523,
+      "no_anchor": 2885141,
+      "facet_truncated": 945512,
+      "core_withheld:isolation_hold": 8462,
+      "core_withheld:license_hold": 29598
+     },
+     "item_rows_in_ledger": 57071356,
+     "referenced_with_reason_tag": {}
+    }
+   },
+   "excluded_by_reason": {
+    "alias_of_canonical": 14838048,
+    "core_withheld:isolation_hold": 8462,
+    "core_withheld:license_hold": 29598,
+    "facet_truncated": 945512,
+    "no_anchor": 2885141,
+    "out_of_recipe": 10793523
+   }
+  },
+  "struct": {
+   "verdict": "PASS",
+   "ledger_revision": "coverage-final-r2",
+   "ledger_written_utc": "2026-11-11T22:07:39Z",
+   "older_revisions": [
+    "coverage-final"
+   ],
+   "ledger_files": 1,
+   "ledger_runs": 29068,
+   "ledger_total": 268332,
+   "catalog_total": 268332,
+   "catalog": "L1 v3 unit catalog /nas/nas3/users/wzc/datasets/_catalog/l1-v3/units.parquet, sum of `records` of the line's datasets",
+   "per_unit_check": null,
+   "difference": 0,
+   "referenced": 266662,
+   "referenced_pct": 99.3776,
+   "structure": {
+    "runs": 29068,
+    "gaps": 0,
+    "overlaps": 0,
+    "bad_start": 0,
+    "neg": 0
+   },
+   "per_dataset": {
+    "wwpdb-mmcif": {
+     "ledger_records": 268332,
+     "catalog_records": 268332,
+     "difference": 0,
+     "referenced": 266662,
+     "excluded": {
+      "isolation_hold": 1665,
+      "missing_core": 5
+     },
+     "item_rows_in_ledger": 257681,
+     "referenced_with_reason_tag": {
+      "403a1f55fe1d9bb983370915e215aed90971ea30565f09dec6bf4f058d20917e:v2:000000000000": 187,
+      "4f48fcb2688af039ab46bfdefce7a2975bae0995edfe7b9a2c445b814faec7c3:v2:000000000000": 258,
+      "dd12bb483efa43d2903cc58bac49ed9e36a90b4857e8a906967a84d562be56a9:v2:000000000000": 195,
+      "6751a7f567bd99c869317160d5a40b616f74e7320f01a54511416c3ba89b34e0:v2:000000000000": 466,
+      "6fb577ae13a6bf8535372c44476aa8c3c3aba73e719d05aa42844379adf5a94e:v2:000000000000": 161,
+      "882a5b42b63608e22788c7905bd3bac53ecf19c35be1ccbef2372eafe0fb7952:v2:000000000000": 297,
+      "1bb67ac9dd14112118ca4a406bfd6f4f771829dbca83bcf8b5b2531523b38923:v2:000000000000": 165,
+      "00fc0bbefd9f900fa4039c5d047d3db22697f3f7023105d41356a5f353450f64:v2:000000000000": 484,
+      "6479c9dcdd4b803f406b31ad847adf80a8a13c29081f622c1869e9b3890ee31d:v2:000000000000": 305,
+      "4594a2a18e9143cdeb7bd71334b840412ece06818284d02231f52cf0033cd0f2:v2:000000000000": 148,
+      "c8f58b7c7b6fe236c7d56339f89633d54befdf8cfbb07105068202050bc26c77:v2:000000000000": 475,
+      "2330014a2d9be16441547c9dd913131e22e89764277d35d392699627f86e833f:v2:000000000000": 386,
+      "5c0c63355fb8fde568f9a32bbe785e34b5b80a35e4ac171b52228c8ad88a24bf:v2:000000000000": 552,
+      "6518492b1990d9a824176bf2ded19dae86ecef437c1062b94d5d9490f516854b:v2:000000000000": 199,
+      "ed5332fb1e0d319be69e18d84e1a75ae4d35a71358a11a51b19f481c069cf451:v2:000000000000": 156,
+      "28e7d52a5dd6a2d046f14eea1f265230c1bd0082848403de917298ac13e8940d:v2:000000000000": 201,
+      "3452500bd127288813c2530b470304e5de96e7af3d41f35e2cfe6b3fc8ae1569:v2:000000000000": 155,
+      "f46d4d414a782c2bef1a74c7286fecb4d8a40ffe3104f350b2c37e94e9cc4731:v2:000000000000": 133,
+      "db9013a2dbe5623b7c5dd65cee6739d42886a705d82278e8787d182fe29d12c6:v2:000000000000": 161,
+      "415e670a560edd270da57d80385eb638df838dcda41a6e3d2da0c5898713edd5:v2:000000000000": 176,
+      "673d200d72be1514188ca80a64c3241f0048920ab7972f6af33c2620e842d246:v2:000000000000": 250,
+      "64cf69512fd854bd5e7871b200b0f5ec98d0862373009f25daad65766bc80ebc:v2:000000000000": 177,
+      "bbb37d3dbed1451db03fa221f43bf39d55e902a570fb2c31c177875a2fc56a38:v2:000000000000": 250,
+      "7c7aaf0f736ad3c3909cf99dab51f7426e5703d3800ea30c92577ae4004dc393:v2:000000000000": 154,
+      "1fa8bfce72779fd66b526eddffffdb4f067f0a9c2c94fd0fce019e31f2d9172b:v2:000000000000": 417,
+      "4fe7ad9d24db54afdea08537ad36c61f7d1e1501b46797a1a74f80eb7e3f174c:v2:000000000000": 472,
+      "aab411ba95115849f379bb94f2aec0be9a6cc8fbb03a2c12216527170f56a0a7:v2:000000000000": 162,
+      "9154efe36b714ea9f44173292beb1148aa76a16694d2ba8303dd2be44c6548e0:v2:000000000000": 155,
+      "b963da2de678cf720f8abdaa18f8699b669a24a50b3e51a4b565e66bd4b39661:v2:000000000000": 167,
+      "088ea3dd3f4d88706f6ce6a416464fadf4994c74e4092832fa8656564a65fd68:v2:000000000000": 154,
+      "a7ef6ee669c61e71b5551bb445effa9616e9dd707d04af4192fe3061e1b00cc9:v2:000000000000": 1363
+     }
+    }
+   },
+   "excluded_by_reason": {
+    "isolation_hold": 1665,
+    "missing_core": 5
+   }
+  }
+ },
+ "v2_catalog_rows_outside_or_inside_ledger": {
+  "uniprot-swiss-prot": {
+   "v2_catalog_rows_by_class": {
+    "gz/dedup_class=None": {
+     "rows": 1,
+     "records": 575748
+    },
+    "plain/dedup_class=b": {
+     "rows": 1,
+     "records": 575748
+    }
+   },
+   "v2_catalog_records": 1151496,
+   "v3_units_records": 575748
+  },
+  "uniprot-trembl": {
+   "v2_catalog_rows_by_class": {
+    "gz/dedup_class=None": {
+     "rows": 11,
+     "records": 149430635
+    },
+    "plain/dedup_class=b": {
+     "rows": 11,
+     "records": 149430635
+    }
+   },
+   "v2_catalog_records": 298861270,
+   "v3_units_records": 149430635
+  },
+  "pubchem-2d-sdf": {
+   "v2_catalog_rows_by_class": {
+    "plain/dedup_class=None": {
+     "rows": 360,
+     "records": 124664574
+    },
+    "gz/dedup_class=b": {
+     "rows": 341,
+     "records": 125284020
+    },
+    "gz/dedup_class=None": {
+     "rows": 21,
+     "records": 570710
+    }
+   },
+   "v2_catalog_records": 250519304,
+   "v3_units_records": 125234916
+  }
+ },
+ "compound_facet_sources": {
+  "files": 833,
+  "facet_state_counts": {
+   "rendered": 10617462,
+   "withheld_protected": 76459
+  },
+  "rows_by_kind_dataset_has_record_id": {
+   "activity|bindingdb|True": 1574389,
+   "crossref|pubchemqc-jcim2017-b3lyp|False": 1904021,
+   "literature|pubchem-cid|False": 6157674,
+   "protein_link|stitch|False": 901196,
+   "reaction|w1-nonprotein|False": 80182
+  },
+  "distinct_records_by_dataset": {
+   "bindingdb": 1553846
+  },
+  "note": "facet rows with has_record_id=False are referenced through L2 bridge tables, not an L1 record id; their L1 records cannot be counted here"
+ },
+ "global": {
+  "lines_covered": [
+   "A",
+   "protein",
+   "compound",
+   "gene_rna",
+   "struct"
+  ],
+  "denominator_inventory_total": 75613866371,
+  "sum_of_categories": 75613866371,
+  "difference": 0,
+  "referenced_by_an_item_in_a_line_ledger": 954773131,
+  "referenced_as_external_facet_source": 1553846,
+  "excluded_with_reason_in_a_line_ledger": 89324889,
+  "outside_a_line_ledger_in_a_built_group": 275290771,
+  "reconciliation_inventory_rows_minus_ledger": -2,
+  "not_covered_by_any_line_after_subtracting_facet_referenced": 74292923736,
+  "records_in_line_ledgers": 1044098020,
+  "records_in_line_ledgers_pct": 1.3808,
+  "group_level_reason_only": {
+   "records": 60724023161,
+   "pct": 80.3081,
+   "basis": "inventory `excl` + `dup` dispositions of groups/rules no line ledger covers: a T9-01 group-level reason exists, the records are in no ledger",
+   "excl": 57620409845,
+   "dup": 3103613316
+  },
+  "unbuilt_item_and_fold": {
+   "records": 13568900575,
+   "pct": 17.945,
+   "item": 1969150053,
+   "fold": 11601304368,
+   "minus_facet_cited": 1553846,
+   "basis": "inventory `item` + `fold` dispositions no line built: neither referenced nor given a reason"
+  },
+  "shares_pct": {
+   "referenced_by_item": 1.2627,
+   "referenced_facet": 0.0021,
+   "excluded_line": 0.1181,
+   "outside_ledger": 0.3641,
+   "not_covered": 98.253
+  },
+  "not_covered_by_inventory_disposition": {
+   "excl": 57620409845,
+   "fold": 11601304368,
+   "dup": 3103613316,
+   "item": 1969150053
+  },
+  "excluded_by_reason": {
+   "license_hold": 3584175,
+   "lt_64_chars": 5750954,
+   "isolation_hold": 66735,
+   "empty_text": 56740,
+   "alias_of_canonical": 64288331,
+   "out_of_recipe": 11112192,
+   "no_anchor": 2885141,
+   "facet_truncated": 945512,
+   "core_withheld:isolation_hold": 8462,
+   "core_withheld:license_hold": 29598,
+   "core_withheld": 26331,
+   "missing_core": 8,
+   "dup_cid": 570710
+  },
+  "accounting": "every inventory record is in exactly one of: referenced by an item (line ledgers), referenced as an external facet source (distinct L1 record ids in the compound facet table; bridge-only facets have no record id and are not counted), excluded with a reason in a ledger, in a built group but outside the ledger (same-content copies), not covered by any line, or the reconciliation term (inventory rows of a partly covered group minus its ledger)",
+  "verdict": "FAIL",
+  "verdict_basis": "acceptance 'every L1 record is referenced by an item or has an exclusion reason' FAILS at record level: line ledgers cover 1,044,098,020 of the records; 60,724,023,161 (80.3081%) have only a T9-01 group-level reason (excl+dup) and sit in no ledger; 13,568,900,575 (17.945%) are unbuilt item/fold dispositions with neither a reference nor a reason"
+ },
+ "groups": [
+  {
+   "group": "bern2",
+   "inventory_records": 713324085,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "excl": 713324085
+   },
+   "types": [
+    "X"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "bindingdb",
+   "inventory_records": 3237052,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 1553846,
+   "inventory_dispositions_records": {
+    "fold": 3237052
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "biolip3",
+   "inventory_records": 2764989,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 2764989
+   },
+   "types": [
+    "B-prot",
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "biorxiv-abstracts-api-partial",
+   "inventory_records": 480700,
+   "line": "A",
+   "in_ledger": 480700,
+   "referenced": 242269,
+   "excluded_with_reason": {
+    "license_hold": 238428,
+    "lt_64_chars": 2,
+    "isolation_hold": 1
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "item"
+   ]
+  },
+  {
+   "group": "biorxiv-europe-pmc",
+   "inventory_records": 349422,
+   "line": "A",
+   "in_ledger": 349422,
+   "referenced": 349023,
+   "excluded_with_reason": {
+    "empty_text": 351,
+    "lt_64_chars": 47,
+    "isolation_hold": 1
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "excl",
+    "item"
+   ]
+  },
+  {
+   "group": "biorxiv-europepmc-benchmark-probe",
+   "inventory_records": 10082,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "excl": 10082
+   },
+   "types": [
+    "X"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "crossdocked2020-v1-3--ppiref",
+   "inventory_records": 447299,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "excl": 447299
+   },
+   "types": [
+    "X"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "crossdocked2020-v1-3",
+   "inventory_records": 426049339,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 48767419,
+    "excl": 377281920
+   },
+   "types": [
+    "C",
+    "X"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "finefineweb",
+   "inventory_records": 521777947,
+   "line": "A",
+   "in_ledger": 521777947,
+   "referenced": 521718373,
+   "excluded_with_reason": {
+    "isolation_hold": 59574
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "item"
+   ]
+  },
+  {
+   "group": "fineweb-edu-sample-10bt",
+   "inventory_records": 9672101,
+   "line": "A",
+   "in_ledger": 9672101,
+   "referenced": 9671464,
+   "excluded_with_reason": {
+    "isolation_hold": 637
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "item"
+   ]
+  },
+  {
+   "group": "jglaser-binding-affinity",
+   "inventory_records": 3673458,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 3673458
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "lbdd",
+   "inventory_records": 3522714,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 3522714
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "moltextnet",
+   "inventory_records": 2474584,
+   "line": "A",
+   "in_ledger": 2474584,
+   "referenced": 2471223,
+   "excluded_with_reason": {
+    "isolation_hold": 3361
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "item"
+   ]
+  },
+  {
+   "group": "nas4-supplemental",
+   "inventory_records": 54719050045,
+   "line": "gene_rna",
+   "in_ledger": 86571640,
+   "referenced": 57071356,
+   "excluded_with_reason": {
+    "alias_of_canonical": 14838048,
+    "out_of_recipe": 10793523,
+    "no_anchor": 2885141,
+    "facet_truncated": 945512,
+    "core_withheld:isolation_hold": 8462,
+    "core_withheld:license_hold": 29598
+   },
+   "partly_covered": true,
+   "covered_inventory_rules": [
+    "rnacentral",
+    "silva",
+    "ensembl.*gtf",
+    "ensembl.*(dna|fasta|rna)",
+    "rfam",
+    "encode|fantom5|epdnew"
+   ],
+   "covered_inventory_rows_sum": 86571638,
+   "ledger_minus_inventory_rows": 2,
+   "not_covered_rows_by_inventory_disposition": {
+    "excl": 54632478407
+   },
+   "uncovered_rules": [
+    "expression-atlas-human",
+    "change-seq",
+    "deepstarr",
+    "nonxdc|\u51bb\u7ed3",
+    "(default)"
+   ]
+  },
+  {
+   "group": "open-alphaseq",
+   "inventory_records": 3411816,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 3411816
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "pcqm4mv2",
+   "inventory_records": 3378606,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 3378606
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "pdbbind",
+   "inventory_records": 595652,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 595652
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "pes2o-v3",
+   "inventory_records": 45200821,
+   "line": "A",
+   "in_ledger": 45200821,
+   "referenced": 43108133,
+   "excluded_with_reason": {
+    "license_hold": 2091419,
+    "isolation_hold": 1269
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "item"
+   ]
+  },
+  {
+   "group": "pmc-common-pile",
+   "inventory_records": 8137734,
+   "line": "A",
+   "in_ledger": 8137734,
+   "referenced": 3972353,
+   "excluded_with_reason": {
+    "alias_of_canonical": 4068867,
+    "empty_text": 16692,
+    "isolation_hold": 37,
+    "license_hold": 1181,
+    "lt_64_chars": 78604
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "dup",
+    "item"
+   ]
+  },
+  {
+   "group": "pmc-oa-xml-txt-partial",
+   "inventory_records": 318669,
+   "line": "A",
+   "in_ledger": 318669,
+   "referenced": 0,
+   "excluded_with_reason": {
+    "out_of_recipe": 318669
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "item"
+   ]
+  },
+  {
+   "group": "ppiref",
+   "inventory_records": 4543865,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 4543865
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "protein-epistasis",
+   "inventory_records": 3971087,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 3971087
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "proteina-training-index",
+   "inventory_records": 67401532,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 67401532
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "pubchem-2d-sdf",
+   "inventory_records": 250519304,
+   "line": "compound",
+   "in_ledger": 125234916,
+   "referenced": 124637872,
+   "excluded_with_reason": {
+    "core_withheld": 26331,
+    "missing_core": 3,
+    "dup_cid": 570710
+   },
+   "outside_ledger": 125284388,
+   "outside_ledger_note": "inventory rows (same-content .gz copies, frozen small-file batch) that the ledger does not name",
+   "inventory_dispositions": [
+    "dup",
+    "excl",
+    "item"
+   ]
+  },
+  {
+   "group": "pubchem-3d",
+   "inventory_records": 213925294,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "dup": 107832691,
+    "fold": 106092603
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "pubchem-cid",
+   "inventory_records": 1335098764,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "dup": 667549382,
+    "fold": 667549382
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "pubchem-description-text",
+   "inventory_records": 430202,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 430202
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "pubchem-monthly-sdf",
+   "inventory_records": 318528,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "dup": 159264,
+    "fold": 159264
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "pubchemqc-jcim2017-b3lyp",
+   "inventory_records": 3982424,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "excl": 1,
+    "fold": 3982423
+   },
+   "types": [
+    "C",
+    "X"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "pubmed",
+   "inventory_records": 90762832,
+   "line": "A",
+   "in_ledger": 90762832,
+   "referenced": 39669328,
+   "excluded_with_reason": {
+    "alias_of_canonical": 45381416,
+    "lt_64_chars": 5672290,
+    "empty_text": 39697,
+    "isolation_hold": 101
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "dup",
+    "item"
+   ]
+  },
+  {
+   "group": "rna-ensembles",
+   "inventory_records": 37888389,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "excl": 37888389
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-0975d15c28a0",
+   "inventory_records": 129443437,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 129443437
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-10e11a844d41",
+   "inventory_records": 2950299,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 2950299
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-1b5a15586ce7",
+   "inventory_records": 904963773,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 904963773
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-1fd0ec1af2eb",
+   "inventory_records": 2962608,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 2962608
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-2057c99a8d47",
+   "inventory_records": 23592042,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "excl": 23592042
+   },
+   "types": [
+    "X"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-3361f6950cf1",
+   "inventory_records": 1238576187,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 39985812,
+    "excl": 1198590375
+   },
+   "types": [
+    "C",
+    "X"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-42887feb0c12",
+   "inventory_records": 763520,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 763520
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-541cbb704438",
+   "inventory_records": 76409032,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "excl": 76409032
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-545bc49813eb",
+   "inventory_records": 1259666838,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 699282991,
+    "excl": 560383847
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-88504af8f2ce",
+   "inventory_records": 261412,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "excl": 4366,
+    "fold": 257046
+   },
+   "types": [
+    "C",
+    "X"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-995e05b92c35",
+   "inventory_records": 113986,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 113986
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-ccf889fe6089",
+   "inventory_records": 1253230,
+   "line": "A",
+   "in_ledger": 1253230,
+   "referenced": 0,
+   "excluded_with_reason": {
+    "license_hold": 1253147,
+    "isolation_hold": 82,
+    "lt_64_chars": 1
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "item"
+   ]
+  },
+  {
+   "group": "source-d5915ab673d7",
+   "inventory_records": 18269023,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 18269023
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "stitch",
+   "inventory_records": 7737384724,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 7378462798,
+    "dup": 358921926
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "uniprot-swiss-prot",
+   "inventory_records": 1151496,
+   "line": "protein",
+   "in_ledger": 575748,
+   "referenced": 575748,
+   "excluded_with_reason": {},
+   "outside_ledger": 575748,
+   "outside_ledger_note": "inventory rows (same-content .gz copies, frozen small-file batch) that the ledger does not name",
+   "inventory_dispositions": [
+    "dup",
+    "item"
+   ]
+  },
+  {
+   "group": "uniprot-trembl",
+   "inventory_records": 298861270,
+   "line": "protein",
+   "in_ledger": 149430635,
+   "referenced": 149430635,
+   "excluded_with_reason": {},
+   "outside_ledger": 149430635,
+   "outside_ledger_note": "inventory rows (same-content .gz copies, frozen small-file batch) that the ledger does not name",
+   "inventory_dispositions": [
+    "dup",
+    "fold"
+   ]
+  },
+  {
+   "group": "uniref50",
+   "inventory_records": 77680054,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "dup": 38840027,
+    "item": 38840027
+   },
+   "types": [
+    "B-prot"
+   ],
+   "bases": [
+    "count",
+    "est"
+   ]
+  },
+  {
+   "group": "uspto-rxn-interleaved",
+   "inventory_records": 1588709,
+   "line": "A",
+   "in_ledger": 1588709,
+   "referenced": 1588692,
+   "excluded_with_reason": {
+    "isolation_hold": 7,
+    "lt_64_chars": 10
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "item"
+   ]
+  },
+  {
+   "group": "w1-nonprotein",
+   "inventory_records": 391908169,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 391908169
+   },
+   "types": [
+    "B-cpd",
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  },
+  {
+   "group": "wwpdb-mmcif",
+   "inventory_records": 268332,
+   "line": "struct",
+   "in_ledger": 268332,
+   "referenced": 266662,
+   "excluded_with_reason": {
+    "isolation_hold": 1665,
+    "missing_core": 5
+   },
+   "outside_ledger": 0,
+   "outside_ledger_note": "",
+   "inventory_dispositions": [
+    "item"
+   ]
+  },
+  {
+   "group": "zinc20-2d",
+   "inventory_records": 3860620052,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "dup": 1930310026,
+    "item": 1930310026
+   },
+   "types": [
+    "B-cpd"
+   ],
+   "bases": [
+    "count",
+    "est"
+   ]
+  },
+  {
+   "group": "zinc20-3d",
+   "inventory_records": 1108458842,
+   "line": null,
+   "in_ledger": 0,
+   "referenced_as_facet_source": 0,
+   "inventory_dispositions_records": {
+    "fold": 1108458842
+   },
+   "types": [
+    "C"
+   ],
+   "bases": [
+    "count"
+   ]
+  }
+ ],
+ "not_built_groups_largest_first": [
+  {
+   "group": "stitch",
+   "records": 7737384724,
+   "by_inventory_disposition": {
+    "fold": 7378462798,
+    "dup": 358921926
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "zinc20-2d",
+   "records": 3860620052,
+   "by_inventory_disposition": {
+    "dup": 1930310026,
+    "item": 1930310026
+   },
+   "types": [
+    "B-cpd"
+   ],
+   "basis": [
+    "count",
+    "est"
+   ]
+  },
+  {
+   "group": "pubchem-cid",
+   "records": 1335098764,
+   "by_inventory_disposition": {
+    "dup": 667549382,
+    "fold": 667549382
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-545bc49813eb",
+   "records": 1259666838,
+   "by_inventory_disposition": {
+    "fold": 699282991,
+    "excl": 560383847
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-3361f6950cf1",
+   "records": 1238576187,
+   "by_inventory_disposition": {
+    "fold": 39985812,
+    "excl": 1198590375
+   },
+   "types": [
+    "C",
+    "X"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "zinc20-3d",
+   "records": 1108458842,
+   "by_inventory_disposition": {
+    "fold": 1108458842
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-1b5a15586ce7",
+   "records": 904963773,
+   "by_inventory_disposition": {
+    "fold": 904963773
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "bern2",
+   "records": 713324085,
+   "by_inventory_disposition": {
+    "excl": 713324085
+   },
+   "types": [
+    "X"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "crossdocked2020-v1-3",
+   "records": 426049339,
+   "by_inventory_disposition": {
+    "fold": 48767419,
+    "excl": 377281920
+   },
+   "types": [
+    "C",
+    "X"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "w1-nonprotein",
+   "records": 391908169,
+   "by_inventory_disposition": {
+    "fold": 391908169
+   },
+   "types": [
+    "B-cpd",
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "pubchem-3d",
+   "records": 213925294,
+   "by_inventory_disposition": {
+    "dup": 107832691,
+    "fold": 106092603
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-0975d15c28a0",
+   "records": 129443437,
+   "by_inventory_disposition": {
+    "fold": 129443437
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "uniref50",
+   "records": 77680054,
+   "by_inventory_disposition": {
+    "dup": 38840027,
+    "item": 38840027
+   },
+   "types": [
+    "B-prot"
+   ],
+   "basis": [
+    "count",
+    "est"
+   ]
+  },
+  {
+   "group": "source-541cbb704438",
+   "records": 76409032,
+   "by_inventory_disposition": {
+    "excl": 76409032
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "proteina-training-index",
+   "records": 67401532,
+   "by_inventory_disposition": {
+    "fold": 67401532
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "rna-ensembles",
+   "records": 37888389,
+   "by_inventory_disposition": {
+    "excl": 37888389
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-2057c99a8d47",
+   "records": 23592042,
+   "by_inventory_disposition": {
+    "excl": 23592042
+   },
+   "types": [
+    "X"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-d5915ab673d7",
+   "records": 18269023,
+   "by_inventory_disposition": {
+    "fold": 18269023
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "ppiref",
+   "records": 4543865,
+   "by_inventory_disposition": {
+    "fold": 4543865
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "pubchemqc-jcim2017-b3lyp",
+   "records": 3982424,
+   "by_inventory_disposition": {
+    "excl": 1,
+    "fold": 3982423
+   },
+   "types": [
+    "C",
+    "X"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "protein-epistasis",
+   "records": 3971087,
+   "by_inventory_disposition": {
+    "fold": 3971087
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "jglaser-binding-affinity",
+   "records": 3673458,
+   "by_inventory_disposition": {
+    "fold": 3673458
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "lbdd",
+   "records": 3522714,
+   "by_inventory_disposition": {
+    "fold": 3522714
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "open-alphaseq",
+   "records": 3411816,
+   "by_inventory_disposition": {
+    "fold": 3411816
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "pcqm4mv2",
+   "records": 3378606,
+   "by_inventory_disposition": {
+    "fold": 3378606
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "bindingdb",
+   "records": 3237052,
+   "by_inventory_disposition": {
+    "fold": 3237052
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-1fd0ec1af2eb",
+   "records": 2962608,
+   "by_inventory_disposition": {
+    "fold": 2962608
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-10e11a844d41",
+   "records": 2950299,
+   "by_inventory_disposition": {
+    "fold": 2950299
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "biolip3",
+   "records": 2764989,
+   "by_inventory_disposition": {
+    "fold": 2764989
+   },
+   "types": [
+    "B-prot",
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-42887feb0c12",
+   "records": 763520,
+   "by_inventory_disposition": {
+    "fold": 763520
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "pdbbind",
+   "records": 595652,
+   "by_inventory_disposition": {
+    "fold": 595652
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "crossdocked2020-v1-3--ppiref",
+   "records": 447299,
+   "by_inventory_disposition": {
+    "excl": 447299
+   },
+   "types": [
+    "X"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "pubchem-description-text",
+   "records": 430202,
+   "by_inventory_disposition": {
+    "fold": 430202
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "pubchem-monthly-sdf",
+   "records": 318528,
+   "by_inventory_disposition": {
+    "dup": 159264,
+    "fold": 159264
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-88504af8f2ce",
+   "records": 261412,
+   "by_inventory_disposition": {
+    "excl": 4366,
+    "fold": 257046
+   },
+   "types": [
+    "C",
+    "X"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "source-995e05b92c35",
+   "records": 113986,
+   "by_inventory_disposition": {
+    "fold": 113986
+   },
+   "types": [
+    "C"
+   ],
+   "basis": [
+    "count"
+   ]
+  },
+  {
+   "group": "biorxiv-europepmc-benchmark-probe",
+   "records": 10082,
+   "by_inventory_disposition": {
+    "excl": 10082
+   },
+   "types": [
+    "X"
+   ],
+   "basis": [
+    "count"
+   ]
+  }
+ ],
+ "seconds": 81.9,
+ "verdict": "FAIL"
+}

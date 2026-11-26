@@ -1,0 +1,23 @@
+{
+  "read_at": "2026-10-16T04:23:23.883545+00:00",
+  "operation": "documentation review; no corpus processing or GPU execution",
+  "sources": [
+    {
+      "path": "/nas/nas8/users/yjx/scinetics-docs/DATA.md",
+      "sha256": "0fb5b86f5bc1abe7d9e429eab030a89cad8330c63f2a81557b08a4ff30a5395d",
+      "bytes": 72226
+    },
+    {
+      "path": "/nas/nas8/users/wzc/code/scinetics/legacy/biomatrix-reproduction/reference/data-preparation/CPT_PIPELINE_CODE_INDEX.md",
+      "sha256": "925c34f0f46e5ec49bde6069028d9b591b1864a5a2a68d9467ca01570affffcd",
+      "bytes": 8628
+    },
+    {
+      "path": "/nas/nas8/users/wzc/code/scinetics/legacy/biomatrix-reproduction/reference/data-preparation/CPT_CORPUS_PROCESSING_REFERENCE.md",
+      "sha256": "d5b3f4585e85b6ec28c64cd890ef663fc3510110b548a7b50c3741ced5c803fc",
+      "bytes": 34590
+    }
+  ],
+  "source_snapshot": "DATA.source.txt",
+  "missing_source_appendix": "/nas/nas8/users/yjx/scinetics-docs/handoff-v2/EXAMPLES.md"
+}

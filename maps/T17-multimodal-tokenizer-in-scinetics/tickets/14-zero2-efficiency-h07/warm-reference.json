@@ -1,0 +1,25 @@
+{
+  "state": "3_REPEATED_UPDATES_COMPLETE_SAVING",
+  "source": "r4-saved-best-metrics.jsonl",
+  "input_tokens_all3": 73883,
+  "supervised_tokens_all3": 5683,
+  "window_steps": [
+    2,
+    3
+  ],
+  "window_seconds": 152.15118266805075,
+  "input_tokens_per_second": 377.1117581463824,
+  "supervised_tokens_per_second": 25.730986321291905,
+  "cache_scope": "same input repeated after earlier candidate shape compilation; does not isolate a configuration speedup",
+  "first_step_seconds": 66.39881984202657,
+  "losses": [
+    2.289098272698497,
+    1.701922063354339,
+    1.6092788192412533
+  ],
+  "grad_norms": [
+    13.55270004272461,
+    9.347042083740234,
+    6.925541400909424
+  ]
+}

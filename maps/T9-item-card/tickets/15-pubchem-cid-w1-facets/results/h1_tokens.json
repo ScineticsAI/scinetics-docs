@@ -1,0 +1,8 @@
+{
+ "n": 7443,
+ "ext_tokens_mean": 90.93483810291549,
+ "ext_tokens_sd": 70.37963759782318,
+ "ext_tokens_per_byte": 0.4968854178825834,
+ "base_tokens_per_byte": 0.5043708799711034,
+ "se_mean": 0.8157799304066936
+}

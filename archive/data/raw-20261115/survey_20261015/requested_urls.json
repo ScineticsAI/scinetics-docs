@@ -1,0 +1,10 @@
+{
+  "chembl_latest": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/latest/",
+  "spice_2_0_1": "https://zenodo.org/api/records/10975225",
+  "geom_readme": "https://raw.githubusercontent.com/learningmatter-mit/geom/main/README.md",
+  "esm_atlas_readme": "https://raw.githubusercontent.com/facebookresearch/esm/main/scripts/atlas/README.md",
+  "qmugs_api": "https://api.figshare.com/v2/articles/13235381",
+  "ord_hf": "https://huggingface.co/api/datasets/open-reaction-database/ord-data",
+  "massbank_release": "https://api.github.com/repos/MassBank/MassBank-data/releases/latest",
+  "chembl_status": "https://www.ebi.ac.uk/chembl/api/data/status.json"
+}

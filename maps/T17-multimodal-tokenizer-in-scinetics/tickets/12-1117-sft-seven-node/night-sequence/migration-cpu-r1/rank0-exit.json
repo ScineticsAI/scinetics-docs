@@ -1,0 +1,19 @@
+{
+  "rc": 0,
+  "finished": 1794977092.1102505,
+  "deadline": 1794977623.336375,
+  "cleanup": {
+    "unit": {
+      "MainPID": "0",
+      "ControlGroup": "",
+      "LoadState": "not-found",
+      "ActiveState": "inactive"
+    },
+    "cgroup": "/user.slice/user-2100.slice/user@2100.service/app.slice/t17-cpu-r067.service",
+    "cgroup_pids": [],
+    "verified": true
+  },
+  "allocation_state": "released",
+  "locks_owned_by_business_exec": true,
+  "stop_rc": 5
+}

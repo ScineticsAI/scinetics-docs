@@ -1,0 +1,34 @@
+{
+  "name": "epd-ensembl-explicit-id-candidates",
+  "kind": "cpu",
+  "authorized_nodes": [
+    "node-3"
+  ],
+  "inputs": [
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/nucleic-native-v1/epdnew.receipt.json",
+      "sha256": "e7f428e1a3207764ab8b2f666d279e6002cb845bce5b30f7cd6abfb2d55f91bb"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas7/AI4AI/experiments/data/20261022_parallel_production/nucleic/f4301b154031bee9/receipt.json",
+      "sha256": "a52d894c25ffe994b68f1cda4f243653b0d74f3ece7f2b41d25c352e1e1ae35a"
+    }
+  ],
+  "gpus_per_worker": 0,
+  "min_cpu_cores": 2,
+  "max_cpu_cores": 4,
+  "memory_gib": 8,
+  "output_mount": "/nas/nas1",
+  "output_reserve_gib": 3000,
+  "estimated_output_gib": 0.2,
+  "workers": 1,
+  "shardable": false,
+  "cwd": "/nas/nas8/users/wzc/docs",
+  "argv": [
+    "/usr/bin/python3",
+    "/nas/nas8/users/wzc/docs/experiments/20261024-nucleic-source-validation/epd_ensembl_candidates.py"
+  ],
+  "max_runtime_seconds": 36000
+}

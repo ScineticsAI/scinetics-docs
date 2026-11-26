@@ -1,0 +1,131 @@
+{
+ "texts": 455250,
+ "by_kind_split": {
+  "go|train": 47805,
+  "go|test": 252,
+  "go|dev": 224,
+  "interpro|train": 53994,
+  "interpro|test": 263,
+  "interpro|dev": 283,
+  "pfam|train": 29774,
+  "pfam|test": 159,
+  "pfam|dev": 168,
+  "pcsrc|train": 20,
+  "pc_annotation|train": 319188,
+  "pc_annotation|dev": 1576,
+  "pc_annotation|test": 1544
+ },
+ "screen": {
+  "text13:PASS_SCOPED": 439446,
+  "text13:HIT_NEIGHBOR": 15804,
+  "parent_pdb:PASS_SCOPED": 2
+ },
+ "exact_items": [],
+ "inchikey_hits": 0,
+ "pdb_bare_token_hits": 0,
+ "pdb_token_examples": [],
+ "secret_hits": 0,
+ "controls": {
+  "protected_text13": {
+   "items": 166546,
+   "grams": 2769982
+  },
+  "protected_inchikeys": 68639,
+  "protected_pdb_ids": 1667,
+  "distinct_protected_texts_used": 75,
+  "text13_controls": {
+   "go|train": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   },
+   "go|dev": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   },
+   "go|test": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   },
+   "interpro|train": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   },
+   "interpro|dev": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   },
+   "interpro|test": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   },
+   "pfam|train": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   },
+   "pfam|dev": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   },
+   "pfam|test": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   },
+   "pcsrc|train": {
+    "rows": 20,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 20
+   },
+   "pcsrc|dev": {
+    "rows": 0
+   },
+   "pcsrc|test": {
+    "rows": 0
+   },
+   "pc_annotation|train": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   },
+   "pc_annotation|dev": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   },
+   "pc_annotation|test": {
+    "rows": 100,
+    "real_exact": 0,
+    "with_distinct_protected_text_appended_exact": 100
+   }
+  },
+  "inchikey_control": {
+   "constructed_detected": true,
+   "constructed_other_detected": false
+  },
+  "pdb_control": {
+   "constructed_protected_detected": true,
+   "constructed_context_rule": [
+    "HIT_EXACT",
+    "pdb_id 1a30"
+   ]
+  },
+  "secret_control": {
+   "constructed": 3
+  }
+ },
+ "held_by_events": 712,
+ "held_items_present_in_tables": 0,
+ "held_by_split": {
+  "train": 706,
+  "dev": 4,
+  "test": 2
+ }
+}

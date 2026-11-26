@@ -1,0 +1,98 @@
+{
+ "seg_ligand_affinity": {
+  "rows_a": 298049,
+  "rows_b": 298049,
+  "equal": true,
+  "files_a": 64,
+  "files_b": 64,
+  "rebuild_files_newer_than_first_build": true
+ },
+ "seg_bdb_measure": {
+  "rows_a": 610,
+  "rows_b": 610,
+  "equal": true,
+  "files_a": 64,
+  "files_b": 64,
+  "rebuild_files_newer_than_first_build": true
+ },
+ "items_stab": {
+  "rows_a": 17579,
+  "rows_b": 17579,
+  "equal": true,
+  "files_a": 64,
+  "files_b": 64,
+  "rebuild_files_newer_than_first_build": true
+ },
+ "facets_ligand_affinity": {
+  "rows_a": 441079,
+  "rows_b": 441079,
+  "equal": true,
+  "files_a": 64,
+  "files_b": 64,
+  "rebuild_files_newer_than_first_build": true
+ },
+ "facets_bdb_measure": {
+  "rows_a": 5889,
+  "rows_b": 5889,
+  "equal": true,
+  "files_a": 64,
+  "files_b": 64,
+  "rebuild_files_newer_than_first_build": true
+ },
+ "facets_stab": {
+  "rows_a": 467330,
+  "rows_b": 467330,
+  "equal": true,
+  "files_a": 64,
+  "files_b": 64,
+  "rebuild_files_newer_than_first_build": true
+ },
+ "ledger_ligand_affinity": {
+  "rows_a": 454175,
+  "rows_b": 454175,
+  "equal": true,
+  "files_a": 64,
+  "files_b": 64,
+  "rebuild_files_newer_than_first_build": true
+ },
+ "ledger_bdb_measure": {
+  "rows_a": 29960,
+  "rows_b": 29960,
+  "equal": true,
+  "files_a": 64,
+  "files_b": 64,
+  "rebuild_files_newer_than_first_build": true
+ },
+ "ledger_stab": {
+  "rows_a": 467330,
+  "rows_b": 467330,
+  "equal": true,
+  "files_a": 64,
+  "files_b": 64,
+  "rebuild_files_newer_than_first_build": true
+ },
+ "resolve_jg": {
+  "rows_a": 475364,
+  "rows_b": 475364,
+  "equal": true,
+  "files_a": 1,
+  "files_b": 1,
+  "rebuild_files_newer_than_first_build": true
+ },
+ "resolve_epi": {
+  "rows_a": 467332,
+  "rows_b": 467332,
+  "equal": true,
+  "files_a": 1,
+  "files_b": 1,
+  "rebuild_files_newer_than_first_build": true
+ },
+ "resolve_bdb": {
+  "rows_a": 58674,
+  "rows_b": 58674,
+  "equal": true,
+  "files_a": 1,
+  "files_b": 1,
+  "rebuild_files_newer_than_first_build": true
+ }
+}

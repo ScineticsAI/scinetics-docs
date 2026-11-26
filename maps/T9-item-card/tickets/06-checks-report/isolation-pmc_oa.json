@@ -1,0 +1,16 @@
+{
+ "check": "isolation",
+ "line": "pmc_oa",
+ "how": "generic hook: hold counts per split only",
+ "hold_items": 56,
+ "hold_rows_by_split": {},
+ "verdict": "PARTLY_QUOTED",
+ "note": "hold item count recomputed from the patch tables (counted); the screen results (exact/neighbour hits on samples) are quoted from the builder's Answer and its review, not re-run here",
+ "quoted_from_ticket_answer_and_review": {
+  "hold_items": 56,
+  "neighbours": 131,
+  "screen": "full text13 + sequence-hash screen of all 159,195 chunks (T9-09 Answer)",
+  "label": "QUOTED: not re-run by T9-06"
+ },
+ "hold_counts_equal_quoted": true
+}

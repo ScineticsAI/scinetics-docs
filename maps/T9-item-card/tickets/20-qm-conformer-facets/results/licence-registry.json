@@ -1,0 +1,20 @@
+{
+ "pcqm4mv2": {
+  "tag_class": "CLEAN_ALLOW",
+  "license_string": "OGB page: \"License: CC BY 4.0\"",
+  "evidence": "https://ogb.stanford.edu/docs/lsc/pcqm4mv2/ (T9-13 evidence/ogb_pcq.txt, ogb_pcq.raw, retrieved 2026-11-12T02:50:52Z per T9-13 licence-table row M06)",
+  "source": "T9-13 row M06, strings re-read from the evidence files by finalize20.py"
+ },
+ "spice": {
+  "tag_class": "CLEAN_ALLOW",
+  "license_string": "Zenodo record 10975225 (SPICE 2.0.1) metadata: \"license\": {\"id\": \"cc-zero\"}",
+  "evidence": "T9-13 evidence/spice_zenodo_v2.raw (retrieved 2026-11-12T02:56:34Z per T9-13 row C06)",
+  "source": "T9-13 row C06, string re-read from the evidence file"
+ },
+ "lbdd": {
+  "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+  "license_string": "unverified: no card or licence file is held with the data; file names suggest MOSES-derived data, origin not confirmed. Code repository licence of molecularsets/moses only (GitHub API): MIT License (MIT)",
+  "evidence": "T9-13 evidence/moses_license.raw, evidence/lbdd_api.txt (no dataset hit) (T9-13 licence-table row M01)",
+  "source": "T9-13 row M01"
+ }
+}

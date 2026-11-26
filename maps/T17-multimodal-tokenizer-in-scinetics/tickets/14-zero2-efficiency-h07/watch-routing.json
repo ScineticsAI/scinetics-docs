@@ -1,0 +1,16 @@
+{
+  "primary_session": "01a1ee0b-6b06-7832-86fb-efd89be0c36c",
+  "primary_bus": "T17-DRIVER",
+  "response_timeout": 120,
+  "handling_timeout": 600,
+  "escalate_session": "01a1e03a-3549-7700-bee5-8d2dcb5fed01",
+  "escalate_bus": "TRAIN",
+  "automatic_PROJECT_escalation": false,
+  "R4_business_terminal": true,
+  "business_restarted": false,
+  "historical_watch_pids": [
+    3084096,
+    3466271
+  ],
+  "historical_watch_processes_observed_absent": true
+}

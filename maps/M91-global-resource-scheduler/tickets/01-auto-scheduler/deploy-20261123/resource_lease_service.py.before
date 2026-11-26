@@ -1,0 +1,312 @@
+#!/usr/bin/env python3
+"""Sign bounded exact resource requests; never start or stop a workload."""
+import argparse
+from datetime import datetime, timezone
+import fcntl
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shlex
+import subprocess
+import time
+
+DEFAULT_ROOT = Path('/nas/nas8/users/wzc/docs/scratch/infra/resource-rules-20261121')
+FREEZE = Path('/nas/nas8/users/wzc/docs/scratch/infra/resource-intake-20261121/freeze.json')
+ID = re.compile(r'^[A-Za-z0-9_.-]+$')
+
+
+def stamp(now):
+    return datetime.fromtimestamp(now, timezone.utc).isoformat().replace('+00:00', 'Z')
+
+
+def save(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp = path.with_suffix(path.suffix + '.tmp')
+    temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+    os.replace(temp, path)
+
+
+def load(path, default=None):
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+def probe_host(host, mount):
+    if not ID.fullmatch(host) or not (mount.startswith('/mnt/') or re.match(r'^/nas/nas[1-8](?:/|$)', mount)):
+        raise ValueError('unsafe host or storage mount')
+    code = '''import fcntl,glob,json,os,shutil,subprocess
+mem=int(open('/proc/meminfo').read().split('MemAvailable:')[1].split()[0])//(1024*1024)
+raw=subprocess.check_output(['nvidia-smi','--query-gpu=index,uuid,memory.used','--format=csv,noheader,nounits'],text=True)
+gpus={}; busy=[]; held=[]; lockdir='/tmp/cluster-resource-executor-'+str(os.getuid())
+for line in raw.splitlines():
+ index,uuid,used=[x.strip() for x in line.split(',')]
+ gpus[int(index)]={'uuid':uuid,'used_mib':int(used)}
+for path in glob.glob(lockdir+'/GPU-*.lock')+glob.glob(lockdir+'/cpu-*.lock'):
+ try:
+  f=open(path,'r+'); fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB); held.append(f)
+ except (BlockingIOError,OSError): busy.append(os.path.basename(path))
+print(json.dumps({'cpu_total':os.cpu_count(),'ram_available_gib':mem,'storage_free_bytes':shutil.disk_usage(MOUNT).free,'gpus':gpus,'busy_locks':busy}))'''.replace('MOUNT', repr(mount))
+    result = subprocess.run(['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=5', host,
+                             'python3 -c ' + shlex.quote(code)], capture_output=True, text=True, timeout=15)
+    if result.returncode:
+        raise RuntimeError(f'{host} probe failed: {result.stderr[-160:]}')
+    return json.loads(result.stdout)
+
+
+def owner_state(path, allocation_id):
+    state = load(Path(path), {}) if path else {}
+    active = state.get('active') or {}
+    if active.get('allocation_id') == allocation_id and active.get('release'):
+        return 'RELEASED'
+    if active.get('allocation_id') == allocation_id and not active.get('release'):
+        return 'STARTED_ACTIVE'
+    if any(a.get('allocation_id') == allocation_id and a.get('release') for a in state.get('attempts', [])):
+        return 'RELEASED'
+    return None
+
+
+def live_renewal_evidence(row, now):
+    path = Path(row['owner_state_path'])
+    if not path.is_file() or now - path.stat().st_mtime > 180:
+        return False
+    state = load(path)
+    active = state.get('active') or {}
+    if active.get('allocation_id') != row['allocation_id'] or active.get('release'):
+        return False
+    phases = state.get('phases') or []
+    phase = next((p for p in reversed(phases) if not p.get('release')), None)
+    if not phase:
+        return False
+    units = phase.get('current_units') or {}
+    return set(units) == set(row['nodes']) and all(
+        str(unit.get('MainPID', '0')) != '0' and unit.get('ActiveState') == 'active' and
+        unit.get('Description') == phase.get('nonce') for unit in units.values())
+
+
+def authorization_deadline(auth, now):
+    mode = auth.get('budget_mode', 'capped')
+    if mode == 'unlimited':
+        seconds = auth.get('lease_duration_seconds')
+        if (auth.get('scope') != 'formal_training' or type(seconds) is not int or
+                not 60 <= seconds <= 86400):
+            raise ValueError('unlimited mode requires formal_training and a finite 60..86400s lease')
+        return now + seconds
+    if mode != 'capped':
+        raise ValueError('unknown budget mode')
+    return datetime.fromisoformat(auth['hard_deadline'].replace('Z', '+00:00')).timestamp()
+
+
+def valid(request, auth, now, frozen):
+    rid = request.get('request_id')
+    if not isinstance(rid, str) or not ID.fullmatch(rid):
+        return 'INVALID_REQUEST_ID'
+    if not auth or auth.get('approved') is not True or not auth.get('authority'):
+        return 'WAITING_AUTHORIZATION'
+    for key in ('request_id', 'run_id', 'owner_session'):
+        if request.get(key) != auth.get(key):
+            return 'AUTH_IDENTITY_MISMATCH'
+    reusable = auth.get('budget_mode') == 'unlimited' and auth.get('allow_revisions') is True
+    if (request.get('revision', 0) < auth.get('revision', 1) if reusable else
+            auth.get('revision', request.get('revision')) != request.get('revision')):
+        return 'AUTH_REVISION_MISMATCH'
+    if frozen and auth.get('freeze_exception') is not True:
+        return 'WAITING_FREEZE_EXCEPTION'
+    nodes = request.get('nodes') or {}
+    if not nodes or set(nodes) != set(auth.get('allowed_nodes', [])):
+        return 'NODE_SCOPE_MISMATCH'
+    if any(not ID.fullmatch(h) or n.get('cpu_logical', 0) < 1 or n.get('ram_max_gib', 0) < 1 or
+           len(n.get('cpu_ids', [])) != n['cpu_logical'] or
+           len(set(n['cpu_ids'])) != len(n['cpu_ids']) or any(not isinstance(i, int) or i < 0 for i in n['cpu_ids']) or
+           len(set(n.get('gpu_indices', []))) != len(n.get('gpu_indices', [])) or
+           any(not isinstance(i, int) or i < 0 for i in n.get('gpu_indices', [])) for h, n in nodes.items()):
+        return 'INVALID_NODE_RESOURCES'
+    try:
+        deadline = authorization_deadline(auth, now)
+    except (KeyError, TypeError, ValueError):
+        return 'AUTH_WINDOW_INVALID'
+    runtime = min(request.get('max_runtime_seconds', 0), deadline-now)
+    if runtime <= 0:
+        return 'EXPIRED_AUTHORIZATION'
+    gpuh = sum(len(n.get('gpu_indices', [])) for n in nodes.values()) * runtime / 3600
+    if auth.get('budget_mode', 'capped') == 'capped' and gpuh + auth.get('spent_gpu_hours', 0) > auth.get('gpu_hours_cap', 0) + 1e-6:
+        return 'GPU_BUDGET_EXCEEDED'
+    if not Path(request.get('owner_ready_path', '/nonexistent')).is_file():
+        return 'WAITING_OWNER_READY'
+    ready = load(Path(request['owner_ready_path']))
+    if ready.get('ready') is False:
+        return 'WAITING_OWNER_READY'
+    if ready.get('run_id') != request['run_id'] or ready.get('owner_session') != request['owner_session']:
+        return 'OWNER_READY_IDENTITY_MISMATCH'
+    return None
+
+
+def decision(root, request, auth, ledger, now, frozen, probe):
+    rid = request['request_id']
+    request_digest = hashlib.sha256(json.dumps(request, sort_keys=True).encode()).hexdigest()
+    existing = ledger.get(rid)
+    if existing:
+        if existing.get('request_digest') == request_digest:
+            return existing['status'], None
+        if (existing['status'] not in ('RELEASED', 'EXPIRED_UNSTARTED') or
+            request.get('revision', 0) <= existing.get('revision', 1) or
+            request.get('receipt_path') == existing['receipt_path']):
+            return 'DUPLICATE_ID_CONFLICT', None
+    reason = valid(request, auth, now, frozen)
+    if reason:
+        return reason, None
+    nodes = request['nodes']
+    for other_id, other in ledger.items():
+        if other['status'] not in ('ALLOCATED_START_PENDING', 'STARTED_ACTIVE', 'OVERDUE_ACTIVE', 'AWAITING_RELEASE_EVIDENCE'):
+            continue
+        for host, node in nodes.items():
+            occupied = other['nodes'].get(host)
+            if occupied and (set(node.get('gpu_indices', [])) & set(occupied.get('gpu_indices', [])) or
+                             set(node['cpu_ids']) & set(occupied['cpu_ids'])):
+                return f'WAITING_CONFLICT:{other_id}@{host}', None
+    observed = {}
+    for host, node in nodes.items():
+        mount = auth.get('storage_mounts', {}).get(host, request['storage_mount'])
+        snap = probe(host, mount)
+        reserve = min(snap['cpu_total'], max(8, (snap['cpu_total']+3)//4))
+        if len(node['cpu_ids']) > snap['cpu_total']-reserve or max(node['cpu_ids']) >= snap['cpu_total']-reserve:
+            return f'WAITING_CPU_RESERVE:{host}', None
+        if snap['ram_available_gib'] < node['ram_max_gib'] or snap['storage_free_bytes'] < request['storage_free_min_gib']*1024**3:
+            return f'WAITING_RAM_OR_STORAGE:{host}', None
+        busy = set(snap['busy_locks'])
+        if any(f'cpu-{cpu}.lock' in busy for cpu in node['cpu_ids']):
+            return f'WAITING_CPU_LOCK:{host}', None
+        for index in node.get('gpu_indices', []):
+            gpu = snap['gpus'].get(index) or snap['gpus'].get(str(index))
+            if not gpu or gpu['used_mib'] or gpu['uuid']+'.lock' in busy:
+                return f'WAITING_GPU:{host}:{index}', None
+        observed[host] = snap
+    deadline = authorization_deadline(auth, now)
+    start_by = min(now+min(request['start_window_seconds'], 600), deadline-60)
+    if start_by <= now:
+        return 'EXPIRED_START_WINDOW', None
+    allocation_id = 'RESOURCE-' + rid + '-r' + str(request['revision'])
+    unlimited = auth.get('budget_mode') == 'unlimited'
+    budget = (dict(mode='unlimited', lease_duration_seconds=auth['lease_duration_seconds'],
+                   spent_gpu_hours_observed=auth.get('spent_gpu_hours', 0),
+                   renew_before_seconds=auth.get('renew_before_seconds', 3600)) if unlimited else
+              dict(mode='capped', gpu_hours_cap=auth['gpu_hours_cap'],
+                   spent_gpu_hours=auth.get('spent_gpu_hours', 0)))
+    receipt = dict(request_id=rid, allocation_id=allocation_id, run_id=request['run_id'],
+                   status='ALLOCATED_START_PENDING', issued_at=stamp(now), start_by=stamp(start_by),
+                   hard_deadline=stamp(deadline), nodes={host: dict(gpu_indices=node.get('gpu_indices', []),
+                   cpu_logical=node['cpu_logical'], candidate_cpu_ids=node['cpu_ids'], ram_max_gib=node['ram_max_gib'],
+                   cpu_total=observed[host]['cpu_total'], cpu_reserved_for_others=min(observed[host]['cpu_total'],max(8,(observed[host]['cpu_total']+3)//4)))
+                   for host,node in nodes.items()}, budget=budget, owner_session=request['owner_session'],
+                   owner_state_path=request['owner_state_path'], resource_owner_started_job=False,
+                   reservation='local_atomic_advisory_only', execution_locks='owner_fresh_admission')
+    ledger[rid] = dict(status=receipt['status'], run_id=request['run_id'], allocation_id=allocation_id,
+                       revision=request['revision'],
+                       start_by=start_by, hard_deadline=deadline, nodes=nodes,
+                       owner_state_path=request['owner_state_path'], receipt_path=request['receipt_path'],
+                       storage_mounts=auth.get('storage_mounts', {}),
+                       request_digest=request_digest,
+                       budget_mode='unlimited' if unlimited else 'capped',
+                       lease_duration_seconds=auth.get('lease_duration_seconds'),
+                       renew_before_seconds=auth.get('renew_before_seconds', 3600) if unlimited else None,
+                       extension_path=auth.get('lease_extension_path') if unlimited else None,
+                       renewals=0,
+                       history=existing.get('history', []) + [dict(allocation_id=existing['allocation_id'],
+                                                                    status=existing['status'],receipt_path=existing['receipt_path'])] if existing else [])
+    return 'ALLOCATED_START_PENDING', receipt
+
+
+def once(root=DEFAULT_ROOT, *, now=None, probe=probe_host, frozen=None):
+    now = time.time() if now is None else now
+    root.mkdir(parents=True, exist_ok=True)
+    if frozen is None:
+        frozen = load(FREEZE, {}).get('status', '').startswith('FROZEN')
+    with (root/'service.lock').open('a+') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        ledger = load(root/'ledger.json', {})
+        for rid, row in ledger.items():
+            before = row['status']
+            state = owner_state(row['owner_state_path'], row['allocation_id'])
+            if state == 'RELEASED':
+                row['status'] = 'RELEASED'
+            elif state == 'STARTED_ACTIVE':
+                row['status'] = 'OVERDUE_ACTIVE' if now >= row['hard_deadline'] else state
+                if (row.get('budget_mode') == 'unlimited' and row.get('extension_path') and
+                        row['hard_deadline'] - row['renew_before_seconds'] <= now < row['hard_deadline'] and
+                        live_renewal_evidence(row, now)):
+                    row['hard_deadline'] += row['lease_duration_seconds']
+                    row['renewals'] += 1
+                    row['last_renewed_at'] = stamp(now)
+                    row['status'] = 'STARTED_ACTIVE'
+                if row.get('renewals'):
+                    # Persist the lease before the owner sees an extension. A later cycle repairs
+                    # a missing receipt/extension if interrupted between these writes.
+                    save(root/'ledger.json', ledger)
+                    receipt_path = Path(row['receipt_path'])
+                    receipt = load(receipt_path)
+                    if receipt and receipt.get('hard_deadline') != stamp(row['hard_deadline']):
+                        receipt['hard_deadline'] = stamp(row['hard_deadline'])
+                        receipt['lease_renewed_at'] = stamp(now)
+                        save(receipt_path, receipt)
+                    if receipt:
+                        extension = dict(request_id=rid, run_id=row['run_id'], allocation_id=row['allocation_id'],
+                                         owner_session=receipt['owner_session'], hard_deadline=stamp(row['hard_deadline']),
+                                         renewed_at=row['last_renewed_at'], budget_mode='unlimited')
+                        target = Path(row['extension_path'])
+                        if load(target) != extension:
+                            save(target, extension)
+            elif row['status'] == 'ALLOCATED_START_PENDING' and now >= row['start_by']:
+                try:
+                    clear = True
+                    for host, node in row['nodes'].items():
+                        request = load(root/'requests'/f'{rid}.json', {})
+                        mount = row.get('storage_mounts', {}).get(host, request.get('storage_mount', '/mnt/h100t-30t'))
+                        snap = probe(host, mount)
+                        busy = set(snap['busy_locks'])
+                        clear &= not any(f'cpu-{cpu}.lock' in busy for cpu in node['cpu_ids'])
+                        for index in node.get('gpu_indices', []):
+                            gpu = snap['gpus'].get(index) or snap['gpus'].get(str(index))
+                            clear &= bool(gpu) and gpu['used_mib'] == 0 and gpu['uuid']+'.lock' not in busy
+                    row['status'] = 'EXPIRED_UNSTARTED' if clear else 'AWAITING_RELEASE_EVIDENCE'
+                except (OSError, KeyError, ValueError, subprocess.TimeoutExpired, RuntimeError):
+                    row['status'] = 'AWAITING_RELEASE_EVIDENCE'
+            if row['status'] != before:
+                receipt_path = Path(row['receipt_path'])
+                if receipt_path.exists():
+                    receipt = load(receipt_path)
+                    receipt['status'] = row['status']
+                    receipt['updated_at'] = stamp(now)
+                    save(receipt_path, receipt)
+        results = {}
+        for path in sorted((root/'requests').glob('*.json')):
+            request = load(path)
+            rid = request.get('request_id', path.stem)
+            auth = load(root/'authorizations'/f'{rid}.json')
+            try:
+                status, receipt = decision(root, request, auth, ledger, now, frozen, probe)
+                if receipt:
+                    save(Path(request['receipt_path']), receipt)
+                results[rid] = status
+            except (OSError, KeyError, TypeError, ValueError, subprocess.TimeoutExpired, RuntimeError) as exc:
+                results[rid] = 'WAITING_PROBE_OR_SCHEMA:' + str(exc)[:160]
+        save(root/'ledger.json', ledger)
+        save(root/'service-status.json', dict(pid=os.getpid(), checked_at=stamp(now), frozen=frozen,
+                                              requests=results, allocations={k:v['status'] for k,v in ledger.items()}))
+        return results
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('mode', choices=('once', 'serve'))
+    parser.add_argument('--root', type=Path, default=DEFAULT_ROOT)
+    args = parser.parse_args()
+    if args.mode == 'once':
+        print(json.dumps(once(args.root), ensure_ascii=False))
+    else:
+        while True:
+            once(args.root)
+            time.sleep(15)
+
+
+if __name__ == '__main__':
+    main()

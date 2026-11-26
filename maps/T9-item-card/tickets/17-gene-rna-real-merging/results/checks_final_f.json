@@ -1,0 +1,38 @@
+{
+ "v2_items": 3088495,
+ "v2_distinct_item_ids": 3088495,
+ "members_rows": 8058824,
+ "members_distinct_record_ids": 8058824,
+ "member_is_also_rep": 0,
+ "members_whose_rep_has_no_item": 0,
+ "n_members_column_equals_member_rows": 0,
+ "ledger_rows": 46816118,
+ "ledger_distinct_record_ids": 46816118,
+ "ledger_by_state": {
+  "member_exact": 492780,
+  "rep_v2_item": 3088495,
+  "held": 2173,
+  "single_v1_item": 35666626,
+  "member_near": 7566044
+ },
+ "ledger_member_states_equal_member_rows": true,
+ "recipe_code_sha_equals_file": true,
+ "bad_split_values": 0,
+ "split_rule_checked_entries": 72296,
+ "split_rule_mismatch": 0,
+ "protected_registry_sizes": {
+  "deepstarr_valtest": 81756,
+  "beacon_gue": 151224
+ },
+ "union_registry_size": 239325,
+ "members_with_sha_in_registry": 0,
+ "reps_with_sha_in_registry_from_spill": 0,
+ "all_records_with_sha_in_registry_in_spill": 2173,
+ "events_exact_hits": {},
+ "events_by_result": {
+  "HIT_NEIGHBOR": 108695
+ },
+ "positive_control_held_records_hit": "25/25",
+ "negative_control_one_letter_mutants_hit": "0/25",
+ "held_records_in_ledger_as_held": 2173
+}

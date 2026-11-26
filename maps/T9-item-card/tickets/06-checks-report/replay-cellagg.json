@@ -1,0 +1,9 @@
+{
+ "check": "replay",
+ "line": "cellagg",
+ "items_replayed": 18000,
+ "mismatches": 0,
+ "floor_n": 1000,
+ "how": "QUOTED from the builder's Answer (T9-12 Answer: mtx_reader 30 windows (18,000 records) equal, tab_replay 49 units, fastq replay, render; a replay of whole units is not feasible (reader 36 records/s)); not re-run by T9-06",
+ "verdict": "QUOTED"
+}

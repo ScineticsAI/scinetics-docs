@@ -1,0 +1,33 @@
+{
+  "policy_id": "default",
+  "approved": true,
+  "authority": "User decision option B (user reply to M91 driver session dbd4c2cb) at 2026-11-23T16:26:54Z: resource service fully unfrozen; default policy auto-allocates GPU up to 5 GPUh per request, larger requests return OVER_CAP.",
+  "revision": 1,
+  "owners": "*",
+  "allowed_nodes": [
+    "n02",
+    "n03",
+    "n04",
+    "h01",
+    "h02",
+    "h03",
+    "h04",
+    "h05",
+    "h06",
+    "h07",
+    "h08",
+    "p01",
+    "p02",
+    "p03",
+    "p04"
+  ],
+  "limits": {
+    "gpu_hours_per_request": 5,
+    "max_gpus": 8,
+    "cpu_logical_per_node": 256,
+    "ram_gib_per_node": 2048,
+    "max_runtime_seconds": 86400
+  },
+  "freeze_exception": false,
+  "note": "No gpu_hours_cap (no total cap) by user decision. CPU reserve is the service rule min(total,max(8,(total+3)//4)), unchanged. max_gpus/cpu_logical_per_node/ram_gib_per_node/max_runtime_seconds are worker-chosen ceilings (node-size bounds, 24h), not user-set."
+}

@@ -1,0 +1,81 @@
+{
+ "main:afdb_train": {
+  "rows": 5686394,
+  "items": 5686394,
+  "text_bytes": 1552385408,
+  "atoms": 0,
+  "heavy": 0,
+  "lines_kept": 0,
+  "truncated_rows": 0,
+  "max_section_bytes": 567,
+  "max_heavy_atoms": 0,
+  "disk_bytes": 538349186,
+  "parts": 29
+ },
+ "main:conformer3d-pubchem-3d": {
+  "rows": 25456217,
+  "items": 25456217,
+  "text_bytes": 19746305899,
+  "atoms": 1167301230,
+  "heavy": 624496997,
+  "lines_kept": 624496997,
+  "truncated_rows": 0,
+  "max_section_bytes": 1364,
+  "max_heavy_atoms": 50,
+  "disk_bytes": 8513247082,
+  "parts": 4392
+ },
+ "main:conformer3d-zinc20-3d": {
+  "rows": 27565223,
+  "items": 27565223,
+  "text_bytes": 17990028096,
+  "atoms": 1287047999,
+  "heavy": 640319472,
+  "lines_kept": 640319472,
+  "truncated_rows": 0,
+  "max_section_bytes": 1583,
+  "max_heavy_atoms": 59,
+  "disk_bytes": 8845839874,
+  "parts": 7190
+ },
+ "main:plinder_system": {
+  "rows": 149083,
+  "items": 149083,
+  "text_bytes": 232352280,
+  "atoms": 0,
+  "heavy": 0,
+  "lines_kept": 1125734,
+  "truncated_rows": 9010,
+  "max_section_bytes": 256052,
+  "max_heavy_atoms": 0,
+  "disk_bytes": 23322523,
+  "parts": 3
+ },
+ "main:ppi_interface": {
+  "rows": 215271,
+  "items": 215271,
+  "text_bytes": 137171768,
+  "atoms": 0,
+  "heavy": 0,
+  "lines_kept": 1820637,
+  "truncated_rows": 5732,
+  "max_section_bytes": 4692,
+  "max_heavy_atoms": 0,
+  "disk_bytes": 27763190,
+  "parts": 5
+ },
+ "main:qc_b3lyp": {
+  "rows": 3507725,
+  "items": 3507725,
+  "text_bytes": 2336858900,
+  "atoms": 103144710,
+  "heavy": 49604591,
+  "lines_kept": 49604591,
+  "truncated_rows": 0,
+  "max_section_bytes": 1490,
+  "max_heavy_atoms": 51,
+  "disk_bytes": 873620449,
+  "parts": 16
+ },
+ "disk_main": 23311662891
+}

@@ -1,0 +1,7 @@
+#!/bin/bash
+# After every commit, start a detached review of it. Never blocks or fails the commit.
+[ -n "${DOCS_SKIP_REVIEW:-}" ] && exit 0
+H=$(git rev-parse HEAD); D=$(git rev-parse --git-common-dir)/commit-reviews; mkdir -p "$D"
+echo "PENDING $(date -u +%FT%TZ)" > "$D/$H.pending"
+( setsid nohup bash -c "$(git rev-parse --show-toplevel)/tools/git-hooks/review-commit.sh $H; rm -f '$D/$H.pending'" >/dev/null 2>&1 & ) 
+exit 0

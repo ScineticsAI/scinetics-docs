@@ -1,0 +1,79 @@
+{
+ "cap": 32,
+ "hc700_rows": 185180346,
+ "states": [
+  [
+   "chem_ambiguous",
+   72798434
+  ],
+  [
+   "chem_unmapped",
+   91539210
+  ],
+  [
+   "pair_collapsed",
+   312
+  ],
+  [
+   "pair_cut_by_cap",
+   5628901
+  ],
+  [
+   "pair_shown",
+   2233623
+  ],
+  [
+   "prot_ambiguous",
+   166649
+  ],
+  [
+   "prot_unmapped",
+   12813217
+  ]
+ ],
+ "pairs": 6328128,
+ "compounds_with_pair": 68671,
+ "compounds_with_pair_and_item": 68671,
+ "strict_pairs_with_item": 6203769,
+ "strict_compounds_with_item": 68157,
+ "strict_compounds_shown": 68157,
+ "strict_lines_shown": 1464083,
+ "pm_tiers": [
+  [
+   "extended",
+   8021,
+   8021
+  ],
+  [
+   "strict",
+   1630138,
+   1630138
+  ]
+ ],
+ "items_gaining_facets": 68671,
+ "shown_lines": 1542648,
+ "chem_unmapped_reasons": [
+  [
+   "cid_not_in_pack",
+   71713330
+  ],
+  [
+   "flat_id_several_cids",
+   19285323
+  ],
+  [
+   "flat_id_stated_key_has_stereo_layer",
+   450333
+  ],
+  [
+   "cid_key_not_equal",
+   50215
+  ],
+  [
+   "no_row_in_inchikeys_unit_or_not_a_stitch_id",
+   41111
+  ]
+ ],
+ "seconds": 67.66836762428284,
+ "code_sha256": "a976a6dcff8c8734a2c00f56a5a236de3a1f0aa1b6bf17d14531f60fa4534391"
+}

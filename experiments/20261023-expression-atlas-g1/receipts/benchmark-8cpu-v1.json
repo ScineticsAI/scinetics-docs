@@ -1,0 +1,57 @@
+{
+  "schema": "expression-atlas-reader-benchmark-8cpu-receipt-v1",
+  "observed_utc": "2026-10-23T13:47:00Z",
+  "task": "8 distinct G0-bound MatrixMarket files, 30,000,000 line entries per file; 4 parallel processes on each of node-16 and node-3.",
+  "input_manifest_path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/reader-benchmark-8-inputs.json",
+  "input_manifest_sha256": "43d1860c397a74654dbeec9772e8cf16e61c5725bcf4ae17a757eb93c1234861",
+  "input_manifest_canonical_sha256": "694a9a82abbcb4070aa9e2b5b150da800c7cf901239aa3327b165b11d77374ce",
+  "runs": [
+    {
+      "run_id": "expression-atlas-reader-benchmark-8cpu-v1-s0",
+      "node": "node-16",
+      "state": "COMPLETE",
+      "exit_code": 0,
+      "result": {
+        "workers": 4,
+        "files": 4,
+        "rows_total": 120000000,
+        "rows_per_second": 3682896.5,
+        "bad_rows": 0,
+        "compressed_bytes_read_estimate": 471228574,
+        "elapsed_seconds": 32.583,
+        "quality_pass": true
+      },
+      "raw_receipt_path": "/nas/nas8/users/wzc/.local/state/cluster-resource-executor/runs/expression-atlas-reader-benchmark-8cpu-v1-s0/reader-benchmark-8cpu.json",
+      "raw_receipt_sha256": "e47f84a5c88097a3167d9333e6d64e7847b002b80459f9d923e71d46ce5f7d64"
+    },
+    {
+      "run_id": "expression-atlas-reader-benchmark-8cpu-v1-s1",
+      "node": "node-3",
+      "state": "COMPLETE",
+      "exit_code": 0,
+      "result": {
+        "workers": 4,
+        "files": 4,
+        "rows_total": 120000000,
+        "rows_per_second": 2207906.15,
+        "bad_rows": 0,
+        "compressed_bytes_read_estimate": 425051556,
+        "elapsed_seconds": 54.3501,
+        "quality_pass": true
+      },
+      "raw_receipt_path": "/nas/nas8/users/wzc/.local/state/cluster-resource-executor/runs/expression-atlas-reader-benchmark-8cpu-v1-s1/reader-benchmark-8cpu.json",
+      "raw_receipt_sha256": "14bb06a8d20c22a989d11682cd149eabe71684add62462ef343ab67315bb8ef7"
+    }
+  ],
+  "combined": {
+    "rows_total": 240000000,
+    "wall_clock_seconds": 54.3501,
+    "aggregate_rows_per_second": 4415815.242290263,
+    "compressed_bytes_read_estimate": 896280130,
+    "bad_rows": 0,
+    "all_quality_pass": true,
+    "reference_4worker_rows_per_second": 2092000,
+    "ratio_vs_reference": 2.1108103452630322
+  },
+  "interpretation": "Short fixed-prefix result supports trying 8 workers. Files are split between two nodes and not the exact same node/cache condition as the 4-worker reference; throughput ratio is operational evidence, not a strict controlled causal estimate."
+}

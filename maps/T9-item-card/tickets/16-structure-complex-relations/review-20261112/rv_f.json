@@ -1,0 +1,132 @@
+{
+ "rows": 3726375,
+ "classes": {
+  "1 identical full key": 1862883,
+  "2 same blocks 1-2, last block differs": 194,
+  "3 same connectivity block, stereo block differs": 1644648,
+  "4 connectivity block differs": 218650
+ },
+ "classes_by_split": [
+  [
+   "dev",
+   "b1",
+   8116
+  ],
+  [
+   "dev",
+   "full",
+   9245
+  ],
+  [
+   "dev",
+   "none",
+   1115
+  ],
+  [
+   "test",
+   "b1",
+   8234
+  ],
+  [
+   "test",
+   "full",
+   9298
+  ],
+  [
+   "test",
+   "none",
+   1072
+  ],
+  [
+   "train",
+   "b1",
+   1628492
+  ],
+  [
+   "train",
+   "full",
+   1844340
+  ],
+  [
+   "train",
+   "none",
+   216463
+  ]
+ ],
+ "examples_b1_differs": [
+  [
+   2,
+   "QTUHDDYMPGCBGP-QMMMGPOBSA-N",
+   "RDHQFKQIGNGIED-UHFFFAOYSA-O"
+  ],
+  [
+   44,
+   "OLOSWBMSCZXMGP-UHFFFAOYSA-N",
+   "ROBFUDYVXSDBQM-UHFFFAOYSA-L"
+  ],
+  [
+   85,
+   "JUKJNXQROUFFFI-ZCFIWIBFSA-N",
+   "PHIQHXFUZVPYII-UHFFFAOYSA-O"
+  ],
+  [
+   109,
+   "XGBFAAAIHIWOPF-REOHCLBHSA-N",
+   "ADVPTQAUNPRNPO-UHFFFAOYSA-N"
+  ],
+  [
+   110,
+   "QMMKAKBHJPXKPO-UHFFFAOYSA-N",
+   "JXYLQEMXCAAMOL-UHFFFAOYSA-N"
+  ],
+  [
+   112,
+   "TWTBRSLAHVDCOA-REOHCLBHSA-N",
+   "MZJFVXDTNBHTKZ-UHFFFAOYSA-M"
+  ]
+ ],
+ "examples_stereo_differs": [
+  [
+   1,
+   "RDHQFKQIGNGIED-QMMMGPOBSA-N",
+   "RDHQFKQIGNGIED-UHFFFAOYSA-N"
+  ],
+  [
+   3,
+   "INCSWYKICIYAHB-WDSKDSINSA-N",
+   "INCSWYKICIYAHB-UHFFFAOYSA-N"
+  ],
+  [
+   4,
+   "HXKKHQJGJAFBHI-VKHMYHEASA-N",
+   "HXKKHQJGJAFBHI-UHFFFAOYSA-N"
+  ],
+  [
+   8,
+   "PDGXJDXVGMHUIR-XINAWCOVSA-N",
+   "PDGXJDXVGMHUIR-UHFFFAOYSA-N"
+  ]
+ ],
+ "examples_last_block_differs": [
+  [
+   30838,
+   "WFJHXXPYPMNRPK-UHFFFAOYSA-N",
+   "WFJHXXPYPMNRPK-UHFFFAOYSA-O"
+  ],
+  [
+   67540,
+   "UEUIKXVPXLWUDU-UHFFFAOYSA-N",
+   "UEUIKXVPXLWUDU-UHFFFAOYSA-O"
+  ],
+  [
+   78029,
+   "VDLUATXFGISGEH-UHFFFAOYSA-N",
+   "VDLUATXFGISGEH-UHFFFAOYSA-O"
+  ],
+  [
+   80242,
+   "VUOQDVJCGIRTJN-UHFFFAOYSA-N",
+   "VUOQDVJCGIRTJN-UHFFFAOYSA-O"
+  ]
+ ]
+}

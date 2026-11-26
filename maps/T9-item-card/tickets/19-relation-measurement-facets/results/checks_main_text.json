@@ -1,0 +1,18 @@
+{
+ "register_entries": 0,
+ "protected_keys": 68639,
+ "text13_positive_control": {
+  "n": 300,
+  "hit_exact": 300
+ },
+ "text13_positive_inside_built_line": {
+  "n": 100,
+  "hit_exact": 100
+ },
+ "screen_states_in_ledgers": {
+  "jglaser-binding-affinity": {},
+  "open-alphaseq": {},
+  "protein-epistasis": {},
+  "bindingdb": {}
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "same_seed_and_cohort": true,
+  "same_member_facts": true,
+  "member_fact_sha256": "b0931daa199406dee788184b1b5efb9a1a7f48809cab51137b2d288462cd3cee",
+  "archive_fact_sha256_excluding_elapsed": "541c16de5cc243286658398251f1765955e0ecc6e374e934dcd9a245968e7497",
+  "serial_elapsed_seconds": 69.561,
+  "serial_members_per_second": 285.029,
+  "serial_mib_per_second": 4.584,
+  "parallel_workers": 8,
+  "parallel_elapsed_seconds": 15.746,
+  "parallel_members_per_second": 1259.172,
+  "parallel_mib_per_second": 20.249,
+  "speedup": 4.417693382446336
+}

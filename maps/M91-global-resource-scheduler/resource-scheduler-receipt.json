@@ -1,0 +1,66 @@
+{
+  "map": "M91",
+  "driver_session": "dbd4c2cb-fb0e-49e8-b9e9-8812d676b122",
+  "pane": "wK:p32",
+  "acceptance": "accepted 2026-11-23T16:19:43Z (driver-acceptance.json)",
+  "status": "delivered",
+  "updated": "2026-11-23T16:41Z",
+  "user_decision": {
+    "at": "2026-11-23T16:26:54Z",
+    "choice": "B",
+    "record": "tickets/01-auto-scheduler/freeze-proposal.md#决定"
+  },
+  "deployed": {
+    "at": "2026-11-23T16:37:44Z",
+    "commit": {
+      "research-harness": "d3766fc (main)",
+      "docs": "squashed into docs main (single commit on origin/main 0f1a728); pre-squash M91 commits b674afc/06db74b kept at refs/backup/main-before-squash-20261124"
+    },
+    "commit_note": "committed 2026-11-24 on user OK; not pushed",
+    "files_sha256_12": {
+      "research-harness/tools/resource_grants.py": "9d051357fd47",
+      "resource_policy.py": "a9824a58e39a",
+      "resource_lease_service.py": "5dbd9a9d4f13",
+      "resource_request.py": "9c06dd399c1e",
+      "resource_notify.py": "7aa4709da147",
+      "map_summary.py": "d1eca3c3f805",
+      "docs/scratch/bus/bus.py": "f78f0d5199e2",
+      "resource-rules-20261121/policies/default.json": "d995d94de139",
+      "resource-intake-20261121/freeze.json": "038953c495cf"
+    },
+    "service": "scinetics-resource-rules.service MainPID 2207792 (was 1318607), first cycle 16:37:44Z",
+    "new_units": [
+      "scinetics-resource-notify.timer (15 s, oneshot -> notices.jsonl)",
+      "scinetics-map-summary.timer (5 min -> maps/*/summary.json, 91 written)"
+    ],
+    "hook": "~/.config/research-harness/notify: no-RH_EVENT calls stay in notify.log (backup notify.before-m91)"
+  },
+  "originals_backup": "tickets/01-auto-scheduler/deploy-20261123/ (resource_lease_service.py, resource_request.py, ledger.json, service-status.json, freeze.json .before); bus.py.before-m91; M84 resource-deploy-20261124/*.before",
+  "tests": {
+    "candidate_resource": "5 files OK (worker 48 PASS, driver rerun)",
+    "comm": "test_comm_reduction 9 + test_bus 5 new, OK"
+  },
+  "six_requests_live": {
+    "T70-73-INVERSE-CPU-1123": "ALLOCATED_START_PENDING (policy default; start_by 16:47:44Z)",
+    "T70-74-UNDERSTANDING-CPU-1123": "ALLOCATED_START_PENDING (policy default; start_by 16:47:44Z)",
+    "T70-r5-paired-cpu": "WAITING_CONFLICT:T70-73@n04 (same CPUs 4-7)",
+    "T72-21-THROUGHPUT-N04-20261123": "OVER_CAP:gpu_hours_per_request (16 GPUh > 5)",
+    "EPOCH1-EVAL-20261123-GPU": "OWNER_READY_IDENTITY_MISMATCH (readiness owner_session 01a1fd08 vs request 01a1f7bd)",
+    "SFT-DOMAIN-EVAL-20261122-CPU": "WAITING_OWNER_READY (ready=false, user paused)"
+  },
+  "counts": {
+    "before": "bus 11-21T00Z..11-23T16Z: 605 posts, TEAM-WATCH 42, resource-related broad 224 (tickets/03-comm-reduction/counts-before.json)",
+    "replay_counterfactual": "-54 strict / -67 broad (8.9% / 11.1%) (counts-replay.json); not a live after-count",
+    "live_after": "pending: rerun tickets/03-comm-reduction/replay_counts.py on a window starting 2026-11-23T16:38Z"
+  },
+  "residual": [
+    "4 policy limits chosen by worker, not user: max_gpus 8, cpu_logical_per_node 256, ram_gib_per_node 2048, max_runtime 86400 s; no total GPUh cap",
+    "reason code is OVER_CAP:gpu_hours_per_request (proposal said OVER_CAP:gpu_hours)",
+    "21 disabled timers and backup/migration dispatch untouched",
+    "gpu-idle-watch episode-key diff left as proposal for OPS-REVIEW (tickets/03-comm-reduction/gpu-idle-watch.episode-key.diff)",
+    "owner fixes: EPOCH1 readiness identity; T72-21 >5 GPUh needs user grant + readiness file; SFT paused by user; T70-r5 vs T70-73 CPU 4-7",
+    "bus dedupe exact-match only",
+    "not pushed; candidate tests remain untracked in company-runtime-vnext; systemd units, notify hook and bus.py (scratch, gitignored) are outside git"
+  ],
+  "rollback": "cp tickets/01-auto-scheduler/deploy-20261123/resource_lease_service.py.before and resource_request.py.before to research-harness/tools/ (old files do not import resource_policy/resource_grants; leaving those is harmless), cp tickets/01-auto-scheduler/deploy-20261123/freeze.json.before to scratch/infra/resource-intake-20261121/freeze.json, rm policies/default.json, systemctl --user restart scinetics-resource-rules.service; systemctl --user disable --now scinetics-resource-notify.timer scinetics-map-summary.timer; cp bus.py.before-m91 bus.py; cp notify.before-m91 notify"
+}

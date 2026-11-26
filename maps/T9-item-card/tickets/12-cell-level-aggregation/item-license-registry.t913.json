@@ -1,0 +1,43 @@
+{
+ "pack": "t9-12-cell-agg-20261112",
+ "licence_use": "internal non-commercial research only",
+ "written_utc": "2026-11-12T03:45Z",
+ "basis": "user decision 2026-11-12 (T9-13 ## Decision): CLEAN_ALLOW only where permissive terms were found; everything else INTERNAL_RESEARCH_USER_APPROVED with the string found or 'unverified'",
+ "tag_classes": [
+  "CLEAN_ALLOW",
+  "INTERNAL_RESEARCH_USER_APPROVED"
+ ],
+ "sources": {
+  "X01": {
+   "source": "Expression Atlas (nas4-supplemental, human-rna/expression-atlas-human)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "\"We are applying the Creative Commons Attribution 4.0 International License for all copyrightable material on our website. ... This means that anyone is free to copy, reuse, display and distribute the images and information on our database, provided you give us credit by citing\"",
+   "evidence": "https://www.ebi.ac.uk/gxa/licence.html (evidence/gxa_licence.raw, retrieved 2026-11-12T02:57:22Z); https://www.ebi.ac.uk/about/terms-of-use/ (evidence/ebi_terms.raw, retrieved 2026-11-12T02:50:11Z)",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:expression-atlas (desk-approved, licence text not verified)"
+  },
+  "X02": {
+   "source": "ENA Change-seq reads (PRJNA625995)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "unverified; none found for the study. The ENA terms page was a script shell; EMBL-EBI Terms of Use: \"EMBL-EBI itself places no additional restrictions on the use or redistribution of the data available via its Data Resources and Tools other than those provided by the original data owners\"",
+   "evidence": "https://www.ebi.ac.uk/about/terms-of-use/ (evidence/ebi_terms.raw, retrieved 2026-11-12T02:50:11Z); https://www.ebi.ac.uk/ena/browser/about/license (evidence/ena_terms2.raw, retrieved 2026-11-12T02:56:00Z)",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:ena-change-seq (desk-approved, licence text not verified)"
+  }
+ },
+ "counts_by_tag": {
+  "CLEAN_ALLOW": {
+   "items": 71468,
+   "note": "ae_exp 1,810 + ae_gene 69,658 (Expression Atlas, CC BY 4.0 from the EBI page)"
+  },
+  "INTERNAL_RESEARCH_USER_APPROVED": {
+   "items": 506,
+   "note": "sra_run 506 (ENA Change-seq, unverified)"
+  }
+ },
+ "retag_tables": [
+  "patch/license_retag_t913/items_all.parquet (explicit, all 71,974 items: item_id, source, tag_class, license_string, evidence)"
+ ],
+ "note": "Final build, 71,974 items. items_present_at_run.parquet (506 rows) is an earlier partial table, superseded by items_all.parquet.",
+ "source_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-retag-sources.csv",
+ "ticket_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-table.md",
+ "previous_registry": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/12-cell-level-aggregation/item-license-registry.json (previous content kept; this file supersedes it for tags)"
+}

@@ -1,0 +1,9 @@
+{
+ "aliases_sample_rows": 31584256,
+ "aliases_numeric_source_rows": 12472550,
+ "aliases_distinct_sources": 237481,
+ "chemicals_sample_n": 50000,
+ "chemicals_smiles_unparsable": 6,
+ "chemicals_rdkit_key_equals_stated_full": 33887,
+ "chemicals_rdkit_connectivity_equals": 49134
+}

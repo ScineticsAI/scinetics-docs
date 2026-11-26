@@ -1,0 +1,16 @@
+{
+ "check": "licence",
+ "line": "struct",
+ "label_verdict_counts": {
+  "PERMITTED_INTERNAL_NONCOMMERCIAL:wwpdb|ALLOW": 269642
+ },
+ "datasets": [
+  {
+   "dataset": "wwPDB",
+   "status": "PERMITTED_INTERNAL_NONCOMMERCIAL:wwpdb",
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "none in L1, the dataset dir or T1-19"
+  }
+ ],
+ "verdict": "PASS"
+}

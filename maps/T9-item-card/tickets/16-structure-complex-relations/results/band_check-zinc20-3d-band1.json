@@ -1,0 +1,14 @@
+{
+ "dataset": "zinc20-3d",
+ "base": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/seg/conformer3d-zinc20-3d",
+ "band": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-bands-spec-20261112/seg/conformer3d-zinc20-3d-band1",
+ "modulus": 16,
+ "residue": 8,
+ "band_rows": 27564261,
+ "base_rows": 27565223,
+ "item_overlap_with_base": 0,
+ "record_overlap_with_base": 0,
+ "rows_with_wrong_residue": 0,
+ "rows_checked": 27564261,
+ "pass": true
+}

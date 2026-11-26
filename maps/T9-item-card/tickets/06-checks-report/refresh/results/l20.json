@@ -1,0 +1,600 @@
+{
+ "line": "l20",
+ "started_utc": "2026-11-12T15:51:37Z",
+ "workers": 8,
+ "sections": {
+  "seg": {
+   "conformer3d-pcqm4mv2": {
+    "rows": 797260,
+    "distinct_item_id_hash": 797260,
+    "text_bytes": 367697405,
+    "n_kept": 11751847,
+    "n_heavy": 11751847,
+    "n_atoms": 26655160,
+    "truncated_rows": 0,
+    "by_license_id": {
+     "pcqm4mv2": 797260
+    },
+    "by_evidence_level": {
+     "3": 797260
+    },
+    "by_split": {
+     "dev": 4000,
+     "test": 3992,
+     "train": 789268
+    },
+    "by_match_level": {
+     "full": 797260
+    }
+   },
+   "conformer3d-lbdd": {
+    "rows": 412789,
+    "distinct_item_id_hash": 412789,
+    "text_bytes": 250974113,
+    "n_kept": 8865063,
+    "n_heavy": 8865063,
+    "n_atoms": 16549856,
+    "truncated_rows": 0,
+    "by_license_id": {
+     "lbdd": 412789
+    },
+    "by_evidence_level": {
+     "3": 412789
+    },
+    "by_split": {
+     "dev": 2016,
+     "test": 2131,
+     "train": 408642
+    },
+    "by_match_level": {
+     "full": 412789
+    }
+   },
+   "conformer3d-spice": {
+    "rows": 1812,
+    "distinct_item_id_hash": 1812,
+    "text_bytes": 1202744,
+    "n_kept": 38898,
+    "n_heavy": 38898,
+    "n_atoms": 68382,
+    "truncated_rows": 0,
+    "by_license_id": {
+     "spice": 1812
+    },
+    "by_evidence_level": {
+     "3": 1812
+    },
+    "by_split": {
+     "dev": 8,
+     "test": 8,
+     "train": 1796
+    },
+    "by_match_level": {
+     "full": 1812
+    }
+   }
+  },
+  "ledger": {
+   "pcqm4mv2": {
+    "states": {
+     "1": 797260,
+     "2": 209517,
+     "3": 471878,
+     "5": 1886663,
+     "6": 8453,
+     "9": 4802,
+     "11": 33
+    },
+    "rows": 3378606
+   },
+   "lbdd": {
+    "states": {
+     "1": 412789,
+     "2": 90388,
+     "3": 42448,
+     "5": 1039585,
+     "6": 276,
+     "9": 265
+    },
+    "rows": 1585751
+   },
+   "spice": {
+    "states": {
+     "1": 1812,
+     "2": 837,
+     "3": 508,
+     "5": 25574,
+     "6": 48,
+     "9": 297,
+     "11": 2,
+     "12": 84908
+    },
+    "rows": 113986
+   }
+  },
+  "rebuild_same_seed": {
+   "conformer3d-pcqm4mv2": {
+    "joined_rows": 797260,
+    "differing": 0,
+    "only_in_one": 0,
+    "key": "item_id",
+    "compared": "append_sha256"
+   },
+   "conformer3d-lbdd": {
+    "joined_rows": 412789,
+    "differing": 0,
+    "only_in_one": 0,
+    "key": "item_id",
+    "compared": "append_sha256"
+   },
+   "conformer3d-spice": {
+    "joined_rows": 1812,
+    "differing": 0,
+    "only_in_one": 0,
+    "key": "item_id",
+    "compared": "append_sha256"
+   }
+  },
+  "licence": {
+   "licence_use_manifest": "internal non-commercial research only",
+   "retag_rows": [
+    [
+     "conformer3d-pcqm4mv2",
+     "pcqm4mv2",
+     "CLEAN_ALLOW",
+     797260
+    ],
+    [
+     "conformer3d-lbdd",
+     "lbdd",
+     "INTERNAL_RESEARCH_USER_APPROVED",
+     412789
+    ],
+    [
+     "conformer3d-spice",
+     "spice",
+     "CLEAN_ALLOW",
+     1812
+    ]
+   ],
+   "registry_ids": [
+    "pcqm4mv2",
+    "spice",
+    "lbdd"
+   ]
+  },
+  "isolation": {
+   "builder_checks_quoted": {
+    "B_item_ids_unique": true,
+    "B_segment_record_ids_equal_ledger_state1": 0,
+    "C_protected_register_keys": 68639,
+    "C_held_cids": 38511,
+    "C_segment_rows_without_key": 0,
+    "C_segment_rows_with_protected_key": 0,
+    "C_segment_rows_on_held_cid": 0,
+    "C_control_records_stopped_by_protected_key": {
+     "pcqm4mv2": 4802,
+     "lbdd": 265,
+     "spice": 297
+    },
+    "C_control_planted_protected_key_flagged": 5,
+    "C_text13_all_segment_texts": {
+     "texts": 1211861,
+     "hit_exact": 0
+    },
+    "C_text13_distinct_protected_texts_used": 75,
+    "C_text13_controls": {
+     "pcqm4mv2": {
+      "train": {
+       "sections": 100,
+       "real_hits": 0,
+       "with_protected_text_appended_hit": 100
+      },
+      "dev": {
+       "sections": 100,
+       "real_hits": 0,
+       "with_protected_text_appended_hit": 100
+      },
+      "test": {
+       "sections": 100,
+       "real_hits": 0,
+       "with_protected_text_appended_hit": 100
+      }
+     },
+     "lbdd": {
+      "train": {
+       "sections": 100,
+       "real_hits": 0,
+       "with_protected_text_appended_hit": 100
+      },
+      "dev": {
+       "sections": 100,
+       "real_hits": 0,
+       "with_protected_text_appended_hit": 100
+      },
+      "test": {
+       "sections": 100,
+       "real_hits": 0,
+       "with_protected_text_appended_hit": 100
+      }
+     },
+     "spice": {
+      "train": {
+       "sections": 100,
+       "real_hits": 0,
+       "with_protected_text_appended_hit": 100
+      },
+      "dev": {
+       "sections": 8,
+       "real_hits": 0,
+       "with_protected_text_appended_hit": 8
+      },
+      "test": {
+       "sections": 8,
+       "real_hits": 0,
+       "with_protected_text_appended_hit": 8
+      }
+     }
+    },
+    "C_control_protected_key_join_finds_NONE_on_real_segment_expected_0": 0
+   },
+   "note": "QUOTED from results/checks20.json; the ledger states (4 held-item, 9 protected_key) are recounted above"
+  },
+  "builder_replays": [
+   {
+    "name": "replay20 pcqm4mv2",
+    "script": "20-qm-conformer-facets/code/replay20.py",
+    "args": [
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-20-qm-facets-20261112",
+     "pcqm4mv2",
+     "500",
+     "/nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/t920_replay_pcqm4mv2.json"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 17.9,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay20.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "src": "pcqm4mv2",
+     "sampled": 500,
+     "text_equal": 500,
+     "text_mismatch": 0,
+     "item_key_mismatch": 0,
+     "mismatching_record_ids": [],
+     "order": "sha256('replay20|'||item_id), first 500"
+    }
+   },
+   {
+    "name": "replay20 lbdd",
+    "script": "20-qm-conformer-facets/code/replay20.py",
+    "args": [
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-20-qm-facets-20261112",
+     "lbdd",
+     "500",
+     "/nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/t920_replay_lbdd.json"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 45.7,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay20.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "src": "lbdd",
+     "sampled": 500,
+     "text_equal": 500,
+     "text_mismatch": 0,
+     "item_key_mismatch": 0,
+     "mismatching_record_ids": [],
+     "order": "sha256('replay20|'||item_id), first 500"
+    }
+   },
+   {
+    "name": "replay20 spice",
+    "script": "20-qm-conformer-facets/code/replay20.py",
+    "args": [
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-20-qm-facets-20261112",
+     "spice",
+     "2000",
+     "/nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/t920_replay_spice.json"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 168.6,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay20.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "src": "spice",
+     "sampled": 1812,
+     "text_equal": 1812,
+     "text_mismatch": 0,
+     "item_key_mismatch": 0,
+     "mismatching_record_ids": [],
+     "order": "sha256('replay20|'||item_id), first 2000"
+    }
+   }
+  ]
+ },
+ "catalogs": {
+  "builder_replay": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft (explicit; pcqm4mv2 is a v3 unit in it, lbdd/spice are read through the v2 fallback or directly, see the script)",
+  "build": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft units + /nas/nas8/users/wzc/datasets/_catalog/l1-20261101"
+ },
+ "cross_checks": [
+  {
+   "name": "ledger rows pcqm4mv2",
+   "mine": 3378606,
+   "theirs": 3378606,
+   "source": "manifest.json ledgers",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger pcqm4mv2 state 1",
+   "mine": 797260,
+   "theirs": 797260,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger pcqm4mv2 state 2",
+   "mine": 209517,
+   "theirs": 209517,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger pcqm4mv2 state 3",
+   "mine": 471878,
+   "theirs": 471878,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger pcqm4mv2 state 5",
+   "mine": 1886663,
+   "theirs": 1886663,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger pcqm4mv2 state 6",
+   "mine": 8453,
+   "theirs": 8453,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger pcqm4mv2 state 9",
+   "mine": 4802,
+   "theirs": 4802,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger pcqm4mv2 state 11",
+   "mine": 33,
+   "theirs": 33,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger rows lbdd",
+   "mine": 1585751,
+   "theirs": 1585751,
+   "source": "manifest.json ledgers",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger lbdd state 1",
+   "mine": 412789,
+   "theirs": 412789,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger lbdd state 2",
+   "mine": 90388,
+   "theirs": 90388,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger lbdd state 3",
+   "mine": 42448,
+   "theirs": 42448,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger lbdd state 5",
+   "mine": 1039585,
+   "theirs": 1039585,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger lbdd state 6",
+   "mine": 276,
+   "theirs": 276,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger lbdd state 9",
+   "mine": 265,
+   "theirs": 265,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger rows spice",
+   "mine": 113986,
+   "theirs": 113986,
+   "source": "manifest.json ledgers",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger spice state 1",
+   "mine": 1812,
+   "theirs": 1812,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger spice state 2",
+   "mine": 837,
+   "theirs": 837,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger spice state 3",
+   "mine": 508,
+   "theirs": 508,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger spice state 5",
+   "mine": 25574,
+   "theirs": 25574,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger spice state 6",
+   "mine": 48,
+   "theirs": 48,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger spice state 9",
+   "mine": 297,
+   "theirs": 297,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger spice state 11",
+   "mine": 2,
+   "theirs": 2,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger spice state 12",
+   "mine": 84908,
+   "theirs": 84908,
+   "source": "results/checks20.json A_ledger_states",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "segment rows conformer3d-pcqm4mv2",
+   "mine": 797260,
+   "theirs": 797260,
+   "source": "manifest.json segments",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "segment bytes conformer3d-pcqm4mv2",
+   "mine": 367697405,
+   "theirs": 367697405,
+   "source": "manifest.json segments",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "segment rows == ledger state 1 pcqm4mv2",
+   "mine": 797260,
+   "theirs": 797260,
+   "source": "ledger recount",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "segment rows conformer3d-lbdd",
+   "mine": 412789,
+   "theirs": 412789,
+   "source": "manifest.json segments",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "segment bytes conformer3d-lbdd",
+   "mine": 250974113,
+   "theirs": 250974113,
+   "source": "manifest.json segments",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "segment rows == ledger state 1 lbdd",
+   "mine": 412789,
+   "theirs": 412789,
+   "source": "ledger recount",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "segment rows conformer3d-spice",
+   "mine": 1812,
+   "theirs": 1812,
+   "source": "manifest.json segments",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "segment bytes conformer3d-spice",
+   "mine": 1202744,
+   "theirs": 1202744,
+   "source": "manifest.json segments",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "segment rows == ledger state 1 spice",
+   "mine": 1812,
+   "theirs": 1812,
+   "source": "ledger recount",
+   "equal": true,
+   "note": ""
+  }
+ ],
+ "cross_checks_unequal": [],
+ "seconds": 232.9,
+ "finished_utc": "2026-11-12T15:55:30Z"
+}

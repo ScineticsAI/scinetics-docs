@@ -1,0 +1,27 @@
+{
+  "record_type": "manual_transcription_of_conversation_tool_output",
+  "transcribed_at_utc": "2026-11-11",
+  "observed_at_utc": "2026-11-03",
+  "raw_terminal_log_saved": false,
+  "host": "host-10-200-1-3",
+  "endpoint": "https://oss-high-qy01.cdsgss.com",
+  "bucket": "sci-data-1",
+  "small_object_bytes": 16777216,
+  "small_concurrency": [
+    {"objects": 1, "upload_wall_s": 2.445, "upload_reported_mibps": 6.544, "download_wall_s": 1.296, "download_reported_mibps": 12.345, "sha256_matches": 1},
+    {"objects": 2, "upload_wall_s": 2.933, "upload_reported_mibps": 10.910, "download_wall_s": 2.949, "download_reported_mibps": 10.849, "sha256_matches": 2},
+    {"objects": 4, "upload_wall_s": 8.932, "upload_reported_mibps": 7.165, "download_wall_s": 9.513, "download_reported_mibps": 6.727, "sha256_matches": 4},
+    {"objects": 8, "upload_wall_s": 19.517, "upload_reported_mibps": 6.558, "download_wall_s": 13.348, "download_reported_mibps": 9.590, "sha256_matches": 8}
+  ],
+  "large_uploads": [
+    {"phase": "initial", "file_bytes": 1073741824, "multipart_concurrency": 2, "upload_wall_s": 142.679, "remote_size_bytes": 1073741824, "first_and_last_mib_match": true, "delete_http_status": 204},
+    {"phase": "reported_500mbps_followup", "file_bytes": 536870912, "multipart_concurrency": 2, "upload_wall_s": 70.651, "bond0_tx_mibps": 7.799, "python_cpu_percent_one_core": 6.4, "remote_size_bytes": 536870912, "first_and_last_mib_match": true, "delete_http_status": 204},
+    {"phase": "reported_500mbps_followup", "file_bytes": 536870912, "multipart_concurrency": 8, "upload_wall_s": 52.065, "bond0_tx_mibps": 10.72, "python_cpu_percent_one_core": 13.7, "remote_size_bytes": 536870912, "first_and_last_mib_match": true, "delete_http_status": 204}
+  ],
+  "ssh_control": [
+    {"phase": "initial", "streams": 1, "bytes_per_stream": 134217728, "wall_s": 13.174, "successful_streams": 1},
+    {"phase": "reported_500mbps_followup", "streams": 4, "bytes_per_stream": 67108864, "wall_s": 33.33, "successful_streams": 4}
+  ],
+  "compatibility_failure_excluded": {"uploaded_bytes": 16777216, "downloaded_bytes": 16777412, "put_http_status": 200, "get_http_status": 200, "sha256_match": false},
+  "network_probe": {"ping_target": "60.165.238.161", "ping_sent": 8, "ping_received": 8, "ping_average_ms": 49.475, "tcp_upload_target": "60.165.238.157:443", "tcp_rtt_approx_ms": 47, "slave_link_speed_mbps_each": 1000}
+}

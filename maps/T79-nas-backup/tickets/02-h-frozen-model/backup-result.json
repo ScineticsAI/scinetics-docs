@@ -1,0 +1,1 @@
+{"source": "/mnt/h100t-30t/users/wzc/models/saprot-650m-af2-d9b9ad0", "target": "/root/nfsdata/teams/scinetics/models/base/saprot-650m-af2-d9b9ad0", "seconds": 14.523213624954224, "model_bytes": 2608650256, "manifest_readable": true, "rsync_exit": 0, "published_at": 1795186776.1518674}

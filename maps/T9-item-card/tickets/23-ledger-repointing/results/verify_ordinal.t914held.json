@@ -1,0 +1,9 @@
+{
+ "check": "t914held",
+ "kind": "ordinal",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 20261112,
+ "n": 646,
+ "record_at_ordinal_has_old_cid": 646,
+ "first_problems": []
+}

@@ -1,0 +1,4 @@
+results/ledger_rev2-pubchem-3d.json, ledger_rev2-zinc20-3d.json, band_check-pubchem-3d-band{1,2,3}.json, band_check-zinc20-3d-band1.json and band_cross-pubchem-3d.json were written before the band segments were attached.
+They show paths under /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-bands-spec-20261112/ .
+The data now lives in /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/{seg,ledger,ledger_rev2-*} (segments seg/conformer3d-<dataset>-band<k>, ledgers ledger/conformer3d-<dataset>-band<k>).
+band_cross-attached-*.json and attach_check.txt were written after the move.

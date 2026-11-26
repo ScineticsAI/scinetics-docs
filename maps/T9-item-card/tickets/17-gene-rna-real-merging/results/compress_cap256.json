@@ -1,0 +1,23 @@
+{
+ "v1_items_with_body": 46813945,
+ "v1_bytes": 41071833726,
+ "v1_seq_chars": 38213046903,
+ "members": 6215680,
+ "members_exact": 523015,
+ "members_near": 5692665,
+ "members_found_in_v1": 6215680,
+ "member_v1_bytes": 6706516594,
+ "v2_items": 2811615,
+ "v2_bytes": 3941909515,
+ "v2_replaced_v1_items": 2811615,
+ "v2_replaced_v1_bytes": 2994672835,
+ "rna_items_after": 40598265,
+ "rna_bytes_after": 35312553812,
+ "rna_item_reduction_frac": 0.13277411250002535,
+ "rna_byte_reduction_frac": 0.1402245624683215,
+ "exact_member_seq_chars": 854075487,
+ "near_member_seq_chars": 4994946455,
+ "v2_token_sample_n": 2842,
+ "v2_tokens_per_byte_sample": 0.47060489986317167,
+ "v2_tokens_estimate": 1855081932.5762587
+}

@@ -1,0 +1,11 @@
+{
+ "check": "v2bytes-pmc",
+ "kind": "v2bytes",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 20261112,
+ "avg_common_fields": 7.0,
+ "compared": 300,
+ "record_id_equal": 300,
+ "all_common_fields_equal": 300,
+ "first_problems": []
+}

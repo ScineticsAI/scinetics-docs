@@ -1,0 +1,47 @@
+%% 2026-10-17 早期静态版图示；后续课程状态见 strategy-v2 第 17–18 节。
+flowchart BT
+  subgraph D2L1["L1 全局规范化实体：已完成"]
+    d2m["小分子<br/>111,431,577"]
+    d2p["蛋白质<br/>17,565,109"]
+    d2d["DNA<br/>6,219,721"]
+    d2r["RNA<br/>19,068,809"]
+  end
+  subgraph D2L2["L2 组合、观测与上下文：部分覆盖"]
+    d2mc["分子来源连接<br/>严格身份与已有科学字段"]
+    d2pc["蛋白来源连接<br/>A–E、结构/注释、序列匹配"]
+    d2nc["核酸来源上下文<br/>位点、母体/片段、类型与方向"]
+    d2x["8,999,910 个共现组合<br/>293,669 条 DNA–RNA 来源注释<br/>部分来源测量已回连"]
+  end
+  subgraph D2L3["L3 科学卡片：复用正文或增量物化"]
+    d2mv["小分子：定向双 1D 补全<br/>35,133,011 张成功<br/>3D / 属性 / 名称 / 描述交叉标签"]
+    d2pv["蛋白：沿用 A–E 卡片<br/>纯序列 / 纯结构 / 联合 / 注释复合<br/>新描述已有候选，尚未改写 CPT"]
+    d2dv["DNA：沿用四类窗口卡片<br/>背景 / TSS / 调控 / 实验"]
+    d2rv["RNA：沿用序列及注释卡片<br/>来源 × 类型 × 长度 × 母体/片段"]
+    d2xv["Cross：保留已有配对/交错卡片<br/>组合索引和测量回连单独存储<br/>未据此全量改写正文"]
+    d2tv["Text：沿用有效正文<br/>纳入全局精确去重"]
+  end
+  subgraph D2L4["L4 分组、质量与选择：部分产物 / 候选"]
+    d2mg["小分子分组已完成<br/>补全后 42 个非空交叉组<br/>增强配方独立于双表示删减候选"]
+    d2pg["蛋白 pure25 / pure50 候选<br/>保护联合、注释和至少一个单视图"]
+    d2ng["DNA / RNA 沿用旧准入与过滤<br/>新增跨流曝光选择待完成"]
+    d2sel["全局精确去重清单已生成<br/>暂定质量标签 / 来源证据向量已生成<br/>统一压缩配方与最终选择待冻结"]
+  end
+  d2m --> d2mc --> d2mv --> d2mg
+  d2p --> d2pc --> d2pv --> d2pg
+  d2d --> d2nc
+  d2r --> d2nc
+  d2nc --> d2dv --> d2ng
+  d2nc --> d2rv --> d2ng
+  d2m & d2p & d2d & d2r -->|仅按已有文档和来源关联| d2x
+  d2x --> d2xv
+  d2mg & d2pg & d2ng & d2xv & d2tv --> d2sel
+  d2sel -.待冻结.-> d2exp["L5 全局课程与曝光计划<br/>阶段配比、次数、顺序与等预算对照<br/>待完成"]
+  d2exp -.待读取验收.-> d2out["L6 D2 训练数据版本<br/>父 catalog + 排除表 + overlay + 曝光清单<br/>尚未发布；training_ready=false"]
+  classDef done fill:#e8f5e9,stroke:#388e3c,color:#173b20;
+  classDef partial fill:#fff3df,stroke:#bd7c20,color:#583b12;
+  classDef old fill:#edf4ff,stroke:#4a6fa5,color:#172b4d;
+  classDef pending fill:#f2f3f5,stroke:#7b8492,color:#404854,stroke-dasharray:5 4;
+  class d2m,d2p,d2d,d2r,d2mc,d2pc,d2mv,d2mg done;
+  class d2nc,d2x,d2pv,d2xv,d2pg,d2ng,d2sel partial;
+  class d2dv,d2rv,d2tv old;
+  class d2exp,d2out pending;

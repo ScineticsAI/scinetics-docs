@@ -1,0 +1,19 @@
+{
+  "name":"biolip3-coordinate-pilot-independent-audit-v1",
+  "kind":"cpu",
+  "authorized_nodes":["pro5000-4"],
+  "inputs":[
+    {"storage_domain":"pro5000-nas","path":"/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files"},
+    {"storage_domain":"pro5000-nas","path":"/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/archives.jsonl.gz","sha256":"41adf57abd139e8a169eeb3734ef695c7a2ed8640c08d377e5a7e2468a948ad2"},
+    {"storage_domain":"pro5000-nas","path":"/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/members.jsonl.gz","sha256":"b41941922a8b7fbfcde2e51fb4072cc0825cb8d5cb92466a02449000bf00a0ce"},
+    {"storage_domain":"pro5000-nas","path":"/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1/pilot-v1/pilot.json","sha256":"63c8dce65a28f72c963e741d4b3f174e2b59113beff4f0ddc71ca99f1ec05b92"},
+    {"storage_domain":"pro5000-nas","path":"/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1/independent_pilot_audit.py","sha256":"9de60633307732d5d1bdff9c7a6a08139531fe2b0b28a754566fcff0d84f89ba"}
+  ],
+  "gpus_per_worker":0,"gpu_memory_mib":0,
+  "min_cpu_cores":1,"max_cpu_cores":1,"memory_gib":8,
+  "output_mount":"/nas/nas8","output_reserve_gib":10,"estimated_output_gib":1,
+  "workers":1,"shardable":false,
+  "cwd":"/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1",
+  "argv":["python3","/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1/independent_pilot_audit.py"],
+  "max_runtime_seconds":14400
+}

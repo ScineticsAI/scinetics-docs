@@ -1,0 +1,25 @@
+{
+ "coverage_go.parquet": [
+  117257,
+  232192
+ ],
+ "coverage_interpro.parquet": [
+  675,
+  54924
+ ],
+ "coverage_pcsrc.parquet": [
+  0,
+  0
+ ],
+ "coverage_pfam.parquet": [
+  12059,
+  150673
+ ],
+ "coverage_pcdesc": [
+  430202,
+  430202
+ ],
+ "held_pc_records": 9415,
+ "manifest_main": 31,
+ "manifest_pc": 12
+}

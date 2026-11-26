@@ -1,0 +1,51 @@
+{
+  "run_id": "t17-14-zero2-h07-20261118-r4",
+  "node": "h07",
+  "state": "FAILED",
+  "phase": "restored-best",
+  "steps": 8,
+  "supervisor_pid": 213984,
+  "child_pid": null,
+  "started_at": 1794992623.3318112,
+  "time": 1794995457.526242,
+  "deadline": 1795005223.3318112,
+  "outcomes": [
+    {
+      "phase": "bf16-offload-m1",
+      "rc": 0,
+      "timed_out": false,
+      "time": 1794993363.5478585
+    },
+    {
+      "phase": "bf16-offload-m2",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794993735.654318
+    },
+    {
+      "phase": "bf16-gpuadam-m1",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794993942.29067
+    },
+    {
+      "phase": "fp8-offload-m2",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794994178.8450918
+    },
+    {
+      "phase": "saved-best",
+      "rc": 0,
+      "timed_out": false,
+      "time": 1794994960.4374259
+    },
+    {
+      "phase": "restored-best",
+      "rc": 1,
+      "timed_out": false,
+      "time": 1794995457.239081
+    }
+  ],
+  "gpu_allocation_hours": 6.298209847874111
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "created_at": 1792750746.4684367,
+  "task": {
+    "name": "biolip3-coordinate-parse-pilot-v1",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "pro5000-4"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "pro5000-nas",
+        "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files"
+      },
+      {
+        "storage_domain": "pro5000-nas",
+        "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/archives.jsonl.gz",
+        "sha256": "41adf57abd139e8a169eeb3734ef695c7a2ed8640c08d377e5a7e2468a948ad2"
+      },
+      {
+        "storage_domain": "pro5000-nas",
+        "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/members.jsonl.gz",
+        "sha256": "b41941922a8b7fbfcde2e51fb4072cc0825cb8d5cb92466a02449000bf00a0ce"
+      },
+      {
+        "storage_domain": "pro5000-nas",
+        "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1/parse_pilot.py",
+        "sha256": "b3adfca210127839be91f28be9213a1f6f3a0c60766749c8379920e534278bc7"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "gpu_memory_mib": 0,
+    "min_cpu_cores": 8,
+    "max_cpu_cores": 8,
+    "memory_gib": 32,
+    "output_mount": "/nas/nas8",
+    "output_reserve_gib": 10,
+    "estimated_output_gib": 5,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1",
+    "argv": [
+      "python3",
+      "/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1/parse_pilot.py"
+    ],
+    "max_runtime_seconds": 14400
+  },
+  "task_sha256": "7e3973a14f33fe79c2eca1de97c1ab1cbb063dc0b295bdfa0957b28b0da34bdd",
+  "config_sha256": "a6e71ca9146ef83b8a45f9163eb8acbf8b58b652e4cb87e04acfb52805616b29",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "pro5000-4",
+      "hostname": "VM-0-3-ubuntu",
+      "pool": "pro5000",
+      "storage_domain": "pro5000-nas",
+      "gpus": [],
+      "cpu_cores": 8,
+      "host_memory_gib": 32,
+      "inputs": [
+        {
+          "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files",
+          "storage_domain": "pro5000-nas",
+          "expected_stat": {
+            "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 188416,
+            "mtime_ns": 1792572560341836547,
+            "device": 55,
+            "inode": 103284743,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/archives.jsonl.gz",
+          "storage_domain": "pro5000-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/archives.jsonl.gz",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 173262,
+            "mtime_ns": 1792749045032096044,
+            "device": 54,
+            "inode": 215243491,
+            "is_file": true
+          },
+          "expected_sha256": "41adf57abd139e8a169eeb3734ef695c7a2ed8640c08d377e5a7e2468a948ad2",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/members.jsonl.gz",
+          "storage_domain": "pro5000-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_member_full_v1/full-v1/members.jsonl.gz",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 15198992,
+            "mtime_ns": 1792749045032096044,
+            "device": 54,
+            "inode": 215243492,
+            "is_file": true
+          },
+          "expected_sha256": "b41941922a8b7fbfcde2e51fb4072cc0825cb8d5cb92466a02449000bf00a0ce",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1/parse_pilot.py",
+          "storage_domain": "pro5000-nas",
+          "expected_stat": {
+            "path": "/nas/nas8/users/wzc/experiments/20261023_biolip3_coordinate_g1_v1/parse_pilot.py",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 8193,
+            "mtime_ns": 1792750683638518316,
+            "device": 54,
+            "inode": 215105853,
+            "is_file": true
+          },
+          "expected_sha256": "b3adfca210127839be91f28be9213a1f6f3a0c60766749c8379920e534278bc7",
+          "sha256_check": "required_at_launch"
+        }
+      ],
+      "output_mount": "/nas/nas8",
+      "minimum_output_free_gib": 15,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 232,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

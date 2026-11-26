@@ -1,0 +1,34 @@
+{
+ "check": "replay",
+ "line": "struct",
+ "seed": 908623,
+ "how": "the line's own replay script (T9-08 code dir), run by T9-06 with new seeds; each item re-rendered twice from L1 through ops/l1_v3/reader.py",
+ "items_replayed": 1168,
+ "floor_n": 1000,
+ "mismatches": 0,
+ "parts": [
+  {
+   "part": "v1",
+   "rc": 0,
+   "n": 876,
+   "passed": 876,
+   "failed": 0,
+   "truncated_in_sample": 328,
+   "bad": [],
+   "tail": ""
+  },
+  {
+   "part": "patch_v2",
+   "rc": 0,
+   "n": 292,
+   "passed": 292,
+   "failed": 0,
+   "truncated_in_sample": 160,
+   "bad": [],
+   "tail": ""
+  }
+ ],
+ "seconds": 394.0,
+ "shared_code": "the builders' own facet/render functions (genelib / structlib) are shared; the gene replay re-parses the GTF, xrefs and DNA by its own code (T9-07); struct replay shares facet and render functions (T9-08 says so)",
+ "verdict": "PASS"
+}

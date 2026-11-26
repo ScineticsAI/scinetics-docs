@@ -1,0 +1,21 @@
+{
+  "name": "biolip3-archive-structure-pilot-v1",
+  "kind": "cpu",
+  "authorized_nodes": ["pro5000-3"],
+  "inputs": [
+    {"storage_domain": "pro5000-nas", "path": "/nas/nas5/yjx/scinetics-unified-tokenizer/data/biolip3/raw-20261021/files"},
+    {"storage_domain": "pro5000-nas", "path": "/tmp/wzc_biolip3_pilot_v1.py", "sha256": "1dc4829f22b540e18435ddde4f641225c1c490b328faa8738d7912a0d85e1875"}
+  ],
+  "gpus_per_worker": 0,
+  "min_cpu_cores": 1,
+  "max_cpu_cores": 1,
+  "memory_gib": 8,
+  "output_mount": "/nas/nas7",
+  "output_reserve_gib": 20,
+  "estimated_output_gib": 0.1,
+  "workers": 1,
+  "shardable": false,
+  "cwd": "/tmp",
+  "argv": ["python3", "/tmp/wzc_biolip3_pilot_v1.py"],
+  "max_runtime_seconds": 2400
+}

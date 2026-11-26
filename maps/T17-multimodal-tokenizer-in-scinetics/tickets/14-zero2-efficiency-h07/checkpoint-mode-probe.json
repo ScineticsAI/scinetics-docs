@@ -1,0 +1,11 @@
+{
+  "state": "PASS",
+  "negative_control": "eval + enabled GC invoked zero checkpoint calls",
+  "positive_control": "train + enabled GC invoked actual torch nonreentrant checkpoint once",
+  "gradient_equal": true,
+  "checkpoint_calls_train": 1,
+  "wall_seconds": 16.48686909675598,
+  "cpu_seconds": 6.66336,
+  "time": 1794992519.5380044,
+  "torch": "2.8.0+cu128"
+}

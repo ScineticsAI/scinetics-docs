@@ -1,0 +1,383 @@
+{
+ "line": "l15",
+ "started_utc": "2026-11-12T11:33:20Z",
+ "workers": 16,
+ "sections": {
+  "items_final": {
+   "rows": 124625685,
+   "distinct_item_id_hash": 124625685,
+   "n_bytes": 119051559981,
+   "n_chars": 119051428262,
+   "withheld_license": 0,
+   "by_license_verdict": {
+    "INTERNAL_RESEARCH_USER_APPROVED": 124625685
+   },
+   "by_license_mode": {
+    "t915-registry": 124625685
+   },
+   "by_split": {
+    "dev": 622954,
+    "test": 622193,
+    "train": 123380538
+   },
+   "by_recipe_version": {
+    "5": 124625685
+   },
+   "by_recipe_id": {
+    "cpd-pack": 124625685
+   },
+   "columns": [
+    "item_id",
+    "logical_id",
+    "item_type",
+    "anchor_ns",
+    "anchor_value",
+    "chunk_idx",
+    "n_chunks",
+    "provenance",
+    "recipe_id",
+    "recipe_version",
+    "recipe_code_sha256",
+    "content_sha256",
+    "n_chars",
+    "n_bytes",
+    "facets_total_by_kind",
+    "facets_kept_by_kind",
+    "facets_truncated",
+    "withheld_license",
+    "evidence_best",
+    "evidence_worst",
+    "license_id",
+    "license_ids",
+    "license_verdict",
+    "license_mode",
+    "split",
+    "exposure_group",
+    "parent_ids",
+    "build_id",
+    "build_seed",
+    "l1_unit_id",
+    "l1_unit_row",
+    "n_facets",
+    "base_content_sha256",
+    "ext_n_bytes",
+    "ext_n_chars",
+    "ext_withheld_protected",
+    "base_n_bytes"
+   ]
+  },
+  "facets_final": {
+   "rows": 367415931
+  },
+  "rebuild_items_vs_final": {
+   "joined_rows": 3314679,
+   "differing_content_sha256": 0,
+   "note": "items/rebuild3 = same-seed fresh rebuild of 8 of 360 units (T9-15 f1_rebuild.json)"
+  },
+  "rebuild_quoted": {
+   "source": "results/f1_rebuild.json",
+   "content": "{\"units\": 8, \"items_equal\": 8, \"facets_equal\": 8, \"items_rows\": 3314679, \"inode_differs\": 8, \"diff_units\": []}"
+  },
+  "ledger_arithmetic": {
+   "per_group": {
+    "pubchem-cid": {
+     "catalog_records": 1335098764,
+     "inventory_T901": 1335098764,
+     "equal_inventory": true,
+     "retired": 667549382,
+     "canonical_tables": {
+      "title": {
+       "rows": 124664206,
+       "sum_states": 124664206,
+       "difference": 0
+      },
+      "date": {
+       "rows": 124664206,
+       "sum_states": 124664206,
+       "difference": 0
+      },
+      "synonym": {
+       "rows": 117915648,
+       "sum_states": 117915648,
+       "difference": 0
+      },
+      "pmid": {
+       "rows": 51878601,
+       "sum_states": 51878601,
+       "difference": 0
+      },
+      "smiles": {
+       "rows": 124664206,
+       "sum_states": 124664206,
+       "difference": 0
+      },
+      "iupac": {
+       "rows": 123762515,
+       "sum_states": 123762515,
+       "difference": 0
+      }
+     },
+     "canonical_sum_rows": 667549382
+    },
+    "w1-nonprotein": {
+     "catalog_records": 391908169,
+     "inventory_T901": 391908169,
+     "equal_inventory": true,
+     "retired": 0,
+     "canonical_tables": {},
+     "canonical_sum_rows": null
+    }
+   },
+   "note": "T9-15 has no row-level ledger parquet (results/ledger.json); this recomputes the arithmetic of that JSON against the T9-01 inventory"
+  },
+  "ledger_w1_families_difference": {
+   "pubchem-cid": 0,
+   "w1-nonprotein": 0
+  },
+  "facets_by_kind_state_quoted": [
+   [
+    "bioassay",
+    "rendered",
+    5153246,
+    5153246
+   ],
+   [
+    "bioassay",
+    "withheld_protected",
+    5,
+    5
+   ],
+   [
+    "chebi",
+    "rendered",
+    175578,
+    175578
+   ],
+   [
+    "chebi",
+    "withheld_protected",
+    2,
+    2
+   ],
+   [
+    "chembl_activity",
+    "rendered",
+    2748959,
+    882180
+   ],
+   [
+    "chembl_activity",
+    "truncated",
+    7453,
+    1164
+   ],
+   [
+    "chembl_activity",
+    "withheld_protected",
+    1,
+    1
+   ],
+   [
+    "chembl_drug",
+    "rendered",
+    2771634,
+    2771634
+   ],
+   [
+    "chembl_drug",
+    "withheld_protected",
+    3,
+    3
+   ],
+   [
+    "np",
+    "rendered",
+    625094,
+    625094
+   ],
+   [
+    "np",
+    "withheld_protected",
+    6,
+    6
+   ],
+   [
+    "pc_date",
+    "rendered",
+    124625675,
+    124625675
+   ],
+   [
+    "pc_date",
+    "withheld_protected",
+    17,
+    17
+   ],
+   [
+    "pc_synonym",
+    "duplicate_of_base",
+    3065430,
+    2687189
+   ],
+   [
+    "pc_synonym",
+    "rendered",
+    103238095,
+    61305886
+   ],
+   [
+    "pc_synonym",
+    "truncated",
+    290911,
+    51052
+   ],
+   [
+    "pc_synonym",
+    "withheld_protected",
+    101,
+    53
+   ],
+   [
+    "pc_title",
+    "rendered",
+    124620292,
+    124620292
+   ],
+   [
+    "pc_title",
+    "withheld_protected",
+    5400,
+    5400
+   ],
+   [
+    "spectra",
+    "rendered",
+    88029,
+    79897
+   ]
+  ],
+  "licence": {
+   "items_license_id_top": {
+    "INTERNAL_RESEARCH_USER_APPROVED": 124625685
+   },
+   "registry": 7,
+   "licence_use_manifest": "internal non-commercial research only",
+   "registry_tags": {
+    "pubchem-cid": "INTERNAL_RESEARCH_USER_APPROVED",
+    "chebi": "CLEAN_ALLOW",
+    "chembl-37": "INTERNAL_RESEARCH_USER_APPROVED",
+    "coconut": "INTERNAL_RESEARCH_USER_APPROVED",
+    "gnps": "INTERNAL_RESEARCH_USER_APPROVED",
+    "massbank": "INTERNAL_RESEARCH_USER_APPROVED",
+    "pubchem-bioassay": "INTERNAL_RESEARCH_USER_APPROVED"
+   }
+  },
+  "isolation_bodies_secrets": {
+   "dir": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-15-cpd-facets-20261112/bodies/final",
+   "files": 360,
+   "bodies_screened": 4103,
+   "hits": {},
+   "example_item_ids": [],
+   "note": "counts and ids only; patterns = item_checks.SECRET_PATTERNS"
+  },
+  "builder_replays": [
+   {
+    "name": "e1_replay",
+    "script": "15-pubchem-cid-w1-facets/code/e1_replay.py",
+    "args": [],
+    "L1_V3_CATALOG_explicit": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101",
+    "rc": 0,
+    "seconds": 37.2,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT e1_replay.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas8/users/wzc/datasets/_catalog/l1-20261101 env=/nas/nas8/users/wzc/datasets/_catalog/l1-20261101",
+     "T906_REDIRECT /nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/15-pubchem-cid-w1-facets/results/e1_replay.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/15-pubchem-cid-w1-facets__e1_replay.json"
+    ],
+    "stderr_tail": "",
+    "result_file": "/nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/15-pubchem-cid-w1-facets__e1_replay.json",
+    "parsed": {
+     "sample_items": 3000,
+     "seed": 20261113,
+     "items_with_rendered_facets": 3000,
+     "fragments_checked_equal": 8416,
+     "fragments_checked_different": 0,
+     "fragments_skipped_record_not_found": 0,
+     "per_kind": {
+      "pc_title": [
+       3000,
+       0
+      ],
+      "pc_date": [
+       3000,
+       0
+      ],
+      "pc_synonym": [
+       2406,
+       0
+      ],
+      "np": [
+       10,
+       0
+      ]
+     },
+     "whole_text_items": 2856,
+     "whole_text_equal": 2856,
+     "whole_text_different": 0,
+     "different_examples": []
+    },
+    "really_read": "direct read of L1 records/part-*.parquet; env variable set, not used"
+   },
+   {
+    "name": "d1_iso_check",
+    "script": "15-pubchem-cid-w1-facets/code/d1_iso_check.py",
+    "args": [],
+    "L1_V3_CATALOG_explicit": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101",
+    "rc": 0,
+    "seconds": 4.1,
+    "cores_leased_for_pool": 8,
+    "header": [
+     "T906_BUILDER_SCRIPT d1_iso_check.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas8/users/wzc/datasets/_catalog/l1-20261101 env=/nas/nas8/users/wzc/datasets/_catalog/l1-20261101",
+     "T906_REDIRECT /nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/15-pubchem-cid-w1-facets/results/d1_iso.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/15-pubchem-cid-w1-facets__d1_iso.json"
+    ],
+    "stderr_tail": "",
+    "result_file": "/nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/15-pubchem-cid-w1-facets__d1_iso.json",
+    "parsed": "{\"text13\": {\"protected_items\": 166546, \"grams\": 2769982, \"positive_control\": {\"texts_tested\": 300, \"hit_exact\": 300, \"stream_items_scanned\": 14951}, \"dumped_bodies_ext_screened\": {\"n\": 7443, \"hit_exact\": 0}}, \"inchikey_channel\": {\"held_set_items\": 38511, \"v4_items_with_held_key\": 0}}",
+    "really_read": "pack tables and text13 data; env variable set, not used"
+   }
+  ]
+ },
+ "catalogs": {
+  "builder_replay_e1": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101 (explicit, the builder's own choice: w1 and pubchem-cid are not in the draft catalog)",
+  "new_checks": "n/a"
+ },
+ "cross_checks": [
+  {
+   "name": "items rows",
+   "mine": 124625685,
+   "theirs": 124625685,
+   "source": "results/c1_summary.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "distinct item ids (hash)",
+   "mine": 124625685,
+   "theirs": 124625685,
+   "source": "results/c1_summary.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "n_bytes (final bodies)",
+   "mine": 119051559981,
+   "theirs": 119051559981,
+   "source": "results/c1_summary.json",
+   "equal": true,
+   "note": ""
+  }
+ ],
+ "cross_checks_unequal": [],
+ "seconds": 49.8,
+ "finished_utc": "2026-11-12T11:34:10Z",
+ "annotated_after_review": "really_read and superseded_by fields added by refresh/fix_json_notes.py; no measured value changed"
+}

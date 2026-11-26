@@ -1,0 +1,215 @@
+{
+ "zinc": {
+  "out": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-09-zinc20-20261111",
+  "datasets": [
+   "zinc20-2d"
+  ],
+  "seed": 906707,
+  "ticket": "T9-09",
+  "inc": 1,
+  "refd": [
+   "item"
+  ],
+  "reason_cols": [
+   "reason"
+  ],
+  "catalog": "v2",
+  "ledger_pattern": "coverage",
+  "extra_ledger_excluded": {
+   "alias_of_txt_copy(.smi copy; quoted from checks/ledger.json: positional pair check equal in 4275/4275 tranches)": 1930310026
+  },
+  "items_glob": "items/**/*.parquet",
+  "hold_globs": [
+   "patch/isolation_hold/**/*.parquet"
+  ],
+  "registry": "item-license-registry.json",
+  "replay_cmds": [
+   {
+    "name": "zinc",
+    "cwd": "{code}",
+    "argv": [
+     "/nas/nas8/users/wzc/envs/scinetics-data/bin/python",
+     "-I",
+     "{code}/zinc_replay_wrapper.py",
+     "{n}",
+     "{seed}",
+     "{json}"
+    ],
+    "n": 3000,
+    "n_key": "n",
+    "fail_keys": [
+     "mismatches"
+    ]
+   }
+  ],
+  "quoted_isolation": {
+   "hold_items": 4718,
+   "protected_first_rows": 20234,
+   "also_pubchem_items": 15516,
+   "sample_bodies_screened": 1615099,
+   "sample_exact": 0,
+   "sample_neighbour": "63 + 522",
+   "full_population_molecule_screen": "not run (T9-09 Answer)"
+  }
+ },
+ "pmc_oa": {
+  "out": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-09-pmc-oa-20261111",
+  "datasets": [
+   "pmc-oa-xml-txt-partial"
+  ],
+  "seed": 906808,
+  "ticket": "T9-09",
+  "inc": 0,
+  "refd": [
+   "item"
+  ],
+  "reason_cols": [
+   "reason"
+  ],
+  "catalog": "v2",
+  "ledger_pattern": "coverage",
+  "final_reasons_json": [
+   "checks_r2.json",
+   "final_reasons"
+  ],
+  "items_glob": "items/*.parquet",
+  "hold_globs": [
+   "patch/isolation_hold/*.parquet"
+  ],
+  "registry": "item-license-registry.json",
+  "label_tables": "patch/license_label/license_label.parquet",
+  "replay_kind": "a_items",
+  "quoted_isolation": {
+   "hold_items": 56,
+   "neighbours": 131,
+   "screen": "full text13 + sequence-hash screen of all 159,195 chunks (T9-09 Answer)"
+  }
+ },
+ "small": {
+  "out": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-11-small-20261111",
+  "datasets": [
+   "lbdd",
+   "jglaser-binding-affinity",
+   "open-alphaseq",
+   "protein-epistasis",
+   "pcqm4mv2",
+   "source-42887feb0c12"
+  ],
+  "seed": 906909,
+  "ticket": "T9-11",
+  "inc": 1,
+  "refd": [
+   "referenced"
+  ],
+  "reason_cols": [
+   "reason"
+  ],
+  "catalog": "v2",
+  "ledger_pattern": "coverage/coverage-v*.parquet",
+  "items_glob": [
+   "items/B/small-mol-v1/*.parquet",
+   "patch/small-mol-qm9/items/**/*.parquet"
+  ],
+  "hold_globs": [
+   "patch/isolation_hold/held_keys.parquet"
+  ],
+  "registry": "item-license-registry.json",
+  "replay_quoted": {
+   "n": 33949,
+   "mismatches": 0,
+   "source": "T9-11 Answer: main segment 20,567 + patch segment 13,382 items, independent reading path"
+  },
+  "quoted_isolation": {
+   "hold_items": null,
+   "registered_protected_rows_held": 314,
+   "full_inchikey_hits_in_final_bodies": "0 and 0 (main, patch)",
+   "text13": "not run by the builder",
+   "note": "T9-11 Answer; qm9 patch items (94,257) are flagged in patch/qm9_reference_candidates, hold/release is an open decision for the human"
+  }
+ },
+ "protv3": {
+  "out": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-10-prot-facets-20261111",
+  "datasets": [
+   "source-545bc49813eb",
+   "source-1b5a15586ce7",
+   "source-0975d15c28a0",
+   "source-1fd0ec1af2eb",
+   "source-10e11a844d41",
+   "source-d5915ab673d7",
+   "biolip3"
+  ],
+  "seed": 907010,
+  "ticket": "T9-10",
+  "inc": 1,
+  "refd": [
+   "item"
+  ],
+  "reason_cols": [
+   "reason"
+  ],
+  "catalog": "v2",
+  "ledger_summary_json": "ledger-summary.json",
+  "summary_groups": {
+   "GO/GOA": "source-545bc49813eb",
+   "InterPro": "source-1b5a15586ce7",
+   "Pfam": "source-0975d15c28a0",
+   "IntAct": "source-1fd0ec1af2eb",
+   "BioGRID": "source-10e11a844d41",
+   "Reactome": "source-d5915ab673d7",
+   "BioLiP3": "biolip3"
+  },
+  "items_glob": "items/B/prot-pack-v3/*.parquet",
+  "registry": "license-registry.json",
+  "replay_quoted": {
+   "n": 250,
+   "mismatches": 0,
+   "source": "T9-10 Answer: TrEMBL 150 of 150 and Swiss-Prot 100 of 100 byte-exact through reader.py (seed 20261112), base body rebuilt equal to the released hash for all 124,817,862 items"
+  },
+  "quoted_isolation": {
+   "hold_items": null,
+   "biolip3_protected_pdb_rows_held": 3521,
+   "note": "T9-10 Answer"
+  },
+  "catalog_v3_datasets": [
+   "biolip3"
+  ]
+ },
+ "cellagg": {
+  "out": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-12-cell-agg-20261112",
+  "datasets": [
+   "nas4-supplemental"
+  ],
+  "group": "nas4-supplemental",
+  "covered_rules": [
+   "expression-atlas-human",
+   "change-seq"
+  ],
+  "seed": 907012,
+  "ticket": "T9-12",
+  "inc": 0,
+  "refd": [],
+  "cited_dispositions": [
+   "cited"
+  ],
+  "reason_cols": [
+   "tier"
+  ],
+  "catalog": "v2keys",
+  "ledger_pattern": "coverage/coverage-v*.parquet",
+  "items_glob": [
+   "items/exp/items.parquet",
+   "items/gene/items.parquet",
+   "items/run/items.parquet"
+  ],
+  "registry": "item-license-registry.json",
+  "replay_quoted": {
+   "n": 18000,
+   "mismatches": 0,
+   "source": "T9-12 Answer: mtx_reader 30 windows (18,000 records) equal, tab_replay 49 units, fastq replay, render; a replay of whole units is not feasible (reader 36 records/s)"
+  },
+  "quoted_isolation": {
+   "hold_items": null,
+   "note": "T9-12 Answer: no protected record content in aggregate bodies is argued there; not re-screened by T9-06"
+  }
+ }
+}

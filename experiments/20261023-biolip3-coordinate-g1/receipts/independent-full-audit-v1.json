@@ -1,0 +1,879 @@
+{
+  "schema": "biolip3-coordinate-g1-independent-audit-v1",
+  "at_utc": "2026-10-23T10:40:58Z",
+  "worker_summary_sha256": "54f21f6537ac33314a3b9c7b981199d146150748c30ce4ff8d6c321f3b1e147b",
+  "g0_archive_index_sha256": "41adf57abd139e8a169eeb3734ef695c7a2ed8640c08d377e5a7e2468a948ad2",
+  "g0_member_index_sha256": "b41941922a8b7fbfcde2e51fb4072cc0825cb8d5cb92466a02449000bf00a0ce",
+  "source_archive_rows": 1976,
+  "archive_receipts": 1976,
+  "source_pdb_member_rows": 1223117,
+  "worker_pdb_member_rows": 1223117,
+  "status_counts": {
+    "coordinate_syntax_ok": 1223117
+  },
+  "expected_key_count_diff": 0,
+  "output_row_mismatch_count": 0,
+  "output_files_hash_verified": 16,
+  "independent_sample_archives": 32,
+  "independent_sample_archive_sha_pass": 32,
+  "independent_sample_coordinate_members": 122,
+  "independent_coordinate_reparse_pass": 122,
+  "sample_member_facts": [
+    {
+      "archive": "ligand_aj.tar.bz2",
+      "member_name": "ligand/6ajj_L6T_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_aj.tar.bz2",
+      "member_name": "ligand/8ajq_ZN_A_2.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_aj.tar.bz2",
+      "member_name": "ligand/4ajd_F04_D_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_aj.tar.bz2",
+      "member_name": "ligand/6aju_URC_F_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_en.tar.bz2",
+      "member_name": "ligand/5env_NAD_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_en.tar.bz2",
+      "member_name": "ligand/8ene_NAD_B_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_en.tar.bz2",
+      "member_name": "ligand/2env_ZN_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_en.tar.bz2",
+      "member_name": "ligand/5en7_peptide_D_0.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_ew.tar.bz2",
+      "member_name": "ligand/8ewi_ZN_A_3.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_ew.tar.bz2",
+      "member_name": "ligand/4ewz_peptide_C_0.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_ew.tar.bz2",
+      "member_name": "ligand/7ewk_CLA_4_5.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_ew.tar.bz2",
+      "member_name": "ligand/7ew6_CLA_B_11.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_f3.tar.bz2",
+      "member_name": "ligand/4f3i_0S6_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_f3.tar.bz2",
+      "member_name": "ligand/9f3s_GTP_P_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_f3.tar.bz2",
+      "member_name": "ligand/6f3f_MG_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_f3.tar.bz2",
+      "member_name": "ligand/1f3x_PYR_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_hz.tar.bz2",
+      "member_name": "ligand/1hzj_NAD_B_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_hz.tar.bz2",
+      "member_name": "ligand/5hzs_CO_D_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_hz.tar.bz2",
+      "member_name": "ligand/7hzu_ZN_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_hz.tar.bz2",
+      "member_name": "ligand/5hz7_GLC_B_3.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_ki.tar.bz2",
+      "member_name": "ligand/6kif_CLA_B_28.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_ki.tar.bz2",
+      "member_name": "ligand/6kif_CLA_q_6.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_ki.tar.bz2",
+      "member_name": "ligand/6kig_CLA_2_11.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_ki.tar.bz2",
+      "member_name": "ligand/6kig_CLA_G_45.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_n6.tar.bz2",
+      "member_name": "ligand/1n60_FAD_F_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_n6.tar.bz2",
+      "member_name": "ligand/7n61_GDP_Ae_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_n6.tar.bz2",
+      "member_name": "ligand/1n62_MCN_E_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_n6.tar.bz2",
+      "member_name": "ligand/7n6g_GTP_Bd_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_on.tar.bz2",
+      "member_name": "ligand/3one_ADE_B_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_on.tar.bz2",
+      "member_name": "ligand/7onj_AV0_G_2.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_on.tar.bz2",
+      "member_name": "ligand/5on6_MG_x_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_on.tar.bz2",
+      "member_name": "ligand/8onh_MAN_Z_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_q3.tar.bz2",
+      "member_name": "ligand/6q3w_HFK_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_q3.tar.bz2",
+      "member_name": "ligand/2q3u_MG_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_q3.tar.bz2",
+      "member_name": "ligand/6q3m_ZN_D_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_q3.tar.bz2",
+      "member_name": "ligand/6q37_HE8_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_r2.tar.bz2",
+      "member_name": "ligand/7r27_AMP_B_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_r2.tar.bz2",
+      "member_name": "ligand/3r2a_RHN_C_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_r2.tar.bz2",
+      "member_name": "ligand/6r2q_HEC_C_4.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_r2.tar.bz2",
+      "member_name": "ligand/6r2r_BYN_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_r8.tar.bz2",
+      "member_name": "ligand/6r8j_JUW_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_r8.tar.bz2",
+      "member_name": "ligand/4r85_17E_D_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_r8.tar.bz2",
+      "member_name": "ligand/2r8y_CA_M_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_r8.tar.bz2",
+      "member_name": "ligand/4r87_SPM_G_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_t6.tar.bz2",
+      "member_name": "ligand/6t66_GDP_F_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_t6.tar.bz2",
+      "member_name": "ligand/5t61_MG_T_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_t6.tar.bz2",
+      "member_name": "ligand/5t61_ZN_Y_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_t6.tar.bz2",
+      "member_name": "ligand/5t61_SF4_R_9.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_um.tar.bz2",
+      "member_name": "ligand/3um8_1CY_B_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_um.tar.bz2",
+      "member_name": "ligand/7umh_CLA_x_2.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_um.tar.bz2",
+      "member_name": "ligand/8umh_MG_7_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_um.tar.bz2",
+      "member_name": "ligand/7umh_CLA_Y_14.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_us.tar.bz2",
+      "member_name": "ligand/1us1_CA_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_us.tar.bz2",
+      "member_name": "ligand/7usl_CA_C_12.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_us.tar.bz2",
+      "member_name": "ligand/7usj_82V_B_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_us.tar.bz2",
+      "member_name": "ligand/7usx_CA_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_va.tar.bz2",
+      "member_name": "ligand/7va9_SPO_s_3.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_va.tar.bz2",
+      "member_name": "ligand/2va5_C8C_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_va.tar.bz2",
+      "member_name": "ligand/6vaq_NAP_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_va.tar.bz2",
+      "member_name": "ligand/8vat_MG_D_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_zf.tar.bz2",
+      "member_name": "ligand/5zf0_CLA_B2_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_zf.tar.bz2",
+      "member_name": "ligand/5zfj_CA_D_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_zf.tar.bz2",
+      "member_name": "ligand/5zf0_CLA_L1_3.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "ligand_zf.tar.bz2",
+      "member_name": "ligand/4zfp_AU_A_1.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_06.tar.bz2",
+      "member_name": "receptor/106mA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_20.tar.bz2",
+      "member_name": "receptor/220lA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ab.tar.bz2",
+      "member_name": "receptor/3ab4K.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ab.tar.bz2",
+      "member_name": "receptor/3abmM.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ab.tar.bz2",
+      "member_name": "receptor/7abzS.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ab.tar.bz2",
+      "member_name": "receptor/3absC.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_bj.tar.bz2",
+      "member_name": "receptor/8bjpAAA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_bj.tar.bz2",
+      "member_name": "receptor/7bjcI.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_bj.tar.bz2",
+      "member_name": "receptor/3bjwD.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_bj.tar.bz2",
+      "member_name": "receptor/4bj8L.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ca.tar.bz2",
+      "member_name": "receptor/8caiB.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ca.tar.bz2",
+      "member_name": "receptor/4cacA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ca.tar.bz2",
+      "member_name": "receptor/9cabE.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ca.tar.bz2",
+      "member_name": "receptor/4cabC.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_d5.tar.bz2",
+      "member_name": "receptor/6d5fV.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_d5.tar.bz2",
+      "member_name": "receptor/4d5yN.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_d5.tar.bz2",
+      "member_name": "receptor/2d5iA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_d5.tar.bz2",
+      "member_name": "receptor/7d5tRK.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ej.tar.bz2",
+      "member_name": "receptor/4ej6A.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ej.tar.bz2",
+      "member_name": "receptor/8ejjC.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ej.tar.bz2",
+      "member_name": "receptor/5ej7E.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ej.tar.bz2",
+      "member_name": "receptor/5ejdP.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ep.tar.bz2",
+      "member_name": "receptor/4epwA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ep.tar.bz2",
+      "member_name": "receptor/8epkB.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ep.tar.bz2",
+      "member_name": "receptor/8eplA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ep.tar.bz2",
+      "member_name": "receptor/5epoA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_j7.tar.bz2",
+      "member_name": "receptor/8j7dG.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_j7.tar.bz2",
+      "member_name": "receptor/5j7oF.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_j7.tar.bz2",
+      "member_name": "receptor/3j7831.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_j7.tar.bz2",
+      "member_name": "receptor/3j7rSa.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_jj.tar.bz2",
+      "member_name": "receptor/2jj0L.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_jj.tar.bz2",
+      "member_name": "receptor/1jjkI.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_jj.tar.bz2",
+      "member_name": "receptor/6jj7A.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_jj.tar.bz2",
+      "member_name": "receptor/8jjpA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_kp.tar.bz2",
+      "member_name": "receptor/3kpsE.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_kp.tar.bz2",
+      "member_name": "receptor/3kptB.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_kp.tar.bz2",
+      "member_name": "receptor/4kpyB.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_kp.tar.bz2",
+      "member_name": "receptor/7kppA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_kz.tar.bz2",
+      "member_name": "receptor/4kzyM.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_kz.tar.bz2",
+      "member_name": "receptor/7kzoB4.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_kz.tar.bz2",
+      "member_name": "receptor/4kzxS.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_kz.tar.bz2",
+      "member_name": "receptor/7kzqG.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ms.tar.bz2",
+      "member_name": "receptor/7msh4.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ms.tar.bz2",
+      "member_name": "receptor/5ms4B.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ms.tar.bz2",
+      "member_name": "receptor/7msmo.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_ms.tar.bz2",
+      "member_name": "receptor/3ms3A.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_op.tar.bz2",
+      "member_name": "receptor/6opwA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_op.tar.bz2",
+      "member_name": "receptor/8oplAd.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_op.tar.bz2",
+      "member_name": "receptor/8opcAc.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_op.tar.bz2",
+      "member_name": "receptor/5oprA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_t4.tar.bz2",
+      "member_name": "receptor/8t4sL.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_t4.tar.bz2",
+      "member_name": "receptor/8t45A.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_t4.tar.bz2",
+      "member_name": "receptor/6t4qLl.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_t4.tar.bz2",
+      "member_name": "receptor/5t4mB.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_xr.tar.bz2",
+      "member_name": "receptor/8xr6A.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_xr.tar.bz2",
+      "member_name": "receptor/4xr8B.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_xr.tar.bz2",
+      "member_name": "receptor/7xrgA.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    },
+    {
+      "archive": "receptor_xr.tar.bz2",
+      "member_name": "receptor/7xr9F.pdb",
+      "parsed_status": "coordinate_syntax_ok",
+      "field_diff": [],
+      "pass": true
+    }
+  ],
+  "elapsed_seconds": 48.022,
+  "pass": true
+}

@@ -1,0 +1,34 @@
+{
+ "E1 | strict": {
+  "pairs": 6173590,
+  "compounds": 68052,
+  "hc_rows_behind_pairs": 6174420,
+  "shown_lines": 1501257,
+  "hc_rows_behind_shown_pairs": 1501410,
+  "seconds": 12
+ },
+ "E1 | strict+extended": {
+  "pairs": 6297818,
+  "compounds": 68566,
+  "hc_rows_behind_pairs": 6298755,
+  "shown_lines": 1539334,
+  "hc_rows_behind_shown_pairs": 1539513,
+  "seconds": 20
+ },
+ "E1+E2 | strict": {
+  "pairs": 6203769,
+  "compounds": 68157,
+  "hc_rows_behind_pairs": 7695982,
+  "shown_lines": 1504513,
+  "hc_rows_behind_shown_pairs": 2178712,
+  "seconds": 30
+ },
+ "E1+E2 | strict+extended": {
+  "pairs": 6328128,
+  "compounds": 68671,
+  "hc_rows_behind_pairs": 7862836,
+  "shown_lines": 1542648,
+  "hc_rows_behind_shown_pairs": 2233935,
+  "seconds": 38
+ }
+}

@@ -1,0 +1,94 @@
+{
+  "schema": "zinc20-final-coverage-audit-v1",
+  "started_at_utc": "2026-10-24T04:48:31.368313+00:00",
+  "zinc20_2d": {
+    "source_manifest": "/nas/nas7/AI4AI/experiments/data/20261023_zinc20_2d_rules/source-manifest.json",
+    "source_manifest_sha256": "684dfb7632f229b3748600baf4138a6ee8998d76b4499e48b84eaaa76b8eedc8",
+    "source_files_expected": 8550,
+    "closed_unique": 8550,
+    "missing_sources": [],
+    "missing_count": 0,
+    "receipt_states": {
+      "closed": 8550,
+      "stop_output_free_space_threshold": 10,
+      "not_started_due_to_stop": 6299
+    },
+    "totals": {
+      "rows": 3860620052,
+      "accepted": 3859663983,
+      "needs_review": 956069,
+      "bytes_read": 331805448341
+    },
+    "receipt_files": [
+      {
+        "path": "/nas/nas6/AI4AI/experiments/data/20261023_zinc20_2d_rules/production-checkpoint02/receipt.jsonl",
+        "sha256": "20936f357c39c4075aa298e5793d50d8956cc236e7489ba42c98b86e9c5bf2cb"
+      },
+      {
+        "path": "/nas/nas6/AI4AI/experiments/data/20261023_zinc20_2d_rules/production-shard00-20261023-a1/receipt.jsonl",
+        "sha256": "bfd2491a92a7981d43cab25030f57d235bf4260f6e89b88d4aa380a41d01ebc1"
+      },
+      {
+        "path": "/nas/nas6/AI4AI/experiments/data/20261023_zinc20_2d_rules/production-shard01-20261023-a1/receipt.jsonl",
+        "sha256": "2154238d1b9fff58b49ee30f8136be7f03f51f512004047befbc5e24766efc91"
+      },
+      {
+        "path": "/nas/nas1/shared/wzc-zinc20-2d-nas1-20261023-a1/production-shard00-a1/receipt.jsonl",
+        "sha256": "9ee0280631c5e7f0ec4cee4475b66e0b9a056267dec7f1ac1b907b120670230c"
+      },
+      {
+        "path": "/nas/nas1/shared/wzc-zinc20-2d-nas1-20261023-a1/production-shard01-a1/receipt.jsonl",
+        "sha256": "b2716896460dad7815c8325e7bd54c6c6110190a3a95046dc8683817b6b39c38"
+      }
+    ],
+    "errors": [],
+    "error_count": 0,
+    "output_files_checked": 17100,
+    "output_sha_failures": 0,
+    "output_sha_failure_samples": [],
+    "pass": true
+  },
+  "zinc20_3d": {
+    "source_manifest": "/nas/nas7/AI4AI/experiments/data/20261023_zinc20_3d_rules/archive-manifest.jsonl",
+    "source_manifest_sha256": "4adf35592e532b633c6f4513c88f0a0ec45b95481d322aef952e155626553a2d",
+    "source_files_expected": 49799,
+    "closed_unique": 49799,
+    "missing_sources": [],
+    "missing_count": 0,
+    "receipt_states": {
+      "closed": 49799
+    },
+    "totals": {
+      "records": 810395542,
+      "accepted": 810282160,
+      "rejected": 113382,
+      "compressed_bytes": 541386044372
+    },
+    "receipt_files": [
+      {
+        "path": "/nas/nas7/AI4AI/experiments/data/20261023_zinc20_3d_rules/production-full-attempt01-shard0/file-receipts.jsonl",
+        "sha256": "a0860d015c27affa8692fc9257643b169308e8b287ed8b7f97645970d324483a"
+      },
+      {
+        "path": "/nas/nas7/AI4AI/experiments/data/20261023_zinc20_3d_rules/production-full-attempt01-shard1/file-receipts.jsonl",
+        "sha256": "114cd456418c567fbdf6ff819e80de09d2f38a5d18d8f1950fa7bde75c5f86d5"
+      },
+      {
+        "path": "/nas/nas1/shared/wzc-zinc20-3d-nas1-migration-20261023-a1/production-attempt01-shard0/file-receipts.jsonl",
+        "sha256": "caa9976df5c7ef0bc41ebad7e43d9ff38b1f53ed5f4e53f73a918a45f1d7dfee"
+      },
+      {
+        "path": "/nas/nas1/shared/wzc-zinc20-3d-nas1-migration-20261023-a1/production-attempt01-shard1/file-receipts.jsonl",
+        "sha256": "e807c04ad3d7ac5f025cb04aaa22ec878d972864790a7a63e6ddda4092657699"
+      }
+    ],
+    "errors": [],
+    "error_count": 0,
+    "output_files_checked": 99598,
+    "output_sha_failures": 0,
+    "output_sha_failure_samples": [],
+    "pass": true
+  },
+  "ended_at_utc": "2026-10-24T04:48:52.563037+00:00",
+  "pass": true
+}

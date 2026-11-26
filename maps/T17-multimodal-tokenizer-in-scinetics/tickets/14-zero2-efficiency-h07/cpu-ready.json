@@ -1,0 +1,12 @@
+{
+  "state": "CPU_READY",
+  "rows": 64,
+  "input_tokens": 83991,
+  "supervised_tokens": 7293,
+  "max_length": 15432,
+  "wall_seconds": 20.554988145828247,
+  "cpu_seconds": 10.693408,
+  "time": 1794990721.542846,
+  "model": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-h100-replica",
+  "named_vocab": 248077
+}

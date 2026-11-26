@@ -1,0 +1,553 @@
+{
+  "time": 1794986896.2532732,
+  "rank_count": 48,
+  "marker": {
+    "world_size": 48,
+    "step": 106
+  },
+  "global_step": 106,
+  "cursor": {
+    "next_rows48": [
+      [
+        1448051,
+        205995,
+        7243913,
+        17915163
+      ],
+      [
+        7612785,
+        8165360,
+        4139540,
+        2390519
+      ],
+      [
+        6039535,
+        11242635,
+        13933233,
+        18022629
+      ],
+      [
+        433549,
+        2904874,
+        3697168,
+        5225790
+      ],
+      [
+        14227877,
+        16623679,
+        20839392,
+        10620310
+      ],
+      [
+        3981394,
+        1113139,
+        18654965,
+        24481405
+      ],
+      [
+        7588673,
+        14580886,
+        18234611,
+        23304260
+      ],
+      [
+        6024198,
+        4103866,
+        1796154,
+        3139146
+      ],
+      [
+        24829143,
+        9755936,
+        17227653,
+        15563601
+      ],
+      [
+        12576849,
+        16921889,
+        20261605,
+        19699911
+      ],
+      [
+        7446836,
+        11891551,
+        12355266,
+        8071330
+      ],
+      [
+        8058263,
+        4836796,
+        24333610,
+        19767252
+      ],
+      [
+        51815,
+        8863627,
+        19887889,
+        17366545
+      ],
+      [
+        15252057,
+        9917197,
+        12508112,
+        13276056
+      ],
+      [
+        3880567,
+        8138824,
+        7864071,
+        20677979
+      ],
+      [
+        1298441,
+        25568189,
+        14611304,
+        7668810
+      ],
+      [
+        13054782,
+        6303420,
+        11007849,
+        14442507
+      ],
+      [
+        1906720,
+        8122131,
+        17087041,
+        21827830
+      ],
+      [
+        8063932,
+        6380181,
+        9171864,
+        25330487
+      ],
+      [
+        4696688,
+        3950643,
+        5314842,
+        784358
+      ],
+      [
+        1275125,
+        1695852,
+        6143901,
+        469663
+      ],
+      [
+        9892280,
+        21086834,
+        701276,
+        22618683
+      ],
+      [
+        3026786,
+        2496947,
+        14911824,
+        7462939
+      ],
+      [
+        20036300,
+        8770064,
+        20989173,
+        23480540
+      ],
+      [
+        18438291,
+        20251431,
+        14244787,
+        7563137
+      ],
+      [
+        21375896,
+        13890778,
+        7854704,
+        6820523
+      ],
+      [
+        18704639,
+        19474999,
+        12540096,
+        1859672
+      ],
+      [
+        9101676,
+        6999289,
+        12129613,
+        483420
+      ],
+      [
+        5408596,
+        9738980,
+        20536829,
+        19865474
+      ],
+      [
+        17968109,
+        20068051,
+        8736127,
+        18236728
+      ],
+      [
+        22577243,
+        22872981,
+        955603,
+        2390711
+      ],
+      [
+        23608026,
+        1243817,
+        20948333,
+        5964807
+      ],
+      [
+        9179796,
+        2600691,
+        12553412,
+        12712843
+      ],
+      [
+        11318851,
+        4325846,
+        23639455,
+        1289795
+      ],
+      [
+        22957918,
+        1052527,
+        21707431,
+        9388413
+      ],
+      [
+        24580363,
+        6494614,
+        23045426,
+        18608049
+      ],
+      [
+        25068625,
+        21108474,
+        20397065,
+        25234150
+      ],
+      [
+        333383,
+        20465165,
+        11064893,
+        5117384
+      ],
+      [
+        4547310,
+        738933,
+        22321577,
+        21538967
+      ],
+      [
+        23677175,
+        15946475,
+        22028079,
+        21017118
+      ],
+      [
+        16518562,
+        19737796,
+        16002824,
+        5172228
+      ],
+      [
+        11903708,
+        14613745,
+        20496253,
+        3242225
+      ],
+      [
+        13039555,
+        7927962,
+        16638963,
+        8530900
+      ],
+      [
+        17749852,
+        2766300,
+        13279825,
+        6847880
+      ],
+      [
+        23440677,
+        7092348,
+        23712289,
+        16207370
+      ],
+      [
+        9483060,
+        8292065,
+        15031854,
+        10226622
+      ],
+      [
+        24643415,
+        18981310,
+        5103440,
+        15078720
+      ],
+      [
+        23059513,
+        11158180,
+        1057273,
+        1371704
+      ]
+    ],
+    "next_global_position": 23680,
+    "seed": 42,
+    "epoch": 0,
+    "original_world": 56,
+    "original_steps": 104,
+    "input_rows": 25705482,
+    "verified": "all completed logged positions match original permutation",
+    "checkpoint_step": 106
+  },
+  "optimizer_file_count": 48,
+  "rng_file_count": 48,
+  "receipts": [
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    },
+    {
+      "step": 106,
+      "checkpoint": "/mnt/h100t-30t/users/wzc/runs/t17-48rank-native-gate-20261118-r2401/model/checkpoint-106",
+      "adam_step_verified": true
+    }
+  ]
+}

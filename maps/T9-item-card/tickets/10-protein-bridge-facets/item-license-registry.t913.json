@@ -1,0 +1,95 @@
+{
+ "pack": "t9-10-prot-facets-20261111",
+ "licence_use": "internal non-commercial research only",
+ "written_utc": "2026-11-12T03:45Z",
+ "basis": "user decision 2026-11-12 (T9-13 ## Decision): CLEAN_ALLOW only where permissive terms were found; everything else INTERNAL_RESEARCH_USER_APPROVED with the string found or 'unverified'",
+ "tag_classes": [
+  "CLEAN_ALLOW",
+  "INTERNAL_RESEARCH_USER_APPROVED"
+ ],
+ "sources": {
+  "F01": {
+   "source": "Gene Ontology ontology (go.obo)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "\"Gene Ontology Consortium data and data products are licensed under the Creative Commons Attribution 4.0 Unported License .\" (W1 manifest label said CC0)",
+   "evidence": "https://geneontology.org/docs/go-citation-policy/ (evidence/go_citing.raw, retrieved 2026-11-12T02:51:17Z) | local: W1-FROZEN-MANIFEST-20261019.csv: 'CC0 (GO)' (label differs)",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:go-ontology"
+  },
+  "F02": {
+   "source": "GOA UniProt (goa_uniprot_gcrp)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "no GOA-specific licence text found (EBI GOA pages and FTP README read). The GO Consortium statement \"Gene Ontology Consortium data and data products are licensed under the Creative Commons Attribution 4.0 Unported License\" covers GO data products.",
+   "evidence": "https://geneontology.org/docs/go-citation-policy/ (evidence/go_citing.raw, retrieved 2026-11-12T02:51:17Z); https://ftp.ebi.ac.uk/pub/databases/GO/goa/UNIPROT/README (evidence/goa_ftp_readme.raw, retrieved 2026-11-12T03:02:43Z); https://www.ebi.ac.uk/GOA/downloads (evidence/goa_ebi.raw, retrieved 2026-11-12T03:02:40Z) | local: W1 manifest label 'CC BY 4.0 (GOA/EMBL-EBI)'",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:goa"
+  },
+  "F03": {
+   "source": "InterPro (protein2ipr)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "\"All of the InterPro, Pfam, PRINTS and SFLD downloadable data provided on the InterPro website is freely available under CC0 1.0 Universal ( CC0 1.0 ) Public Domain Dedication.\" (W1 manifest label said CC BY 4.0)",
+   "evidence": "https://interpro-documentation.readthedocs.io/en/latest/license.html (evidence/interpro_license.raw, retrieved 2026-11-12T02:54:34Z) | local: W1 manifest label differs",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:interpro"
+  },
+  "F04": {
+   "source": "Pfam (Pfam-A.regions)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "\"Pfam is freely available under the Creative Commons Zero (“CC0”) licence.\" (W1 manifest label said 'LGPL-ish (Pfam free, EBI terms)')",
+   "evidence": "https://interpro-documentation.readthedocs.io/en/latest/pfam.html (evidence/pfam_interpro_help.raw, retrieved 2026-11-12T02:54:34Z); https://interpro-documentation.readthedocs.io/en/latest/license.html (evidence/interpro_license.raw, retrieved 2026-11-12T02:54:34Z) | local: W1 manifest label differs",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:pfam"
+  },
+  "F05": {
+   "source": "IntAct (intact.zip)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "unverified; none found. IntAct web pages are script shells; FTP READMEs (psimitab, psi25, various) and a PSI-XML file (AFCS.xml, 22 MB) contain no licence text. Local label only: W1 manifest 'CC BY 4.0 (IntAct/IMEx)'.",
+   "evidence": "https://ftp.ebi.ac.uk/pub/databases/intact/current/various/README (evidence/intact_various_readme.raw, retrieved 2026-11-12T03:04:20Z); https://ftp.ebi.ac.uk/pub/databases/intact/current/psimitab/README (evidence/intact_mitab_readme.raw, retrieved 2026-11-12T03:04:50Z); https://ftp.ebi.ac.uk/pub/databases/intact/current/ (evidence/intact_ftp_dir.raw, retrieved 2026-11-12T02:54:37Z) | local: W1-FROZEN-MANIFEST-20261019.csv (label typed by the manifest author)",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:intact"
+  },
+  "F06": {
+   "source": "BioGRID (BIOGRID-ALL)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "\"All data provided are 100% freely available to both academic and commercial users under the MIT License , and are provided WITHOUT ANY WARRANTY .\"; Terms and Conditions page: \"Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction\"",
+   "evidence": "https://downloads.thebiogrid.org/BioGRID (evidence/biogrid_dl.raw, retrieved 2026-11-12T02:55:42Z); https://wiki.thebiogrid.org/doku.php/terms_and_conditions (evidence/biogrid_terms.raw, retrieved 2026-11-12T02:55:39Z) | local: W1 manifest label 'free (BioGRID citation required)'",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:biogrid"
+  },
+  "F07": {
+   "source": "Reactome (all_species.3.1.sbml)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "\"All data in the Reactome database and files derived from that data are licensed under the Creative Commons Public Domain Dedication (CC0) . User may copy, modify, and distribute these data, even for commercial purposes, without asking for permission.\" (W1 manifest label said CC BY 4.0)",
+   "evidence": "https://reactome.org/license (evidence/reactome_license.raw, retrieved 2026-11-12T02:51:31Z) | local: W1 manifest label differs",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:reactome"
+  },
+  "F08": {
+   "source": "BioLiP3 (biolip3)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "\"BioliP is freely valable for non-comimnercial resaarch use.\" (spelling as on the page)",
+   "evidence": "https://zhanggroup.org/BioLiP/ (evidence/biolip_home.raw, retrieved 2026-11-12T02:51:35Z) | local: L1 dataset biolip3 manifest rows: 0 licence value",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:biolip3"
+  }
+ },
+ "counts_by_tag": {
+  "CLEAN_ALLOW": {
+   "items": 63742794,
+   "bytes": 117514536679
+  },
+  "INTERNAL_RESEARCH_USER_APPROVED": {
+   "items": 61075068,
+   "bytes": 166820048477
+  }
+ },
+ "retag_tables": [
+  "patch/license_retag_t913/b*.parquet (items with GOA, IntAct or BioLiP3 facets)"
+ ],
+ "note": "Counts from items/B/prot-pack-v3 at run time (final layout of T9-10). The base prot-pack item (all CLEAN_ALLOW) exists for every item (base_content_sha256).",
+ "source_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-retag-sources.csv",
+ "ticket_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-table.md",
+ "previous_registry": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/10-protein-bridge-facets/item-license-registry.json (previous content kept; this file supersedes it for tags)",
+ "extra_counts": {
+  "items_with_intact": 102605,
+  "items_with_biolip3": 37721,
+  "items_with_goa": 61022491,
+  "items_with_go-ontology": 61022491,
+  "items_with_interpro": 124513028,
+  "items_with_pfam": 58953818,
+  "items_with_reactome": 89616,
+  "items_with_biogrid": 60610
+ }
+}

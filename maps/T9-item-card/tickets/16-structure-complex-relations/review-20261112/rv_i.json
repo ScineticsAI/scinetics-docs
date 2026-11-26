@@ -1,0 +1,41 @@
+{
+ "pos_control_each_pattern_matches": [
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "ppi_interface": {
+  "rows": 215271,
+  "hits_by_pattern": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "nonprintable_rows": 0,
+  "bytes": [
+   137171809,
+   637.2052389778465,
+   4692
+  ]
+ },
+ "plinder_system": {
+  "rows": 140864,
+  "hits_by_pattern": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "nonprintable_rows": 0,
+  "bytes": [
+   200242697,
+   1421.5320947864607,
+   255815
+  ]
+ }
+}

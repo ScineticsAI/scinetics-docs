@@ -1,0 +1,167 @@
+{
+ "kind_caps": {
+  "location": {
+   "cap": 8,
+   "items_with_kind": 43424719,
+   "items_over_cap": 228,
+   "max_candidates": 23,
+   "candidates_total": 43460484,
+   "kept_total": 43459764
+  },
+  "feature": {
+   "cap": 64,
+   "items_with_kind": 121043770,
+   "items_over_cap": 37564,
+   "max_candidates": 1542,
+   "candidates_total": 570629400,
+   "kept_total": 569395693
+  },
+  "go": {
+   "cap": 64,
+   "items_with_kind": 95340059,
+   "items_over_cap": 2659,
+   "max_candidates": 273,
+   "candidates_total": 317479958,
+   "kept_total": 317427979
+  },
+  "domain": {
+   "cap": 32,
+   "items_with_kind": 123745534,
+   "items_over_cap": 42623,
+   "max_candidates": 132,
+   "candidates_total": 659801646,
+   "kept_total": 659468637
+  },
+  "literature": {
+   "cap": 20,
+   "items_with_kind": 43081479,
+   "items_over_cap": 3548,
+   "max_candidates": 362,
+   "candidates_total": 46743158,
+   "kept_total": 46695998
+  },
+  "crossref": {
+   "cap": 48,
+   "items_with_kind": 149783853,
+   "items_over_cap": 7741,
+   "max_candidates": 2777,
+   "candidates_total": 459074021,
+   "kept_total": 458829006
+  },
+  "structure": {
+   "cap": 16,
+   "items_with_kind": 70124,
+   "items_over_cap": 3894,
+   "max_candidates": 3363,
+   "candidates_total": 433874,
+   "kept_total": 248447
+  },
+  "reaction": {
+   "cap": 16,
+   "items_with_kind": 22703869,
+   "items_over_cap": 43822,
+   "max_candidates": 84,
+   "candidates_total": 33206184,
+   "kept_total": 32721702
+  }
+ },
+ "kept_exceeds_cap": 0,
+ "truncated_items_by_dataset": [
+  [
+   "uniprot-swiss-prot",
+   8752,
+   571086
+  ],
+  [
+   "uniprot-trembl",
+   128346,
+   149391761
+  ]
+ ],
+ "coverage": [
+  [
+   "uniprot-swiss-prot",
+   "excl",
+   "core_withheld",
+   4662
+  ],
+  [
+   "uniprot-swiss-prot",
+   "item",
+   "",
+   571086
+  ],
+  [
+   "uniprot-trembl",
+   "excl",
+   "core_withheld",
+   38874
+  ],
+  [
+   "uniprot-trembl",
+   "item",
+   "",
+   149391761
+  ]
+ ],
+ "coverage_total": 150006383,
+ "disk_bytes": {
+  "items": 11201346072,
+  "facets": 813346247,
+  "coverage": 15365563,
+  "stats": 3244638
+ },
+ "rows_item_tables": 149962847,
+ "rows_facet_tables": [
+  28966963,
+  1318022
+ ],
+ "facet_states": [
+  [
+   "rendered",
+   28966963
+  ]
+ ],
+ "facet_kinds_swiss": [
+  [
+   "crossref",
+   3938811
+  ],
+  [
+   "domain",
+   3459510
+  ],
+  [
+   "feature",
+   3458262
+  ],
+  [
+   "go",
+   2960138
+  ],
+  [
+   "literature",
+   1071847
+  ],
+  [
+   "seq",
+   571086
+  ],
+  [
+   "annot",
+   571086
+  ],
+  [
+   "location",
+   365932
+  ],
+  [
+   "reaction",
+   354636
+  ],
+  [
+   "structure",
+   169292
+  ]
+ ]
+}

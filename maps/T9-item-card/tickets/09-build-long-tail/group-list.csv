@@ -1,0 +1,54 @@
+group,type,anchor,l1_records,l1_bytes,bytes_basis,status,built_by,uncovered_records,decision,reason
+nas4-supplemental,B-gene/C/X,Ensembl gene id,54719050045,2267869649722,v2 dirs present 16759/19413,mixed,T9-07 (parallel) for rnacentral/silva/gtf/fasta/rfam/encode; T9-09 for the rest,54719050045,split,see part rows below
+stitch,C,STITCH CID + STRING protein,7737384724,93232320979,v2 dirs present 126/129,fold_pending,-,7737384724,excl-or-later,"protein_link facets realised in T9-05 (892,266 of 5,612,460 candidates); the 7.02B link rows have no both-end bridge except the direct unique-endpoint paths"
+zinc20-2d,B-cpd,-,3860620052,199416884123,v2 dirs present 8550/8550,build,T9-09 (this ticket),3860620052,build,own items; .txt copy carries InChIKey/MW/logP so it is the canonical copy; .smi is the subset copy (pair check to be measured)
+pubchem-cid,C,-,1335098764,13765380966,v2 dirs present 6/12,fold_pending,-,1335098764,excl-or-later,"fold into cpd-pack: CID literature realised in T9-05 (6,095,357 PMID facets); the other CID tables (Date/Title/…) duplicate 2D SDF fields or have no recipe line"
+source-545bc49813eb,C,GO id,1259666838,44740614180,v2 dirs present 402/402,fold_pending,-,1259666838,excl-or-later,"GO/GOA: same; GPA copy (560,383,847) excluded to avoid double rendering, not byte-checked"
+source-3361f6950cf1,C/X,PDB entry / system id,1238576187,24760131210,v2 dirs present 2891/2891,fold_pending,-,1238576187,excl-or-later,"PLINDER: annotation indices fold into structure/protein/compound packs, not rendered; 1.2B rows of sampling splits/similarity graphs are evaluation machinery"
+zinc20-3d,C,ZINC id,1108458842,370436370382,v3 catalog bytes,fold_pending,-,1108458842,excl-or-later,3D facet of zinc items: no 3D line format; see decision below
+source-1b5a15586ce7,C,InterPro id,904963773,20799125773,v2 dirs present 244/244,fold_pending,-,904963773,excl-or-later,InterPro: same as Pfam
+bern2,X,-,713324085,41361339688,v2 dirs present 680/905,excl,-,713324085,excl,"BERN2 normalisation dictionaries (SQLite, scoring text): bridge resources, not training text"
+crossdocked2020-v1-3,C/X,receptor PDB + ligand,426049339,31428306978,v3 catalog bytes,excl,-,426049339,excl,"docking-pose files and gnina lines are generated geometry; ligand SDF rows (48.8M) fold into the compound pack by InChIKey in principle, not built"
+w1-nonprotein,B-cpd/C,ChEMBL id / InChIKey,391908169,78351187491,v2 dirs present 7378/7379,fold_pending,-,391908169,excl-or-later,"ChEMBL/ChEBI/COCONUT/Rhea/BioAssay rows: only Rhea reaction (73,890 facets) and the ChEBI→CID bridge used in T9-05; the rest has no cpd-pack recipe line"
+pubchem-3d,C,-,213925294,171946548056,v3 catalog bytes,fold_pending,-,213925294,excl-or-later,"3D facet: no 3D line format in cpd-pack; conformer coordinates are bulky; .gz and plain files do not pair (counts differ by 1,740,088)"
+source-0975d15c28a0,C,UniProt accession + Pfam id,129443437,7532106026,v2 dirs present 7/7,fold_pending,-,129443437,excl-or-later,Pfam: domain facets not rendered in T9-04 (bridge-sourced facets had no licence row and no line format)
+uniref50,B-prot,-,77680054,8593790966,v3 catalog bytes,excl,T9-04 (representative flag),77680054,excl,"no own items: UniRef50 representatives are a compression flag on prot-pack items (34,327,824 measured); no member list exists, so cluster items cannot be built"
+source-541cbb704438,C,UniProt id,76409032,17825433781,v2 dirs present 4470/4485,excl,-,76409032,excl,"ProteinGym: protected evaluation data, never rendered (Contract)"
+proteina-training-index,C,UniProt accession (AFDB),67401532,3962816295,v2 dirs present 5/5,fold_pending,-,67401532,excl-or-later,"AFDB cluster-rep sequences / membership tables: structure-source facet, not rendered"
+rna-ensembles,C,RNA name / GEO id,37888389,1009393541,v2 dirs present 340/364,excl,-,37888389,excl,"DMS-MaP mutation-profile reads, bridge to PDB missing"
+source-2057c99a8d47,X,-,23592042,4019188704,v2 dirs present 47/47,excl,-,23592042,excl,"SFT-format tables derived from other sources (phase 2), out of T9 scope"
+source-d5915ab673d7,C,Reactome stable id,18269023,1423715812,v2 dirs present 66/66,fold_pending,-,18269023,excl-or-later,Reactome: same
+ppiref,C,PDB entry + chain pair,4543865,26875273012,v3 catalog bytes,fold_pending,-,4543865,excl-or-later,interface structure files: fold into structure pack (T9-08 decides)
+pubchemqc-jcim2017-b3lyp,C/X,-,3982424,20697303315,v2 dirs present 49/49,fold_pending,-,3982424,excl-or-later,"crossref facets realised in T9-05 (PubChemQC/SPICE 1,898,004); property rows themselves not rendered"
+protein-epistasis,C,domain / UniProt accession + mutation,3971087,2131235865,v2 dirs present 4477/4490,fold_pending,-,3971087,excl-or-later,mutant stability rows; ProteinGym-like protection would apply; no bridge
+jglaser-binding-affinity,C,sequence hash + canonical SMILES,3673458,180326367,v2 dirs present 2/2,fold_pending,-,3673458,excl-or-later,affinity rows keyed by sequence hash + SMILES; no bridge
+lbdd,C,InChIKey (after RDKit),3522714,2540094798,v2 dirs present 11/11,fold_pending,-,3522714,excl-or-later,"molecule sets (MOSES etc.), no InChIKey column read yet; mostly subsets of ZINC/PubChem"
+open-alphaseq,C,sequence hash,3411816,166093320,v2 dirs present 18/18,fold_pending,-,3411816,excl-or-later,yeast-display affinity rows keyed by sequence hash; no bridge
+pcqm4mv2,C,PubChem CID (bridge missing: official XYZ index -> CID),3378606,1033774001,v3 catalog bytes,fold_pending,-,3378606,excl-or-later,HOLD_NO_EXPLICIT_XYZ_INDEX_TO_CID_MAPPING: no CID/InChIKey for the molecules
+bindingdb,C,UniProt accession + InChIKey,3237052,530118972,v2 dirs present 1/1,fold_pending,-,3237052,excl-or-later,"activity facets realised in T9-05 (1,556,718 facets); about 1M rows with stereo-layer mismatch held out by desk decision"
+source-1fd0ec1af2eb,C,UniProt accession,2962608,1249151940,v2 dirs present 4/4,fold_pending,-,2962608,excl-or-later,IntAct: same
+source-10e11a844d41,C,UniProt / BioGRID gene id,2950299,138456535,v2 dirs present 1/1,fold_pending,-,2950299,excl-or-later,BioGRID: interaction facets not rendered in T9-04
+biolip3,B-prot/C,PDB entry + chain + ligand,2764989,13654483857,v3 catalog bytes,fold_pending,-,2764989,excl-or-later,ligand-binding facets: not rendered in T9-04/05 (no line format)
+source-42887feb0c12,C,SMILES / InChIKey,763520,85600524,v2 dirs present 15/15,fold_pending,-,763520,excl-or-later,MoleculeNet benchmark tables: protected status unchecked before rendering
+pdbbind,C,PDB code,595652,5202124769,v3 catalog bytes,fold_pending,-,595652,excl-or-later,"affinity index rows: fold into protein/compound packs, not rendered; PDB-code bridge incomplete"
+crossdocked2020-v1-3--ppiref,X,-,447299,1255441203,v3 catalog bytes,excl,-,447299,excl,gnina atom fragments of docked poses (generated geometry)
+pubchem-description-text,C,PubChem CID,430202,79326532,v2 dirs present 431/431,fold_pending,-,430202,excl-or-later,text facet of cpd-pack: annotation rows; no recipe line (literature facet lists PMID only)
+pmc-oa-xml-txt-partial,A,PMCID,318669,2956170849,v2 dirs present 21/21,build,T9-09 (this ticket),318669,decide,"out_of_recipe in T9-03; about 51,800 txt records are whole articles (T9-03 sample n=300): candidate A items by the A-doc recipe"
+pubchem-monthly-sdf,C,-,318528,146333587,v3 catalog bytes,fold_pending,-,318528,excl-or-later,"monthly update overlap with full 2D by CID not checked; 159,264 records"
+wwpdb-mmcif,B-struct,PDB entry,268332,44347847773,v3 catalog bytes,build,T9-08 (parallel),268332,other ticket,PDB-entry pack
+source-88504af8f2ce,C/X,UniProt id,261412,30163569,v2 dirs present 16/16,fold_pending,-,261412,excl-or-later,vocabulary files for annotation text; not rendered in T9-04
+source-995e05b92c35,C,"PubChem CID (partial: 29,463 candidate paths)",113986,34134531811,v2 dirs present 16/16,fold_pending,-,113986,excl-or-later,SPICE: crossref facets realised in T9-05 where a CID candidate exists
+biorxiv-europepmc-benchmark-probe,X,-,10082,15889969,v2 dirs present 23/23,excl,-,10082,excl,"benchmark probe set, not training text"
+finefineweb,A,URL hash,521777947,1500782563553,v2 dirs present 5220/5220,built,T9-03 a-20261111-r1,0,done,"text items by L1 reference; overall ledger 91.4998% referenced, exclusions listed in T9-03"
+pes2o-v3,A,corpus id / DOI / PMID,45200821,234032984324,v2 dirs present 196/196,built,T9-03 a-20261111-r1,0,done,"text items by L1 reference; overall ledger 91.4998% referenced, exclusions listed in T9-03"
+uniprot-trembl,B-prot,-,298861270,92161522732,v3 catalog bytes,built,T9-04 prot-pack-s20261111,0,done,"149,430,635 entries have an item"
+pubmed,A,PMID,90762832,89432163150,v2 dirs present 1637/2624,built,T9-03 a-20261111-r1,0,done,"text items by L1 reference; overall ledger 91.4998% referenced, exclusions listed in T9-03"
+pmc-common-pile,A,PMCID,8137734,80288927184,v2 dirs present 17/34,built,T9-03 a-20261111-r1,0,done,"text items by L1 reference; overall ledger 91.4998% referenced, exclusions listed in T9-03"
+pubchem-2d-sdf,B-cpd/X,PubChem CID / InChIKey,250519304,74255258589,v3 catalog bytes,built,T9-05 t9-05-cpd-20261111,0,done,"124,637,872 items; 570,710 duplicate-CID rows, 3 without InChIKey, 26,331 held by protected-molecule patch without body"
+fineweb-edu-sample-10bt,A,URL hash,9672101,16631208766,v2 dirs present 14/14,built,T9-03 a-20261111-r1,0,done,"text items by L1 reference; overall ledger 91.4998% referenced, exclusions listed in T9-03"
+moltextnet,A,text hash (compound anchor if a CID/SMILES is given),2474584,1595541178,v2 dirs present 1/1,built,T9-03 a-20261111-r1,0,done,"text items by L1 reference; overall ledger 91.4998% referenced, exclusions listed in T9-03"
+source-ccf889fe6089,A,row hash,1253230,1076647531,v2 dirs present 1/1,built,T9-03 a-20261111-r1,0,done,"text items by L1 reference; overall ledger 91.4998% referenced, exclusions listed in T9-03"
+biorxiv-abstracts-api-partial,A,DOI + version,480700,600936602,v2 dirs present 17/17,built,T9-03 a-20261111-r1,0,done,"text items by L1 reference; overall ledger 91.4998% referenced, exclusions listed in T9-03"
+biorxiv-europe-pmc,A/X,-,349422,513496638,v2 dirs present 700/700,built,T9-03 a-20261111-r1,0,done,"text items by L1 reference; overall ledger 91.4998% referenced, exclusions listed in T9-03"
+uniprot-swiss-prot,B-prot,-,1151496,505071636,v3 catalog bytes,built,T9-04 prot-pack-s20261111,0,done,"all 575,748 entries have an item"
+uspto-rxn-interleaved,A,row hash,1588709,404946933,v2 dirs present 4/4,built,T9-03 a-20261111-r1,0,done,"text items by L1 reference; overall ledger 91.4998% referenced, exclusions listed in T9-03"

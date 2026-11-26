@@ -1,0 +1,21 @@
+{
+ "reader_catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+ "replay": {
+  "n": 400,
+  "identical": 400,
+  "differ": 0,
+  "differ_ids": [],
+  "n_gt64": 0,
+  "cid_field_ne_anchor": 0,
+  "half_up_vs_half_even_text_differs": 0
+ },
+ "base_meta_found": 150,
+ "base_n_chunks_gt1": 0,
+ "body_files": 12,
+ "base_body_check": {
+  "tested": 150,
+  "found_body": 0,
+  "sha_equals_content_sha256": 0,
+  "unit_file_not_found": 144
+ }
+}

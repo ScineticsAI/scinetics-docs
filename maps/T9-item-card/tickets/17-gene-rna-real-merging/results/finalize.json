@@ -1,0 +1,131 @@
+{
+ "gene_v3_changed_rows": 61912,
+ "gene_v3_deduction_rows": 1,
+ "gene_v3_rows_in_table": 86346,
+ "gene_v3_withheld_protected_seq_blocks": 32,
+ "members": 8058824,
+ "members_description_differs_from_rep": 1805489,
+ "members_by_src_and_diff": [
+  [
+   0,
+   false,
+   6253320
+  ],
+  [
+   0,
+   true,
+   1200178
+  ],
+  [
+   1,
+   false,
+   15
+  ],
+  [
+   1,
+   true,
+   510098
+  ],
+  [
+   2,
+   true,
+   95213
+  ]
+ ],
+ "silva_members": 605326,
+ "entries_with_silva_members": 490116,
+ "silva_records_total": 605794,
+ "silva_records_merged_as_members": 605326,
+ "silva_taxonomy_lines_in_bodies_upper_bound": 567128,
+ "v2_bytes_cap2048": 4267888745,
+ "v2_items_cap2048": 3088495,
+ "v2_bytes_f": 4333547174,
+ "v2_items_f": 3088495,
+ "v2_entries_with_silva_member_bytes_f": 1066157209,
+ "v2_entries_with_silva_member_bytes_cap2048": 1000498780,
+ "cap_table_buckets": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "cap_table": {
+  "cap32": {
+   "ok_records": 5266865,
+   "v2_members": 523797,
+   "n_clusters_all": 4743068,
+   "rep_cap_hit": 1492768,
+   "v2_exact": 51803,
+   "v2_near": 471994
+  },
+  "cap256": {
+   "ok_records": 5266865,
+   "v2_members": 699498,
+   "n_clusters_all": 4567367,
+   "rep_cap_hit": 971530,
+   "v2_exact": 48497,
+   "v2_near": 651001
+  },
+  "cap2048": {
+   "ok_records": 5266865,
+   "v2_members": 900159,
+   "n_clusters_all": 4366706,
+   "rep_cap_hit": 488891,
+   "v2_exact": 46914,
+   "v2_near": 853245
+  },
+  "cap8192": {
+   "ok_records": 5266865,
+   "v2_members": 1056126,
+   "n_clusters_all": 4210739,
+   "rep_cap_hit": 177806,
+   "v2_exact": 46747,
+   "v2_near": 1009379
+  },
+  "final_f_cap2048": {
+   "ok_records": 5266865,
+   "v2_members": 900159,
+   "n_clusters_all": 4366706,
+   "rep_cap_hit": 488891,
+   "v2_exact": 46914,
+   "v2_near": 853245
+  }
+ },
+ "final_totals": {
+  "ok_records": 46813945,
+  "v2_members": 8058824,
+  "n_clusters_all": 38755121,
+  "rep_cap_hit": 6666671,
+  "v2_items": 3088495,
+  "v2_bytes": 4333547174,
+  "reconstruct_checked": 8058824,
+  "reconstruct_fail": 0
+ }
+}

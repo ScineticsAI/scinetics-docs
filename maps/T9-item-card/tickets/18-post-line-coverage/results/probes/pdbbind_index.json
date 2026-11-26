@@ -1,0 +1,112 @@
+{
+ "files": {
+  "2020_index.lst": {
+   "records": 157974,
+   "read": true,
+   "rows_read": 157974,
+   "data_lines": 157974,
+   "distinct_pdb_codes": 157974,
+   "text_bytes": 6476934
+  },
+  "INDEX_general_NL.2020": {
+   "records": 155,
+   "read": true,
+   "rows_read": 155,
+   "data_lines": 149,
+   "distinct_pdb_codes": 149,
+   "text_bytes": 13514
+  },
+  "INDEX_general_PL.2020": {
+   "records": 19449,
+   "read": true,
+   "rows_read": 19449,
+   "data_lines": 19443,
+   "distinct_pdb_codes": 19443,
+   "text_bytes": 1515628
+  },
+  "INDEX_general_PL_data.2020": {
+   "records": 19449,
+   "read": true,
+   "rows_read": 19449,
+   "data_lines": 19443,
+   "distinct_pdb_codes": 19443,
+   "text_bytes": 1095883
+  },
+  "INDEX_general_PL_name.2020": {
+   "records": 19449,
+   "read": true,
+   "rows_read": 19449,
+   "data_lines": 19443,
+   "distinct_pdb_codes": 19443,
+   "text_bytes": 933132
+  },
+  "INDEX_general_PN.2020": {
+   "records": 1058,
+   "read": true,
+   "rows_read": 1058,
+   "data_lines": 1052,
+   "distinct_pdb_codes": 1052,
+   "text_bytes": 91509
+  },
+  "INDEX_general_PP.2020": {
+   "records": 2858,
+   "read": true,
+   "rows_read": 2858,
+   "data_lines": 2852,
+   "distinct_pdb_codes": 2852,
+   "text_bytes": 249192
+  },
+  "INDEX_refined_data.2020": {
+   "records": 5322,
+   "read": true,
+   "rows_read": 5322,
+   "data_lines": 5316,
+   "distinct_pdb_codes": 5316,
+   "text_bytes": 298356
+  },
+  "INDEX_refined_name.2020": {
+   "records": 5322,
+   "read": true,
+   "rows_read": 5322,
+   "data_lines": 5316,
+   "distinct_pdb_codes": 5316,
+   "text_bytes": 245383
+  },
+  "INDEX_refined_set.2020": {
+   "records": 5322,
+   "read": true,
+   "rows_read": 5322,
+   "data_lines": 5316,
+   "distinct_pdb_codes": 5316,
+   "text_bytes": 372813
+  },
+  "INDEX_structure.2020": {
+   "records": 19450,
+   "read": true,
+   "rows_read": 19450,
+   "data_lines": 19443,
+   "distinct_pdb_codes": 19443,
+   "text_bytes": 797163
+  },
+  "PDBbind-101.txt": {
+   "records": 272,
+   "read": true,
+   "rows_read": 272,
+   "data_lines": 193,
+   "distinct_pdb_codes": 0,
+   "text_bytes": 12333
+  }
+ },
+ "distinct_pdb_codes_all_index_files": 157974,
+ "distinct_codes_INDEX_general_PL": 19443,
+ "struct_pack_entries_with_body": 259346,
+ "struct_pack_anchor_sample": [
+  "100d",
+  "101d",
+  "101m"
+ ],
+ "INDEX_general_PL_codes_that_are_struct_pack_entries_with_body": 19437,
+ "data_text_bytes_total": 12101840,
+ "note": "index text is read in full (not a sample); data_lines counts lines of the canonical copy of each index file only",
+ "seconds": 5.41
+}

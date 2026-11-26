@@ -1,0 +1,35 @@
+{
+ "a": "main",
+ "b": "postedit",
+ "ignored_columns": [],
+ "compared": {
+  "rna_items": {
+   "files": 8,
+   "equal": 8,
+   "rows": 1056768,
+   "rows_differing": 0
+  },
+  "gene_items": {
+   "files": 0,
+   "equal": 0,
+   "rows": 0,
+   "rows_differing": 0
+  },
+  "gene_facets": {
+   "files": 0,
+   "equal": 0,
+   "rows": 0,
+   "rows_differing": 0
+  },
+  "coverage": {
+   "files": 8,
+   "equal": 8,
+   "rows": 8,
+   "rows_differing": 0
+  }
+ },
+ "differences": [],
+ "b_stats_files_from_a_build": 8,
+ "b_build_seconds_sum": 394.8,
+ "all_equal": true
+}

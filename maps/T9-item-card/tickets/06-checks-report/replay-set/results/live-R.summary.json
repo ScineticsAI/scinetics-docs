@@ -1,0 +1,25 @@
+{
+ "catalog": null,
+ "reader_ops": null,
+ "reader_module": "/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py",
+ "reader_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog/l1-v3",
+ "seed": 910001,
+ "workers": 6,
+ "threads": "none: one process per worker, pyarrow cpu/io threads = 1",
+ "items": 690,
+ "failed": 0,
+ "seconds": 44.9,
+ "gene_builder_replay": null,
+ "by_group": {
+  "rna|nas4-supplemental": {
+   "n": 600,
+   "failed": 0,
+   "errors": {}
+  },
+  "silva|nas4-supplemental": {
+   "n": 90,
+   "failed": 0,
+   "errors": {}
+  }
+ }
+}

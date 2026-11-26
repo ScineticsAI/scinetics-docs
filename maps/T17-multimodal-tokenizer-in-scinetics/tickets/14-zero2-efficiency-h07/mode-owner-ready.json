@@ -1,0 +1,7 @@
+{
+  "unique_intent_id": "t17-14-h07-checkpoint-mode-cpu-r4",
+  "owner": "TRAIN-B",
+  "ready": true,
+  "ready_until": "2026-11-18T09:20:00Z",
+  "ready_evidence": "actualHFcheckpointlayer CPU-only tiny eval negative/train positive, no27Bload; source staged;16CPUflock/runtime120s"
+}

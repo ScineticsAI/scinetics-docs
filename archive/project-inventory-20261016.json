@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-10-16T04:07:01.675552+00:00",
+  "scope": "local code identities and documentation; no training or environment import validation",
+  "projects": [
+    {
+      "name": "scinetics",
+      "path": "/nas/nas8/users/wzc/code/scinetics",
+      "commit": "6a296aaae49735e375a7d65f8dadd0c036d483ac",
+      "branch": "main",
+      "dirty": false,
+      "status_entry_count": 0
+    },
+    {
+      "name": "AI4AI",
+      "path": "/nas/nas8/users/wzc/code/AI4AI",
+      "commit": "4998c2af7febbfe6bdaf08a3b486157966d4dc29",
+      "branch": "main",
+      "dirty": true,
+      "status_entry_count": 5
+    },
+    {
+      "name": "BioMatrix",
+      "path": "/nas/nas8/users/wzc/code/BioMatrix",
+      "commit": "fdcff737293e34ee9b326be2f868f799dfbb6741",
+      "branch": "main",
+      "dirty": false,
+      "status_entry_count": 0
+    },
+    {
+      "name": "LlamaFactory",
+      "path": "/nas/nas8/users/wzc/code/LlamaFactory",
+      "commit": "dced5f8804bfbf7109ef7c14401db6bd5cce7e53",
+      "branch": "main",
+      "dirty": true,
+      "status_entry_count": 3
+    }
+  ],
+  "training_link": "/nas/nas8/users/wzc/code/scinetics",
+  "rsi_link": "/nas/nas8/users/wzc/code/AI4AI",
+  "ai4ai_training_lock_commit": "6a296aaae49735e375a7d65f8dadd0c036d483ac",
+  "training_lock_matches_scinetics_head": true,
+  "source_documents": [
+    "/nas/nas8/users/wzc/code/scinetics/README.md",
+    "/nas/nas8/users/wzc/code/scinetics/docs/LOCAL_PROJECTS.md",
+    "/nas/nas8/users/wzc/code/scinetics/docs/MODEL_TRAINING.md",
+    "/nas/nas8/users/wzc/code/scinetics/dependencies.lock.json",
+    "/nas/nas8/users/wzc/code/AI4AI/README.md",
+    "/nas/nas8/users/wzc/code/AI4AI/docs/ARCHITECTURE.md",
+    "/nas/nas8/users/wzc/code/AI4AI/evaluation/README.md",
+    "/nas/nas8/users/wzc/code/AI4AI/training.lock.json"
+  ]
+}

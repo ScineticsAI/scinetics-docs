@@ -1,0 +1,27 @@
+{
+ "units": 10384,
+ "catalog_records": 97169633,
+ "scanned": 97169633,
+ "by_type": {
+  "sdf|docked": 95796164,
+  "sdf|min": 1260524,
+  "sdf-v2000-source-literal|other_sdf": 21379,
+  "structure|lig": 42484,
+  "structure|rec": 49082
+ },
+ "file_names_without_4char_prefix_underscore": 0,
+ "generated_share_docked_plus_min": 0.998837651264979,
+ "pockets": 2851,
+ "distinct_ids": 23909,
+ "ids_fail_pdb_format(^[0-9][a-z0-9]{3}$)": 0,
+ "in_struct_pack": 23854,
+ "not_in_struct_pack": 55,
+ "not_in_struct_pack_and_valid_format": 55,
+ "protected_ids": 1667,
+ "protected_ids_in_crossdocked": 94,
+ "records_touching_protected_id": 1320614,
+ "records_touching_protected_by_rec_only": 683745,
+ "records_touching_protected_by_lig_only": 678000,
+ "ids_from_crystal_files_only": 23870,
+ "seconds": 92.4
+}

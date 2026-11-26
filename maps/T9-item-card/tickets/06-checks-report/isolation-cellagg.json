@@ -1,0 +1,15 @@
+{
+ "check": "isolation",
+ "line": "cellagg",
+ "how": "generic hook: hold counts per split only",
+ "hold_items": 0,
+ "hold_rows_by_split": {},
+ "verdict": "PARTLY_QUOTED",
+ "note": "hold item count recomputed from the patch tables (counted); the screen results (exact/neighbour hits on samples) are quoted from the builder's Answer and its review, not re-run here",
+ "quoted_from_ticket_answer_and_review": {
+  "hold_items": null,
+  "note": "T9-12 Answer: no protected record content in aggregate bodies is argued there; not re-screened by T9-06",
+  "label": "QUOTED: not re-run by T9-06"
+ },
+ "hold_counts_equal_quoted": true
+}

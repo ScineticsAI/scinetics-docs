@@ -1,0 +1,19 @@
+{
+  "binding": {
+    "schema_version": 1,
+    "project": "scinetics-docs",
+    "checkout": "/nas/nas8/users/wzc/docs",
+    "git_common_dir": "/nas/nas8/users/wzc/docs/.git",
+    "branch": "main",
+    "registry": "/nas/nas8/users/wzc/research-harness/tools/local/projects.toml"
+  },
+  "write_paths": [
+    "/nas/nas8/users/wzc/docs/maps/T79-nas-backup/tickets/08-n-wzc-full-sync",
+    "/nas/nas8/users/wzc/docs/scratch/infra/t79-08-full-sync"
+  ],
+  "model": "gpt-6-astra",
+  "reasoning_effort": "medium",
+  "sandbox": "inherited from parent; native spawn tool cannot override per-child cwd/permissions",
+  "permission_limit": "Write paths are a checked dispatch contract, not OS isolation. Parent workspace sandbox remains effective.",
+  "prompt": "Task checkout: /nas/nas8/users/wzc/docs; branch: main; common-dir: /nas/nas8/users/wzc/docs/.git. First run python3 /nas/nas8/users/wzc/research-harness/tools/checkout_guard.py --run-dir /nas/nas8/users/wzc/docs/maps/T79-nas-backup/tickets/08-n-wzc-full-sync --project scinetics-docs --cwd /nas/nas8/users/wzc/docs. Use this cwd on every exec. Write only [\"/nas/nas8/users/wzc/docs/maps/T79-nas-backup/tickets/08-n-wzc-full-sync\", \"/nas/nas8/users/wzc/docs/scratch/infra/t79-08-full-sync\"]. Use gpt-6-astra with medium reasoning; no fallback. Read global/project instructions and named references; no unrelated searches. If preflight fails stop before editing; do not switch branch or reset claims. Inherit parent sandbox; do not request broader permissions or create more agents."
+}

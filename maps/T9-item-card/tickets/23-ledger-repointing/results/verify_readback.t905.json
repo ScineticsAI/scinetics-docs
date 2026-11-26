@@ -1,0 +1,11 @@
+{
+ "check": "t905",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 20261112,
+ "n": 2100,
+ "locate_unit_equal": 2100,
+ "locate_unit_is_packed_into_canonical": 0,
+ "unit_ok": 2100,
+ "digest_equal": 2100,
+ "first_problems": []
+}

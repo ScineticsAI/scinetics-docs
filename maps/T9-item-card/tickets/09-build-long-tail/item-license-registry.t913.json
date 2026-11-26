@@ -1,0 +1,45 @@
+{
+ "pack": "t9-09-pmc-oa-20261111",
+ "licence_use": "internal non-commercial research only",
+ "written_utc": "2026-11-12T03:45Z",
+ "basis": "user decision 2026-11-12 (T9-13 ## Decision): CLEAN_ALLOW only where permissive terms were found; everything else INTERNAL_RESEARCH_USER_APPROVED with the string found or 'unverified'",
+ "tag_classes": [
+  "CLEAN_ALLOW",
+  "INTERNAL_RESEARCH_USER_APPROVED"
+ ],
+ "sources": {
+  "L02": {
+   "source": "PMC OA XML/TXT partial (pmc-oa-xml-txt-partial)",
+   "tag_class": "per record: CLEAN_ALLOW / INTERNAL_RESEARCH_USER_APPROVED (see class text)",
+   "license_string": "per-record license_code (55,189 metadata records: CC BY 33,850, CC BY-NC-ND 7,037, CC BY-NC 5,483, TDM 4,096, null 3,486, CC BY-NC-SA 1,111, CC0 67, CC BY-ND 57, CC BY-SA 2). PMC: \"License terms vary. Please refer to the license statement in each article for specific terms of use.\" \"Not all articles in PMC are available for text mining and other reuse.\"",
+   "evidence": "https://pmc.ncbi.nlm.nih.gov/tools/openftlist/ (evidence/pmc_openftlist.raw, retrieved 2026-11-12T02:50:39Z); https://pmc.ncbi.nlm.nih.gov/about/copyright/ (evidence/pmc_copyright.raw, retrieved 2026-11-12T02:50:38Z) | local: 09-build-long-tail/item-license-registry.json (recorded_terms)",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:pmc-oa; per-record license_code"
+  }
+ },
+ "counts_by_tag": {
+  "CLEAN_ALLOW": {
+   "items": 114576
+  },
+  "INTERNAL_RESEARCH_USER_APPROVED": {
+   "items": 44619
+  }
+ },
+ "retag_tables": [
+  "patch/license_retag_t913/license_retag.parquet (all 159,195 items)"
+ ],
+ "note": "Ledger coverage has no licence exclusion rows (the earlier hold lived in patch/license_hold and patch/license_label); no ledger revision needed, referenced stays 51,825 article records.",
+ "source_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-retag-sources.csv",
+ "ticket_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-table.md",
+ "previous_registry": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/09-build-long-tail/item-license-registry.json (previous content kept; this file supersedes it for tags)",
+ "items_by_license_code": {
+  "CC BY": 114248,
+  "CC BY-NC-SA": 2171,
+  "CC BY-NC-ND": 16942,
+  "null": 9330,
+  "CC BY-NC": 15613,
+  "CC BY-ND": 190,
+  "TDM": 369,
+  "CC0": 328,
+  "CC BY-SA": 4
+ }
+}

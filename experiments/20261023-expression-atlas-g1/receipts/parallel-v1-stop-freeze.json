@@ -1,0 +1,165 @@
+{
+  "schema": "expression-atlas-parallel-v1-cutover-receipt",
+  "frozen_epoch": 1792763144.9918525,
+  "manifest_path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-manifest.json",
+  "manifest_sha256": "3c807cffde2b9efa83110dafc7eed4d431b68937d06f34c7a824923f694ddd13",
+  "shard_count": 2,
+  "processors_total": 4,
+  "shards": {
+    "0": {
+      "run_id": "expression-atlas-human-g1-parallel-v1-s0",
+      "node": "node-16",
+      "state": "USER_STOP",
+      "checkpoint": {
+        "completed_files": 6,
+        "completed_bytes": 42314718292,
+        "files_size": 3571,
+        "ids_size": 31507528,
+        "ids_rows": 1733960,
+        "completed_paths": [
+          "raw/human-rna/expression-atlas-human/single_cell/E-GEOD-180759/E-GEOD-180759.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-HCAD-15/E-HCAD-15.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-HCAD-56/E-HCAD-56.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-MTAB-10283/E-MTAB-10283.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-MTAB-6701/E-MTAB-6701.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8142/E-MTAB-8142.project.h5ad"
+        ],
+        "last_source_path": "raw/human-rna/expression-atlas-human/single_cell/E-HCAD-56/E-HCAD-56.project.h5ad",
+        "elapsed_seconds": 7.79
+      },
+      "facts_count": 6,
+      "states": {
+        "COMPLETE": 6
+      },
+      "outputs": {
+        "checkpoint.json": {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-00/checkpoint.json",
+          "bytes": 847,
+          "sha256": "76d76d229eef8b29ea73611202e27dac86729f1c19d931960695c10df93afd7e"
+        },
+        "files.jsonl.gz": {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-00/files.jsonl.gz",
+          "bytes": 3571,
+          "sha256": "f317201361d96bba2bb9aebf4ed2f0029dd1d5cea3b84384574b9671b1f2c812"
+        },
+        "native-ids.jsonl.gz": {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-00/native-ids.jsonl.gz",
+          "bytes": 31507528,
+          "sha256": "aafdd3474c86364d4135616074c429b0b71261023d775cd3eb1f64fa50ecb75b"
+        }
+      },
+      "active_progress": [
+        {
+          "at": 1792763126.722755,
+          "completed_files_before_active": 0,
+          "completed_bytes_before_active": 0,
+          "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8142/E-MTAB-8142.aggregated_filtered_counts.mtx.gz",
+          "active_records_read": 347000000,
+          "active_uncompressed_bytes_read": 0,
+          "elapsed_seconds": 360.72
+        },
+        {
+          "at": 1792763129.7973132,
+          "completed_files_before_active": 0,
+          "completed_bytes_before_active": 0,
+          "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8142/E-MTAB-8142.aggregated_filtered_normalised_counts.mtx.gz",
+          "active_records_read": 345000000,
+          "active_uncompressed_bytes_read": 0,
+          "elapsed_seconds": 363.8
+        }
+      ],
+      "uncommitted_partials": [
+        {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-00/.ids-00-000005-3698824.part.gz",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-00/.ids-00-000008-3698825.part.gz",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "1": {
+      "run_id": "expression-atlas-human-g1-parallel-v1-s1",
+      "node": "node-3",
+      "state": "USER_STOP",
+      "checkpoint": {
+        "completed_files": 10,
+        "completed_bytes": 53834176858,
+        "files_size": 5960,
+        "ids_size": 40265265,
+        "ids_rows": 2366142,
+        "completed_paths": [
+          "raw/human-rna/expression-atlas-human/single_cell/E-ANND-2/E-ANND-2.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-ANND-3/E-ANND-3.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-CURD-53/E-CURD-53.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-CURD-79/E-CURD-79.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-GEOD-139324/E-GEOD-139324.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-HCAD-1/E-HCAD-1.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-HCAD-4/E-HCAD-4.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-MTAB-7407/E-MTAB-7407.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8221/E-MTAB-8221.project.h5ad",
+          "raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8495/E-MTAB-8495.project.h5ad"
+        ],
+        "last_source_path": "raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8495/E-MTAB-8495.project.h5ad",
+        "elapsed_seconds": 62.108
+      },
+      "facts_count": 10,
+      "states": {
+        "COMPLETE": 10
+      },
+      "outputs": {
+        "checkpoint.json": {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-01/checkpoint.json",
+          "bytes": 1200,
+          "sha256": "bf8b4b5b62adf22b1cb6c15790f376952766d9994b4b1f83a724e92dc20a771a"
+        },
+        "files.jsonl.gz": {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-01/files.jsonl.gz",
+          "bytes": 5960,
+          "sha256": "27e999d19478e9a173c437829731a1345821296f9bbcfc967cb286b90152efa6"
+        },
+        "native-ids.jsonl.gz": {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-01/native-ids.jsonl.gz",
+          "bytes": 40265265,
+          "sha256": "a64869b5e2ad0dd407e0c2f6a4b98fd9706aa092977318cd1cb37bf525f03e2f"
+        }
+      },
+      "active_progress": [
+        {
+          "at": 1792763129.892105,
+          "completed_files_before_active": 0,
+          "completed_bytes_before_active": 0,
+          "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-7407/E-MTAB-7407.aggregated_counts.mtx.gz",
+          "active_records_read": 170000000,
+          "active_uncompressed_bytes_read": 0,
+          "elapsed_seconds": 360.26
+        },
+        {
+          "at": 1792763128.1741207,
+          "completed_files_before_active": 0,
+          "completed_bytes_before_active": 0,
+          "active_file": "/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human/single_cell/E-MTAB-8142/E-MTAB-8142.aggregated_counts.mtx.gz",
+          "active_records_read": 201000000,
+          "active_uncompressed_bytes_read": 0,
+          "elapsed_seconds": 358.55
+        }
+      ],
+      "uncommitted_partials": [
+        {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-01/.ids-01-000006-27135.part.gz",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/data/20261023_all_source_g0_g1/expression-atlas-human-g1-parallel-v1/shard-01/.ids-01-000012-27136.part.gz",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  },
+  "note": "Partial active files were intentionally excluded from committed checkpoints; final restart uses the same manifest and re-reads those sources from byte zero."
+}

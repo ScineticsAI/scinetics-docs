@@ -1,0 +1,33 @@
+{
+ "pack": "struct-pack-s20261111",
+ "licence_use": "internal non-commercial research only",
+ "written_utc": "2026-11-12T03:45Z",
+ "basis": "user decision 2026-11-12 (T9-13 ## Decision): CLEAN_ALLOW only where permissive terms were found; everything else INTERNAL_RESEARCH_USER_APPROVED with the string found or 'unverified'",
+ "tag_classes": [
+  "CLEAN_ALLOW",
+  "INTERNAL_RESEARCH_USER_APPROVED"
+ ],
+ "sources": {
+  "S01": {
+   "source": "wwPDB mmCIF (wwpdb-mmcif)",
+   "tag_class": "CLEAN_ALLOW",
+   "license_string": "\"Data files contained in the PDB archive are available under the CC0 1.0 Universal (CC0 1.0) Public Domain Dedication . Users of PDB data are encouraged to attribute the original authors of the PDB structure data where possible.\"",
+   "evidence": "https://www.wwpdb.org/about/usage-policies (evidence/wwpdb_usage.raw, retrieved 2026-11-12T02:50:41Z); https://www.rcsb.org/pages/usage-policy (evidence/rcsb_usage.raw, retrieved 2026-11-12T02:50:44Z)",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:wwpdb (desk-approved, licence text not verified)"
+  }
+ },
+ "counts_by_tag": {
+  "CLEAN_ALLOW": {
+   "items": 257681,
+   "tokens_counted": 3945845288
+  },
+  "INTERNAL_RESEARCH_USER_APPROVED": {
+   "items": 0
+  }
+ },
+ "retag_tables": [],
+ "note": "wwPDB CC0.",
+ "source_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-retag-sources.csv",
+ "ticket_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-table.md",
+ "previous_registry": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/08-build-wwpdb-structure-pack/item-license-registry.json (previous content kept; this file supersedes it for tags)"
+}

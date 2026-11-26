@@ -1,0 +1,1120 @@
+{
+  "schema": "scinetics.data.path-index-import.v1",
+  "captured_utc": "2026-10-19T09:58:36.743365+00:00",
+  "source_root": "/nas/nas8/users/xux/code/data-wrangle",
+  "scope": "只读来源元数据及路径 stat/有限顶层列举；未扫描语料内容、复制数据、修改来源或运行训练",
+  "sources": [
+    {
+      "path": "/nas/nas8/users/xux/code/data-wrangle/data/README.md",
+      "sha256": "4a4d22c8becfc83d7fcd46ec5a46f1fb8ce04d9f8a6b4d3586f77a3c2cfaeed6",
+      "bytes": 20477,
+      "text": "# data/ — 分层数据系统（软链逻辑视图）\n\n本目录除 `_meta/` 外全部是指向各 NAS 物理数据的**绝对路径软链**，原始数据零改动。\n完整数据台账见上级目录 [`../DATA-MAP-20261019.md`](../DATA-MAP-20261019.md)（55 项，含规模/receipt/副本/阻塞）。\n\n## 层级说明\n\n| 目录 | 放什么 |\n|---|---|\n| `raw/molecule/` | 分子原始下载：ZINC20 2D/3D（压缩+解压）、PubChem 2D/3D 与辅助表、PCQM4Mv2、PubChemQC |\n| `raw/protein/` | 蛋白序列原始数据：UniRef50、Swiss-Prot、TrEMBL |\n| `raw/text/` | 文本原始语料：FineWeb-Edu、FineFineWeb、PMC Common Pile、PubMed、peS2o v3、bioRxiv 索引 |\n| `raw/structure/` | 蛋白结构原始数据：wwPDB mmCIF、Swiss-Prot CIF v4、47 AFDB 蛋白组、Proteina indices、afdb-raw/afdb-restore 三机分片、FoldComp D21M |\n| `raw/cross/` | 跨实体原始数据：CrossDocked、PPIRef、STITCH、BindingDB、USPTO 反应 |\n| `raw/tool/` | NLP 工具资源：BERN2 resources 与部署目录 |\n| `encoded/` | 编码/已选语料与 catalog：`cpt/`（五模态 catalog、catalog-final、cpt-selected 成品、控制目录）、`protein/` `text/` `molecule/` `cross/` `structure/` 各模态编码产物（蛋白/文本 tokenize、15B selected、cross-entity-9b、AFDB tokens、复用索引、PDB encode） |\n| `sft/` | 各模型线 SFT 冻结 arrow/编码：`qwen35-2b/`、`qwen35-9b/`（4 个 arrow+存储 v5）、`qwen35-1p7b/`、`sources/`（公开源行数据）、`legacy/`（2B 全覆盖/修复旧实验） |\n| `experiments/` | 在研实验 canonical 主副本（非公用训练输入，迁移共享位置时默认整层排除）：`molecule-scaling/`（SMILES/SELFIES scaling 与 isolated、9B-smiles）、`molecule-cpt-15b/`（旧管线工作根）、`structure-model/`（Protenix-BioMatrix、AlphaFold3、FoldBench、protenix-v1） |\n| `released/` | 已发布模型权重（1.7B/4B Base/CPT/SFT） |\n| `_meta/` | 树的元数据：`tree-manifest.csv`（建链清单）、`registry.csv`（DATA-MAP 快照）、`link-report.md`（链路校验报告）、`unresolved.md`（不入树的副本/残留/未决项） |\n\n标记约定：`🔒BLOCKED`＝权限锁（770，照建链待授权）；`PARTIAL`＝非全量/未完成（同名 `*.PARTIAL`/`*.BLOCKED` 标记文件内有说明）；`ok`＝可读完整。\n修改树：改 `_meta/tree-manifest.csv` 后跑 `../scripts/build_data_tree.py`（默认 dry-run，`--apply` 建链，`--verify` 校验）。\n\n## Data map（软链路径相对 `data/`；状态 2026-10-19）\n\n类型＝数据模态/形态；任务类型＝在本项目中的用途（预训练/CPT、SFT、结构建模、基准评测、scaling 实验等）；数量沿用登记口径（token 为 Qwen3.5 tokenizer，字节为 du block 或登记值）。receipt/副本/阻塞详见 [`../DATA-MAP-20261019.md`](../DATA-MAP-20261019.md) 对应编号。\n\n| 相对路径 | # | 名称 | 类型 | 任务类型 | 数量/规模 | 状态 | 物理目标（绝对路径） |\n|---|---:|---|---|---|---|---|---|\n| `encoded/cpt/catalog-final.json` | 2 | catalog-final（139 entries；15.14B tok） | 语料目录 / JSON（文件链） | 最终 CPT 选择（train_authorized=false） | 139 entries；15.14B tok/22,203,884 docs | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/catalog-final-v1/catalog.json` |\n| `encoded/cpt/cpt-selected-v1` | 3 | cpt-selected-v1（1028 shard/206G/54.06B tok） | packed token ids | CPT 训练成品（冻结） | 54.06B tok/168,735,414 docs/1,028 shard/206G | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/cpt-selected-v1` |\n| `encoded/cpt/dna-rna-v1-control` | 4 | dna-rna-v1 控制工作目录（281G） | 编码控制/中间产物 | CPT catalog 构建与分片（只读勿清） | 281G（rna 45G/96 片、dna 15G/37 片、分析 ~150G） | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1` |\n| `encoded/cpt/five-modality-catalog.json` | 1 | 五模态 CPT catalog（1167 entries；69.15B tok） | 语料目录 / JSON（文件链） | CPT 混料总账（未授权开训） | 1,167 entries；69.15B tok/190,770,112 docs | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/five-modality-catalog-v1/catalog.json` |\n| `encoded/cross/cross-entity-9b` | 7 | cross-entity-9b（12,712 parquet/132G/8.98B tok） | 跨实体语料（未打包） | 跨实体 CPT | 8.98B tok/132G/12,712 parquet | ok | `/nas/nas3/jiaxianyan/RSI-BioMatrix-cross-entity-9b-v1` |\n| `encoded/molecule/molecule-cpt-15b-selected` | 31 | molecule-cpt-15b selected（181G 导出） | 分子 token ids | 分子 CPT | 181G/151 packed shard | ok | `/nas/nas3/jiaxianyan/RSI-BioMatrix-molecule-cpt-15b-v1/selected` |\n| `encoded/protein/protein-tokenize-15b` | 5 | protein-tokenize v1（154 shard/15.0B tok） | 蛋白 token ids | 蛋白 CPT | 15.0B tok/154 shard/388G | ok | `/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1` |\n| `encoded/structure/afdb-cluster-reuse-index` | 52 | afdb-cluster-reuse local（128 parquet/3.5G） | per-record 复用索引 | 结构训练去重/采样 | 128 parquet/3.5G | ok | `/nas/nas3/jiaxianyan/RSI-BioMatrix-dedup-v1/afdb-cluster-reuse-v1/local` |\n| `encoded/structure/afdb-encoded-tokens` | 18 | AFDB piece-1 encoded tokens（口径 3.7M/37.9M 存疑） | 结构 token parquet | 结构 CPT（锁定） | 37,866,790 rows/12.15B residues（另一口径 3,707,302） | 🔒BLOCKED | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/afdb-v4-full/stream-v1/encoded` |\n| `encoded/structure/pdb-encode-v1` | 38 | pdb-encode-v1 | 实验结构 token | 结构 CPT | 见目录内 manifest | ok | `/nas/nas3/jiaxianyan/RSI-BioMatrix-pdb-encode-v1` |\n| `encoded/structure/t7-02-gcp-tokens` | 24 | T7-02 GCP tokens（347 shard） | 结构 token | 结构 CPT（锁定） | 347 shard | 🔒BLOCKED | `/nas/nas7/lsz/scratch/protbench/T7-02/out` |\n| `encoded/text/text-tokenize` | 6 | text-tokenize v1（selected 58G/156 shard） | 文本 token ids | 文本 CPT | selected 58G/156 shard；含 cache 共 164G | ok | `/nas/nas3/jiaxianyan/RSI-BioMatrix-text-tokenize-v1` |\n| `experiments/molecule-cpt-15b/workroot` | 31 | molecule-cpt-15b 工作根（550G，旧管线） | 训练工作目录 | 分子 CPT（已被 nas3 selected 取代） | 550G（recovery/history/token-cache 冗余待清） | ok | `/nas/nas1/jiaxianyan/RSI-BioMatrix-molecule-cpt-15b-v1` |\n| `experiments/molecule-scaling/9b-smiles` | 28 | 9B SMILES scaling v1（1.3T） | 9B 分子训练 run | 9B scaling law 实验 | 1.3T（含 340G packed 本地副本+3×121G QA） | ok | `/nas/nas7/jiaxianyan/RSI-BioMatrix-9b-smiles-scaling-v1` |\n| `experiments/molecule-scaling/selfies-full` | 26 | SELFIES scaling v1（508G，STOP；collected-v3 193G） | 分子训练 run | SELFIES scaling law 实验 | 508G（training 243G、collected-v3 193G/1,280 shard、qa 67G） | ok | `/nas/nas1/jiaxianyan/RSI-BioMatrix-selfies-scaling-v1` |\n| `experiments/molecule-scaling/selfies-isolated` | 29 | SELFIES isolated v1（442G） | 隔离复现 run | scaling 对照实验 | 442G（含 data/ 200G 本地化副本） | ok | `/nas/nas7/jiaxianyan/RSI-BioMatrix-selfies-isolated-v1` |\n| `experiments/molecule-scaling/smiles-full` | 25 | SMILES scaling v1（1.3T；STOP@trunk-10b） | 分子训练 run | SMILES scaling law 实验 | 1.3T（packing 340G/2,172 shard/66.66B tok；training 287G） | ok | `/nas/nas1/jiaxianyan/RSI-BioMatrix-smiles-scaling-v1` |\n| `experiments/molecule-scaling/smiles-isolated` | 27 | SMILES isolated v1（265G） | 隔离复现 run | scaling 对照实验 | 265G（training 199G+qa 67G） | ok | `/nas/nas1/jiaxianyan/RSI-BioMatrix-smiles-isolated-v1` |\n| `experiments/structure-model/alphafold3` | 54 | AlphaFold3（616G） | 结构模型 | 复合物结构预测（在研） | 616G | ok | `/nas/nas7/jiaxianyan/alphafold3` |\n| `experiments/structure-model/foldbench-v1.0` | 54 | FoldBench v1.0（19G） | 结构模型评测基准 | 结构预测 benchmark/eval | 19G | ok | `/nas/nas7/jiaxianyan/foldbench-v1.0` |\n| `experiments/structure-model/protenix-biomatrix` | 53 | Protenix-BioMatrix（469G） | 结构模型训练 | 复合物结构预测（在研） | 469G | ok | `/nas/nas7/jiaxianyan/protenix-biomatrix` |\n| `experiments/structure-model/protenix-v1` | 54 | Protenix v1（16G） | 结构模型 | 结构预测（在研） | 16G | ok | `/nas/nas7/jiaxianyan/protenix-v1` |\n| `raw/cross/bindingdb` | 46 | BindingDB | 蛋白–配体结合测量 | 结合亲和力回归 | zip 0.594GB/TSV 8.985GB/8.4G | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bindingdb` |\n| `raw/cross/crossdocked` | 43 | CrossDocked2020 | 蛋白–配体对接 | 对接构象生成、分类 | 登记 57.77GB; 11851929 文件 | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/crossdocked` |\n| `raw/cross/ppiref` | 44 | PPIRef | 蛋白–蛋白界面 | PPI 界面预测/分类 | 29.48GB 登记/112G/2359337 文件 | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/ppiref` |\n| `raw/cross/stitch` | 45 | STITCH | 蛋白–化合物互作网络 | 实体关系、链接预测 | 36.02GB 登记/269G/4 文件 | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/stitch` |\n| `raw/cross/uspto-rxn-interleaved` | 50 | USPTO RXN Interleaved（1,588,709 条） | 化学反应 / Arrow | 反应预测、逆合成 | 4 Arrow+2 元数据/1,588,709 条/1.5G | ok | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/uspto/USPTO_RXN_Interleaved` |\n| `raw/molecule/pcqm4mv2` | 47 | PCQM4Mv2（OGB） | 分子图 / 量子化学 | HOMO-LUMO gap 图回归基准 | 3,378,006 条/9.1G | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pcqm4mv2` |\n| `raw/molecule/pubchem-2d/unpacked` | 34 | PubChem 全量 2D SDF | 分子 / 2D 结构 | 分子预训练、属性数据 | 359 SDF/890G（压缩 116.56GB） | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-2d` |\n| `raw/molecule/pubchem-3d` | 35 | PubChem 3D 单构象（7,127 包，非官方全库） | 分子 / 3D 构象 | 构象生成、分子预训练 | 7,127 包/178GB；101,868,033 记录入 CPT；落地 663G | PARTIAL | `/nas/nas4/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-3d-installed` |\n| `raw/molecule/pubchem-aux/cid-current` | 48 | PubChem CID-current | 元数据 / ID 表 | 化合物 ID 映射 | 39G | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-current` |\n| `raw/molecule/pubchem-aux/cid-pmid-retained` | 48 | PubChem CID–PMID retained | 元数据 / 实体链接 | 化合物–文献映射 | 879M 条映射 | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-pmid-retained` |\n| `raw/molecule/pubchem-aux/pubchem-monthly` | 48 | PubChem monthly | 元数据 / 月度快照 | 版本核对、ID 映射 | 242 包/1.4G | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-monthly` |\n| `raw/molecule/pubchemqc` | 47 | PubChemQC | 分子 / 量子化学 | 激发态性质回归 | 3,982,415 行/70G（24.99GB） | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchemqc` |\n| `raw/molecule/zinc20-2d/archive` | 33 | ZINC20 2D（121 tranche 压缩包） | 分子 / SMILES | 分子预训练、生成语料 | 8,550 文件/331.81GB（SMILES 输入 1.93B 条/114.6GB） | ok | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/2D` |\n| `raw/molecule/zinc20-3d/archive` | 32 | ZINC20 3D（541GB 压缩 canonical） | 分子 / 3D 构象 | 分子预训练、构象建模 | 49,799 包/541.39GB（810,395,542 记录） | ok | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/3D` |\n| `raw/molecule/zinc20-3d/unpacked` | 32 | ZINC20 3D 解压（3.61TB；文件数差 2,979） | 分子 / 3D SDF | 分子预训练、构象建模 | 3.61TB 解压/46,820 文件（nas5 占 2.0T） | PARTIAL | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/zinc20-3d` |\n| `raw/protein/swissprot` | 37 | UniProt Swiss-Prot | 蛋白序列（人工审校） | 蛋白预训练、功能注释 | 575,748 条/4G | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/swissprot` |\n| `raw/protein/trembl` | 37 | UniProt TrEMBL | 蛋白序列（自动注释） | 蛋白预训练 | 149,430,635 条/573G | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/trembl` |\n| `raw/protein/uniref50` | 36 | UniRef50 | 蛋白序列（50% 聚类去冗余） | 蛋白预训练 | 规模见 DATA-MAP #36 | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/uniref50` |\n| `raw/structure/afdb-proteomes` | 20 | AlphaFold 47 蛋白组（afdb-common 515GiB） | 预测蛋白结构（非全库） | 结构预训练 | 553,612 对 cif+pdb；合计 515 GiB | PARTIAL | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common` |\n| `raw/structure/afdb-raw/nas2` | 21 | AFDB raw 蛋白组 tar · nas2 分片（781 对象） | 预测结构原包 / 分片 | 结构数据分发副本 | 781 对象/28G | ok | `/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1` |\n| `raw/structure/afdb-raw/nas3` | 21 | AFDB raw 蛋白组 tar · nas3 分片（476） | 预测结构原包 / 分片 | 结构数据分发副本 | 476 对象/19G | ok | `/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1` |\n| `raw/structure/afdb-raw/nas4` | 21 | AFDB raw 蛋白组 tar · nas4 分片（279） | 预测结构原包 / 分片 | 结构数据分发副本 | 279 对象/27G（三机合计 1,536 对象/1,520 tar/74.24GB，零重合） | ok | `/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1` |\n| `raw/structure/afdb-restore/nas2` | 22 | AFDB restore 原包 · nas2 分片（40,384） | 预测结构 tar+receipt / 分片 | GCS 结构数据恢复（未完成） | 40,384 包/≈1.2T | PARTIAL | `/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1` |\n| `raw/structure/afdb-restore/nas3` | 22 | AFDB restore 原包 · nas3 分片（19,010） | 预测结构 tar+receipt / 分片 | GCS 结构数据恢复（未完成） | 19,010 包/≈595G | PARTIAL | `/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1` |\n| `raw/structure/afdb-restore/nas4` | 22 | AFDB restore 原包 · nas4 分片（46,437） | 预测结构 tar+receipt / 分片 | GCS 结构数据恢复（未完成） | 46,437 包/≈1.2T（零重合；合计 done 105,816/3.18TB，pending 73,101/1.36TB） | PARTIAL | `/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1` |\n| `raw/structure/foldcomp-d21m` | 23 | FoldComp AFDB-v4 D21M-missing（17.0M 结构） | 压缩蛋白结构 | 结构预训练补全（锁定零副本） | 声称 17,016,219 结构；blobs 47.9GB/340 shard+index 15GB | 🔒BLOCKED | `/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing` |\n| `raw/structure/proteina-indices` | 17 | Proteina training-data indices v1.0 | 结构索引（20.9M ID/rep/d_FS） | D21M 训练采样索引 | zip 1.55GB；20,874,485 ID/2,094,880 rep/588,318 d_FS | ok | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/proteina-training-data-indices-v1.0` |\n| `raw/structure/swissprot-cif-v4` | 19 | AlphaFold Swiss-Prot CIF v4（542,378） | 预测蛋白结构（部分） | 结构预训练 | 542,378 cif/167G | PARTIAL | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/swissprot_cif_v4` |\n| `raw/structure/wwpdb-mmcif` | 38 | wwPDB mmCIF | 蛋白实验结构 | 结构建模、PDB 编码 | 259,351 文件/363G（压缩 91.57GB） | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/wwpdb` |\n| `raw/text/biorxiv-index` | 42 | bioRxiv / Europe PMC 索引（348,845 条） | 预印本索引 | 文本预训练（仅索引，全文未下） | 348,845 条索引 | ok | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/europepmc-biorxiv-v1` |\n| `raw/text/finefineweb` | 40 | FineFineWeb（biology/chemistry/health/medical） | 精细网页文本 | 领域文本预训练 | 四子集（规模见 #40） | ok | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/finefineweb` |\n| `raw/text/fineweb-edu-10bt` | 39 | FineWeb-Edu sample-10BT | 网页文本（教育过滤） | 文本预训练 | sample-10BT | ok | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/fineweb-edu-10bt` |\n| `raw/text/pes2o-v3` | 42 | peS2o v3（196 zst） | 学术文本 | 学术文本预训练 | 196 zst/112G | ok | `/nas/nas3/jiaxianyan/RSI-BioMatrix-data/pes2o-v3` |\n| `raw/text/pmc-commonpile` | 41 | PMC Common Pile | 医学文献全文 | 生物医学文本预训练 | 规模见 #41 | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pmc-commonpile` |\n| `raw/text/pubmed` | 42 | PubMed（41.1M 记录/469G） | 文献摘要 XML | 生物医学文本预训练 | 41,088,825 记录/469G | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubmed` |\n| `raw/tool/bern2-deployment` | 49 | BERN2 deployment | 服务部署 | NER 服务 | 57G（另有 corpus 46G） | ok | `/nas/nas4/jiaxianyan/RSI-BioMatrix-bern2` |\n| `raw/tool/bern2-resources` | 49 | BERN2 resources | 生物医学 NER 模型/词典 | 文本实体标注工具资源 | 47G | ok | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bern2-resources` |\n| `released/biomatrix-weights` | 55 | BioMatrix 1.7B/4B（Base/CPT/SFT 六组权重） | 发布模型权重 | 推理/继续微调起点 | 1.7B/4B × Base/CPT/SFT 六组（字节未测） | ok | `/nas/nas1/shared/BioMatrix` |\n| `sft/legacy/2b-fullcoverage-sft` | 13 | 2B full-coverage SFT（training+models 68G） | 全覆盖 SFT 实验 | Qwen3.5-2B 微调（旧） | 68G（training 52G+models 16G） | ok | `/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-fullcoverage-sft-v1` |\n| `sft/legacy/2b-fullcoverage-sft-data` | 13 | 2B full-coverage SFT data（索引 632M） | 全覆盖 SFT 数据视图 | Qwen3.5-2B 微调（旧） | 数据视图 632M（曝光 11,563,371 行） | ok | `/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-fullcoverage-sft-data-v1` |\n| `sft/legacy/2b-repair-sft` | 14 | 2B repair SFT（116G，pilot 未采纳） | 修复型 SFT 实验 | Qwen3.5-2B 微调（旧） | 116G（models 104G） | ok | `/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-repair-sft-v1` |\n| `sft/qwen35-1p7b/unified-sft-1p7b-frozen` | 11 | unified-sft-1.7B v1 frozen（92G） | 混合 SFT / arrow | 旧 1.7B 模型线微调 | 92G | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/unified-sft-1p7b-v1-frozen` |\n| `sft/qwen35-2b/sft-adaptation-frozen` | 9 | SFT adaptation frozen（189 arrow/32.6M 行/90G） | 混合 SFT / arrow | Qwen3.5-2B 通用底座微调 | 90G/189 arrow/32,585,472 rows | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-adaptation-v1-frozen` |\n| `sft/qwen35-2b/sft-dnarna-v4-frozen` | 10 | SFT DNA/RNA v4 frozen（2.02M 行/11G） | 核酸 SFT / arrow | Qwen3.5-2B DNA/RNA 任务微调 | 11G/2,024,838 rows | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-dnarna-v4-frozen` |\n| `sft/qwen35-9b/9b-sft-storage-v5` | 15 | 9B SFT storage v5（951G） | 模型/checkpoint 存储 | 权重存储（非语料） | 951G | ok | `/nas/nas3/jiaxianyan/RSI-BioMatrix-Qwen35-9B-sft-storage-v5` |\n| `sft/qwen35-9b/gue-beacon-encode` | 16 | GUE-beacon continuation encode（4.6G） | 基因组 SFT（GUE+beacon） | DNA/RNA 分类、序列续接 | 4.6G | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/gue-beacon-continuation-encode-v1` |\n| `sft/qwen35-9b/pdbbind-2020.arrow` | 16 | PDBbind 2020 dual-init-5ep（283M） | 蛋白–配体 / arrow（文件链） | 结合亲和力、结构任务 SFT | 296M | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-pdbbind2020-dual-init-5ep-v1/train-dataset/data-00000-of-00001.arrow` |\n| `sft/qwen35-9b/qm9-qm40-alchemy-train.arrow` | 16 | QM9/QM40/Alchemy full-3ep train（2.7G） | 分子量子化学 / arrow（文件链） | 分子性质回归 SFT | 2.7G | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-qm9-qm40-alchemy-full-3ep-v1/data/train.arrow` |\n| `sft/qwen35-9b/task-balanced-shuffle.arrow` | 16 | task-balanced-shuffle（258M/33,772,974 行） | 混合任务 SFT / arrow（文件链） | Qwen3.5-9B 任务均衡微调 | 258M/33,772,974 行 | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-task-balanced-v2/task-balanced-shuffle.arrow` |\n| `sft/sources/biomatrix-sft-public-v1` | 12 | BioMatrix SFT public v1（七子集/6.8G/24.8M 行） | SFT 源数据 | 指令微调公开源 | 6.8G/24,845,272 原始行（七子集） | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1` |\n| `sft/sources/megascience-public-v1` | 12 | MegaScience public v1（1.8G） | SFT 源数据 | 科学指令微调公开源 | 1.8G | ok | `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1` |\n"
+    },
+    {
+      "path": "/nas/nas8/users/xux/code/data-wrangle/data/_meta/registry.csv",
+      "sha256": "997fcb2b3fb23aef7afa13187a4ebd06b4ba8d52d86dca3a660043f582dafabe",
+      "bytes": 17669,
+      "text": "id,dataset,modality,layer,status,scale,canonical_path,replica_paths,replica_kind,supporting_receipt,blocker,data_tree_path\r\n1,五模态 CPT catalog,CPT 总账,encoded,完整（未授权开训）,69149518983 tokens / 190770112 docs / 1167 entries,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/five-modality-catalog-v1/catalog.json,—,—,catalog.json 实测与登记一致,training_launch_ready=false,encoded/cpt/five-modality-catalog.json\r\n2,核酸最终 catalog-final,DNA/RNA,encoded,完整（未授权）,15141396178 tokens / 22203884 docs / 139 entries,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/catalog-final-v1/catalog.json,—,—,mandatory_row_filter,train_authorized=false,encoded/cpt/catalog-final.json\r\n3,cpt-selected-v1 旧四类成品,CPT packed,encoded,完整,54064300690 tokens / 168735414 docs / 1028 shard / 206G,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/cpt-selected-v1/,—,—,manifest.json,21 个 .interrupted 残留,encoded/cpt/cpt-selected-v1\r\n4,dna-rna-v1 控制分片,DNA/RNA,encoded,完整,281G（rna 45G/96 片 dna 15G/37 片 中间分析 150G）,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/,—,—,各子目录 receipt,~150G homology/leakage 可回收（待授权）,encoded/cpt/dna-rna-v1-control\r\n5,蛋白编码语料,蛋白 CPT,encoded,完整,14999999868 tok / 154 packed shard / 根目录 388G,/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1/,/nas/nas3/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1（63G publication）; nas2 selected 第二份在 recovery-v1-history,publication + same-content,nas3-publication.json complete.json,nas2 含 153G apparent 稀疏 duckdb 等缓存,encoded/protein/protein-tokenize-15b\r\n6,文本编码语料,文本 CPT,encoded,完整+大缓存,selected 58G/156 shard; cache 87G; 共 164G,/nas/nas3/jiaxianyan/RSI-BioMatrix-text-tokenize-v1/,—,—,六来源 selected 收据,cache/scratch/write-pilot 中间物,encoded/text/text-tokenize\r\n7,跨实体 9B 语料,跨实体 CPT,encoded,完整未打包,8.98B/9B tok; 132G; 12712 parquet,/nas/nas3/jiaxianyan/RSI-BioMatrix-cross-entity-9b-v1/,/nas/nas2|nas4/RSI-BioMatrix-cross9b-distributed-v1（<1G worker scratch）,worker remnant,catalog 分量加总,packing_training_ready=false; three-d 14 子目录 700 不可读,encoded/cross/cross-entity-9b\r\n8,CPT 语料规划指针,CPT,encoded,指针,16K/2 文件,/nas/nas3/jiaxianyan/RSI-BioMatrix-CPT/,—,—,README+corpora.json,名字像数据易误判,—（未入树，见 data/_meta/unresolved.md）\r\n9,SFT 通用底座冻结编码,SFT,sft,完整,90G/189 arrow / 32585472 train rows,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-adaptation-v1-frozen/,同仓旧版 sft-adaptation-v1 69G,old version,行数勾稽,旧版待隔离,sft/qwen35-2b/sft-adaptation-frozen\r\n10,SFT 核酸冻结编码,SFT,sft,完整,11G / train 2024838,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-dnarna-v4-frozen/,v1/v2/v3 残留 ~7.5G（v3 空目录）,old version,—,旧版待隔离,sft/qwen35-2b/sft-dnarna-v4-frozen\r\n11,1.7B 旧 SFT 冻结编码,SFT,sft,完整（旧模型线）,92G,/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/unified-sft-1p7b-v1-frozen/,旧版 70G,old version,—,Qwen3.5 线不可互换,sft/qwen35-1p7b/unified-sft-1p7b-frozen\r\n12,SFT 公开源行数据,SFT 源,raw,完整,24845272 原始行; biomatrix 6.8G + megascience 1.8G,/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1/;/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1/,—,—,—,评测隔离见 DATA.md §6,sft/sources/biomatrix-sft-public-v1;sft/sources/megascience-public-v1\r\n13,2B 全覆盖 SFT,SFT 实验,sft,完整,68G（training 52G+models 16G）; 数据视图 632M,/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-fullcoverage-sft-v1/; /nas/nas3/jiaxianyan/RSI-BioMatrix-2B-fullcoverage-sft-data-v1/,—,—,README 11.56M 曝光,多版本 round-2/2-v2/2-v3,sft/legacy/2b-fullcoverage-sft;sft/legacy/2b-fullcoverage-sft-data\r\n14,2B 修复型 SFT,SFT 实验,sft,完整（pilot 未采纳）,116G（models 104G）,/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-repair-sft-v1/,—,—,README No quality improvement accepted,可回收候选,sft/legacy/2b-repair-sft\r\n15,9B SFT 模型与 checkpoint 存储,SFT 权重,experiments,在制,951G,/nas/nas3/jiaxianyan/RSI-BioMatrix-Qwen35-9B-sft-storage-v5/,数据 arrow 在 nas8 9B 仓 control（id16）,split layout,101 jsonl; mtime 10-14,与训练目录分离,sft/qwen35-9b/9b-sft-storage-v5\r\n16,9B SFT 数据 arrow,SFT,sft,完整但错放 control,shuffle 33.77M 行; gue-beacon 4.6G; qm9-qm40-alchemy 2.7G; pdbbind 296M,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-task-balanced-v2/task-balanced-shuffle.arrow;/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/gue-beacon-continuation-encode-v1/;/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-qm9-qm40-alchemy-full-3ep-v1/data/train.arrow;/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-pdbbind2020-dual-init-5ep-v1/train-dataset/data-00000-of-00001.arrow,qm40 5.8G alchemy 2.3G 在 CPT 仓 data/;另有 4 个 sft-pdbbind2020-* 运行目录,scattered,—,9B 仓无 data/,sft/qwen35-9b/task-balanced-shuffle.arrow;sft/qwen35-9b/gue-beacon-encode;sft/qwen35-9b/qm9-qm40-alchemy-train.arrow;sft/qwen35-9b/pdbbind-2020.arrow\r\n17,Proteina 官方 indices,D21M 索引,raw,完整（可读镜像）,20874485 ID; 2094880 reps; 588318 d_FS; zip 1545066921B,/nas/nas6/jiaxianyan/RSI-BioMatrix-data/proteina-training-data-indices-v1.0/,/nas/nas7/lsz/external/proteina-training-indices-v1/（770 锁定）,mirror+locked original,6 项数字+SHA256 全核对,原件锁不影响使用,raw/structure/proteina-indices\r\n18,D21M piece-1 已编码 tokens,蛋白结构,encoded,锁定+口径存疑,37866790 rows/12154728123 residues（summary）; 用户口径 3707302,/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/afdb-v4-full/stream-v1/encoded/（770）,/nas/nas3/jiaxianyan/RSI-BioMatrix-dedup-v1/afdb-cluster-reuse-v1/local/*.parquet（128 片 3.5G 可读索引）,locked data+readable index,summary.json,root 授权 + 两口径待澄清,encoded/structure/afdb-encoded-tokens\r\n19,D21M piece-2a Swiss-Prot CIF,蛋白结构,raw,部分（非全库）,542378 cif/167G,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/swissprot_cif_v4/,$N6DATA/afdb-v4/raw/swissprot_cif_v4.tar（39.47G）,archive copy,afdb-common audit not full AFDB,与声称 150964 不符,raw/structure/swissprot-cif-v4\r\n20,D21M piece-2b 47 蛋白组,蛋白结构,raw,部分,553612 对 cif+pdb; afdb-common 共 515 GiB,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/（47 个 UP 蛋白组子目录）,$N6DATA/afdb-v4/raw（48 tar/115G）,archive copy,audit,与声称 150964 不符,raw/structure/afdb-proteomes\r\n21,AFDB raw 蛋白组 tar,蛋白结构,raw,分发副本,1536 对象/1520 tar/74.24GB（772+472+276 零重合）,/nas/nas2|nas3|nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects/（28G/19G/27G）,—,distributed replicas,download.json GCS gen/md5/sha256,最大 tar 1.57G/1 万结构,raw/structure/afdb-raw/nas2;raw/structure/afdb-raw/nas3;raw/structure/afdb-raw/nas4\r\n22,AFDB restore 原包,蛋白结构,raw,部分约70%,178933 范围/4.561TB; done 105816/3.18TB; pending 73101/1.36TB; 14 .part,/nas/nas2|nas3|nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects/（40378+19008+46430）,控制根 $N6DATA/afdb-v4-full/restore-encoded-v1/（770 锁）; 可读副本 /nas/nas6/jiaxianyan/RSI-BioMatrix/data-preparation/afdb-restore-encoded-v1/,locked control plane,10-16 downloads.sqlite + 10-19 实物勾稽,deadline 2026-10-11 已过; 续跑需新 policy,raw/structure/afdb-restore/nas2;raw/structure/afdb-restore/nas3;raw/structure/afdb-restore/nas4\r\n23,D21M piece-3 FoldComp,蛋白结构,raw,锁定零副本,声称 17016219 结构; blobs 47.9GB/340 shard; index 15GB,/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing/（770）,全可访问范围零副本（foldbench≠foldcomp）,none,receipt.json 在锁内,待 lsz 授权,raw/structure/foldcomp-d21m\r\n24,T7-02 GCP tokens,结构编码,encoded,锁定零副本,声称 347 shard,/nas/nas7/lsz/scratch/protbench/T7-02/out/（770）,—,none,收据在锁内,待 lsz 授权,encoded/structure/t7-02-gcp-tokens\r\n25,SMILES scaling 主副本,分子在研,experiments,在制 STOP@trunk-10b,1.3T; packing 340G/2172 shard/66.66B body tok; training 287G,/nas/nas1/jiaxianyan/RSI-BioMatrix-smiles-scaling-v1/,nas3/nas5/nas7 同名软链; nas6 同名 84G 早期层; nas7 9b-smiles/data 340G,symlink+early-layer+same-binding replica,README 79K; binding bc20edf0,checkpoint 保留勿自动恢复,experiments/molecule-scaling/smiles-full\r\n26,SELFIES scaling 主副本,分子在研,experiments,在制 STOP,508G（training 243G collected-v3 193G/1280 shard qa 67G）,/nas/nas1/jiaxianyan/RSI-BioMatrix-selfies-scaling-v1/,nas6 协调根 267G; nas7 isolated/data 200G（binding 8304a17a 同体）,coordination root+same-binding localization,heartbeat/STOP,v2 340K 废弃,experiments/molecule-scaling/selfies-full\r\n27,SMILES isolated 实验,分子在研,experiments,在制 STOP@trunk-10b,265G（training 199G+qa 67G）,/nas/nas1/jiaxianyan/RSI-BioMatrix-smiles-isolated-v1/,—,—,STOP/controller-status,10-18 写后停,experiments/molecule-scaling/smiles-isolated\r\n28,9B SMILES scaling,分子在研,experiments,在制 STOP@5b,1.3T; step1310/3.77B tok,/nas/nas7/jiaxianyan/RSI-BioMatrix-9b-smiles-scaling-v1/,data 340G 同体（id25）; qa-runtime v2/v3/v4 三份各 121G,same-binding+QA duplicates,STOP,QA 冗余待核,experiments/molecule-scaling/9b-smiles\r\n29,SELFIES isolated 实验,分子在研,experiments,在制 STOP@cooldown-5b,442G（data 200G training 177G qa 67G）,/nas/nas7/jiaxianyan/RSI-BioMatrix-selfies-isolated-v1/,data 与 nas1 collected-v3 同 binding,same-binding localization,STOP 10-19 释放节点,—,experiments/molecule-scaling/selfies-isolated\r\n30,SELFIES worker 残留,分子在研,experiments,已收集中间残留,805G（node-3 112G node-7 232G node-12 232G node-16 229G）,\"/nas/nas2|nas4|nas6|nas7/jiaxianyan/RSI-BioMatrix-selfies-scaling-v1/node-{3,7,12,16}\",收集物 nas1 collected-v3,collected remnant,status+migration-v2-20261017T2010,删前 shard+binding 抽检,—（未入树，见 data/_meta/unresolved.md）\r\n31,molecule-cpt-15b 旧管线,分子 CPT,experiments/encoded,工作根+导出并存,nas1 550G; nas3 导出 181G/151 packed shard,/nas/nas3/jiaxianyan/RSI-BioMatrix-molecule-cpt-15b-v1/selected（canonical 成品）,nas1 production 549G 多轮 recovery; nas5/nas7 各 8K 空占位,work root+empty placeholders,receipt docs.parquet,工作根冗余,encoded/molecule/molecule-cpt-15b-selected;experiments/molecule-cpt-15b/workroot\r\n32,ZINC20 3D 冻结全量,分子,raw,压缩完整 解压口径差,49799 包/541.39GB; 810395542 记录/3.61TB 解压; nas5 2.0T/46820 文件,$N6DATA/zinc20-v1/raw/3D/（压缩 canonical）; 解压总库 /nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/zinc20-3d/,nas3 unpacked 1.4T（48/114 前缀）; foundation zinc20-v1 816G,partial remnant+processed,ZINC20_3D_DELIVERY_20260913+逐文件SHA,解压差 2979 文件待对账,raw/molecule/zinc20-3d/archive;raw/molecule/zinc20-3d/unpacked\r\n33,ZINC20 2D 冻结 121 tranche,分子,raw,完整（全库性另算）,8550 文件/331.81GB; SMILES 输入 1930310026 条/114.6GB,$N6DATA/zinc20-v1/raw/2D/,scaling 各实验 data 内本地化副本,localization,每 tranche manifest,物理路径待与台账对账,raw/molecule/zinc20-2d/archive\r\n34,PubChem 全量 2D SDF,分子,raw,完整,359 SDF/890G（116.56GB 压缩）,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-2d/,$N6DATA/public-batch2/raw 旧前缀,old prefix,外部交付审计 DATA.md L880,勿据旧前缀判缺失,raw/molecule/pubchem-2d/unpacked\r\n35,PubChem 3D 单构象,分子,raw,部分（非官方全库）,7127 包/178380513687B; 101868033 记录入 CPT; 落地 663G,/nas/nas4/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-3d-installed/（663G 落地；外部交付原件目录见 10-16 审计 README）,—,landing remnant,registry official_full_library_claim=false,全库包数无登记（S47 差集）,raw/molecule/pubchem-3d\r\n36,UniRef50,蛋白,raw,完整（仅 50 视图）,38840027 条/12.1828B 残基/16G,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/uniref50/,$N6DATA 加工副本,processed,UniProt 2026_03,UniRef90/100 未下（S44）,raw/protein/uniref50\r\n37,UniProt Swiss-Prot/TrEMBL,蛋白,raw,完整,Swiss 575748/4G; TrEMBL 149430635/573G,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/swissprot/;/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/trembl/,$N6DATA/trembl-taxonomic 113G,processed,2026_03 冻结,—,raw/protein/swissprot;raw/protein/trembl\r\n38,wwPDB mmCIF,结构,raw,完整（仅 mmCIF）,259351 文件/363G（91.57GB 压缩）,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/wwpdb/,nas3 pdb-encode-v1 18G/48645 parquet,encoded,冻结清单 259350 解析,assemblies/SF/CCD 未下（S46）,raw/structure/wwpdb-mmcif;encoded/structure/pdb-encode-v1\r\n39,FineWeb-Edu sample-10BT,文本,raw,完整（仅样本）,14 parquet/9672101 条/28.52GB,$N6DATA/public-batch2/raw/fineweb-edu-10bt,—,—,HF revision 87f09149,全量未下（S41）,raw/text/fineweb-edu-10bt\r\n40,FineFineWeb 四子集,文本,raw,完整,522M 条; 433.88+142.96+737.93+1069.20 GB,$N6DATA/public-batch2/raw/（共 2.4T 部分前缀 700）,nas3 text-tokenize selected,processed,固定 revision,Med/Health 重叠风险,raw/text/finefineweb\r\n41,PMC Common Pile,文本,raw,完整（文本视图）,17 包/4068867 条/154G,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pmc-commonpile/,$N6DATA/pmc-commonpile 43G,processed,固定快照,OA 全文附件未下（S42）,raw/text/pmc-commonpile\r\n42,PuMed/peS2o/bioRxiv,文本,raw,完整（各自视图）,PubMed 41088825/469G; peS2o 196 zst/112G; bioRxiv 348845,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubmed/;/nas/nas3/jiaxianyan/RSI-BioMatrix-data/pes2o-v3/;/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/europepmc-biorxiv-v1,—,—,固定快照,bioRxiv 全文未下（S43）,raw/text/pubmed;raw/text/pes2o-v3;raw/text/biorxiv-index\r\n43,CrossDocked2020,跨实体,raw,四份,登记 57.77GB; 11851929 文件,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/crossdocked/（117G 原始总库）,nas2 unpacked 259G 落地; $N6DATA/crossdocked 54G; foundation crossdocked2020 23G,landing+processed copies,control-v1 清单,权威定版前不处置,raw/cross/crossdocked\r\n44,PPIRef,跨实体,raw,完整,29.48GB 登记/112G/2359337 文件,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/ppiref/,—,—,6Å/10Å/PDB-REDO 冻结,三版是否共用待定,raw/cross/ppiref\r\n45,STITCH,跨实体,raw,完整,36.02GB 登记/269G/4 文件,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/stitch/,—,—,冻结清单,—,raw/cross/stitch\r\n46,BindingDB,跨实体,raw,完整,zip 0.594GB/TSV 8.985GB/8.4G,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bindingdb/,—,—,固定快照,—,raw/cross/bindingdb\r\n47,PubChemQC+PCQM4Mv2,分子,raw,完整,PCQC 3982415 行/70G/24.99GB; PCQM 3378006 条/9.1G,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchemqc/;/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pcqm4mv2/,$N6DATA/pubchemqc 12G,processed,身份审计 28 条失败,PM6/B3LYP 大版未下（S16/S17）,raw/molecule/pcqm4mv2;raw/molecule/pubchemqc\r\n48,PubChem 辅助表与 MolTextNet,分子,raw,完整,cid 39G monthly 242 包/1.4G cid-pmid 879M 描述 430588 MolTextNet 2.47M/5.42GB,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-current/; .../pubchem-monthly/; .../pubchem-cid-pmid-retained/,描述/MolTextNet 在 foundation 加工根,processed,各快照,—,raw/molecule/pubchem-aux/cid-current;raw/molecule/pubchem-aux/pubchem-monthly;raw/molecule/pubchem-aux/cid-pmid-retained\r\n49,BERN2 语料+部署,工具/语料,raw,完整,resources 47G; corpus 46G+deployment 57G=103G,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bern2-resources/,/nas/nas4/jiaxianyan/RSI-BioMatrix-bern2/,corpus+env copy,receipt,工具资源不计语料,raw/tool/bern2-resources;raw/tool/bern2-deployment\r\n50,USPTO RXN Interleaved,跨实体,raw,完整,4 Arrow+2 元数据/1588709 条,/nas/nas6/jiaxianyan/RSI-BioMatrix-data/uspto/USPTO_RXN_Interleaved,$N6DATA/uspto-interleaved-v1（加工版）; foundation sft/25G,processed,人工接受条款中转,全字节未登记,raw/cross/uspto-rxn-interleaved\r\n51,其他跨实体小源,跨实体,raw,完整,jglaser 1836729 行; AlphaSeq 1705908 记录,$N6DATA 加工根（data/crossdocked 54G benchmarks 3.7G 等）,—,processed,registry 各条,—,—（未入树，见 data/_meta/unresolved.md）\r\n52,AFDB50 簇映射,蛋白元数据,raw,完整,3 表/2987295680B,/nas/nas3/jiaxianyan/RSI-BioMatrix-dedup-v1/（204G/5213 parquet）,—,—,作者 v3,辅助表非坐标; 多 shards 700 不可读,encoded/structure/afdb-cluster-reuse-index\r\n53,Protenix-BioMatrix,结构模型线,experiments,在研（另一战线）,469G,/nas/nas7/jiaxianyan/protenix-biomatrix/,—,—,—,非 CPT/SFT 仅登记,experiments/structure-model/protenix-biomatrix\r\n54,AlphaFold3/FoldBench/protenix-v1,结构模型线,experiments/raw,在研,616G/19G/16G,/nas/nas7/jiaxianyan/alphafold3/;/nas/nas7/jiaxianyan/foldbench-v1.0/;/nas/nas7/jiaxianyan/protenix-v1/,—,—,—,foldbench≠foldcomp,experiments/structure-model/alphafold3;experiments/structure-model/foldbench-v1.0;experiments/structure-model/protenix-v1\r\n55,已发布模型权重,发布物,released,完整,1.7B/4B Base/CPT/SFT,/nas/nas1/shared/BioMatrix/,4B-Base node-12 本地 /data,release copy,—,shared/datasets 为空; 不纳入数据盘平衡,released/biomatrix-weights\r\n"
+    },
+    {
+      "path": "/nas/nas8/users/xux/code/data-wrangle/data/_meta/tree-manifest.csv",
+      "sha256": "ac98e3b33d3ebafd4961d7e67c4bb2d6d215a28471ded50c5c9991c161d7392a",
+      "bytes": 12477,
+      "text": "link_path,target,node_type,dataset_id,access,marker,note\nraw/molecule/zinc20-2d,,dir,33,ok,,2D 压缩 canonical 的容器\nraw/molecule/zinc20-3d,,dir,32,partial,,3D 压缩 canonical 与解压残份的容器\nraw/molecule/pubchem-2d,,dir,34,ok,,\nraw/molecule/pubchem-aux,,dir,48,ok,,PubChem 辅助表（MolTextNet 物理路径未定位 见 unresolved）\nraw/structure/afdb-raw,,dir,21,ok,,三机零重合分片容器\nraw/structure/afdb-restore,,dir,22,partial,,AFDB restore 分片容器（恢复未完成）\nraw/molecule/zinc20-2d/archive,/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/2D,link,33,ok,,121 tranche 压缩 canonical\nraw/molecule/zinc20-3d/archive,/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/3D,link,32,ok,,541.39GB 压缩 canonical\nraw/molecule/zinc20-3d/unpacked,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/zinc20-3d,link,32,partial,,3.61TB 解压\nraw/molecule/zinc20-3d/unpacked-count-gap.PARTIAL,,marker,32,partial,PARTIAL,解压 46820 文件 vs 交付 49799 差 2979 文件无登记；见 CLEANUP-PLAN L3 与 DATA-MAP #32\nraw/molecule/pubchem-2d/unpacked,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-2d,link,34,ok,,\nraw/molecule/pubchem-3d,/nas/nas4/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-3d-installed,link,35,partial,,663G 落地\nraw/molecule/pubchem-3d.PARTIAL,,marker,35,partial,PARTIAL,非官方全库；7127 包；registry official_full_library_claim=false；全库差集待官方 manifest（下载计划 S47）\nraw/molecule/pcqm4mv2,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pcqm4mv2,link,47,ok,,\nraw/molecule/pubchemqc,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchemqc,link,47,ok,,\nraw/molecule/pubchem-aux/cid-current,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-current,link,48,ok,,\nraw/molecule/pubchem-aux/pubchem-monthly,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-monthly,link,48,ok,,\nraw/molecule/pubchem-aux/cid-pmid-retained,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-pmid-retained,link,48,ok,,\nraw/protein/uniref50,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/uniref50,link,36,ok,,\nraw/protein/swissprot,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/swissprot,link,37,ok,,\nraw/protein/trembl,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/trembl,link,37,ok,,\nraw/text/fineweb-edu-10bt,/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/fineweb-edu-10bt,link,39,ok,,\nraw/text/finefineweb,/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/finefineweb,link,40,ok,,含 biology/chemistry/health/medical 四子集\nraw/text/pmc-commonpile,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pmc-commonpile,link,41,ok,,\nraw/text/pubmed,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubmed,link,42,ok,,41088825 记录/469G\nraw/text/pes2o-v3,/nas/nas3/jiaxianyan/RSI-BioMatrix-data/pes2o-v3,link,42,ok,,196 zst/112G（136 train+60 valid）\nraw/text/pes2o-v3.NOTE,,marker,42,ok,NOTE,nas3 元数据可读但文件内容读取挂起；直读校验前需报运维（10.10.10.7 read 超时）\nraw/text/biorxiv-index,/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/europepmc-biorxiv-v1,link,42,ok,,348845 可用索引；全文未下（下载计划 S43）\nraw/structure/wwpdb-mmcif,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/wwpdb,link,38,ok,,\nraw/structure/swissprot-cif-v4,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/swissprot_cif_v4,link,19,partial,,542378 cif/167G\nraw/structure/afdb-proteomes,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common,link,20,partial,,47 UP 蛋白组 553612 对；afdb-common 合计 515 GiB\nraw/structure/afdb-proteomes.PARTIAL,,marker,20,partial,PARTIAL,audit 自注 not full AFDB；与声称 piece-2 150964 口径不符 待数据负责人澄清\nraw/structure/proteina-indices,/nas/nas6/jiaxianyan/RSI-BioMatrix-data/proteina-training-data-indices-v1.0,link,17,ok,,\nraw/structure/afdb-raw/nas2,/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1,link,21,ok,,objects/ receipt 约定\nraw/structure/afdb-raw/nas3,/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1,link,21,ok,,objects/ 三机零重合\nraw/structure/afdb-raw/nas4,/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1,link,21,ok,,objects/ 合计 74.24GB tar\nraw/structure/afdb-restore/nas2,/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1,link,22,partial,,objects/\nraw/structure/afdb-restore/nas3,/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1,link,22,partial,,objects/\nraw/structure/afdb-restore/nas4,/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1,link,22,partial,,objects/\nraw/structure/afdb-restore/RESTORE-STATUS.PARTIAL,,marker,22,partial,PARTIAL,固定范围 178933 对象/4.561TB；2026-10-16 sqlite 权威读数 done 105816/3.18TB(69.8%) pending 73101/1.36TB；policy deadline 2026-10-11 已过；唯一核准续跑入口 recovery-v2/resume.py（控制根 root:root 770）；三机零重合分片（10-19 复核：40384/19010/46437 条目含 14 .part；40 个跨机抽样 ID 交集 0；非双份 无可回收副本）；去留未定前不动\nraw/structure/foldcomp-d21m,/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing,link,23,blocked,,声称 17016219 结构 blobs 47.9G/340 shard+index 15G\nraw/structure/foldcomp-d21m.BLOCKED,,marker,23,blocked,BLOCKED,lsz:lsz 770 全可访问范围零副本；receipt.json 在锁内；请 lsz 授予 o+rx/组读后验收\nraw/cross/crossdocked,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/crossdocked,link,43,ok,,\nraw/cross/ppiref,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/ppiref,link,44,ok,,\nraw/cross/stitch,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/stitch,link,45,ok,,\nraw/cross/bindingdb,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bindingdb,link,46,ok,,\nraw/cross/uspto-rxn-interleaved,/nas/nas6/jiaxianyan/RSI-BioMatrix-data/uspto/USPTO_RXN_Interleaved,link,50,ok,,4 Arrow+2 元数据/1588709 条\nraw/tool/bern2-resources,/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bern2-resources,link,49,ok,,\nraw/tool/bern2-deployment,/nas/nas4/jiaxianyan/RSI-BioMatrix-bern2,link,49,ok,,\nencoded/cpt/five-modality-catalog.json,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/five-modality-catalog-v1/catalog.json,link,1,ok,,1167 entries；training_launch_ready=false；有效 train 69149518983 tokens/190770112 文档\nencoded/cpt/catalog-final.json,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/catalog-final-v1/catalog.json,link,2,ok,,15141396178 tokens/22203884 文档/139 shard\nencoded/cpt/catalog-final.NOTE,,marker,2,ok,NOTE,train_authorized=false；catalog training_launch_ready=false；放行条件与责任人待澄清（CLEANUP-PLAN §5）\nencoded/cpt/cpt-selected-v1,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/cpt-selected-v1,link,3,ok,,冻结成品 54064300690 tokens/168735414 文档/1028 shard/206G\nencoded/cpt/dna-rna-v1-control,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1,link,4,ok,,281G 控制工作目录\nencoded/cpt/dna-rna-v1-control.NOTE,,marker,4,ok,NOTE,含 catalog 构建脚本与大量 execution-state 快照；只读引用 勿写勿清理（清理见 CLEANUP-PLAN）\nencoded/protein/protein-tokenize-15b,/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1,link,5,ok,,蛋白编码语料权威根（selected 在其内）\nencoded/text/text-tokenize,/nas/nas3/jiaxianyan/RSI-BioMatrix-text-tokenize-v1,link,6,ok,,文本编码语料\nencoded/molecule/molecule-cpt-15b-selected,/nas/nas3/jiaxianyan/RSI-BioMatrix-molecule-cpt-15b-v1/selected,link,31,ok,,181G 最终导出\nencoded/cross/cross-entity-9b,/nas/nas3/jiaxianyan/RSI-BioMatrix-cross-entity-9b-v1,link,7,ok,,132G\nencoded/cross/cross-entity-9b.NOTE,,marker,7,ok,NOTE,packing_training_ready=false；three-d 部分子目录 700；见 DATA-MAP #7\nencoded/structure/afdb-encoded-tokens,/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/afdb-v4-full/stream-v1/encoded,link,18,blocked,,piece-1 已编码 tokens\nencoded/structure/afdb-encoded-tokens.BLOCKED,,marker,18,blocked,BLOCKED,afdb-v4-full root:root 770；请管理员开组读验收；口径 3707302(用户口径) vs 37866790(索引摘要) 零控制 JSON 佐证 待澄清\nencoded/structure/afdb-cluster-reuse-index,/nas/nas3/jiaxianyan/RSI-BioMatrix-dedup-v1/afdb-cluster-reuse-v1/local,link,52,ok,,可读 per-record 复用索引\nencoded/structure/t7-02-gcp-tokens,/nas/nas7/lsz/scratch/protbench/T7-02/out,link,24,blocked,,347 shard GCP tokens+收据\nencoded/structure/t7-02-gcp-tokens.BLOCKED,,marker,24,blocked,BLOCKED,lsz:lsz 770；请 lsz 授予 o+rx/组读后验收\nencoded/structure/pdb-encode-v1,/nas/nas3/jiaxianyan/RSI-BioMatrix-pdb-encode-v1,link,38,ok,,\nsft/qwen35-2b/sft-adaptation-frozen,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-adaptation-v1-frozen,link,9,ok,,\nsft/qwen35-2b/sft-dnarna-v4-frozen,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-dnarna-v4-frozen,link,10,ok,,\nsft/qwen35-9b/task-balanced-shuffle.arrow,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-task-balanced-v2/task-balanced-shuffle.arrow,link,16,ok,,258M/33772974 行（文件链）\nsft/qwen35-9b/gue-beacon-encode,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/gue-beacon-continuation-encode-v1,link,16,ok,,shards+acceptance.json\nsft/qwen35-9b/qm9-qm40-alchemy-train.arrow,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-qm9-qm40-alchemy-full-3ep-v1/data/train.arrow,link,16,ok,,2.7G（文件链）\nsft/qwen35-9b/pdbbind-2020.arrow,/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-pdbbind2020-dual-init-5ep-v1/train-dataset/data-00000-of-00001.arrow,link,16,ok,,283M（文件链；另有 4 个 sft-pdbbind2020-* 运行目录）\nsft/qwen35-9b/9b-sft-storage-v5,/nas/nas3/jiaxianyan/RSI-BioMatrix-Qwen35-9B-sft-storage-v5,link,15,ok,,951G 模型/checkpoint 存储\nsft/qwen35-1p7b/unified-sft-1p7b-frozen,/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/unified-sft-1p7b-v1-frozen,link,11,ok,,\nsft/sources/biomatrix-sft-public-v1,/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1,link,12,ok,,\nsft/sources/megascience-public-v1,/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1,link,12,ok,,\nsft/legacy/2b-fullcoverage-sft,/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-fullcoverage-sft-v1,link,13,ok,,\nsft/legacy/2b-fullcoverage-sft-data,/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-fullcoverage-sft-data-v1,link,13,ok,,\nsft/legacy/2b-repair-sft,/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-repair-sft-v1,link,14,ok,,\nexperiments/molecule-scaling/smiles-full,/nas/nas1/jiaxianyan/RSI-BioMatrix-smiles-scaling-v1,link,25,ok,,SMILES scaling 主副本\nexperiments/molecule-scaling/selfies-full,/nas/nas1/jiaxianyan/RSI-BioMatrix-selfies-scaling-v1,link,26,ok,,SELFIES scaling 主副本 collected-v3 193G\nexperiments/molecule-scaling/smiles-isolated,/nas/nas1/jiaxianyan/RSI-BioMatrix-smiles-isolated-v1,link,27,ok,,\nexperiments/molecule-scaling/selfies-isolated,/nas/nas7/jiaxianyan/RSI-BioMatrix-selfies-isolated-v1,link,29,ok,,data/ 200G=collected-v3 同体 localization 副本\nexperiments/molecule-scaling/9b-smiles,/nas/nas7/jiaxianyan/RSI-BioMatrix-9b-smiles-scaling-v1,link,28,ok,,1.3T；data/ 340G 为有意本地化副本\nexperiments/molecule-scaling/STATUS,,marker,0,ok,STATUS,在研 STOP 实验 canonical 主副本；checkpoint 保留策略未定；非公用训练输入；迁移共享位置时默认排除 experiments/ 整层\nexperiments/molecule-cpt-15b/workroot,/nas/nas1/jiaxianyan/RSI-BioMatrix-molecule-cpt-15b-v1,link,31,ok,,550G 旧管线工作根\nexperiments/molecule-cpt-15b/workroot.STATUS,,marker,31,ok,STATUS,superseded-by 最终导出 encoded/molecule/molecule-cpt-15b-selected（nas3 181G）；recovery/history/token-cache 冗余待 CLEANUP-PLAN L2 处置\nexperiments/structure-model/protenix-biomatrix,/nas/nas7/jiaxianyan/protenix-biomatrix,link,53,ok,,469G\nexperiments/structure-model/alphafold3,/nas/nas7/jiaxianyan/alphafold3,link,54,ok,,616G\nexperiments/structure-model/foldbench-v1.0,/nas/nas7/jiaxianyan/foldbench-v1.0,link,54,ok,,19G（foldbench≠foldcomp）\nexperiments/structure-model/protenix-v1,/nas/nas7/jiaxianyan/protenix-v1,link,54,ok,,16G\nexperiments/structure-model/STATUS,,marker,0,ok,STATUS,在研结构模型线工作目录；非公用；迁移共享位置时默认排除\nreleased/biomatrix-weights,/nas/nas1/shared/BioMatrix,link,55,ok,,1.7B/4B Base/CPT/SFT 发布权重；shared 在 nas1 根\n"
+    },
+    {
+      "path": "/nas/nas8/users/xux/code/data-wrangle/data/_meta/unresolved.md",
+      "sha256": "90960eaa8b2cd5a3f993e5702bf8aae870d0cd4aea4e3af038b315f67fda9bea",
+      "bytes": 3927,
+      "text": "# unresolved — 已知但暂不入树的对象\n\n2026-10-19。主树只挂 canonical；以下对象有记录但因未定位/是副本/是残留/口径未决而**不进树**。台账见 `../../DATA-MAP-20261019.md`，回收分级见 `../../CLEANUP-PLAN-20261019.md`。\n\n## A. 未定位 / 待澄清\n\n1. **MolTextNet 物理路径（#48）**：pubchem-aux 三张辅助表（cid-current / pubchem-monthly / cid-pmid-retained）已入树；MolTextNet 部分实物未定位，发现后再补 manifest。\n2. **#8 CPT 语料规划指针**：catalog 之外的规划/指针目录性质未定，未入树；现以 `encoded/cpt/five-modality-catalog.json` 与 `catalog-final.json` 为准。\n3. **AFDB 口径未决**：piece-1 已编码记录 3,707,302（用户口径，可读控制 JSON 零命中）vs 37,866,790（per-record 索引摘要）；piece-2 声称 150,964 与四批实物（542,378 / 553,612 / 1,520 tar / 105,816 tar）均不符。待数据负责人出具 ID 清单对账。\n4. ~~afdb-restore 三机关系待实测~~ **2026-10-19 已核实为零重合分片**：objects 条目 nas2 40,384 / nas3 19,010 / nas4 46,437（合计 105,831=105,816 完成 tar+14 .part+1），40 个跨机配对抽样对象 ID 交集为 0；3.18TB 是一套数据，不存在双份。CLEANUP-PLAN 的\"~1.8T 双份回收\"已据此取消。仍未决的只是 pending 73,101/1.36TB 是否续跑（deadline 已过，需 root 新 policy）。\n\n## B. 有意副本 / 本地化副本（登记不回收，不入树）\n\n- 9b-smiles `data/` 340G（nas7）、selfies-isolated `data/` 200G（nas7）：binding hash 实证与 canonical 同体，训练本地化用途（replica-purpose=localization）。\n- SELFIES scaling 协调根 nas6 267G（control/selection/node-12）：主副本在 nas1。\n\n## C. 已被下游收集的中间残留（L1 回收候选，删前抽检）\n\n- 4 个 SELFIES worker：`RSI-BioMatrix-selfies-scaling-v1/node-3`（nas2，112G）、`node-7`（nas4，232G）、`node-12`（nas6，232G）、`node-16`（nas7，229G），合计 805G；收集物 nas1 collected-v3（193G，binding 8304a17a…）已在主副本内。\n- integration-qa 67G ×4：各主实验保留一份，余约 200G 候选。\n- protein-tokenize selected 63G ×3：权威根 nas2 已入树；recovery-history 63G 与 nas3 发布副本二选一（发布副本有外部引用证据，建议留 nas3）。\n\n## D. 旧管线/实验冗余（L2，需 jiaxianyan 确认）\n\n- molecule-cpt-15b：nas1 工作根（已入树并标 superseded）内 recovery/history/token-cache 冗余；最终导出在 nas3 selected（181G，入树）。\n- 9b-smiles 内 qa-runtime-v2/v3/v4 + accumulation-v2 等 checkpoint 形态目录；nas8 molecule3d 近似重复实验 ~428G；9B 错放 control 的 ~709G checkpoint（建议 mv 归位 experiments，不删）。\n- nas8 sft 冻结前旧版双份 139G、CPT/2B smoke 冒烟产物约 620G、token-budget-v3 旧 checkpoint。\n\n## E. unpacked 迁移残份 / 死链 / 空壳（L0/L3）\n\n- nas3 zinc 残份 1.4T（48/114 前缀）、nas2 crossdocked 259G：与 nas5 完整版逐前缀核对后才可回收。\n- nas4 pubchem-3d-installed 663G：已以 PARTIAL 入树（非官方全库），全库差集到齐后重新定性。\n- nas6 `RSI-BioMatrix-data/unpacked` 悬空死链；5 个 0 字节 survey 占位；nas8 sft-dnarna-v3、nas5/nas7 molecule-cpt-15b 8K 空占位。\n- `.failed-*` / `.interrupted` / `.part` / `tmp*` / 随机后缀目录、72 个 cross9b-distributed worker scratch（<1G）、macOS `._` 文件：各机就地 QUARANTINE 候选，不跨机搬。\n\n## F. 未下载数据\n\n- 下载计划 S01–S55（55 项新候选源）**一律不建占位**；按波次下载完成并登记 receipt 后，追加 `tree-manifest.csv` 行入树。\n- AFDB restore 续跑（pending 73,101/1.36TB，policy deadline 2026-10-11 已过）、现有语料补全、D21M 结构补齐均不在 55 项下载计划内，状态以本文件与 DATA-MAP 标注为准。\n"
+    },
+    {
+      "path": "/nas/nas8/users/xux/code/data-wrangle/data/_meta/link-report.md",
+      "sha256": "6a260d501b2b491e2086f4a7c5a31fa9255ab9a19fd355eed86923694fd528b0",
+      "bytes": 10848,
+      "text": "# link-report (build_data_tree.py --verify)\n生成: 2026-10-19 08:54:55\n\n汇总: {'OK': 90, 'EACCES-EXPECTED': 3}；树内悬空软链(ENOENT) 0 个\n\n| link_path | type | #DATA-MAP | access | status | target |\n|---|---|---|---|---|---|\n| raw/molecule/zinc20-2d | dir | 33 | ok | OK | `` |\n| raw/molecule/zinc20-3d | dir | 32 | partial | OK | `` |\n| raw/molecule/pubchem-2d | dir | 34 | ok | OK | `` |\n| raw/molecule/pubchem-aux | dir | 48 | ok | OK | `` |\n| raw/structure/afdb-raw | dir | 21 | ok | OK | `` |\n| raw/structure/afdb-restore | dir | 22 | partial | OK | `` |\n| raw/molecule/zinc20-2d/archive | link | 33 | ok | OK | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/2D` |\n| raw/molecule/zinc20-3d/archive | link | 32 | ok | OK | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/3D` |\n| raw/molecule/zinc20-3d/unpacked | link | 32 | partial | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/zinc20-3d` |\n| raw/molecule/zinc20-3d/unpacked-count-gap.PARTIAL | marker | 32 | partial | OK | `` |\n| raw/molecule/pubchem-2d/unpacked | link | 34 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-2d` |\n| raw/molecule/pubchem-3d | link | 35 | partial | OK | `/nas/nas4/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-3d-installed` |\n| raw/molecule/pubchem-3d.PARTIAL | marker | 35 | partial | OK | `` |\n| raw/molecule/pcqm4mv2 | link | 47 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pcqm4mv2` |\n| raw/molecule/pubchemqc | link | 47 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchemqc` |\n| raw/molecule/pubchem-aux/cid-current | link | 48 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-current` |\n| raw/molecule/pubchem-aux/pubchem-monthly | link | 48 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-monthly` |\n| raw/molecule/pubchem-aux/cid-pmid-retained | link | 48 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-pmid-retained` |\n| raw/protein/uniref50 | link | 36 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/uniref50` |\n| raw/protein/swissprot | link | 37 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/swissprot` |\n| raw/protein/trembl | link | 37 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/trembl` |\n| raw/text/fineweb-edu-10bt | link | 39 | ok | OK | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/fineweb-edu-10bt` |\n| raw/text/finefineweb | link | 40 | ok | OK | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/finefineweb` |\n| raw/text/pmc-commonpile | link | 41 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pmc-commonpile` |\n| raw/text/pubmed | link | 42 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubmed` |\n| raw/text/pes2o-v3 | link | 42 | ok | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-data/pes2o-v3` |\n| raw/text/pes2o-v3.NOTE | marker | 42 | ok | OK | `` |\n| raw/text/biorxiv-index | link | 42 | ok | OK | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/europepmc-biorxiv-v1` |\n| raw/structure/wwpdb-mmcif | link | 38 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/wwpdb` |\n| raw/structure/swissprot-cif-v4 | link | 19 | partial | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/swissprot_cif_v4` |\n| raw/structure/afdb-proteomes | link | 20 | partial | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common` |\n| raw/structure/afdb-proteomes.PARTIAL | marker | 20 | partial | OK | `` |\n| raw/structure/proteina-indices | link | 17 | ok | OK | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/proteina-training-data-indices-v1.0` |\n| raw/structure/afdb-raw/nas2 | link | 21 | ok | OK | `/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1` |\n| raw/structure/afdb-raw/nas3 | link | 21 | ok | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1` |\n| raw/structure/afdb-raw/nas4 | link | 21 | ok | OK | `/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1` |\n| raw/structure/afdb-restore/nas2 | link | 22 | partial | OK | `/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1` |\n| raw/structure/afdb-restore/nas3 | link | 22 | partial | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1` |\n| raw/structure/afdb-restore/nas4 | link | 22 | partial | OK | `/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1` |\n| raw/structure/afdb-restore/RESTORE-STATUS.PARTIAL | marker | 22 | partial | OK | `` |\n| raw/structure/foldcomp-d21m | link | 23 | blocked | EACCES-EXPECTED | `/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing` |\n| raw/structure/foldcomp-d21m.BLOCKED | marker | 23 | blocked | OK | `` |\n| raw/cross/crossdocked | link | 43 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/crossdocked` |\n| raw/cross/ppiref | link | 44 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/ppiref` |\n| raw/cross/stitch | link | 45 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/stitch` |\n| raw/cross/bindingdb | link | 46 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bindingdb` |\n| raw/cross/uspto-rxn-interleaved | link | 50 | ok | OK | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/uspto/USPTO_RXN_Interleaved` |\n| raw/tool/bern2-resources | link | 49 | ok | OK | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bern2-resources` |\n| raw/tool/bern2-deployment | link | 49 | ok | OK | `/nas/nas4/jiaxianyan/RSI-BioMatrix-bern2` |\n| encoded/cpt/five-modality-catalog.json | link | 1 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/five-modality-catalog-v1/catalog.json` |\n| encoded/cpt/catalog-final.json | link | 2 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/catalog-final-v1/catalog.json` |\n| encoded/cpt/catalog-final.NOTE | marker | 2 | ok | OK | `` |\n| encoded/cpt/cpt-selected-v1 | link | 3 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/cpt-selected-v1` |\n| encoded/cpt/dna-rna-v1-control | link | 4 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1` |\n| encoded/cpt/dna-rna-v1-control.NOTE | marker | 4 | ok | OK | `` |\n| encoded/protein/protein-tokenize-15b | link | 5 | ok | OK | `/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1` |\n| encoded/text/text-tokenize | link | 6 | ok | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-text-tokenize-v1` |\n| encoded/molecule/molecule-cpt-15b-selected | link | 31 | ok | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-molecule-cpt-15b-v1/selected` |\n| encoded/cross/cross-entity-9b | link | 7 | ok | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-cross-entity-9b-v1` |\n| encoded/cross/cross-entity-9b.NOTE | marker | 7 | ok | OK | `` |\n| encoded/structure/afdb-encoded-tokens | link | 18 | blocked | EACCES-EXPECTED | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/afdb-v4-full/stream-v1/encoded` |\n| encoded/structure/afdb-encoded-tokens.BLOCKED | marker | 18 | blocked | OK | `` |\n| encoded/structure/afdb-cluster-reuse-index | link | 52 | ok | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-dedup-v1/afdb-cluster-reuse-v1/local` |\n| encoded/structure/t7-02-gcp-tokens | link | 24 | blocked | EACCES-EXPECTED | `/nas/nas7/lsz/scratch/protbench/T7-02/out` |\n| encoded/structure/t7-02-gcp-tokens.BLOCKED | marker | 24 | blocked | OK | `` |\n| encoded/structure/pdb-encode-v1 | link | 38 | ok | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-pdb-encode-v1` |\n| sft/qwen35-2b/sft-adaptation-frozen | link | 9 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-adaptation-v1-frozen` |\n| sft/qwen35-2b/sft-dnarna-v4-frozen | link | 10 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-dnarna-v4-frozen` |\n| sft/qwen35-9b/task-balanced-shuffle.arrow | link | 16 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-task-balanced-v2/task-balanced-shuffle.arrow` |\n| sft/qwen35-9b/gue-beacon-encode | link | 16 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/gue-beacon-continuation-encode-v1` |\n| sft/qwen35-9b/qm9-qm40-alchemy-train.arrow | link | 16 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-qm9-qm40-alchemy-full-3ep-v1/data/train.arrow` |\n| sft/qwen35-9b/pdbbind-2020.arrow | link | 16 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-pdbbind2020-dual-init-5ep-v1/train-dataset/data-00000-of-00001.arrow` |\n| sft/qwen35-9b/9b-sft-storage-v5 | link | 15 | ok | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-Qwen35-9B-sft-storage-v5` |\n| sft/qwen35-1p7b/unified-sft-1p7b-frozen | link | 11 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/unified-sft-1p7b-v1-frozen` |\n| sft/sources/biomatrix-sft-public-v1 | link | 12 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1` |\n| sft/sources/megascience-public-v1 | link | 12 | ok | OK | `/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1` |\n| sft/legacy/2b-fullcoverage-sft | link | 13 | ok | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-fullcoverage-sft-v1` |\n| sft/legacy/2b-fullcoverage-sft-data | link | 13 | ok | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-fullcoverage-sft-data-v1` |\n| sft/legacy/2b-repair-sft | link | 14 | ok | OK | `/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-repair-sft-v1` |\n| experiments/molecule-scaling/smiles-full | link | 25 | ok | OK | `/nas/nas1/jiaxianyan/RSI-BioMatrix-smiles-scaling-v1` |\n| experiments/molecule-scaling/selfies-full | link | 26 | ok | OK | `/nas/nas1/jiaxianyan/RSI-BioMatrix-selfies-scaling-v1` |\n| experiments/molecule-scaling/smiles-isolated | link | 27 | ok | OK | `/nas/nas1/jiaxianyan/RSI-BioMatrix-smiles-isolated-v1` |\n| experiments/molecule-scaling/selfies-isolated | link | 29 | ok | OK | `/nas/nas7/jiaxianyan/RSI-BioMatrix-selfies-isolated-v1` |\n| experiments/molecule-scaling/9b-smiles | link | 28 | ok | OK | `/nas/nas7/jiaxianyan/RSI-BioMatrix-9b-smiles-scaling-v1` |\n| experiments/molecule-scaling/STATUS | marker | 0 | ok | OK | `` |\n| experiments/molecule-cpt-15b/workroot | link | 31 | ok | OK | `/nas/nas1/jiaxianyan/RSI-BioMatrix-molecule-cpt-15b-v1` |\n| experiments/molecule-cpt-15b/workroot.STATUS | marker | 31 | ok | OK | `` |\n| experiments/structure-model/protenix-biomatrix | link | 53 | ok | OK | `/nas/nas7/jiaxianyan/protenix-biomatrix` |\n| experiments/structure-model/alphafold3 | link | 54 | ok | OK | `/nas/nas7/jiaxianyan/alphafold3` |\n| experiments/structure-model/foldbench-v1.0 | link | 54 | ok | OK | `/nas/nas7/jiaxianyan/foldbench-v1.0` |\n| experiments/structure-model/protenix-v1 | link | 54 | ok | OK | `/nas/nas7/jiaxianyan/protenix-v1` |\n| experiments/structure-model/STATUS | marker | 0 | ok | OK | `` |\n| released/biomatrix-weights | link | 55 | ok | OK | `/nas/nas1/shared/BioMatrix` |\n"
+    },
+    {
+      "path": "/nas/nas8/users/xux/code/data-wrangle/DATA-MAP-20261019.md",
+      "sha256": "9b281ec524aef7df350ac48e534f8de20ec865baac5a476487c51d5a2d4bf306",
+      "bytes": 30769,
+      "text": "# BioMatrix 数据情况与位置总索引（DATA-MAP）\n\n日期：2026-10-19。维护人：xux。性质：**物理存储索引**——回答\"每个数据集在哪、有几份、能不能读、占多少\"。\n全程只读盘点，未移动/修改/删除/下载任何数据。配套机器可读版：`DATA-MAP-20261019.csv`（与 §1 总表逐行对应）。\n\n## §0 口径与文档分工\n\n| 文档 | 管什么 | 本索引如何使用 |\n|---|---|---|\n| **本文 DATA-MAP** | 数据集→物理路径/副本/权限/容量 | 唯一的位置索引 |\n| `INVENTORY-20261019.md`（同目录） | 2026-10-19 全量盘点明细与证据 | 数字出处，本文不重复论证 |\n| `CLEANUP-PLAN-20261019.md`（同目录） | 整理/回收方案（未执行） | 副本处置的后续动作 |\n| `DOWNLOAD-PLAN-20261019.md`（同目录） | 55 项候选新源下载波次 | 未下载数据的计划 |\n| `/nas/nas8/users/yjx/scinetics-docs/DATA.md` | 语料科学口径（来源/规模/token/采样/验收）§3/§5/§5A/§6 | 科学数字以它为准，本文只引 |\n| `/nas/nas8/users/wzc/data_raw/raw.md` | 35 项原始下载登记（2026-10-15） | raw 层登记口径 |\n| `/nas/nas8/users/wzc/data_raw/raw_sources_survey_20261015.{md,csv}` | 55 项候选来源调查 | 未下载源明细 |\n| `/nas/nas6/jiaxianyan/RSI-BioMatrix/data-preparation/dataset-analysis-standard-v1/registry.json` | 36 数据集处理状态台账（无物理路径字段） | 处理/验收状态 |\n| `…/data-preparation/CPT_DATA_STATUS.md` | node-12 前缀的数据位置流水表 | 历史路径对照（F=/data/…/foundation-v1） |\n\n状态词：**完整**＝有 receipt/验收且实物齐；**部分**＝实物在但登记明示非全库/未完成；**锁定**＝存在但权限不可读；**在制**＝实验/加工目录（本次盘点时训练均已 STOP）；**残份**＝迁移期不完整落地；**缺失/占位**＝无实物或空目录。\n路径简写：`$N6DATA=/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1`（node-12 本机 /data 的 NFS 视图，加工总库）。\n\n## §1 速查总表\n\n规模列沿用登记口径（tokens 为 Qwen3.5 tokenizer；字节为 du block 或登记值，已注明）。\n\n| # | 数据集 | 模态/用途 | 层级 | 状态 | 规模 | canonical 位置 | 树内路径（`data/` 相对） | 副本/其他位置（kind） | receipt/依据 | 阻塞/备注 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | 五模态 CPT catalog | CPT 总账 | encoded | 完整（未授权开训） | 69,149,518,983 tok / 190,770,112 docs；1167 entries | `nas8/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/five-modality-catalog-v1/catalog.json` | `encoded/cpt/five-modality-catalog.json` | — | catalog.json 实测与登记一致 | `training_launch_ready=false` |\n| 2 | 核酸最终 catalog-final | DNA/RNA | encoded | 完整（未授权） | 15,141,396,178 tok / 22,203,884 docs；139 entries | 同目录 `catalog-final-v1/catalog.json` | `encoded/cpt/catalog-final.json` | — | 含 mandatory_row_filter | `train_authorized=false` |\n| 3 | cpt-selected-v1 旧四类成品 | CPT packed | encoded | 完整 | 54,064,300,690 tok / 168,735,414 docs；1028 shard / 206G | `…/2B-v1/data/cpt-selected-v1/` | `encoded/cpt/cpt-selected-v1` | — | manifest.json 719K | 另有 21 个 .interrupted 残留 |\n| 4 | dna-rna-v1 控制分片 | DNA/RNA | encoded | 完整 | 281G（rna-shards 45G/96、dna-shards 15G/37、中间分析 ~150G） | `…/2B-v1/control/dna-rna-v1/` | `encoded/cpt/dna-rna-v1-control` | — | 各子目录 receipt | ~150G homology/leakage 为可回收中间物（待授权） |\n| 5 | 蛋白编码语料 | 蛋白 CPT | encoded | 完整 | 14,999,999,868 tok；154 packed shard | **nas2 `RSI-BioMatrix-protein-tokenize-v1/`（权威工作根，388G）** | `encoded/protein/protein-tokenize-15b` | nas3 同名 63G（publication，complete.json 指 nas2）；selected 63G 在 nas2 history 再一份 | nas3-publication.json、complete.json | nas2 含 selection.duckdb 153G apparent（稀疏）等缓存 |\n| 6 | 文本编码语料 | 文本 CPT | encoded | 完整+大缓存 | selected 58G/156 shard；cache 87G；共 164G | nas3 `RSI-BioMatrix-text-tokenize-v1/` | `encoded/text/text-tokenize` | — | 六来源 selected/ 子目录 | cache/scratch/write-pilot 为中间物 |\n| 7 | 跨实体 9B 语料 | cross CPT | encoded | 完整未打包 | 8.98B/9B tok；132G；12,712 parquet | nas3 `RSI-BioMatrix-cross-entity-9b-v1/`（interleaved 58G/one-d 49G/three-d 26G） | `encoded/cross/cross-entity-9b` | nas2/nas4 cross9b-distributed（worker scratch <1G，残份） | catalog 分量 3.98+3.0+1.8+0.2B | `packing_training_ready=false`；three-d 14 子目录 700 不可读 |\n| 8 | CPT 语料规划指针 | CPT | encoded | 指针 | 16K/2 文件 | nas3 `RSI-BioMatrix-CPT/`（README+corpora.json） | —（未入树，见 data/_meta/unresolved.md） | — | README 自述\"不是完成回执\" | 名字像数据目录，易误判 |\n| 9 | SFT 通用底座冻结编码 | SFT | sft | 完整 | 90G/189 arrow；32,585,472 train rows | `…/2B-v1/data/sft-adaptation-v1-frozen/` | `sft/qwen35-2b/sft-adaptation-frozen` | 旧版 sft-adaptation-v1 69G 仍在（旧版残份） | 行数登记一致 | 冻结后勿与旧版混用 |\n| 10 | SFT 核酸冻结编码 | SFT | sft | 完整 | 11G；train 2,024,838 | `…/2B-v1/data/sft-dnarna-v4-frozen/` | `sft/qwen35-2b/sft-dnarna-v4-frozen` | v1/v2/v3 残留 ~7.5G（v3 空目录） | — | 旧版待隔离 |\n| 11 | 1.7B 旧 SFT 冻结编码 | SFT | sft | 完整（旧模型线） | 92G | `…/RSI-BioMatrix-CPT/data/unified-sft-1p7b-v1-frozen/` | `sft/qwen35-1p7b/unified-sft-1p7b-frozen` | 旧版 70G | — | Qwen3.5 线不可互换 |\n| 12 | SFT 公开源行数据 | SFT 源 | raw | 完整 | biomatrix 七子集 6.8G；megascience 1.8G；24,845,272 原始行 | `…/RSI-BioMatrix-CPT/data/{biomatrix-sft-public-v1,megascience-public-v1}/` | `sft/sources/biomatrix-sft-public-v1<br>sft/sources/megascience-public-v1` | — | — | 评测行隔离见 DATA.md §6 |\n| 13 | 2B 全覆盖 SFT | SFT 实验 | sft | 完整 | 执行 68G（training 52G+models 16G）；索引视图 632M | nas3 `RSI-BioMatrix-2B-fullcoverage-sft-v1/` + `-data-v1/` | `sft/legacy/2b-fullcoverage-sft<br>sft/legacy/2b-fullcoverage-sft-data` | — | README：11,563,371 曝光/4.08B+1.25B tok | 含 round1/2/2-v2/2-v3/3-v3 多版本 |\n| 14 | 2B 修复型 SFT | SFT 实验 | sft | 完整（pilot 未采纳） | 116G（models 104G） | nas3 `RSI-BioMatrix-2B-repair-sft-v1/` | `sft/legacy/2b-repair-sft` | — | README：No quality improvement accepted | 可回收候选（待确认） |\n| 15 | 9B SFT 模型/checkpoint 存储 | SFT 权重 | experiments | 在制 | 951G（pdbbind 2×227G、ckpt 2×138G、history 113G、molecule3d 90G） | nas3 `RSI-BioMatrix-Qwen35-9B-sft-storage-v5/`（owner=yjx，10-14 仍写） | `sft/qwen35-9b/9b-sft-storage-v5` | 9B 数据 arrow 在 nas8 仓 control（见 #16） | 101 jsonl | 与训练目录分离的存储根 |\n| 16 | 9B SFT 数据 arrow | SFT | sft | 完整但错放 control | shuffle 258M/33,772,974 行；gue-beacon 4.6G；qm9-qm40-alchemy 2.7G；pdbbind 296M | `…/RSI-BioMatrix-Qwen35-9B-v1/control/` 下实测：`sft-task-balanced-v2/task-balanced-shuffle.arrow`、`gue-beacon-continuation-encode-v1/`、`sft-qm9-qm40-alchemy-full-3ep-v1/data/train.arrow`、`sft-pdbbind2020-dual-init-5ep-v1/train-dataset/data-00000-of-00001.arrow`（另有 4 个 sft-pdbbind2020-* 运行目录） | `sft/qwen35-9b/task-balanced-shuffle.arrow<br>sft/qwen35-9b/gue-beacon-encode<br>sft/qwen35-9b/qm9-qm40-alchemy-train.arrow<br>sft/qwen35-9b/pdbbind-2020.arrow` | 另有 qm40 5.8G/alchemy 2.3G 在 CPT 仓 data/ | — | 9B 仓无 data/，数据散落 control |\n| 17 | Proteina 官方 indices | D21M 索引 | raw | 完整（可读镜像） | d_21M 20,874,485 ID；reps 2,094,880；d_FS 588,318；seq fasta 4.20GB；zip 1,545,066,921B | **nas6 `RSI-BioMatrix-data/proteina-training-data-indices-v1.0/`（镜像，6 项数字+SHA256 全核对）** | `raw/structure/proteina-indices` | 原件 `nas7/lsz/external/proteina-training-indices-v1/`（锁定，symlink 性质待证） | 官方 zip sha256 | lsz 770 不影响使用 |\n| 18 | D21M piece-1 已编码 tokens | 蛋白结构 | encoded | **锁定+口径存疑** | 索引 summary：37,866,790 rows / 12,154,728,123 residues；用户口径 3,707,302 | `nas6/…/foundation-v1/afdb-v4-full/stream-v1/encoded/{00..ff}/*.parquet`（root:root 770） | `encoded/structure/afdb-encoded-tokens` | per-record 索引：`nas3/RSI-BioMatrix-dedup-v1/afdb-cluster-reuse-v1/local/*.parquet`（128 片/3.5G，可读） | summary.json 权威值 | 待 root 授权 + lsz/jiaxianyan 澄清两口径 |\n| 19 | D21M piece-2a Swiss-Prot CIF | 蛋白结构 | raw | 部分（非全库） | 542,378 cif / 167G | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/swissprot_cif_v4/` | `raw/structure/swissprot-cif-v4` | nas6 foundation afdb-v4/raw 内 swissprot_cif_v4.tar 39.47G（原件副本） | afdb-common audit 自注 \"not full AFDB\" | 与声称 150,964 不符 |\n| 20 | D21M piece-2b 47 蛋白组 | 蛋白结构 | raw | 部分 | 553,612 对 cif+pdb；afdb-common 合计 515 GiB | `/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/`（47 个 UP 蛋白组子目录） | `raw/structure/afdb-proteomes` | foundation-v1/afdb-v4/raw 另有 48 tar/115G | audit | 同上 |\n| 21 | AFDB raw 蛋白组 tar | 蛋白结构 | raw | 分发副本 | 1,536 对象/1,520 tar/74.24GB（772+472+276，零重合） | `nas{2,3,4}/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects/`（28G/19G/27G） | `raw/structure/afdb-raw/nas2<br>raw/structure/afdb-raw/nas3<br>raw/structure/afdb-raw/nas4` | — | download.json（GCS gen/md5/sha256，upstream_md5_verified=true） | 最大 tar 1.57G/1 万结构 |\n| 22 | AFDB restore 原包 | 蛋白结构 | raw | **部分（约 70%）** | done 105,816 tar/3.18TB；pending 73,101/1.36TB；范围 178,933/4.561TB | `nas{2,3,4}/…/RSI-BioMatrix-afdb-restore-encoded-v1/objects/`（nas2 40,378+nas3 19,008+nas4 46,430；14 .part） | `raw/structure/afdb-restore/nas2<br>raw/structure/afdb-restore/nas3<br>raw/structure/afdb-restore/nas4` | 控制根 nas6 `…/afdb-v4-full/restore-encoded-v1/`（770 锁）；可读副本 `nas6/RSI-BioMatrix/data-preparation/afdb-restore-encoded-v1/` | 10-16 downloads.sqlite 只读查询；10-19 实物勾稽 | **deadline 2026-10-11 已过**，续跑需 root 出新 policy（recovery-v2/resume.py 唯一入口） |\n| 23 | D21M piece-3 FoldComp | 蛋白结构 | raw | **锁定，零副本** | 声称 17,016,219 结构；blobs 47.9GB/340 shard；index 15GB | `nas7/lsz/external/foldcomp-afdb-v4-d21m-missing/`（770） | `raw/structure/foldcomp-d21m` | 全可访问范围无副本（foldbench≠foldcomp） | receipt.json 在锁内 | 待 lsz 授权后验收 |\n| 24 | T7-02 GCP tokens | 结构编码 | encoded | **锁定，零副本** | 声称 347 shard（piece2+3 产物） | `nas7/lsz/scratch/protbench/T7-02/out/*.parquet`（770） | `encoded/structure/t7-02-gcp-tokens` | — | 收据在锁内 | 待 lsz 授权 |\n| 25 | SMILES scaling 主副本 | 分子在研 | experiments | 在制 STOP@trunk-10b | 1.3T；packing 340G/2,172 shard/66.66B body tok（binding bc20edf0…）；training 287G | **nas1 `RSI-BioMatrix-smiles-scaling-v1/`** | `experiments/molecule-scaling/smiles-full` | nas3/nas5/nas7 同名=软链；nas6 同名 84G=早期 normalize 中间层；nas7 9b-smiles/data 340G=同体本地副本（same-binding） | README 79K 全程记录 | checkpoint 保留、勿自动恢复 |\n| 26 | SELFIES scaling 主副本 | 分子在研 | experiments | 在制 STOP | 508G（training 243G、collected-v3 193G/1,280 shard binding 8304a17a…、qa 67G） | **nas1 `RSI-BioMatrix-selfies-scaling-v1/`** | `experiments/molecule-scaling/selfies-full` | nas6 协调根 267G（control/selection/node-12）；nas7 isolated/data 200G=collected-v3 同体副本（localization） | heartbeat/STOP | v2 仅 340K（废弃） |\n| 27 | SMILES isolated 实验 | 分子在研 | experiments | 在制 STOP@trunk-10b | 265G（training 199G+qa 67G） | nas1 `RSI-BioMatrix-smiles-isolated-v1/` | `experiments/molecule-scaling/smiles-isolated` | — | STOP/controller-status | 10-18 仍在写后停 |\n| 28 | 9B SMILES scaling | 分子在研 | experiments | 在制 STOP@5b | 1.3T；step1310/3.77B tok；父模型 9B-DNA-RNA-init | nas7 `RSI-BioMatrix-9b-smiles-scaling-v1/` | `experiments/molecule-scaling/9b-smiles` | data 340G 见 #25；qa-runtime-v2/v3/v4 三份各 121G | STOP 文件 | QA 三份冗余待核 |\n| 29 | SELFIES isolated 实验 | 分子在研 | experiments | 在制 STOP@cooldown-5b | 442G（data 200G、training 177G、qa 67G） | nas7 `RSI-BioMatrix-selfies-isolated-v1/` | `experiments/molecule-scaling/selfies-isolated` | 同体副本关系见 #26 | STOP；10-19 释放节点 | 今日仍见写入后停 |\n| 30 | SELFIES worker 残留 | 分子在研 | experiments | 已收集的中间残留 | 4 worker 共 805G（node-3 112G/204M id/9.21B tok；node-7 232G/604M/27.26B；node-12 232G；node-16 229G/597M/26.9B） | `nas2/nas4/nas6/nas7 …/RSI-BioMatrix-selfies-scaling-v1/node-{3,7,12,16}` | —（未入树，见 data/_meta/unresolved.md） | 收集物在 nas1 collected-v3 | 各含 status + migration-v2-20261017T2010 | 可回收候选（删前 shard+binding 抽检） |\n| 31 | molecule-cpt-15b 旧管线 | 分子 CPT | experiments/encoded | 工作根+导出并存 | nas1 工作根 550G；nas3 最终导出 181G/151 packed shard | **导出 canonical：nas3 `RSI-BioMatrix-molecule-cpt-15b-v1/selected`** | `encoded/molecule/molecule-cpt-15b-selected<br>experiments/molecule-cpt-15b/workroot` | nas1 production 549G（cache/features/多轮 recovery/history）；nas5、nas7 各 8K 空占位 | receipt/docs.parquet | 工作根大量 recovery 冗余 |\n| 32 | ZINC20 3D（冻结全量） | 分子 raw | raw | 压缩件完整；解压物口径差 | 49,799 包/541.39GB 压缩（114 非空 tranche，7 空 tranche AA–AG）；810,395,542 记录/3.61TB 解压 | 压缩原件 node-12 `$N6DATA/zinc20-v1/raw/3D/`（加工副本 816G）；解压总库 nas5 `unpacked/data/zinc20-3d/` 2.0T/**46,820 文件** | `raw/molecule/zinc20-3d/archive<br>raw/molecule/zinc20-3d/unpacked` | nas3 unpacked 锌残份 1.4T（48/114 前缀，残份） | `ZINC20_3D_DELIVERY_20260913.md`+逐文件 SHA；3d-sdf-scope.json | 解压 46,820 vs 49,799 差 2,979 无登记说明，先对账 |\n| 33 | ZINC20 2D（冻结 121 tranche） | 分子 raw | raw | 完整（科学全库性另算） | 8,550 文件/331.81GB；SMILES 输入 1,930,310,026 条 | 压缩原件 `$N6DATA/zinc20-v1/raw/2D/`（node-12 前缀）；scaling 引用 114.6GB SMILES | `raw/molecule/zinc20-2d/archive` | — | 每 tranche manifest | 精确物理路径待与加工台账对账 |\n| 34 | PubChem 全量 2D SDF | 分子 raw | raw | 完整 | 359 SDF / 890G（116.56GB 压缩登记） | nas5 `unpacked/data/pubchem-2d/` | `raw/molecule/pubchem-2d/unpacked` | $N6DATA/public-batch2/raw 旧前缀（勿据此判缺失） | 外部交付审计 DATA.md L880 | — |\n| 35 | PubChem 3D 单构象 | 分子 raw | raw | **部分（非官方全库）** | 7,127 包/178,380,513,687B；101,868,033 记录入 CPT | **nas4 `RSI-BioMatrix-unpacked/data/pubchem-3d-installed/` 663G 落地**；外部交付原件目录见 10-16 审计 README | `raw/molecule/pubchem-3d` | registry：`official_full_library_claim=false` | registry.json pubchem_3d | 全库应有包数无登记，差集待官方 manifest（S47） |\n| 36 | UniRef50 | 蛋白 raw | raw | 完整（仅 50 视图） | 38,840,027 条/12.1828B 残基；16G | nas5 `unpacked/data/uniref50/` | `raw/protein/uniref50` | $N6DATA 内加工副本 | UniProt 2026_03 冻结 | UniRef90/100 未下（S44） |\n| 37 | UniProt Swiss-Prot/TrEMBL | 蛋白 raw | raw | 完整 | Swiss 575,748 条/4G；TrEMBL 149,430,635 条/573G（121.25GB 压缩/615GB DAT） | nas5 `unpacked/data/{swissprot,trembl}/` | `raw/protein/swissprot<br>raw/protein/trembl` | — | 2026_03 冻结 | — |\n| 38 | wwPDB mmCIF | 结构 raw | raw | 完整（仅 mmCIF） | 259,351 文件/363G（91.57GB 压缩，259,350 已解析） | nas5 `unpacked/data/wwpdb/`（00-ff 哈希） | `raw/structure/wwpdb-mmcif<br>encoded/structure/pdb-encode-v1` | pdb-encode 产物 nas3 18G/48,645 parquet | 冻结清单 | assemblies/SF/CCD 等附属未下（S46） |\n| 39 | FineWeb-Edu sample-10BT | 文本 raw | raw | 完整（仅样本） | 14 parquet/9,672,101 条/28.52GB | `$N6DATA/public-batch2/raw/fineweb-edu-10bt` | `raw/text/fineweb-edu-10bt` | — | HF revision 87f09149… 冻结 | 全量未下（S41） |\n| 40 | FineFineWeb Bio/Chem/Med/Health | 文本 raw | raw | 完整 | 86.36M+34.02M+160.39M+241.01M 条；433.88+142.96+737.93+1069.20 GB | `$N6DATA/public-batch2/raw/`（public-batch2/raw 共 2.4T，部分子前缀 root 700） | `raw/text/finefineweb` | 编码后 nas3 text-tokenize selected/ | 固定 revision | Med/Health 有重叠风险 |\n| 41 | PMC Common Pile（pubmed） | 文本 raw | raw | 完整（文本视图） | 17 包/4,068,867 条（4,052,175 有正文）/154G | nas5 `unpacked/data/pmc-commonpile/` | `raw/text/pmc-commonpile` | $N6DATA/pmc-commonpile 43G 加工 | 固定快照 | OA 原始全文/附件未下（S42） |\n| 42 | PubMed XML + peS2o v3 + bioRxiv | 文本 raw | raw | 完整（各自视图） | PubMed 41,088,825 记录/469G；peS2o 196 zst/112G；bioRxiv 索引 348,845 可用 | PubMed nas5 `pubmed/`；peS2o **nas3 `RSI-BioMatrix-data/pes2o-v3/`（136 train+60 valid zst）**；bioRxiv $N6DATA/europepmc-biorxiv-v1 | `raw/text/pubmed<br>raw/text/pes2o-v3<br>raw/text/biorxiv-index` | — | 固定快照 | bioRxiv 全文未下（S43） |\n| 43 | CrossDocked2020 | 跨实体 raw | raw | 四份 | 登记 57.77GB；解包 2,253 目录 | nas5 `unpacked/data/crossdocked/` 117G/11,851,929 文件（原始总库） | `raw/cross/crossdocked` | nas2 unpacked 259G（落地残份）；$N6DATA/crossdocked 54G；foundation crossdocked2020 23G | control-v1 清单 | 三份副本处置待权威定版 |\n| 44 | PPIRef | 跨实体 raw | raw | 完整 | 29.48GB 登记；112G/2,359,337 文件 | nas5 `unpacked/data/ppiref/`（6Å/10Å/PDB-REDO） | `raw/cross/ppiref` | — | 冻结 | 三版是否共用待定 |\n| 45 | STITCH | 跨实体 raw | raw | 完整 | 36.02GB 登记；269G/4 文件 | nas5 `unpacked/data/stitch/` | `raw/cross/stitch` | — | 冻结清单 | — |\n| 46 | BindingDB | 跨实体 raw | raw | 完整 | zip 0.594GB/TSV 8.985GB；8.4G | nas5 `unpacked/data/bindingdb/` | `raw/cross/bindingdb` | — | 固定快照 | — |\n| 47 | PubChemQC + PCQM4Mv2 | 分子 raw | raw | 完整 | PCQC 24.99GB/3,982,415 行（70G）；PCQM 3,378,006 条/9.1G 单 SDF | nas5 `unpacked/data/{pubchemqc,pcqm4mv2}/` | `raw/molecule/pcqm4mv2<br>raw/molecule/pubchemqc` | $N6DATA/pubchemqc 12G | 身份审计（28 条解析失败） | B3LYP//PM6 大版未下（S16/S17） |\n| 48 | 其他分子辅助表 | 分子 raw | raw | 完整 | CID 表 39G、monthly 242 包/1.4G、CID-PMID 879M、描述 430,588 条、MolTextNet 2.47M 条/5.42GB | nas5 `unpacked/data/{pubchem-cid-current,pubchem-monthly,pubchem-cid-pmid-retained}/` | `raw/molecule/pubchem-aux/cid-current<br>raw/molecule/pubchem-aux/pubchem-monthly<br>raw/molecule/pubchem-aux/cid-pmid-retained` | 描述/MolTextNet 走 foundation 加工根 | 各快照登记 | — |\n| 49 | BERN2（语料+部署） | 工具/语料 | raw | 完整 | resources 47G（nas5）；corpus 46G+deployment 57G=103G（nas4） | 资源 nas5 `unpacked/data/bern2-resources/` | `raw/tool/bern2-resources<br>raw/tool/bern2-deployment` | nas4 `RSI-BioMatrix-bern2/`（含 mamba-root） | receipt | 工具资源不计训练语料 |\n| 50 | USPTO RXN Interleaved | 跨实体 raw | raw | 完整 | 4 Arrow+2 元数据/1,588,709 条 | `/nas/nas6/jiaxianyan/RSI-BioMatrix-data/uspto/USPTO_RXN_Interleaved`（4 Arrow+2 元数据；另有 `foundation-v1/uspto-interleaved-v1` 加工版、foundation sft/ 25G） | `raw/cross/uspto-rxn-interleaved` | — | 浏览器人工接受条款后中转 | 字节未登记全 |\n| 51 | 其他跨实体小源 | 跨实体 raw | raw | 完整 | jglaser 1,836,729 行；AlphaSeq 1,705,908 记录 | foundation 加工根（nas6 data：crossdocked 54G、benchmarks 3.7G 等） | —（未入树，见 data/_meta/unresolved.md） | — | registry 各条 | — |\n| 52 | AFDB50 簇映射 | 蛋白元数据 | raw | 完整 | 3 表/2,987,295,680B | nas3 `RSI-BioMatrix-dedup-v1/`（共 204G/5,213 parquet，含文献去重/DOI/fingerprints） | `encoded/structure/afdb-cluster-reuse-index` | — | 作者 v3 | 辅助表非坐标库 |\n| 53 | Protenix-BioMatrix | 结构模型线 | experiments | 在研（另一战线） | 469G | nas7 `protenix-biomatrix/` | `experiments/structure-model/protenix-biomatrix` | — | — | 非 CPT/SFT 文本数据，仅登记 |\n| 54 | AlphaFold3 / FoldBench / protenix-v1 | 结构模型线 | experiments/raw | 在研 | AF3 616G、foldbench 19G、protenix-v1 16G | `/nas/nas7/jiaxianyan/alphafold3/`、`/nas/nas7/jiaxianyan/foldbench-v1.0/`（实名带版本号）、`/nas/nas7/jiaxianyan/protenix-v1/`；另有 protenix-biomatrix 469G | `experiments/structure-model/alphafold3<br>experiments/structure-model/foldbench-v1.0<br>experiments/structure-model/protenix-v1` | foldbench≠foldcomp（已核实） | — | 同上 |\n| 55 | 已发布模型权重 | 发布物 | released | 完整 | 1.7B/4B Base/CPT/SFT；未测字节 | `/nas/nas1/shared/BioMatrix/`（shared 在 nas1 根、非 jiaxianyan 下；shared/datasets 为空） | `released/biomatrix-weights` | 4B-Base 在 node-12 本地 /data；nas8 无 | — | 发布物，不纳入数据盘平衡 |\n\n## §2 CPT 五模态语料位置链（raw → encoded → 成品）\n\n科学口径（各模态 tokens/文档数/采样）以 DATA.md §5/§5A 为准，本节只给物理链路。\n\n- **分子**：raw＝nas5 unpacked（pubchem-2d 890G、pcqm4mv2、pubchemqc）+ ZINC20（#32/#33）→ encoded＝`$N6DATA` 下 zinc20-v1 816G、pubchem 275G、pubchemqc 12G → 入 catalog（#1）。1D scaling 是另一条在研线（#25–30），未进 CPT。\n- **蛋白**：raw＝nas5 uniref50/swissprot/trembl/wwpdb → encoded＝nas2 protein-tokenize 权威根 388G（15.0B tok，#5）；AFDB 37,866,790 已编码记录在锁内（#18）。\n- **文本**：raw＝public-batch2/raw 2.4T（#39–42）→ encoded＝nas3 text-tokenize 164G（#6）。\n- **DNA/RNA**：成品与中间分析全在 nas8 2B 仓 control/dna-rna-v1 281G（#4）；**原始路径在 node-12 曾不可见、DeepSTARR 原始目录位置未恢复**（DATA.md L299/L882，见 §8.3）。\n- **跨实体**：raw＝nas5 crossdocked/ppiref/stitch/bindingdb 等 → 9B interleaved/one-d/three-d 在 nas3 132G（#7），8.98B tok 已备但 `packing_training_ready=false`。\n- **成品**：旧四类 54.06B tok packed＝nas8 cpt-selected-v1（#3）；五模态有效 69.15B tok 的权威是 catalog.json（#1），全量物化 split 69.22B 分布按 catalog entries 的 path 字段解析（需要时可从 catalog.json 导出完整 path 清单）。\n\n## §3 SFT 语料位置\n\n- 2B Qwen3.5 线冻结成品全在 nas8 2B 仓 `data/`：sft-adaptation-v1-frozen 90G（#9）、sft-dnarna-v4-frozen 11G（#10）；源行数据在 CPT 仓 data/（#12）。\n- 9B 线：数据 arrow 散落 `RSI-BioMatrix-Qwen35-9B-v1/control/`（#16），权重/checkpoint 在 nas3 v5 存储 951G（#15）；nas8 9B 仓 control 另有约 709G 错放 checkpoint。\n- 历史实验线在 nas3：fullcoverage 68G（#13）、repair 116G（#14）；1.7B 旧编码在 CPT 仓 92G（#11）。\n- 两阶段总规模 9,186,392,103 input+answer tokens（DATA.md §6）。\n\n## §4 Proteina D21M 结构工程专页\n\n目标集合：d_21M 20,874,485 ID（≤256 残基），2,094,880 个 50% seqid 代表，d_FS 588,318。官方只发 ID/序列（#17 已核验齐全），坐标靠三块拼：\n\n| 块 | 状态 | 位置 | 关键数字 |\n|---|---|---|---|\n| piece-1 已编码 tokens | ⛔ root 770 锁；口径存疑 | #18 | 索引 37,866,790 rows vs 用户口径 3,707,302；AFDB50 簇覆盖 12,751,869/52,327,413=24.4% |\n| piece-2 本地结构 | ⚠️ 四批实物均不等于声称的 150,964 | #19/#20/#21/#22 | 542,378 cif；553,612 蛋白组对；1,520 raw tar/74.24GB；105,816 restore tar/3.18TB |\n| piece-3 FoldComp | ⛔ lsz 770 锁，零副本 | #23 | 声称 17,016,219 结构/47.9GB blobs+15GB index |\n| GCP tokens T7-02 | ⛔ lsz 770 锁，零副本 | #24 | 声称 347 shard |\n\n**AFDB restore 进度（已更正口径）**：固定范围 178,933 对象/4.561TB（对应 37.9M 编码行）；2026-10-16 权威读数 done 105,816（3.18TB，69.8%）、assigned 16（14.9GB）、pending 73,101（1.36TB）；10-19 实物勾稽一致（含 14 个 .part）。早先流转的\"pending 178,074/4.53TB\"是 2026-09-15 启动当日快照（progress-followup.json），不是当前剩余。控制面在 root 770 锁内，当前精确 pending 无法核对。**policy deadline 2026-10-11 已过期**，续跑必须先由 root/负责人出新 policy，唯一核准入口 `data-preparation/afdb-restore-encoded-v1/recovery-v2/resume.py`。\n\n## §5 scaling 在研实验位置（盘点时全部 STOP，checkpoint 保留，勿自动恢复）\n\n| 实验 | 主副本 | 体量/状态 | 副本关系 |\n|---|---|---|---|\n| SMILES full | nas1 smiles-scaling-v1 | 1.3T，STOP@trunk-10b | nas3/5/7 软链；nas6 84G 早期层；nas7 9B data 340G 同体（binding 实证） |\n| SELFIES full | nas1 selfies-scaling-v1 | 508G，STOP | nas6 协调根 267G；4 worker 残留 805G（#30） |\n| SMILES isolated | nas1 smiles-isolated-v1 | 265G，STOP@trunk-10b | integration-qa 67G 与他处重复 |\n| 9B SMILES | nas7 9b-smiles-scaling-v1 | 1.3T，STOP@5b/3.77B tok | qa-runtime v2/v3/v4 三份各 121G 冗余 |\n| SELFIES isolated | nas7 selfies-isolated-v1 | 442G，STOP@cooldown-5b，节点已释放 | data 200G 与 nas1 collected-v3 同 binding |\n| 旧 15B 分子 CPT | nas1 工作根 550G → nas3 导出 181G | 旧管线完成 | nas5/nas7 空占位 |\n\n语料设计：SMILES/SELFIES 各 40B 上限、5/10/20/40B 四档、Qwen3.5-2B、seed 42；输入 PubChem2D 124,664,206＋ZINC20 2D 1,930,310,026＝2,054,974,232 条。\n\n## §6 raw 层物理落位规律\n\n- **唯一完整原始总库：nas5 `RSI-BioMatrix-unpacked/data/`（18 子目录，约 5.1T，mtime 停在 09-13/14）**，即 §1 #32、#34、#36–49 的主位。\n- **同名 `RSI-BioMatrix-unpacked` 另有四处，内容完全不同**：nas3＝zinc20-3d 残份 1.4T（仅 48/114 前缀）；nas2＝crossdocked 落地 259G；nas4＝pubchem-3d 落地 663G；nas6＝悬空死链（→/data0/…/RSI-BioMatrix-unpacked）。后四者均为 09-13/14 迁移期落地，除 nas5 外疑废弃（处置见 CLEANUP-PLAN L3，须先证 nas5 完整）。\n- 加工总库 `$N6DATA`（nas6，4.0T）是 raw 之后、catalog 之前的中间世界：public-batch2/raw 2.4T、zinc20-v1 816G、afdb-v4 114G、trembl-taxonomic 113G、pmc-commonpile 43G、sft/bern2/crossdocked2020/pubchemqc/pmc-oa 等。\n- 对象存储型落盘约定：`objects/{id 前 2 位}/{id}/source.tar + download.json`，id=sha256(name@generation)，见 #21/#22。\n\n## §7 结构模型战线（非 CPT/SFT，仅登记位置）\n\nnas7：protenix-biomatrix 469G、alphafold3 616G、foldbench 19G、protenix-v1 16G；nas1 shared/BioMatrix 为已发布权重（#53–55）。\n\n## §8 阻塞索引\n\n### 8.1 权限锁（xux 不可读，待授权）\n\n| 路径 | 属主/权限 | 挡住什么 | 申请对象 |\n|---|---|---|---|\n| `nas7/lsz/external/foldcomp-afdb-v4-d21m-missing/` | lsz 770 | 17M 结构验收（#23） | lsz，高优先 |\n| `nas7/lsz/scratch/protbench/T7-02/out/` | lsz 770 | 347 shard tokens 验收（#24） | lsz，高优先 |\n| `nas7/lsz/external/proteina-training-indices-v1/` | lsz 770 | indices 原件（nas6 镜像可替代） | lsz，低优先 |\n| `$N6DATA/afdb-v4-full/` 含 restore 控制根 | root 770 | piece-1 tokens、restore sqlite/policy（#18/#22） | root/管理员 |\n| 散点 700/660/nobody | — | nas3 cross-entity three-d 14 子目录、protein-presence summary、overlap qc-work；nas1 molcpt pilot/qc-work；nas6 migration-20260911、evidence 5 项；nas4 bern2 pip tmp 等 | 各目录属主（占比很小） |\n\n另：**nas3（10.10.10.7:/data0）文件内容读取全程挂起**（元数据正常、read 超时 rc=124），已报运维；nas3 只宜落地不宜验收。\n\n### 8.2 口径存疑（待数据负责人澄清）\n\n1. piece-1：3,707,302（用户口径）vs 37,866,790（索引 summary/DATA.md）——前者在所有可读 JSON 零命中。\n2. piece-2：150,964 对应哪批？542,378／553,612／1,520 tar／105,816 tar 均不等于它。\n3. ZINC20 3D 解压物 46,820 vs 交付 49,799 差 2,979 文件无登记说明。\n4. catalog 已 validated 但 `training_launch_ready=false`、`train_authorized=false`：放行条件与责任人。\n\n### 8.3 登记在案的缺失（路径缺失≠数据缺失）\n\n- DeepSTARR 原始件（zenodo-5502060）当前位置未恢复（DATA.md L299/L348/L882）；核酸 N 条原始路径 node-12 不可见，最终训练产物与清单可读。\n- 55 项候选源全部未下载（见 DOWNLOAD-PLAN）；survey 证据中 S05/S18/S19/S20/S30 五项取证文件 0 字节。\n- 死链/空占位：nas6 unpacked 死链；nas5/nas7 molecule-cpt-15b 8K 占位；sft-dnarna-v3 空目录；21 个 .interrupted；72 个 cross9b worker scratch；14 个 restore .part；多处 .failed-时间戳/tmp 随机目录。\n\n## §9 各机容量速查（2026-10-19 df -h）\n\n| 挂载 | 物理节点 | Size | Used | **Avail** | Use% | 本机主要内容 | 下载适配 |\n|---|---|---:|---:|---:|---:|---|---|\n| nas1 | 10.10.10.3 本地 nvme（/nas1→/data0） | 7.0T | 2.8T | **3.9T** | 42% | scaling 主副本 2.5T | **首选落点**，本机 IO |\n| nas2 | 同节点另一盘（/nas2→/data） | 7.0T | 3.7T | **3.0T** | 55% | restore 1.2T、protein-tokenize | **首选落点**（与 nas1 同物理机） |\n| nas3 | 10.10.10.7:/data0 | 7.0T | 5.1T | 1.6T | 77% | unpacked 残份、9B SFT 存储等 3.9T | 读取挂起，只落地不验收 |\n| nas4 | 同节点 /data | 7.0T | 4.7T | 2.0T | 72% | restore 1.2T、pubchem-3d 落地 | 次选 |\n| nas5 | 10.10.10.12:/data0 | 7.0T | 5.6T | 1.1T | 85% | 原始总库 5.1T+afdb-common | 最满，不再压 |\n| nas6 | 同节点 /data（node-12） | 7.0T | 5.0T | 1.7T | 75% | foundation 加工总库 4.0T、工具链 | 运维最顺，次选 |\n| nas7 | 10.10.10.16:/data0 | 7.0T | 5.3T | 1.4T | 80% | 9B/isolated 实验、结构模型线 | lsz 区域勿入 |\n| nas8 | 同节点 /data | 7.0T | 6.6T | **17G** | 100% | yjx 代码/CPT/SFT 产物 4.9T | **不可落任何数据**（较盘点头 26G 继续恶化） |\n\n注：nas1+nas2 是同一物理节点两块盘（合计空 6.9T 但单机）；restore 旧策略曾给 nas2 设 2TiB cap/1TiB floor。\n"
+    }
+  ],
+  "counts": {
+    "raw": 35,
+    "excluded": 18,
+    "cpt": 11,
+    "sft": 9
+  },
+  "decisions": [
+    {
+      "source_link": "raw/molecule/zinc20-2d/archive",
+      "dataset_id": "33",
+      "source_target": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/2D",
+      "destination": "raw",
+      "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/2D",
+      "label": "ZINC20 2D",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "121 tranche 压缩 canonical",
+      "note": "冻结 121 tranche 的压缩来源；与 3D 的实体有重叠。",
+      "verification": {
+        "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/2D",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/molecule/zinc20-3d/archive",
+      "dataset_id": "32",
+      "source_target": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/3D",
+      "destination": "raw",
+      "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/3D",
+      "label": "ZINC20 3D",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "541.39GB 压缩 canonical",
+      "note": "冻结压缩原件；与解压目录是同源两种存储形态，数量不相加。",
+      "verification": {
+        "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/zinc20-v1/raw/3D",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/molecule/zinc20-3d/unpacked",
+      "dataset_id": "32",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/zinc20-3d",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/zinc20-3d",
+      "label": "ZINC20 3D 解压",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "partial",
+      "source_note": "3.61TB 解压",
+      "note": "部分/待对账：登记解压文件 46,820，与压缩包 49,799 的差异未解释；NAS3 是迁移残份，不作为本索引主路径。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/zinc20-3d",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/molecule/pubchem-2d/unpacked",
+      "dataset_id": "34",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-2d",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-2d",
+      "label": "PubChem 全量 2D SDF",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-2d",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/molecule/pubchem-3d",
+      "dataset_id": "35",
+      "source_target": "/nas/nas4/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-3d-installed",
+      "destination": "raw",
+      "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-3d-installed",
+      "label": "PubChem 3D 单构象",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "partial",
+      "source_note": "663G 落地",
+      "note": "部分交付；不是 PubChem 官方 3D 全库。",
+      "verification": {
+        "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-3d-installed",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/molecule/pcqm4mv2",
+      "dataset_id": "47",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pcqm4mv2",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pcqm4mv2/pcqm4m-v2-train.sdf",
+      "label": "PCQM4Mv2（OGB）",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "只登记官方训练 SDF；旧资料 3,378,606 与新台账 3,378,006 有差异，待 receipt 对账，暂不覆盖原数。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pcqm4mv2/pcqm4m-v2-train.sdf",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/molecule/pubchemqc",
+      "dataset_id": "47",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchemqc",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchemqc",
+      "label": "PubChemQC",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "上游数据库包的解包内容，不包括后续导出的训练表；包内可能含上游部署说明。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchemqc",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/molecule/pubchem-aux/cid-current",
+      "dataset_id": "48",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-current",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-current",
+      "label": "PubChem CID-current",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-current",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/molecule/pubchem-aux/pubchem-monthly",
+      "dataset_id": "48",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-monthly",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-monthly",
+      "label": "PubChem monthly",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-monthly",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/molecule/pubchem-aux/cid-pmid-retained",
+      "dataset_id": "48",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-pmid-retained",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-pmid-retained",
+      "label": "PubChem CID–PMID retained",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubchem-cid-pmid-retained",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/protein/uniref50",
+      "dataset_id": "36",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/uniref50",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/uniref50",
+      "label": "UniRef50",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/uniref50",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/protein/swissprot",
+      "dataset_id": "37",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/swissprot",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/swissprot",
+      "label": "UniProt Swiss-Prot",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/swissprot",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/protein/trembl",
+      "dataset_id": "37",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/trembl",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/trembl",
+      "label": "UniProt TrEMBL",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/trembl",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/text/fineweb-edu-10bt",
+      "dataset_id": "39",
+      "source_target": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/fineweb-edu-10bt",
+      "destination": "raw",
+      "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/fineweb-edu-10bt",
+      "label": "FineWeb-Edu sample-10BT",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/fineweb-edu-10bt",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/text/finefineweb",
+      "dataset_id": "40",
+      "source_target": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/finefineweb",
+      "destination": "raw",
+      "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/finefineweb",
+      "label": "FineFineWeb（biology/chemistry/health/medical）",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "含 biology/chemistry/health/medical 四子集",
+      "note": "含 biology/chemistry/health/medical 四子集",
+      "verification": {
+        "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/public-batch2/raw/finefineweb",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/text/pmc-commonpile",
+      "dataset_id": "41",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pmc-commonpile",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pmc-commonpile",
+      "label": "PMC Common Pile",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pmc-commonpile",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/text/pubmed",
+      "dataset_id": "42",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubmed",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubmed",
+      "label": "PubMed",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "41088825 记录/469G",
+      "note": "41088825 记录/469G",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/pubmed",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/text/pes2o-v3",
+      "dataset_id": "42",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-data/pes2o-v3",
+      "destination": "raw",
+      "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-data/pes2o-v3",
+      "label": "peS2o v3",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "196 zst/112G（136 train+60 valid）",
+      "note": "发布方 train/valid ZST 快照；保持上游 split，不等于本地训练编码。",
+      "verification": {
+        "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-data/pes2o-v3",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/text/biorxiv-index",
+      "dataset_id": "42",
+      "source_target": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/europepmc-biorxiv-v1",
+      "destination": "raw",
+      "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/europepmc-biorxiv-v1/pages",
+      "label": "bioRxiv / Europe PMC 原始分页响应",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "348845 可用索引；全文未下（下载计划 S43）",
+      "note": "仅上游分页响应 pages/；records.jsonl.gz 是整理后的索引，非原始全文，不列为本条 raw 路径。",
+      "verification": {
+        "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/europepmc-biorxiv-v1/pages",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/structure/wwpdb-mmcif",
+      "dataset_id": "38",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/wwpdb",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/wwpdb",
+      "label": "wwPDB mmCIF",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/wwpdb",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/structure/swissprot-cif-v4",
+      "dataset_id": "19",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/swissprot_cif_v4",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/swissprot_cif_v4",
+      "label": "AlphaFold Swiss-Prot CIF v4",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "partial",
+      "source_note": "542378 cif/167G",
+      "note": "预测结构、部分集合；不是实验结构或 AFDB 全库。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common/swissprot_cif_v4",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/structure/afdb-proteomes",
+      "dataset_id": "20",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common",
+      "label": "AlphaFold 蛋白组原始结构",
+      "scope": "UP* 子目录；排除 swissprot_cif_v4 与其他文件。",
+      "source_access": "partial",
+      "source_note": "47 UP 蛋白组 553612 对；afdb-common 合计 515 GiB",
+      "note": "范围限定为 47 个 UP* 蛋白组目录；不含同父目录下另列的 swissprot_cif_v4，父目录总容量不能再加一次。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/afdb-common",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/structure/proteina-indices",
+      "dataset_id": "17",
+      "source_target": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/proteina-training-data-indices-v1.0",
+      "destination": "raw",
+      "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/proteina-training-data-indices-v1.0/proteina_training_data_indices.zip",
+      "label": "Proteina training-data indices v1.0",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "上游发布的索引压缩包，非结构坐标库；receipt/inspection 是证据，不计数据。",
+      "verification": {
+        "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/proteina-training-data-indices-v1.0/proteina_training_data_indices.zip",
+        "status": "stat_ok",
+        "kind": "file"
+      }
+    },
+    {
+      "source_link": "raw/structure/afdb-raw/nas2",
+      "dataset_id": "21",
+      "source_target": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1",
+      "destination": "raw",
+      "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+      "label": "AFDB raw 蛋白组 tar · nas2 分片",
+      "scope": "仅 manifest/receipt 成功确认的原始归档；排除 .part、临时文件。",
+      "source_access": "ok",
+      "source_note": "objects/ receipt 约定",
+      "note": "三机存放同一来源的不同分片；来源报告零重合，不按三份副本计数。本条引用原始对象子目录。",
+      "verification": {
+        "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/structure/afdb-raw/nas3",
+      "dataset_id": "21",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1",
+      "destination": "raw",
+      "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+      "label": "AFDB raw 蛋白组 tar · nas3 分片",
+      "scope": "仅 manifest/receipt 成功确认的原始归档；排除 .part、临时文件。",
+      "source_access": "ok",
+      "source_note": "objects/ 三机零重合",
+      "note": "三机存放同一来源的不同分片；来源报告零重合，不按三份副本计数。本条引用原始对象子目录。",
+      "verification": {
+        "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/structure/afdb-raw/nas4",
+      "dataset_id": "21",
+      "source_target": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1",
+      "destination": "raw",
+      "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+      "label": "AFDB raw 蛋白组 tar · nas4 分片",
+      "scope": "仅 manifest/receipt 成功确认的原始归档；排除 .part、临时文件。",
+      "source_access": "ok",
+      "source_note": "objects/ 合计 74.24GB tar",
+      "note": "三机存放同一来源的不同分片；来源报告零重合，不按三份副本计数。本条引用原始对象子目录。",
+      "verification": {
+        "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-raw-v1/objects",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/structure/afdb-restore/nas2",
+      "dataset_id": "22",
+      "source_target": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1",
+      "destination": "raw",
+      "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+      "label": "AFDB restore 原包 · nas2 分片",
+      "scope": "仅 manifest/receipt 成功确认的原始归档；排除 .part、临时文件。",
+      "source_access": "partial",
+      "source_note": "objects/",
+      "note": "三机存放同一来源的不同分片；来源报告零重合，不按三份副本计数。恢复未完成：105,816 tar 已完成、73,101 pending；不把计划范围算作已落盘量。",
+      "verification": {
+        "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/structure/afdb-restore/nas3",
+      "dataset_id": "22",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1",
+      "destination": "raw",
+      "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+      "label": "AFDB restore 原包 · nas3 分片",
+      "scope": "仅 manifest/receipt 成功确认的原始归档；排除 .part、临时文件。",
+      "source_access": "partial",
+      "source_note": "objects/",
+      "note": "三机存放同一来源的不同分片；来源报告零重合，不按三份副本计数。恢复未完成：105,816 tar 已完成、73,101 pending；不把计划范围算作已落盘量。",
+      "verification": {
+        "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/structure/afdb-restore/nas4",
+      "dataset_id": "22",
+      "source_target": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1",
+      "destination": "raw",
+      "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+      "label": "AFDB restore 原包 · nas4 分片",
+      "scope": "仅 manifest/receipt 成功确认的原始归档；排除 .part、临时文件。",
+      "source_access": "partial",
+      "source_note": "objects/",
+      "note": "三机存放同一来源的不同分片；来源报告零重合，不按三份副本计数。恢复未完成：105,816 tar 已完成、73,101 pending；不把计划范围算作已落盘量。",
+      "verification": {
+        "path": "/nas/nas4/jiaxianyan/RSI-BioMatrix-afdb-restore-encoded-v1/objects",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/structure/foldcomp-d21m",
+      "dataset_id": "23",
+      "source_target": "/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing",
+      "destination": "raw",
+      "path": "/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing",
+      "label": "FoldComp AFDB-v4 D21M-missing",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "blocked",
+      "source_note": "声称 17016219 结构 blobs 47.9G/340 shard+index 15G",
+      "note": "来源标记 BLOCKED；权限/内容尚未验收，不作为当前可读数据。",
+      "verification": {
+        "path": "/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing",
+        "status": "PermissionError"
+      }
+    },
+    {
+      "source_link": "raw/cross/crossdocked",
+      "dataset_id": "43",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/crossdocked",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/crossdocked",
+      "label": "CrossDocked2020",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "按来源采用 NAS5 原始总库；NAS2 迁移副本不重复登记；主副本仍须以专项 receipt 定版。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/crossdocked",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/cross/ppiref",
+      "dataset_id": "44",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/ppiref",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/ppiref",
+      "label": "PPIRef",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/ppiref",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/cross/stitch",
+      "dataset_id": "45",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/stitch",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/stitch",
+      "label": "STITCH",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/stitch",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/cross/bindingdb",
+      "dataset_id": "46",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bindingdb",
+      "destination": "raw",
+      "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bindingdb",
+      "label": "BindingDB",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bindingdb",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/cross/uspto-rxn-interleaved",
+      "dataset_id": "50",
+      "source_target": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/uspto/USPTO_RXN_Interleaved",
+      "destination": "raw",
+      "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/uspto/USPTO_RXN_Interleaved/Interleaved",
+      "label": "USPTO RXN Interleaved",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "4 Arrow+2 元数据/1588709 条",
+      "note": "上游交付的 Arrow 语料，保留其原始交付格式；不是本地 CPT token 产物，也不是原始专利 XML。",
+      "verification": {
+        "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/uspto/USPTO_RXN_Interleaved/Interleaved",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "raw/tool/bern2-resources",
+      "dataset_id": "49",
+      "source_target": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bern2-resources",
+      "destination": "excluded",
+      "reason": "NER 模型/词典依赖，归开发环境，非原始科学语料"
+    },
+    {
+      "source_link": "raw/tool/bern2-deployment",
+      "dataset_id": "49",
+      "source_target": "/nas/nas4/jiaxianyan/RSI-BioMatrix-bern2",
+      "destination": "excluded",
+      "reason": "服务部署与语料混合根，归开发环境，不作为 raw 数据入口"
+    },
+    {
+      "source_link": "encoded/cpt/five-modality-catalog.json",
+      "dataset_id": "1",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/five-modality-catalog-v1/catalog.json",
+      "destination": "cpt",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/five-modality-catalog-v1/catalog.json",
+      "label": "五模态 CPT catalog",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "1167 entries；training_launch_ready=false；有效 train 69149518983 tokens/190770112 文档",
+      "note": "历史五模态有效 train 69,149,518,983 tokens；training_launch_ready=false。不是本次 D2 四阶段发布入口。",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/five-modality-catalog-v1/catalog.json",
+        "status": "stat_ok",
+        "kind": "file"
+      }
+    },
+    {
+      "source_link": "encoded/cpt/catalog-final.json",
+      "dataset_id": "2",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/catalog-final-v1/catalog.json",
+      "destination": "cpt",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/catalog-final-v1/catalog.json",
+      "label": "catalog-final",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "15141396178 tokens/22203884 文档/139 shard",
+      "note": "历史核酸 catalog，含 mandatory_row_filter；train_authorized=false。必须按过滤契约读取。",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/catalog-final-v1/catalog.json",
+        "status": "stat_ok",
+        "kind": "file"
+      }
+    },
+    {
+      "source_link": "encoded/cpt/cpt-selected-v1",
+      "dataset_id": "3",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/cpt-selected-v1",
+      "destination": "cpt",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/cpt-selected-v1",
+      "label": "cpt-selected-v1",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "冻结成品 54064300690 tokens/168735414 文档/1028 shard/206G",
+      "note": "旧四类冻结成品；只按 manifest 选取分片，忽略 .interrupted 等残留。",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/cpt-selected-v1",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "encoded/cpt/dna-rna-v1-control",
+      "dataset_id": "4",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1",
+      "destination": "excluded",
+      "reason": "控制、分析、日志混合根；仅纳入其已登记 catalog，不整根纳入 CPT 数据"
+    },
+    {
+      "source_link": "encoded/protein/protein-tokenize-15b",
+      "dataset_id": "5",
+      "source_target": "/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1",
+      "destination": "cpt",
+      "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1/selected",
+      "label": "protein-tokenize v1",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "蛋白编码语料权威根（selected 在其内）",
+      "note": "仅 selected/；排除同级 cache、scratch、recovery-history 和 selection.duckdb。",
+      "verification": {
+        "path": "/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1/selected",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "encoded/text/text-tokenize",
+      "dataset_id": "6",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-text-tokenize-v1",
+      "destination": "cpt",
+      "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-text-tokenize-v1/selected",
+      "label": "text-tokenize v1",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "文本编码语料",
+      "note": "仅 selected/；排除同级 cache、scratch、候选及历史工作目录。",
+      "verification": {
+        "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-text-tokenize-v1/selected",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "encoded/molecule/molecule-cpt-15b-selected",
+      "dataset_id": "31",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-molecule-cpt-15b-v1/selected",
+      "destination": "cpt",
+      "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-molecule-cpt-15b-v1/selected",
+      "label": "molecule-cpt-15b selected",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "181G 最终导出",
+      "note": "181G 最终导出",
+      "verification": {
+        "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-molecule-cpt-15b-v1/selected",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "encoded/cross/cross-entity-9b",
+      "dataset_id": "7",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-cross-entity-9b-v1",
+      "destination": "cpt",
+      "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-cross-entity-9b-v1/catalog-v1.json",
+      "label": "cross-entity-9b",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "132G",
+      "note": "只从 catalog-v1.json 解析分片；来源记 packing_training_ready=false，部分 three-d 子目录受限。",
+      "verification": {
+        "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-cross-entity-9b-v1/catalog-v1.json",
+        "status": "stat_ok",
+        "kind": "file"
+      }
+    },
+    {
+      "source_link": "encoded/structure/afdb-encoded-tokens",
+      "dataset_id": "18",
+      "source_target": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/afdb-v4-full/stream-v1/encoded",
+      "destination": "cpt",
+      "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/afdb-v4-full/stream-v1/encoded",
+      "label": "AFDB piece-1 encoded tokens",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "blocked",
+      "source_note": "piece-1 已编码 tokens",
+      "note": "来源标记 BLOCKED；3,707,302 与 37,866,790 两种行数口径未对账，不选一数当事实。",
+      "verification": {
+        "path": "/nas/nas6/jiaxianyan/RSI-BioMatrix-data/foundation-v1/afdb-v4-full/stream-v1/encoded",
+        "status": "PermissionError"
+      }
+    },
+    {
+      "source_link": "encoded/structure/afdb-cluster-reuse-index",
+      "dataset_id": "52",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-dedup-v1/afdb-cluster-reuse-v1/local",
+      "destination": "cpt",
+      "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-dedup-v1/afdb-cluster-reuse-v1/local",
+      "label": "afdb-cluster-reuse local",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "可读 per-record 复用索引",
+      "note": "本地 per-record 编码复用索引，属派生元数据；不是 AFDB50 作者原始三张映射表。",
+      "verification": {
+        "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-dedup-v1/afdb-cluster-reuse-v1/local",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "encoded/structure/t7-02-gcp-tokens",
+      "dataset_id": "24",
+      "source_target": "/nas/nas7/lsz/scratch/protbench/T7-02/out",
+      "destination": "cpt",
+      "path": "/nas/nas7/lsz/scratch/protbench/T7-02/out",
+      "label": "T7-02 GCP tokens",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "blocked",
+      "source_note": "347 shard GCP tokens+收据",
+      "note": "来源标记 BLOCKED；结构 token 产物，不是 FoldComp 原始坐标。",
+      "verification": {
+        "path": "/nas/nas7/lsz/scratch/protbench/T7-02/out",
+        "status": "PermissionError"
+      }
+    },
+    {
+      "source_link": "encoded/structure/pdb-encode-v1",
+      "dataset_id": "38",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-pdb-encode-v1",
+      "destination": "cpt",
+      "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-pdb-encode-v1/production-v1/shards",
+      "label": "pdb-encode-v1",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "仅 production-v1/shards/，排除 pilot-v1；结构编码存在不等于已纳入 D2。",
+      "verification": {
+        "path": "/nas/nas3/jiaxianyan/RSI-BioMatrix-pdb-encode-v1/production-v1/shards",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "sft/qwen35-2b/sft-adaptation-frozen",
+      "dataset_id": "9",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-adaptation-v1-frozen",
+      "destination": "sft",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-adaptation-v1-frozen",
+      "label": "SFT adaptation frozen",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-adaptation-v1-frozen",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "sft/qwen35-2b/sft-dnarna-v4-frozen",
+      "dataset_id": "10",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-dnarna-v4-frozen",
+      "destination": "sft",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-dnarna-v4-frozen",
+      "label": "SFT DNA/RNA v4 frozen",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "沿用来源登记；未重新全量验收。",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/data/sft-dnarna-v4-frozen",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "sft/qwen35-9b/task-balanced-shuffle.arrow",
+      "dataset_id": "16",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-task-balanced-v2/task-balanced-shuffle.arrow",
+      "destination": "sft",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-task-balanced-v2/task-balanced-shuffle.arrow",
+      "label": "task-balanced-shuffle",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "258M/33772974 行（文件链）",
+      "note": "258M/33772974 行（文件链）",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-task-balanced-v2/task-balanced-shuffle.arrow",
+        "status": "stat_ok",
+        "kind": "file"
+      }
+    },
+    {
+      "source_link": "sft/qwen35-9b/gue-beacon-encode",
+      "dataset_id": "16",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/gue-beacon-continuation-encode-v1",
+      "destination": "sft",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/gue-beacon-continuation-encode-v1/shards",
+      "label": "GUE-beacon continuation encode",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "shards+acceptance.json",
+      "note": "仅 shards/；验收与行顺序依赖父目录 acceptance.json、mixed-physical-rows.npy，不能直接 glob 后开训。",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/gue-beacon-continuation-encode-v1/shards",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "sft/qwen35-9b/qm9-qm40-alchemy-train.arrow",
+      "dataset_id": "16",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-qm9-qm40-alchemy-full-3ep-v1/data/train.arrow",
+      "destination": "sft",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-qm9-qm40-alchemy-full-3ep-v1/data/train.arrow",
+      "label": "QM9/QM40/Alchemy full-3ep train",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "2.7G（文件链）",
+      "note": "2.7G（文件链）",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-qm9-qm40-alchemy-full-3ep-v1/data/train.arrow",
+        "status": "stat_ok",
+        "kind": "file"
+      }
+    },
+    {
+      "source_link": "sft/qwen35-9b/pdbbind-2020.arrow",
+      "dataset_id": "16",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-pdbbind2020-dual-init-5ep-v1/train-dataset/data-00000-of-00001.arrow",
+      "destination": "sft",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-pdbbind2020-dual-init-5ep-v1/train-dataset/data-00000-of-00001.arrow",
+      "label": "PDBbind 2020 dual-init-5ep",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "283M（文件链；另有 4 个 sft-pdbbind2020-* 运行目录）",
+      "note": "283M（文件链；另有 4 个 sft-pdbbind2020-* 运行目录）",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-pdbbind2020-dual-init-5ep-v1/train-dataset/data-00000-of-00001.arrow",
+        "status": "stat_ok",
+        "kind": "file"
+      }
+    },
+    {
+      "source_link": "sft/qwen35-9b/9b-sft-storage-v5",
+      "dataset_id": "15",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-Qwen35-9B-sft-storage-v5",
+      "destination": "excluded",
+      "reason": "模型/checkpoint 存储，归 models，不是 SFT 数据"
+    },
+    {
+      "source_link": "sft/qwen35-1p7b/unified-sft-1p7b-frozen",
+      "dataset_id": "11",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/unified-sft-1p7b-v1-frozen",
+      "destination": "sft",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/unified-sft-1p7b-v1-frozen",
+      "label": "unified-sft-1.7B v1 frozen",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "历史 1.7B 模型线，来源树 qwen35-1p7b 命名不作架构证明；tokenizer/模板不能与 Qwen3.5 自动互换。",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/unified-sft-1p7b-v1-frozen",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "sft/sources/biomatrix-sft-public-v1",
+      "dataset_id": "12",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1",
+      "destination": "sft",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1",
+      "label": "BioMatrix SFT public v1",
+      "scope": "molecule_1d_smiles、molecule_1d_selfies、interaction_3d、interaction_1d、protein_3d、molecule_3d、protein_1d。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "SFT 上游源行；即使原台账 layer=raw，也归 SFT。限七个模态子集，排除 .cache。",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/biomatrix-sft-public-v1",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "sft/sources/megascience-public-v1",
+      "dataset_id": "12",
+      "source_target": "/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1",
+      "destination": "sft",
+      "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1/data",
+      "label": "MegaScience public v1",
+      "scope": "仅数据文件和对应 manifest；缓存、临时文件不计入数据。",
+      "source_access": "ok",
+      "source_note": "",
+      "note": "SFT 上游源行；即使原台账 layer=raw，也归 SFT。仅 data/，不含下载缓存。",
+      "verification": {
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1/data",
+        "status": "stat_ok",
+        "kind": "directory"
+      }
+    },
+    {
+      "source_link": "sft/legacy/2b-fullcoverage-sft",
+      "dataset_id": "13",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-fullcoverage-sft-v1",
+      "destination": "excluded",
+      "reason": "历史实验工作根含模型、训练与日志；不作为 SFT 数据入口"
+    },
+    {
+      "source_link": "sft/legacy/2b-fullcoverage-sft-data",
+      "dataset_id": "13",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-fullcoverage-sft-data-v1",
+      "destination": "excluded",
+      "reason": "历史采样视图和控制文件混合根；未绑定具体轮次及读取契约，暂不纳入正式数据索引"
+    },
+    {
+      "source_link": "sft/legacy/2b-repair-sft",
+      "dataset_id": "14",
+      "source_target": "/nas/nas3/jiaxianyan/RSI-BioMatrix-2B-repair-sft-v1",
+      "destination": "excluded",
+      "reason": "历史实验工作根含模型、训练与日志；不作为 SFT 数据入口"
+    },
+    {
+      "source_link": "experiments/molecule-scaling/smiles-full",
+      "dataset_id": "25",
+      "source_target": "/nas/nas1/jiaxianyan/RSI-BioMatrix-smiles-scaling-v1",
+      "destination": "excluded",
+      "reason": "实验根/评测工程/发布权重，不纳入 raw、CPT、SFT 数据路径索引"
+    },
+    {
+      "source_link": "experiments/molecule-scaling/selfies-full",
+      "dataset_id": "26",
+      "source_target": "/nas/nas1/jiaxianyan/RSI-BioMatrix-selfies-scaling-v1",
+      "destination": "excluded",
+      "reason": "实验根/评测工程/发布权重，不纳入 raw、CPT、SFT 数据路径索引"
+    },
+    {
+      "source_link": "experiments/molecule-scaling/smiles-isolated",
+      "dataset_id": "27",
+      "source_target": "/nas/nas1/jiaxianyan/RSI-BioMatrix-smiles-isolated-v1",
+      "destination": "excluded",
+      "reason": "实验根/评测工程/发布权重，不纳入 raw、CPT、SFT 数据路径索引"
+    },
+    {
+      "source_link": "experiments/molecule-scaling/selfies-isolated",
+      "dataset_id": "29",
+      "source_target": "/nas/nas7/jiaxianyan/RSI-BioMatrix-selfies-isolated-v1",
+      "destination": "excluded",
+      "reason": "实验根/评测工程/发布权重，不纳入 raw、CPT、SFT 数据路径索引"
+    },
+    {
+      "source_link": "experiments/molecule-scaling/9b-smiles",
+      "dataset_id": "28",
+      "source_target": "/nas/nas7/jiaxianyan/RSI-BioMatrix-9b-smiles-scaling-v1",
+      "destination": "excluded",
+      "reason": "实验根/评测工程/发布权重，不纳入 raw、CPT、SFT 数据路径索引"
+    },
+    {
+      "source_link": "experiments/molecule-cpt-15b/workroot",
+      "dataset_id": "31",
+      "source_target": "/nas/nas1/jiaxianyan/RSI-BioMatrix-molecule-cpt-15b-v1",
+      "destination": "excluded",
+      "reason": "实验根/评测工程/发布权重，不纳入 raw、CPT、SFT 数据路径索引"
+    },
+    {
+      "source_link": "experiments/structure-model/protenix-biomatrix",
+      "dataset_id": "53",
+      "source_target": "/nas/nas7/jiaxianyan/protenix-biomatrix",
+      "destination": "excluded",
+      "reason": "实验根/评测工程/发布权重，不纳入 raw、CPT、SFT 数据路径索引"
+    },
+    {
+      "source_link": "experiments/structure-model/alphafold3",
+      "dataset_id": "54",
+      "source_target": "/nas/nas7/jiaxianyan/alphafold3",
+      "destination": "excluded",
+      "reason": "实验根/评测工程/发布权重，不纳入 raw、CPT、SFT 数据路径索引"
+    },
+    {
+      "source_link": "experiments/structure-model/foldbench-v1.0",
+      "dataset_id": "54",
+      "source_target": "/nas/nas7/jiaxianyan/foldbench-v1.0",
+      "destination": "excluded",
+      "reason": "实验根/评测工程/发布权重，不纳入 raw、CPT、SFT 数据路径索引"
+    },
+    {
+      "source_link": "experiments/structure-model/protenix-v1",
+      "dataset_id": "54",
+      "source_target": "/nas/nas7/jiaxianyan/protenix-v1",
+      "destination": "excluded",
+      "reason": "实验根/评测工程/发布权重，不纳入 raw、CPT、SFT 数据路径索引"
+    },
+    {
+      "source_link": "released/biomatrix-weights",
+      "dataset_id": "55",
+      "source_target": "/nas/nas1/shared/BioMatrix",
+      "destination": "excluded",
+      "reason": "实验根/评测工程/发布权重，不纳入 raw、CPT、SFT 数据路径索引"
+    }
+  ],
+  "unmapped_registry_ids": [
+    "8",
+    "30",
+    "51"
+  ],
+  "known_conflicts": [
+    "PCQM4Mv2 旧登记 3378606 vs 新台账 3378006，未按新数覆盖",
+    "AFDB50 作者映射和本地 per-record 编码复用索引不是同一数据资产",
+    "1.7B 源路径名称 qwen35-1p7b 不作模型身份依据"
+  ]
+}

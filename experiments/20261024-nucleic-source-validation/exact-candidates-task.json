@@ -1,0 +1,40 @@
+{
+  "name": "nucleic-exact-sequence-candidate-bridge",
+  "kind": "cpu",
+  "authorized_nodes": [
+    "node-3",
+    "node-16"
+  ],
+  "inputs": [
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas1/shared/wzc-nucleic-source-validation-20261024/g1-independent-audit-a1/summary.json",
+      "sha256": "0a2223bde99f03ce8bcec69566c5b3bc764c07e6756af83037f547b6ba2713e8"
+    },
+    {
+      "storage_domain": "h100-nas",
+      "path": "/nas/nas7/AI4AI/experiments/data/20261022_parallel_production/nucleic/receipt.json"
+    }
+  ],
+  "gpus_per_worker": 0,
+  "min_cpu_cores": 8,
+  "max_cpu_cores": 16,
+  "memory_gib": 16,
+  "output_mount": "/nas/nas1",
+  "output_reserve_gib": 3000,
+  "estimated_output_gib": 4,
+  "workers": 1,
+  "shardable": false,
+  "cwd": "/nas/nas8/users/wzc/docs",
+  "argv": [
+    "/usr/bin/python3",
+    "/nas/nas8/users/wzc/docs/experiments/20261024-nucleic-source-validation/exact_sequence_candidates.py",
+    "--out",
+    "/nas/nas1/shared/wzc-nucleic-source-validation-20261024/exact-sequence-full-a1",
+    "--workers",
+    "8",
+    "--g1-audit",
+    "/nas/nas1/shared/wzc-nucleic-source-validation-20261024/g1-independent-audit-a1/summary.json"
+  ],
+  "max_runtime_seconds": 36000
+}

@@ -1,0 +1,193 @@
+{
+ "by_unit": {
+  "interpro.xml": {
+   "ledger": 54924,
+   "catalog": 54924,
+   "l1_parquet_rows": 54924,
+   "difference": 0,
+   "difference_vs_l1_rows": 0,
+   "states": {
+    "out_of_recipe": 2,
+    "referenced": 54540,
+    "isolation_hold": 382
+   },
+   "cited_text_chars": 41654859,
+   "represented_chars": 37934381
+  },
+  "Pfam-A.clans": {
+   "ledger": 30133,
+   "catalog": 30133,
+   "l1_parquet_rows": 30133,
+   "difference": 0,
+   "difference_vs_l1_rows": 0,
+   "states": {
+    "referenced": 13913,
+    "alias_of_canonical": 16187,
+    "isolation_hold": 33
+   },
+   "cited_text_chars": 184534,
+   "represented_chars": 184534
+  },
+  "Pfam-A.hmm.dat": {
+   "ledger": 30134,
+   "catalog": 30134,
+   "l1_parquet_rows": 30134,
+   "difference": 0,
+   "difference_vs_l1_rows": 0,
+   "states": {
+    "referenced": 30101,
+    "isolation_hold": 33
+   },
+   "cited_text_chars": 78787,
+   "represented_chars": 78787
+  },
+  "Pfam-A.hmm": {
+   "ledger": 30134,
+   "catalog": 30134,
+   "l1_parquet_rows": 30134,
+   "difference": 0,
+   "difference_vs_l1_rows": 0,
+   "states": {
+    "out_of_recipe": 30134
+   },
+   "cited_text_chars": 0,
+   "represented_chars": 0
+  },
+  "Pfam-A.seed": {
+   "ledger": 30134,
+   "catalog": 30134,
+   "l1_parquet_rows": 30134,
+   "difference": 0,
+   "difference_vs_l1_rows": 0,
+   "states": {
+    "referenced": 30101,
+    "isolation_hold": 33
+   },
+   "cited_text_chars": 16359104,
+   "represented_chars": 5855532
+  },
+  "pfamA.txt": {
+   "ledger": 30134,
+   "catalog": 30134,
+   "l1_parquet_rows": 30134,
+   "difference": 0,
+   "difference_vs_l1_rows": 0,
+   "states": {
+    "referenced": 30101,
+    "isolation_hold": 33
+   },
+   "cited_text_chars": 11030406,
+   "represented_chars": 11002354
+  },
+  "Pfam.version": {
+   "ledger": 4,
+   "catalog": 4,
+   "l1_parquet_rows": 4,
+   "difference": 0,
+   "difference_vs_l1_rows": 0,
+   "states": {
+    "out_of_recipe": 4
+   },
+   "cited_text_chars": 0,
+   "represented_chars": 0
+  },
+  "go.obo": {
+   "ledger": 48351,
+   "catalog": 48351,
+   "l1_parquet_rows": 48351,
+   "difference": 0,
+   "difference_vs_l1_rows": 0,
+   "states": {
+    "out_of_recipe": 11,
+    "referenced": 48281,
+    "isolation_hold": 59
+   },
+   "cited_text_chars": 21022699,
+   "represented_chars": 16859288
+  },
+  "go.owl": {
+   "ledger": 183841,
+   "catalog": 183841,
+   "l1_parquet_rows": 183841,
+   "difference": 0,
+   "difference_vs_l1_rows": 0,
+   "states": {
+    "out_of_recipe": 132,
+    "alias_of_canonical": 183709
+   },
+   "cited_text_chars": 0,
+   "represented_chars": 0
+  },
+  "pubchem-description-text": {
+   "ledger": 430202,
+   "catalog": 430202,
+   "l1_parquet_rows": 430202,
+   "difference": 0,
+   "difference_vs_l1_rows": 0,
+   "states": {
+    "isolation_hold": 9415,
+    "ambiguous_secondary_accession_candidate": 6068,
+    "no_anchor": 33173,
+    "empty_text": 2,
+    "referenced": 381453,
+    "facet_truncated": 91
+   },
+   "cited_text_chars": 101709390,
+   "represented_chars": 77304645
+  }
+ },
+ "difference_total": 0,
+ "ledger_total": 867991,
+ "catalog_total": 867991,
+ "l1_rows_total": 867991,
+ "unique_record_ids": 867991,
+ "non_referenced_by_detail": {
+  "go.obo|out_of_recipe|typedef_stanza_not_a_term": 11,
+  "go.obo|isolation_hold|protected_exact": 59,
+  "go.owl|out_of_recipe|owl_ontology_not_a_term": 1,
+  "go.owl|out_of_recipe|owl_annotationproperty_not_a_term": 62,
+  "go.owl|out_of_recipe|owl_objectproperty_not_a_term": 9,
+  "go.owl|alias_of_canonical|owl_class_equals_go_obo_term": 48289,
+  "go.owl|alias_of_canonical|owl_axiom_definition_refs_equals_obo": 48337,
+  "go.owl|alias_of_canonical|owl_alt_id_class_equals_obo_alt_id": 3646,
+  "go.owl|alias_of_canonical|owl_axiom_xref_label_equals_obo": 7858,
+  "go.owl|alias_of_canonical|owl_axiom_synonym_refs_equals_obo": 75579,
+  "go.owl|out_of_recipe|owl_class_differs_from_obo:comment": 44,
+  "go.owl|out_of_recipe|owl_axiom_other_not_matched_in_obo": 3,
+  "go.owl|out_of_recipe|owl_class_differs_from_obo:xrefs": 4,
+  "go.owl|out_of_recipe|owl_axiom_definition_refs_not_matched_in_obo": 3,
+  "go.owl|out_of_recipe|owl_class_differs_from_obo:synonyms": 3,
+  "go.owl|out_of_recipe|owl_axiom_synonym_refs_not_matched_in_obo": 3,
+  "interpro.xml|out_of_recipe|release_metadata_no_definition": 1,
+  "interpro.xml|isolation_hold|protected_exact": 382,
+  "interpro.xml|out_of_recipe|list_of_deleted_ids_no_text": 1,
+  "pfamA.txt|isolation_hold|protected_exact": 33,
+  "Pfam-A.seed|isolation_hold|protected_exact": 33,
+  "Pfam-A.hmm.dat|isolation_hold|protected_exact": 33,
+  "Pfam-A.clans|alias_of_canonical|no_clan_row_repeats_family_fields": 16187,
+  "Pfam-A.clans|isolation_hold|protected_exact": 33,
+  "Pfam-A.hmm|out_of_recipe|hmm_profile_matrix_numbers_header_equals_pfamA_txt": 30134,
+  "Pfam.version|out_of_recipe|release_metadata": 4,
+  "pubchem-description-text|isolation_hold|protected_molecule_item": 9175,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_4_cids_kept_as_candidate": 267,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_2_cids_kept_as_candidate": 4834,
+  "pubchem-description-text|no_anchor|no_linked_cid": 33173,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_3_cids_kept_as_candidate": 743,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_9_cids_kept_as_candidate": 8,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_7_cids_kept_as_candidate": 25,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_5_cids_kept_as_candidate": 105,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_25_cids_kept_as_candidate": 4,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_6_cids_kept_as_candidate": 49,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_26_cids_kept_as_candidate": 1,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_12_cids_kept_as_candidate": 7,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_10_cids_kept_as_candidate": 9,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_8_cids_kept_as_candidate": 11,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_13_cids_kept_as_candidate": 2,
+  "pubchem-description-text|empty_text|": 2,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_29_cids_kept_as_candidate": 1,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_30_cids_kept_as_candidate": 1,
+  "pubchem-description-text|ambiguous_secondary_accession_candidate|record_links_32_cids_kept_as_candidate": 1,
+  "pubchem-description-text|facet_truncated|more_than_8_annotations_for_cid": 91,
+  "pubchem-description-text|isolation_hold|protected_exact_line": 240
+ }
+}

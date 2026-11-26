@@ -1,0 +1,30 @@
+{
+ "sample_items": 3000,
+ "seed": 20261113,
+ "items_with_rendered_facets": 3000,
+ "fragments_checked_equal": 8416,
+ "fragments_checked_different": 0,
+ "fragments_skipped_record_not_found": 0,
+ "per_kind": {
+  "pc_title": [
+   3000,
+   0
+  ],
+  "pc_date": [
+   3000,
+   0
+  ],
+  "pc_synonym": [
+   2406,
+   0
+  ],
+  "np": [
+   10,
+   0
+  ]
+ },
+ "whole_text_items": 2856,
+ "whole_text_equal": 2856,
+ "whole_text_different": 0,
+ "different_examples": []
+}

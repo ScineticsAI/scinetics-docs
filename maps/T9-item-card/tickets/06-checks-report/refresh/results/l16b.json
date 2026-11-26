@@ -1,0 +1,668 @@
+{
+ "line": "l16b",
+ "started_utc": "2026-11-12T11:59:56Z",
+ "workers": 8,
+ "sections": {
+  "segments": {
+   "conformer3d-pubchem-3d-band1": {
+    "rows": 25461062,
+    "distinct_item_id_hash": 25461062,
+    "text_bytes": 19748279764,
+    "heavy": 624534191,
+    "lines_kept": 624534191,
+    "atoms": 1167440580,
+    "truncated_rows": 0,
+    "by_license_id": {
+     "pubchem": 25461062
+    },
+    "by_evidence_level": {
+     "3": 25461062
+    },
+    "by_split": {
+     "train": 25207098,
+     "dev": 127393,
+     "test": 126571
+    },
+    "build_ids": [
+     "t9-16-facets-20261112"
+    ]
+   },
+   "conformer3d-pubchem-3d-band2": {
+    "rows": 25456318,
+    "distinct_item_id_hash": 25456318,
+    "text_bytes": 19745397659,
+    "heavy": 624454401,
+    "lines_kept": 624454401,
+    "atoms": 1167274315,
+    "truncated_rows": 0,
+    "by_license_id": {
+     "pubchem": 25456318
+    },
+    "by_evidence_level": {
+     "3": 25456318
+    },
+    "by_split": {
+     "test": 127020,
+     "dev": 126952,
+     "train": 25202346
+    },
+    "build_ids": [
+     "t9-16-facets-20261112"
+    ]
+   },
+   "conformer3d-pubchem-3d-band3": {
+    "rows": 25457748,
+    "distinct_item_id_hash": 25457748,
+    "text_bytes": 19747899219,
+    "heavy": 624552663,
+    "lines_kept": 624552663,
+    "atoms": 1167423425,
+    "truncated_rows": 0,
+    "by_license_id": {
+     "pubchem": 25457748
+    },
+    "by_evidence_level": {
+     "3": 25457748
+    },
+    "by_split": {
+     "test": 127597,
+     "dev": 127413,
+     "train": 25202738
+    },
+    "build_ids": [
+     "t9-16-facets-20261112"
+    ]
+   },
+   "conformer3d-zinc20-3d-band1": {
+    "rows": 27564261,
+    "distinct_item_id_hash": 27564261,
+    "text_bytes": 17989140080,
+    "heavy": 640289566,
+    "lines_kept": 640289566,
+    "atoms": 1287024064,
+    "truncated_rows": 0,
+    "by_license_id": {
+     "zinc20": 27564261
+    },
+    "by_evidence_level": {
+     "3": 27564261
+    },
+    "by_split": {
+     "train": 27288335,
+     "test": 137541,
+     "dev": 138385
+    },
+    "build_ids": [
+     "t9-16-facets-20261112"
+    ]
+   }
+  },
+  "ledger_states": {
+   "conformer3d-pubchem-3d-band1": {
+    "states": {
+     "1": 25461062,
+     "2": 18,
+     "4": 15065,
+     "5": 110312120,
+     "6": 11301344
+    },
+    "ledger_rows": 147089609
+   },
+   "conformer3d-pubchem-3d-band2": {
+    "states": {
+     "1": 25456318,
+     "2": 5,
+     "4": 15231,
+     "5": 110316365,
+     "6": 11301690
+    },
+    "ledger_rows": 147089609
+   },
+   "conformer3d-pubchem-3d-band3": {
+    "states": {
+     "1": 25457748,
+     "2": 10,
+     "4": 15089,
+     "5": 110318534,
+     "6": 11298228
+    },
+    "ledger_rows": 147089609
+   },
+   "conformer3d-zinc20-3d-band1": {
+    "states": {
+     "1": 27564261,
+     "2": 153,
+     "3": 12030930,
+     "4": 509,
+     "5": 759752660,
+     "6": 11047029
+    },
+    "ledger_rows": 810395542
+   }
+  },
+  "ledger_rev2": {
+   "pubchem-3d": {
+    "states": {
+     "1": 101831345,
+     "2": 50,
+     "4": 60482,
+     "6": 45197732
+    },
+    "rows": 147089609,
+    "theirs": {
+     "1": 101831345,
+     "2": 50,
+     "4": 60482,
+     "6": 45197732
+    }
+   },
+   "zinc20-3d": {
+    "states": {
+     "1": 55129484,
+     "2": 304,
+     "3": 24068243,
+     "4": 998,
+     "5": 709099781,
+     "6": 22096732
+    },
+    "rows": 810395542,
+    "theirs": {
+     "1": 55129484,
+     "2": 304,
+     "3": 24068243,
+     "4": 998,
+     "5": 709099781,
+     "6": 22096732
+    }
+   }
+  },
+  "licence": {
+   "retag_rows": [
+    {
+     "kind": "afdb_train",
+     "license_id": "proteina-index",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 5686394,
+     "items": 5686394,
+     "bytes": 1552385408,
+     "segment_role": "base",
+     "segment_tag": "base",
+     "hash_rule": null,
+     "generated": null
+    },
+    {
+     "kind": "conformer3d-pubchem-3d",
+     "license_id": "pubchem",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 25456217,
+     "items": 25456217,
+     "bytes": 19746305899,
+     "segment_role": "base",
+     "segment_tag": "base",
+     "hash_rule": null,
+     "generated": "generated 3D coordinate text (computed, not measured)"
+    },
+    {
+     "kind": "conformer3d-pubchem-3d-band1",
+     "license_id": "pubchem",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 25461062,
+     "items": 25461062,
+     "bytes": 19748279764,
+     "segment_role": "band",
+     "segment_tag": "band:pubchem-3d:mod4=2",
+     "hash_rule": "int(sha256('conf3d|'+id)[:8],16) mod 4 = 2",
+     "generated": "generated 3D coordinate text (computed, not measured)"
+    },
+    {
+     "kind": "conformer3d-pubchem-3d-band2",
+     "license_id": "pubchem",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 25456318,
+     "items": 25456318,
+     "bytes": 19745397659,
+     "segment_role": "band",
+     "segment_tag": "band:pubchem-3d:mod4=1",
+     "hash_rule": "int(sha256('conf3d|'+id)[:8],16) mod 4 = 1",
+     "generated": "generated 3D coordinate text (computed, not measured)"
+    },
+    {
+     "kind": "conformer3d-pubchem-3d-band3",
+     "license_id": "pubchem",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 25457748,
+     "items": 25457748,
+     "bytes": 19747899219,
+     "segment_role": "band",
+     "segment_tag": "band:pubchem-3d:mod4=3",
+     "hash_rule": "int(sha256('conf3d|'+id)[:8],16) mod 4 = 3",
+     "generated": "generated 3D coordinate text (computed, not measured)"
+    },
+    {
+     "kind": "conformer3d-zinc20-3d",
+     "license_id": "zinc20",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 27565223,
+     "items": 27565223,
+     "bytes": 17990028096,
+     "segment_role": "base",
+     "segment_tag": "base",
+     "hash_rule": null,
+     "generated": "generated 3D coordinate text (computed, not measured)"
+    },
+    {
+     "kind": "conformer3d-zinc20-3d-band1",
+     "license_id": "zinc20",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 27564261,
+     "items": 27564261,
+     "bytes": 17989140080,
+     "segment_role": "band",
+     "segment_tag": "band:zinc20-3d:mod16=8",
+     "hash_rule": "int(sha256('conf3d|'+id)[:8],16) mod 16 = 8",
+     "generated": "generated 3D coordinate text (computed, not measured)"
+    },
+    {
+     "kind": "plinder_system",
+     "license_id": "plinder",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 149083,
+     "items": 149083,
+     "bytes": 232352280,
+     "segment_role": "base",
+     "segment_tag": "base",
+     "hash_rule": null,
+     "generated": null
+    },
+    {
+     "kind": "ppi_interface",
+     "license_id": "ppiref",
+     "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+     "rows": 215271,
+     "items": 215271,
+     "bytes": 137171768,
+     "segment_role": "base",
+     "segment_tag": "base",
+     "hash_rule": null,
+     "generated": null
+    },
+    {
+     "kind": "qc_b3lyp",
+     "license_id": "pubchemqc-b3lyp",
+     "tag_class": "CLEAN_ALLOW",
+     "rows": 3507725,
+     "items": 3507725,
+     "bytes": 2336858900,
+     "segment_role": "base",
+     "segment_tag": "base",
+     "hash_rule": null,
+     "generated": "generated 3D coordinate text (computed, not measured)"
+    }
+   ],
+   "licence_use_manifest": "internal non-commercial research only",
+   "tags_by_kind": {
+    "conformer3d-pubchem-3d-band1": {
+     "pubchem": 25461062
+    },
+    "conformer3d-pubchem-3d-band2": {
+     "pubchem": 25456318
+    },
+    "conformer3d-pubchem-3d-band3": {
+     "pubchem": 25457748
+    },
+    "conformer3d-zinc20-3d-band1": {
+     "zinc20": 27564261
+    }
+   }
+  },
+  "isolation_secrets_sample": {
+   "conformer3d-pubchem-3d-band1": {
+    "screened": 20000,
+    "hits": {},
+    "ids": []
+   },
+   "conformer3d-pubchem-3d-band2": {
+    "screened": 20000,
+    "hits": {},
+    "ids": []
+   },
+   "conformer3d-pubchem-3d-band3": {
+    "screened": 20000,
+    "hits": {},
+    "ids": []
+   }
+  },
+  "builder_controls_quoted": {
+   "source": "results/controls2.json (builder), not re-run",
+   "keys": [
+    "item_holds_planted",
+    "hold_lists_by_split",
+    "holds_fired_in_real_builds",
+    "held_cids_with_rows_in_segments",
+    "held_pdb_with_rows_in_segments",
+    "text13_distinct_protected_texts_used",
+    "text13_per_split"
+   ]
+  },
+  "builder_replays": [
+   {
+    "name": "replay_append conformer3d-pubchem-3d-band1",
+    "script": "16-structure-complex-relations/code/replay_append.py",
+    "args": [
+     "conformer3d-pubchem-3d-band1",
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112",
+     "500",
+     "20261112"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 32.8,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay_append.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/stats/replay-conformer3d-pubchem-3d-band1.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/16-structure-complex-relations__replay-conformer3d-pubchem-3d-band1.json"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "kind": "conformer3d-pubchem-3d-band1",
+     "n": 500,
+     "identical": 500,
+     "mismatches": [],
+     "seed": "20261112",
+     "reader_catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "env_L1_V3_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    },
+    "really_read": "reader.py with the draft catalog (CATALOG printed by the run)"
+   },
+   {
+    "name": "replay_append conformer3d-pubchem-3d-band2",
+    "script": "16-structure-complex-relations/code/replay_append.py",
+    "args": [
+     "conformer3d-pubchem-3d-band2",
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112",
+     "500",
+     "20261112"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 34.0,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay_append.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/stats/replay-conformer3d-pubchem-3d-band2.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/16-structure-complex-relations__replay-conformer3d-pubchem-3d-band2.json"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "kind": "conformer3d-pubchem-3d-band2",
+     "n": 500,
+     "identical": 500,
+     "mismatches": [],
+     "seed": "20261112",
+     "reader_catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "env_L1_V3_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    },
+    "really_read": "reader.py with the draft catalog (CATALOG printed by the run)"
+   },
+   {
+    "name": "replay_append conformer3d-pubchem-3d-band3",
+    "script": "16-structure-complex-relations/code/replay_append.py",
+    "args": [
+     "conformer3d-pubchem-3d-band3",
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112",
+     "500",
+     "20261112"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 30.6,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay_append.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/stats/replay-conformer3d-pubchem-3d-band3.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/16-structure-complex-relations__replay-conformer3d-pubchem-3d-band3.json"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "kind": "conformer3d-pubchem-3d-band3",
+     "n": 500,
+     "identical": 500,
+     "mismatches": [],
+     "seed": "20261112",
+     "reader_catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "env_L1_V3_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    },
+    "really_read": "reader.py with the draft catalog (CATALOG printed by the run)"
+   },
+   {
+    "name": "replay_append conformer3d-zinc20-3d-band1",
+    "script": "16-structure-complex-relations/code/replay_append.py",
+    "args": [
+     "conformer3d-zinc20-3d-band1",
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112",
+     "500",
+     "20261112"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 23.1,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay_append.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "T906_REDIRECT /nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/stats/replay-conformer3d-zinc20-3d-band1.json -> /nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/16-structure-complex-relations__replay-conformer3d-zinc20-3d-band1.json"
+    ],
+    "stderr_tail": "",
+    "parsed": {
+     "kind": "conformer3d-zinc20-3d-band1",
+     "n": 500,
+     "identical": 500,
+     "mismatches": [],
+     "seed": "20261112",
+     "reader_catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+     "env_L1_V3_CATALOG": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    },
+    "really_read": "reader.py with the draft catalog (CATALOG printed by the run)"
+   }
+  ]
+ },
+ "catalogs": {
+  "builder_replay": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft (explicit L1_V3_CATALOG for replay_append; replay_struct/afdb read the units/shared copy directly)",
+  "new_checks": "n/a"
+ },
+ "cross_checks": [
+  {
+   "name": "conformer3d-pubchem-3d-band1 rows",
+   "mine": 25461062,
+   "theirs": 25461062,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band1 text_bytes",
+   "mine": 19748279764,
+   "theirs": 19748279764,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band1 heavy",
+   "mine": 624534191,
+   "theirs": 624534191,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band1 lines_kept",
+   "mine": 624534191,
+   "theirs": 624534191,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band1 truncated_rows",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band1 atoms",
+   "mine": 1167440580,
+   "theirs": 1167440580,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band2 rows",
+   "mine": 25456318,
+   "theirs": 25456318,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band2 text_bytes",
+   "mine": 19745397659,
+   "theirs": 19745397659,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band2 heavy",
+   "mine": 624454401,
+   "theirs": 624454401,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band2 lines_kept",
+   "mine": 624454401,
+   "theirs": 624454401,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band2 truncated_rows",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band2 atoms",
+   "mine": 1167274315,
+   "theirs": 1167274315,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band3 rows",
+   "mine": 25457748,
+   "theirs": 25457748,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band3 text_bytes",
+   "mine": 19747899219,
+   "theirs": 19747899219,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band3 heavy",
+   "mine": 624552663,
+   "theirs": 624552663,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band3 lines_kept",
+   "mine": 624552663,
+   "theirs": 624552663,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band3 truncated_rows",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-pubchem-3d-band3 atoms",
+   "mine": 1167423425,
+   "theirs": 1167423425,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d-band1 rows",
+   "mine": 27564261,
+   "theirs": 27564261,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d-band1 text_bytes",
+   "mine": 17989140080,
+   "theirs": 17989140080,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d-band1 heavy",
+   "mine": 640289566,
+   "theirs": 640289566,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d-band1 lines_kept",
+   "mine": 640289566,
+   "theirs": 640289566,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d-band1 truncated_rows",
+   "mine": 0,
+   "theirs": 0,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "conformer3d-zinc20-3d-band1 atoms",
+   "mine": 1287024064,
+   "theirs": 1287024064,
+   "source": "results/numbers.json",
+   "equal": true,
+   "note": ""
+  }
+ ],
+ "cross_checks_unequal": [],
+ "seconds": 181.9,
+ "finished_utc": "2026-11-12T12:02:58Z",
+ "annotated_after_review": "really_read and superseded_by fields added by refresh/fix_json_notes.py; no measured value changed"
+}

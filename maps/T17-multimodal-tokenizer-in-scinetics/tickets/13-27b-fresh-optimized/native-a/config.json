@@ -1,0 +1,26 @@
+{
+  "run_root": "/mnt/h100t-30t/users/wzc/runs/t17-13-27b-native-a-20261118-r1",
+  "output": "/mnt/h100t-30t/users/wzc/runs/t17-13-27b-native-a-20261118-r1/model",
+  "base_checkpoint": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-h100-replica",
+  "binary_sft": {
+    "snapshot": "/mnt/h100t-30t/users/wzc/runs/t17-13-27b-native-a-20261118-r1/packet/snapshot-smoke.json",
+    "vocab_size": 248320,
+    "metadata_index": "/mnt/h100t-30t/users/wzc/runs/t17-13-27b-native-a-20261118-r1/packet/metadata-index-smoke.pkl"
+  },
+  "expected_rows": 4096,
+  "train_token_budget": 797746,
+  "supervised_token_budget": 519559,
+  "world_size": 32,
+  "flash_attn": "sdpa",
+  "track_consumption": true,
+  "binary_resume_probe": false,
+  "source_src": "/mnt/h100t-30t/users/wzc/runs/t17-13-27b-native-a-20261118-r1/source/src",
+  "encoder_mode": "off",
+  "ready_to_launch": true,
+  "phase_manifest_accepted": true,
+  "data_status": "await DATA native first-batch and explicit frozen phase membership; no silent lane removal",
+  "original_deadline_epoch": 1795025224.7978356,
+  "protocol_note": "new original weights/native tokenizer/global32 protocol; not trajectory-equivalent or causal loss comparison to old expanded global192/224",
+  "run_kind": "engineering_gsm_smoke",
+  "phase_approval": "TRAIN coordinator explicitly accepted independent2step smoke in original480GPUh/time; formal must fresh-init separate root"
+}

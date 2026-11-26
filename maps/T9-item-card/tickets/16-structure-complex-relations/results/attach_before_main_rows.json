@@ -1,0 +1,8 @@
+{
+ "afdb_train": 5686394,
+ "conformer3d-pubchem-3d": 25456217,
+ "conformer3d-zinc20-3d": 27565223,
+ "plinder_system": 149083,
+ "ppi_interface": 215271,
+ "qc_b3lyp": 3507725
+}

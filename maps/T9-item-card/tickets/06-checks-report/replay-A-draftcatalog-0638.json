@@ -1,0 +1,114 @@
+{
+ "check": "replay",
+ "line": "A",
+ "seed": 908101,
+ "items_replayed": 12000,
+ "items_replayed_global_or_main": 2000,
+ "population": 673544601,
+ "strata_population": {
+  "pubmed": 39669514,
+  "biorxiv-abstracts-api-partial": 480703,
+  "biorxiv-europe-pmc": 349026,
+  "pes2o-v3": 59059750,
+  "pmc-common-pile": 11737825,
+  "finefineweb": 546735295,
+  "fineweb-edu-sample-10bt": 10195974,
+  "moltextnet": 2474586,
+  "source-ccf889fe6089": 1253229,
+  "uspto-rxn-interleaved": 1588699
+ },
+ "mismatches": 0,
+ "by_sample": {
+  "global": {
+   "n": 2000,
+   "mismatches": 0
+  },
+  "stratum": {
+   "n": 10000,
+   "mismatches": 0
+  }
+ },
+ "bad": [],
+ "floor_n": 2000,
+ "reader": "ops/l1_v3/reader.py read_record/children (each item read twice, caches cleared between)",
+ "shared_code": "recipe/facet-selection functions are the builders' own (same files); only the L1 read path differs from the bulk builders",
+ "tokens": {
+  "tokenizer": "/nas/nas8/users/wzc/models/Qwen3.5-27B-h100-replica-20261023/tokenizer.json",
+  "note": "Qwen3.5 replica tokenizer, not the L4-bound tokenizer; add_special_tokens=False",
+  "by_group": {
+   "pubmed": {
+    "n": 1109,
+    "bytes": 1390865,
+    "tokens": 306571,
+    "tokens_per_byte": 0.22042,
+    "se_tokens_per_byte": 0.00126
+   },
+   "biorxiv-europe-pmc": {
+    "n": 1001,
+    "bytes": 1709739,
+    "tokens": 348893,
+    "tokens_per_byte": 0.20406,
+    "se_tokens_per_byte": 0.00076
+   },
+   "pes2o-v3": {
+    "n": 1207,
+    "bytes": 7241799,
+    "tokens": 1613944,
+    "tokens_per_byte": 0.22287,
+    "se_tokens_per_byte": 0.001
+   },
+   "pmc-common-pile": {
+    "n": 1034,
+    "bytes": 13843887,
+    "tokens": 3605109,
+    "tokens_per_byte": 0.26041,
+    "se_tokens_per_byte": 0.00189
+   },
+   "finefineweb": {
+    "n": 2612,
+    "bytes": 9879990,
+    "tokens": 2185584,
+    "tokens_per_byte": 0.22121,
+    "se_tokens_per_byte": 0.00086
+   },
+   "uspto-rxn-interleaved": {
+    "n": 1003,
+    "bytes": 822444,
+    "tokens": 325411,
+    "tokens_per_byte": 0.39566,
+    "se_tokens_per_byte": 0.00248
+   },
+   "fineweb-edu-sample-10bt": {
+    "n": 1026,
+    "bytes": 4290796,
+    "tokens": 930605,
+    "tokens_per_byte": 0.21688,
+    "se_tokens_per_byte": 0.00101
+   },
+   "source-ccf889fe6089": {
+    "n": 1003,
+    "bytes": 2582853,
+    "tokens": 786739,
+    "tokens_per_byte": 0.3046,
+    "se_tokens_per_byte": 0.00297
+   },
+   "moltextnet": {
+    "n": 1005,
+    "bytes": 2072391,
+    "tokens": 494330,
+    "tokens_per_byte": 0.23853,
+    "se_tokens_per_byte": 0.00069
+   },
+   "biorxiv-abstracts-api-partial": {
+    "n": 1000,
+    "bytes": 1669769,
+    "tokens": 333193,
+    "tokens_per_byte": 0.19954,
+    "se_tokens_per_byte": 0.00075
+   }
+  }
+ },
+ "seconds": 195.7,
+ "rate_items_per_s": 61.32,
+ "verdict": "PASS"
+}

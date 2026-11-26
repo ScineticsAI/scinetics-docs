@@ -1,0 +1,39 @@
+%% 2026-10-17 早期静态版图示；后续课程状态见 strategy-v2 第 17–18 节。
+flowchart BT
+  subgraph D1L1["L1 实体：来源内身份"]
+    d1m["小分子：严格分子键"]
+    d1p["蛋白：序列 / 来源 ID"]
+    d1d["DNA：序列 / 基因组位点"]
+    d1r["RNA：母序列 / 转录本"]
+  end
+  subgraph D1L2["L2 组合、观测与上下文"]
+    d1mc["构象、名称、属性、描述"]
+    d1pc["结构、注释、簇与来源组 A–E"]
+    d1dc["坐标、方向、窗口类型、活性"]
+    d1rc["母体、片段、类型、注释"]
+    d1x["来源配对：分子–蛋白 / PPI / DNA–RNA"]
+  end
+  subgraph D1L3["L3 科学卡片：视图与序列化"]
+    d1mv["分子融合卡片<br/>SMILES / SELFIES / 双 1D<br/>可选 3D、属性、名称、描述"]
+    d1pv["蛋白 bundle<br/>A=4，B=3，C=2，D=1，E=3 张"]
+    d1dv["DNA 卡片<br/>背景 / TSS / 调控 / 实验活性"]
+    d1rv["RNA 卡片<br/>纯序列 / 可靠注释；母体或片段"]
+    d1xv["Cross 卡片<br/>1D 配对 / 3D 配对 / DNA–RNA / 文本交错"]
+    d1tv["Text：Edu / 领域网页 / PMC 等"]
+  end
+  d1m --> d1mc --> d1mv
+  d1p --> d1pc --> d1pv
+  d1d --> d1dc --> d1dv
+  d1r --> d1rc --> d1rv
+  d1m --> d1x
+  d1p --> d1x
+  d1d --> d1x
+  d1r --> d1x
+  d1x --> d1xv
+  d1tv -->|有来源的文本交错| d1xv
+  d1mv & d1pv & d1dv & d1rv & d1xv & d1tv --> d1sel
+  d1sel["L4 候选选择<br/>组件内过滤、去重、分层预算<br/>蛋白按 bundle；核酸按类型/来源"]
+  d1sel --> d1exp["L5 曝光规则<br/>最终 catalog 每个有效文档每遍一次<br/>无新增全局课程权重"]
+  d1exp --> d1out["L6 D1 有效 train catalog<br/>190,770,112 文档 · 69.1495B tokens"]
+  classDef old fill:#edf4ff,stroke:#4a6fa5,color:#172b4d;
+  class d1m,d1p,d1d,d1r,d1mc,d1pc,d1dc,d1rc,d1x,d1mv,d1pv,d1dv,d1rv,d1xv,d1tv,d1sel,d1exp,d1out old;

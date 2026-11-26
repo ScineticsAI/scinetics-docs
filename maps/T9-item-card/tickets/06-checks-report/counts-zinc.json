@@ -1,0 +1,24 @@
+{
+ "check": "counts",
+ "line": "zinc",
+ "how": "generic hook: item tables + catalog bytes",
+ "ledger_revision": "coverage",
+ "item_rows": 1884016434,
+ "body_bytes": 553979781668,
+ "extra_column_sums": {},
+ "item_table_bytes": 98490598608,
+ "split": {
+  "train": 1865183948,
+  "test": 9413359,
+  "dev": 9419127
+ },
+ "l1_v3_bytes_of_datasets": 0,
+ "tokens_in_table": {
+  "sum": 0,
+  "n_items": 0,
+  "of": 1884016434,
+  "label": "counted if n_items == item_rows, otherwise a sample; the builder's tokenizer, not the L4-bound one"
+ },
+ "verdict": "INFO",
+ "note": "items are counted from the item tables as written (patch/hold rows are not subtracted; line-specific)"
+}

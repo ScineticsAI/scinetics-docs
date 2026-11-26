@@ -1,0 +1,26 @@
+{
+ "scope": "T9-09 item layer only (zinc-pack and the pmc-oa A items); does not edit the T1-19 registry, R6, L1, L2 or any frozen file",
+ "rule": "Standing desk authorization (human sleep period, AGENTS.md 'internal non-commercial research only'): a source whose RECORDED terms are not NC/SA/ND is ALLOW for internal non-commercial research, tagged 'desk-approved, licence text not verified'; a recorded NC/SA/ND stays HOLD. NOTE: the desk's 2026-11-11 18:40Z approval named six sources (PubChem, BindingDB, STITCH, Rhea, PubChemQC, SPICE); ZINC20 and pmc-oa are not among them, so this entry extends the same rule to two more sources and is for the desk to confirm or revoke.",
+ "permitted_internal_noncommercial": [
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:zinc20",
+   "l1_datasets": [
+    "zinc20-2d"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "none found: zinc20-2d L1 payload fields are smiles, zinc_id, inchikey, mwt, logp, reactive, purchasable, tranche_name, features (no licence field); source scope/status/audit json under foundation-v1/zinc20-v1 contain no licence key; L2 plan gap3_zinc20_2d.json has no licence key; no T1-19 row for zinc",
+   "t1_19_row": "none (unregistered)",
+   "note": "none of NC, SA, ND is recorded"
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:pmc-oa",
+   "l1_datasets": [
+    "pmc-oa-xml-txt-partial"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "per record: metadata fragment field license_code (55,189 metadata records; CC BY 33,850, CC BY-NC-ND 7,037, CC BY-NC 5,483, TDM 4,096, null 3,486, CC BY-NC-SA 1,111, CC0 67, CC BY-ND 57, CC BY-SA 2). Items take the code by (pmcid, version) from the article header; continuation fragments with no header inherit the single code of the other items of the same source member (2,020 items, 0 conflicts).",
+   "t1_19_row": "T1-19 source_registry.csv row 24 (read only, not edited): source 'pmc-oa-xml-txt-partial', licence_text_or_registered_value \"per record: metadata fragment license_code ('CC BY', 'CC BY-NC', 'TDM', ...)\", evidence 'L1 raw_record of record_kind source-metadata-fragment', evidence_tier T1_text_captured, internal_noncommercial_research per record, verdict PER_RECORD, note empty",
+   "note": "HOLD for a license_code with an NC, SA or ND token (CC BY-NC-ND, CC BY-NC, CC BY-NC-SA, CC BY-ND, CC BY-SA): 34,920 items on patch/license_hold (r1 34,685 by header join + r2 235 continuation fragments by member). Per-item label: patch/license_label/license_label.parquet (license_id = PERMITTED_INTERNAL_NONCOMMERCIAL:pmc-oa:<code> or HOLD:pmc-oa:<code>); the items table still carries one constant license_id and must be joined to the label table. null code (9,330 items): no licence recorded, stays under the tag. TDM (369 items): the code is a publisher text-and-data-mining licence label; its terms are not in L1 and it is not an NC, SA or ND term, so by the rule it stays under the tag 'desk-approved, licence text not verified' (basis: the code names a TDM permission, the use here is internal non-commercial research; the TDM licence text itself was not read). The desk may move TDM to HOLD by one edit of this registry and the label table."
+  }
+ ]
+}

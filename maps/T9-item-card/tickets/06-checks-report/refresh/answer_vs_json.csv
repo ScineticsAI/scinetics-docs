@@ -1,0 +1,49 @@
+line,what,ticket_answer_says,json_or_recount,source,verdict
+T9-14,compound items with STITCH facets,68671,68671,recount items/v4,same
+T9-14,shown lines,1542648,1542648,ledger-summary.json shown_lines,same
+T9-14,body bytes,181268564,181268564,recount items/v4 n_bytes,same
+T9-14,"tokens (exact, builder)",84157420,84157420,manifest.json counts.tokens,same
+T9-14,represented link rows (shown+collapsed),2233935,2233935,recount ledger,same
+T9-14,"distinct (CID, UniProt) pairs",6328128,6328128,ledger-summary.json pairs,same
+T9-14,L1 records of the group,7737384724,7737384724,T9-01 inventory sum,same
+T9-14,legacy-recipe bytes of the same CIDs,137265781,137265781,recount items/legacy n_bytes,same
+T9-14,added bytes over legacy,44002783,44002783,recount,same
+T9-15,compound items with facets,124625685,124625685,recount items/final,same
+T9-15,bytes added,22778881130,22778881130,results/c1_summary.json ext_bytes,same
+T9-15,base bytes,96272678851,96272678851,results/c1_summary.json base_bytes,same
+T9-15,final bodies bytes,119051559981,119051559981,recount items/final n_bytes,same
+T9-15,base + added = final,119051559981,119051559981,arithmetic on c1_summary vs recount,same
+T9-15,pubchem-cid rows with text in bodies,358517102,358517102,ledger.json states 'rendered*',same
+T9-15,w1 rows rendered or counted,276644843,276644843,ledger.json dispositions 'rendered*' + 'counted*',same
+T9-15,w1 BioAssay result rows only as per-CID counts,269391438,269391438,ledger.json,same
+T9-16,"pubchemqc B3LYP: appended bytes (GB, 3 decimals as written)",2.337,2.337,recount seg n_bytes,same
+T9-16,pubchemqc B3LYP: ratio to L1 stored bytes (%),11.3,11.3,"recount / L1 bytes 20,687,319,210 (l1bytes.json by_group or group-numbers.csv catalog-v3). Answer cell: 11.3%",same
+T9-16,pubchemqc B3LYP: items gaining text,3507725,3507725,recount seg rows,same
+T9-16,"ppiref: appended bytes (MB, 0 decimals as written)",137.0,137.0,recount seg n_bytes,same
+T9-16,ppiref: ratio to L1 stored bytes (%),0.51,0.51,"recount / L1 bytes 26,875,273,012 (l1bytes.json by_group or group-numbers.csv catalog-v3). Answer cell: 0.51%",same
+T9-16,ppiref: items gaining text,215271,215271,recount seg rows,same
+T9-16,"PLINDER: appended bytes (MB, 0 decimals as written)",232.0,232.0,recount seg n_bytes,same
+T9-16,PLINDER: ratio to L1 stored bytes (%),0.94,not recomputed: the PLINDER group spans several inventory sources and the Answer names no byte figure,Answer cell: 0.94%,NOT RECOMPUTED
+T9-16,PLINDER: items gaining text,149083,149083,recount seg rows,same
+T9-16,"proteina-training-index: appended bytes (GB, 3 decimals as written)",1.552,1.552,recount seg n_bytes,same
+T9-16,proteina-training-index: ratio to L1 stored bytes (%),41.1,41.1,"recount / L1 bytes 3,780,821,397 (l1bytes.json by_group or group-numbers.csv catalog-v3). Answer cell: 39.2% of 3,962,816,295 B (all files of the five member directories, the group-list basis); 41.1% of 3,780,821,397 B (`records/*.parquet` only, the T9-06 `l1byte",same
+T9-16,proteina-training-index: items gaining text,5686394,5686394,recount seg rows,same
+T9-16,"pubchem-3d: appended bytes (GB, 2 decimals as written)",19.75,19.75,recount seg n_bytes,same
+T9-16,pubchem-3d: ratio to L1 stored bytes (%),11.5,11.5,"recount / L1 bytes 171,946,548,056 (l1bytes.json by_group or group-numbers.csv catalog-v3). Answer cell: 11.5%",same
+T9-16,pubchem-3d: items gaining text,25456217,25456217,recount seg rows,same
+T9-16,"zinc20-3d: appended bytes (GB, 2 decimals as written)",17.99,17.99,recount seg n_bytes,same
+T9-16,zinc20-3d: ratio to L1 stored bytes (%),4.9,4.86,"recount / L1 bytes 370,436,370,382 (l1bytes.json by_group or group-numbers.csv catalog-v3). Answer cell: 4.9%",same
+T9-16,zinc20-3d: items gaining text,27565223,27565223,recount seg rows,same
+T9-17,gene items with a body (table rows - deducted),86345,86345,compress_final_f_gf.json vs recount items-gf minus patch/gene_v3_deductions,same
+T9-17,gene bytes (table - deducted),645926041,645926041,fix17.json vs recount,same
+T9-17,items with a body before (T9-07),46900290,46900290,"T9-07 pack (compress_final: v1 46,813,945 RNA + 86,345 genes = 46,900,290)",same
+T9-17,items with a body after,38845693,38845693,compress_final_f.json: rna_items_after + gene_v3_items + rfam_items,same
+T9-17,v2 entries bytes,4333547174,4333547174,recount items-f,same
+T9-17,bytes after,34339077381,34339077381,fix17.json total_bytes_after,same
+T9-17,rfam items,4227,4227,recount items-f/rfam-family-v1,same
+T9-17,RNA entries with a body of their own after,38755121,38755121,compress_final_f.json,same
+T9-17,merged members,8058824,8058824,recount members-f rows,same
+T9-17,records referenced by an item (scope S),49016759,49016759,recount coverage-t917 disposition item,same
+headline,"represented records, T9-18 summary.json vs item-referenced + five-group reconciliation",4444650201,4444650201,tickets/18-post-line-coverage/results/summary.json + reconcile_t906.csv,same
+headline,"represented share (%), without bands",5.88,5.88,T9-18 summary.json vs this refresh + reconciliation,same
+headline,"represented share (%), including bands",6.02,6.02,same,same

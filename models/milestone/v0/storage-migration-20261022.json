@@ -1,0 +1,72 @@
+{
+  "schema": "scinetics-v0-checkpoint-storage-migration-v1",
+  "recorded_utc": "2026-10-22T03:03:22.899622+00:00",
+  "scope": "four registered v0 CPT/SFT mainline checkpoints; task-specific branches excluded",
+  "destination_filesystem": "/nas/nas7",
+  "source_filesystem": "/nas/nas8",
+  "checkpoints": [
+    {
+      "model_id": "scinetics-v0-2b-cpt-step18000",
+      "global_step": 18000,
+      "canonical_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-cpt-step18000",
+      "regular_files": 34,
+      "logical_bytes": 23668662914,
+      "content_verification": "rsync -aHc --dry-run returned no differences after copy",
+      "removed_nas8_original_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-18000"
+    },
+    {
+      "model_id": "scinetics-v0-2b-sft-step5274",
+      "global_step": 5274,
+      "canonical_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-sft-step5274",
+      "regular_files": 18,
+      "logical_bytes": 23666019768,
+      "content_verification": "rsync -aHc --dry-run returned no differences after copy",
+      "removed_nas8_original_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-balanced-dnarna-v1/checkpoint-5274"
+    },
+    {
+      "model_id": "scinetics-v0-9b-cpt-step21985",
+      "global_step": 21985,
+      "canonical_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-cpt-step21985",
+      "regular_files": 61,
+      "logical_bytes": 148141343478,
+      "content_verification": "rsync -aHc --dry-run returned no differences after copy",
+      "removed_nas8_original_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-21985"
+    },
+    {
+      "model_id": "scinetics-v0-9b-sft-step11688",
+      "global_step": 11688,
+      "canonical_path": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-sft-step11688",
+      "regular_files": 60,
+      "logical_bytes": 148139390100,
+      "content_verification": "rsync -aHc --dry-run returned no differences after copy",
+      "removed_nas8_original_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v2/checkpoint-11688"
+    }
+  ],
+  "removed_older_checkpoints": [
+    "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-17000",
+    "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-17500",
+    "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-balanced-dnarna-v1/checkpoint-5000",
+    "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-21000",
+    "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/checkpoint-21500",
+    "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v2/checkpoint-11500"
+  ],
+  "nas8_available_bytes_after": 905669771264,
+  "note": "Source checkpoint directories were removed after content verification. Six earlier checkpoints from the same runs and three byte-identical root exports were also removed. Other experiment branches were retained.",
+  "removed_duplicate_root_exports": [
+    {
+      "verified_by": "cmp -s before replacement",
+      "removed_nas8_duplicate_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/experiments/sft-balanced-dnarna-v1/model.safetensors",
+      "canonical_model_file": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-2b-sft-step5274/model.safetensors"
+    },
+    {
+      "verified_by": "cmp -s before replacement",
+      "removed_nas8_duplicate_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/cpt-five-modality-fa3-v1/model.safetensors",
+      "canonical_model_file": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-cpt-step21985/model.safetensors"
+    },
+    {
+      "verified_by": "cmp -s before replacement",
+      "removed_nas8_duplicate_path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/experiments/sft-gue-beacon-continuation-v2/model.safetensors",
+      "canonical_model_file": "/nas/nas7/AI4AI/models/v0/checkpoints/scinetics-v0-9b-sft-step11688/model.safetensors"
+    }
+  ]
+}

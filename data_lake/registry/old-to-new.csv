@@ -1,0 +1,896 @@
+旧路径,新路径,状态,备注
+/nas/nas2/users/wzc/datasets/bern2/l1/20261103-resource-bytes,users/wzc/datasets/level_1/text/bern2/20261103-resource-bytes,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/bern2/l1/20261103-resource-text,users/wzc/datasets/level_1/text/bern2/20261103-resource-text,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/bern2/l1/20261103-sqlite-logical,users/wzc/datasets/level_1/text/bern2/20261103-sqlite-logical,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/bern2/l2/20261108-mapping-candidates,users/wzc/datasets/level_2/text/bern2/20261108-mapping-candidates,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/biolip3/l1/20261103-metadata,users/wzc/datasets/level_1/interaction/biolip3/20261103-metadata,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/biolip3/l1/20261103-metadata-v3,users/wzc/datasets/level_1/interaction/biolip3/20261103-metadata-v3,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/biolip3/l1/20261103-root-provenance,users/wzc/datasets/level_1/interaction/biolip3/20261103-root-provenance,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/biolip3/l1/20261103-structures,users/wzc/datasets/level_1/interaction/biolip3/20261103-structures,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/biolip3/l1/20261103-structures-v3,users/wzc/datasets/level_1/interaction/biolip3/20261103-structures-v3,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/biorxiv-abstracts-api-partial/l1/20261103-private-increment,users/wzc/datasets/level_1/text/biorxiv-abstracts-api-partial/20261103-private-increment,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/biorxiv-europe-pmc/l1/20261101,users/wzc/datasets/level_1/text/biorxiv-europe-pmc/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/biorxiv-europe-pmc/l1/20261102-targeted,users/wzc/datasets/level_1/text/biorxiv-europe-pmc/20261102-targeted,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/biorxiv-europe-pmc/raw-files/parquet,users/wzc/datasets/raw/text/biorxiv-europe-pmc/parquet,待迁,
+/nas/nas2/users/wzc/datasets/biorxiv-europepmc-benchmark-probe/l1/20261101,users/wzc/datasets/level_1/text/biorxiv-europepmc-benchmark-probe/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/biorxiv-europepmc-benchmark-probe/raw-files/parquet,users/wzc/datasets/raw/text/biorxiv-europepmc-benchmark-probe/parquet,待迁,
+/nas/nas2/users/wzc/datasets/crossdocked2020-v1-3/l1/20261101,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3/20261101.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/crossdocked2020-v1-3/l1/20261101-v3,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3/20261101-v3.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/crossdocked2020-v1-3/l1/20261103-interaction-supplements,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3/20261103-interaction-supplements,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/crossdocked2020-v1-3/l1/20261103-sdf,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3/20261103-sdf,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/crossdocked2020-v1-3/l1/20261103-sdf-packed,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3/20261103-sdf-packed,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/crossdocked2020-v1-3/l1/20261103-sdf-packed-v3,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3/20261103-sdf-packed-v3,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/crossdocked2020-v1-3/l1/20261103-types,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3/20261103-types,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/crossdocked2020-v1-3--ppiref/l1/20261101,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3-ppiref/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/crossdocked2020-v1-3--ppiref/l1/20261101-v3,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3-ppiref/20261101-v3,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/crossdocked2020-v1-3--ppiref/l1/20261103-interaction-supplements,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3-ppiref/20261103-interaction-supplements,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/crossdocked2020-v1-3--ppiref/l1/20261103-sdf,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3-ppiref/20261103-sdf,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/finefineweb/l1/20261101,users/wzc/datasets/level_1/text/finefineweb/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/finefineweb/raw-files/parquet,users/wzc/datasets/raw/text/finefineweb/parquet,待迁,
+/nas/nas2/users/wzc/datasets/go/raw-files/zstd,users/wzc/datasets/raw/protein/go/zstd,待迁,
+/nas/nas2/users/wzc/datasets/jglaser-binding-affinity/l1/20261101,users/wzc/datasets/level_1/interaction/jglaser-binding-affinity/20261101.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/lbdd/l1/20261103-molecule-charges,users/wzc/datasets/level_1/molecule/lbdd/20261103-molecule-charges,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/mixed--biomatrix-megascience-bio-databases/raw-files/parquet,users/wzc/datasets/raw/text/mixed-biomatrix-megascience-bio-databases/parquet,待迁,
+/nas/nas2/users/wzc/datasets/mixed--biorxiv-abstracts-api-partial--moleculenet/raw-files/parquet,users/wzc/datasets/raw/text/mixed-biorxiv-abstracts-api-partial-moleculenet/parquet,待迁,
+/nas/nas2/users/wzc/datasets/mixed--crossdocked2020-v1-3--ppiref/raw-files/parquet,users/wzc/datasets/raw/interaction/mixed-crossdocked2020-v1-3-ppiref/parquet,待迁,
+/nas/nas2/users/wzc/datasets/moltextnet/l1/20261101,users/wzc/datasets/level_1/molecule/moltextnet/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/moltextnet/raw-files/parquet,users/wzc/datasets/raw/molecule/moltextnet/parquet,待迁,
+/nas/nas2/users/wzc/datasets/nas4-supplemental/l1/20261101,users/wzc/datasets/level_1/rna/nas4-supplemental/20261101.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/nas4-supplemental/l1/20261103-supported,users/wzc/datasets/level_1/rna/nas4-supplemental/20261103-supported,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/nas4-supplemental/raw-files/parquet,users/wzc/datasets/raw/rna/nas4-supplemental/parquet,待迁,
+/nas/nas2/users/wzc/datasets/open-alphaseq/l1/20261101,users/wzc/datasets/level_1/protein/open-alphaseq/20261101.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pes2o-v3/l1/20261101,users/wzc/datasets/level_1/text/pes2o-v3/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pes2o-v3/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/text/pes2o-v3/20261102-schema-v2-scale.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pes2o-v3/raw-files/parquet,users/wzc/datasets/raw/text/pes2o-v3/parquet,待迁,
+/nas/nas2/users/wzc/datasets/pmc-oa-xml-txt-partial/l1/20261101,users/wzc/datasets/level_1/text/pmc-oa-xml-txt-partial/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pmc-oa-xml-txt-partial/l1/20261103-pmc-sources,users/wzc/datasets/level_1/text/pmc-oa-xml-txt-partial/20261103-pmc-sources,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pmc-oa-xml-txt-partial/l1/20261103-private-packed,users/wzc/datasets/level_1/text/pmc-oa-xml-txt-partial/20261103-private-packed,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pmc-oa-xml-txt-partial/l1/20261104-pmc-reacquired,users/wzc/datasets/level_1/text/pmc-oa-xml-txt-partial/20261104-pmc-reacquired,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pmc-oa-xml-txt-partial/raw-files/parquet,users/wzc/datasets/raw/text/pmc-oa-xml-txt-partial/parquet,待迁,
+/nas/nas2/users/wzc/datasets/ppiref/l1/20261101,users/wzc/datasets/level_1/interaction/ppiref/20261101.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/ppiref/l1/20261101-v3,users/wzc/datasets/level_1/interaction/ppiref/20261101-v3.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/ppiref/l1/20261103-interaction-supplements,users/wzc/datasets/level_1/interaction/ppiref/20261103-interaction-supplements,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/ppiref/l1/20261103-interaction-supplements-v3,users/wzc/datasets/level_1/interaction/ppiref/20261103-interaction-supplements-v3,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/ppiref/raw-files/parquet,users/wzc/datasets/raw/interaction/ppiref/parquet,待迁,
+/nas/nas2/users/wzc/datasets/protein-epistasis/l1/20261103-import-closure,users/wzc/datasets/level_1/protein/protein-epistasis/20261103-import-closure,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/proteingym/raw-files/zstd,users/wzc/datasets/raw/protein/proteingym/zstd,待迁,
+/nas/nas2/users/wzc/datasets/pubchem-2d-sdf/l1/20261101,users/wzc/datasets/level_1/molecule/pubchem-2d-sdf/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-2d-sdf/l1/20261101-v3,users/wzc/datasets/level_1/molecule/pubchem-2d-sdf/20261101-v3,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-2d-sdf/l1/20261103-literal-v2,users/wzc/datasets/level_1/molecule/pubchem-2d-sdf/20261103-literal-v2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-2d-sdf/l1/20261103-literal-v2-v3,users/wzc/datasets/level_1/molecule/pubchem-2d-sdf/20261103-literal-v2-v3,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-2d-sdf/l1/20261103-source-events,users/wzc/datasets/level_1/molecule/pubchem-2d-sdf/20261103-source-events,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-2d-sdf/raw-files/parquet,users/wzc/datasets/raw/molecule/pubchem-2d-sdf/parquet,待迁,
+/nas/nas2/users/wzc/datasets/pubchem-3d/l1/20261101,users/wzc/datasets/level_1/molecule/pubchem-3d/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-3d/l1/20261101-v3,users/wzc/datasets/level_1/molecule/pubchem-3d/20261101-v3.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-3d/l1/20261103-source-events,users/wzc/datasets/level_1/molecule/pubchem-3d/20261103-source-events,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-3d/raw-files/parquet,users/wzc/datasets/raw/molecule/pubchem-3d/parquet,待迁,
+/nas/nas2/users/wzc/datasets/pubchem-description-text/l1/20261101,users/wzc/datasets/level_1/molecule/pubchem-description-text/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-description-text/l1/20261102-targeted,users/wzc/datasets/level_1/molecule/pubchem-description-text/20261102-targeted,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-description-text/raw-files/parquet,users/wzc/datasets/raw/molecule/pubchem-description-text/parquet,待迁,
+/nas/nas2/users/wzc/datasets/pubchem-monthly-sdf/l1/20261101,users/wzc/datasets/level_1/molecule/pubchem-monthly-sdf/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-monthly-sdf/l1/20261101-v3,users/wzc/datasets/level_1/molecule/pubchem-monthly-sdf/20261101-v3.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchem-monthly-sdf/raw-files/parquet,users/wzc/datasets/raw/molecule/pubchem-monthly-sdf/parquet,待迁,
+/nas/nas2/users/wzc/datasets/pubchemqc-jcim2017-b3lyp/l1/20261101,users/wzc/datasets/level_1/molecule/pubchemqc-jcim2017-b3lyp/20261101.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchemqc-jcim2017-b3lyp/l1/20261103-source-evidence,users/wzc/datasets/level_1/molecule/pubchemqc-jcim2017-b3lyp/20261103-source-evidence,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubchemqc-jcim2017-b3lyp/raw-files/parquet,users/wzc/datasets/raw/molecule/pubchemqc-jcim2017-b3lyp/parquet,待迁,
+/nas/nas2/users/wzc/datasets/pubmed/l1/20261101,users/wzc/datasets/level_1/text/pubmed/20261101.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubmed/l1/20261102-targeted,users/wzc/datasets/level_1/text/pubmed/20261102-targeted,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/pubmed/raw-files/parquet,users/wzc/datasets/raw/text/pubmed/parquet,待迁,
+/nas/nas2/users/wzc/datasets/reactome/raw-files/zstd,users/wzc/datasets/raw/protein/reactome/zstd,待迁,
+/nas/nas2/users/wzc/datasets/rna-ensembles/l1/20261103-import-closure,users/wzc/datasets/level_1/rna/rna-ensembles/20261103-import-closure,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/source-0975d15c28a0/l1/20261101,users/wzc/datasets/level_1/protein/pfam/20261101,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-0975d15c28a0/l1/20261101-slim-v1,users/wzc/datasets/level_1/protein/pfam/20261101-slim-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-0975d15c28a0/l1/20261102-pfam,users/wzc/datasets/level_1/protein/pfam/20261102-pfam,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-0975d15c28a0/l1/20261102-pfam-slim-v1,users/wzc/datasets/level_1/protein/pfam/20261102-pfam-slim-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-10e11a844d41/l1/20261101,users/wzc/datasets/level_1/interaction/biogrid-mitab/20261101,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-10e11a844d41/l1/20261102-mitab,users/wzc/datasets/level_1/interaction/biogrid-mitab/20261102-mitab,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-10e11a844d41/l1/20261102-mitab-slim-v1,users/wzc/datasets/level_1/interaction/biogrid-mitab/20261102-mitab-slim-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-1b5a15586ce7/l1/20261103-official-repair,users/wzc/datasets/level_1/protein/interpro/20261103-official-repair,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-1b5a15586ce7/l1/20261103-official-repair-slim-v1,users/wzc/datasets/level_1/protein/interpro/20261103-official-repair-slim-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-1b5a15586ce7/l1/20261103-xml-go,users/wzc/datasets/level_1/protein/interpro/20261103-xml-go,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-1b5a15586ce7/l1/20261103-xml-go-v2,users/wzc/datasets/level_1/protein/interpro/20261103-xml-go-v2,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-1fd0ec1af2eb/l1/20261101,users/wzc/datasets/level_1/interaction/intact/20261101,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-1fd0ec1af2eb/l1/20261103-intact,users/wzc/datasets/level_1/interaction/intact/20261103-intact,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-1fd0ec1af2eb/l1/20261103-intact-slim-v1,users/wzc/datasets/level_1/interaction/intact/20261103-intact-slim-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-3361f6950cf1/l1/20261101,users/wzc/datasets/level_1/interaction/plinder/20261101,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-42887feb0c12/l1/20261101,users/wzc/datasets/level_1/mixed/biorxiv-moleculenet/20261101,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-42887feb0c12/l1/20261103-moleculenet,users/wzc/datasets/level_1/mixed/biorxiv-moleculenet/20261103-moleculenet,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-541cbb704438/l1/20261101,users/wzc/datasets/level_1/protein/proteingym/20261101,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-541cbb704438/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/protein/proteingym/20261102-schema-v2-scale,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-541cbb704438/l1/20261103-native,users/wzc/datasets/level_1/protein/proteingym/20261103-native,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-541cbb704438/l1/20261103-night,users/wzc/datasets/level_1/protein/proteingym/20261103-night,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-545bc49813eb/l1/20261101,users/wzc/datasets/level_1/protein/go-goa/20261101,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-545bc49813eb/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/protein/go-goa/20261102-schema-v2-scale,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-545bc49813eb/l1/20261102-schema-v2-scale-slim-v1,users/wzc/datasets/level_1/protein/go-goa/20261102-schema-v2-scale-slim-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-545bc49813eb/l1/20261103-official-repair,users/wzc/datasets/level_1/protein/go-goa/20261103-official-repair,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-545bc49813eb/l1/20261103-official-repair-slim-v1,users/wzc/datasets/level_1/protein/go-goa/20261103-official-repair-slim-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-545bc49813eb/l1/20261103-xml-go,users/wzc/datasets/level_1/protein/go-goa/20261103-xml-go,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-88504af8f2ce/l1/20261101,users/wzc/datasets/level_1/mixed/biomatrix-megascience/20261101,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-88504af8f2ce/l1/20261103-mixed-native,users/wzc/datasets/level_1/mixed/biomatrix-megascience/20261103-mixed-native,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-88504af8f2ce/l1/20261103-spice-native,users/wzc/datasets/level_1/mixed/biomatrix-megascience/20261103-spice-native,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261101,users/wzc/datasets/level_1/interaction/reactome/20261101,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/source-d5915ab673d7/l1/20261103-native,users/wzc/datasets/level_1/interaction/reactome/20261103-native,待迁,L1-name-map真名;沿用旧名
+/nas/nas2/users/wzc/datasets/spice/raw-files/zstd,users/wzc/datasets/raw/molecule/spice/zstd,待迁,
+/nas/nas2/users/wzc/datasets/spice-2.0.1/l1/20261103-native,users/wzc/datasets/level_1/molecule/spice-2-0-1/20261103-native,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/uniprot-trembl/l1/20261101,users/wzc/datasets/level_1/protein/uniprot-trembl/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/uniprot-trembl/l1/20261101-v3,users/wzc/datasets/level_1/protein/uniprot-trembl/20261101-v3.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/uniprot-trembl/raw-files/parquet,users/wzc/datasets/raw/protein/uniprot-trembl/parquet,待迁,
+/nas/nas2/users/wzc/datasets/uspto-rxn-interleaved/l1/20261101,users/wzc/datasets/level_1/molecule/uspto-rxn-interleaved/20261101.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/uspto-rxn-interleaved/raw-files/parquet,users/wzc/datasets/raw/molecule/uspto-rxn-interleaved/parquet,待迁,
+/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261101,users/wzc/datasets/level_1/molecule/w1-nonprotein/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261102-bioassay-targeted,users/wzc/datasets/level_1/molecule/w1-nonprotein/20261102-bioassay-targeted,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261102-chebi-targeted,users/wzc/datasets/level_1/molecule/w1-nonprotein/20261102-chebi-targeted,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261102-moleculenet-recovered,users/wzc/datasets/level_1/molecule/w1-nonprotein/20261102-moleculenet-recovered,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261102-rhea-owl,users/wzc/datasets/level_1/molecule/w1-nonprotein/20261102-rhea-owl,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/molecule/w1-nonprotein/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261102-spectrum-targeted,users/wzc/datasets/level_1/molecule/w1-nonprotein/20261102-spectrum-targeted,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-bioassay-packed,users/wzc/datasets/level_1/molecule/w1-nonprotein/20261103-bioassay-packed,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/w1-nonprotein/l1/20261103-night,users/wzc/datasets/level_1/molecule/w1-nonprotein/20261103-night,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/w1-nonprotein/raw-files/parquet,users/wzc/datasets/raw/molecule/w1-nonprotein/parquet,待迁,
+/nas/nas2/users/wzc/datasets/w1-nonprotein/raw-files/zstd,users/wzc/datasets/raw/molecule/w1-nonprotein/zstd,待迁,
+/nas/nas2/users/wzc/datasets/wwpdb-mmcif/l1/20261101,users/wzc/datasets/level_1/protein/wwpdb-mmcif/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/wwpdb-mmcif/l1/20261101-v3,users/wzc/datasets/level_1/protein/wwpdb-mmcif/20261101-v3,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/wwpdb-mmcif/raw-files/parquet,users/wzc/datasets/raw/protein/wwpdb-mmcif/parquet,待迁,
+/nas/nas2/users/wzc/datasets/zinc20-2d/l1/20261101,users/wzc/datasets/level_1/molecule/zinc20-2d/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/zinc20-2d/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/molecule/zinc20-2d/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/zinc20-2d/l1/20261102-schema-v2-scale-slim-v1,users/wzc/datasets/level_1/molecule/zinc20-2d/20261102-schema-v2-scale-slim-v1.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/zinc20-2d/raw-files/parquet,users/wzc/datasets/raw/molecule/zinc20-2d/parquet,待迁,
+/nas/nas2/users/wzc/datasets/zinc20-3d/l1/20261101,users/wzc/datasets/level_1/molecule/zinc20-3d/20261101,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/zinc20-3d/l1/20261101-v3,users/wzc/datasets/level_1/molecule/zinc20-3d/20261101-v3.nas2,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/zinc20-3d/l1/20261103-source-events,users/wzc/datasets/level_1/molecule/zinc20-3d/20261103-source-events,待迁,沿用旧名
+/nas/nas2/users/wzc/datasets/zinc20-3d/raw-files/parquet,users/wzc/datasets/raw/molecule/zinc20-3d/parquet,待迁,
+/nas/nas3/users/wzc/datasets/atlasfold-disordered-pdb-af2/l1/atlasfold-teacher-v1-v3,users/wzc/datasets/level_1/protein/atlasfold-disordered-pdb-af2/atlasfold-teacher-v1-v3,待迁,
+/nas/nas3/users/wzc/datasets/atlasfold-mgnify-short/l1/atlasfold-teacher-v1-v3,users/wzc/datasets/level_1/protein/atlasfold-mgnify-short/atlasfold-teacher-v1-v3,待迁,
+/nas/nas3/users/wzc/datasets/atom3d-lba-hf/l1/20261124-m93,users/wzc/datasets/level_1/molecule/atom3d-lba-hf/20261124-m93,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/crossdocked2020-v1-3/l1/20261101-v3,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3/20261101-v3.nas3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/dzh-carbon-genome-source/l1/20261124-m95-09,users/wzc/datasets/level_1/dna/dzh-carbon-genome-source/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/ensembl116-human/l1/20261124-m95-09,users/wzc/datasets/level_1/dna/ensembl116-human/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/ensembl116-mouse/l1/20261124-m95-09,users/wzc/datasets/level_1/dna/ensembl116-mouse/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/epdnew-human/l1/20261124-m95-09,users/wzc/datasets/level_1/dna/epdnew-human/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/fantom5-2019-12-20/l1/20261124-m95-09,users/wzc/datasets/level_1/dna/fantom5-2019-12-20/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/finemath-4plus/l1/20261124-m95-09,users/wzc/datasets/level_1/text/finemath-4plus/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/gencode/l1/20261124-m95-09,users/wzc/datasets/level_1/dna/gencode/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/gtrnadb/l1/20261124-m95-09,users/wzc/datasets/level_1/rna/gtrnadb/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/jaspar-2026/l1/20261124-m95-09,users/wzc/datasets/level_1/dna/jaspar-2026/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/md17-hf-graphs-datasets/l1/20261124-m93,users/wzc/datasets/level_1/molecule/md17-hf-graphs-datasets/20261124-m93,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/md17-sgdml-original/l1/20261124-m93-native,users/wzc/datasets/level_1/molecule/md17-sgdml-original/20261124-m93-native,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/mirbase/l1/20261124-m95-09,users/wzc/datasets/level_1/rna/mirbase/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/mol-instructions-zjunlp/l1/20261124-m93-native,users/wzc/datasets/level_1/molecule/mol-instructions-zjunlp/20261124-m93-native,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/nas4-supplemental/l1/20261101,users/wzc/datasets/level_1/rna/nas4-supplemental/20261101.nas3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/nas4-supplemental/l1/20261102-schema-v2,users/wzc/datasets/level_1/rna/nas4-supplemental/20261102-schema-v2,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/nas4-supplemental/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/rna/nas4-supplemental/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/nas4-supplemental/l1/v1,users/wzc/datasets/level_1/rna/nas4-supplemental/v1,待迁,
+/nas/nas3/users/wzc/datasets/nas4-supplemental/raw-files/zstd,users/wzc/datasets/raw/rna/nas4-supplemental/zstd,待迁,
+/nas/nas3/users/wzc/datasets/openfold3-mgnify-af2-long/l1/t7-16-v3,users/wzc/datasets/level_1/protein/openfold3-mgnify-af2-long/t7-16-v3,待迁,
+/nas/nas3/users/wzc/datasets/pdbbind/l1/20261102-index,users/wzc/datasets/level_1/interaction/pdbbind/20261102-index,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/pdbbind/l1/20261102-mol2,users/wzc/datasets/level_1/interaction/pdbbind/20261102-mol2,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/pdbbind/l1/20261102-mol2-packed,users/wzc/datasets/level_1/interaction/pdbbind/20261102-mol2-packed,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/pdbbind/l1/20261102-mol2-packed-v3,users/wzc/datasets/level_1/interaction/pdbbind/20261102-mol2-packed-v3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/pdbbind/l1/20261102-sdf-literal,users/wzc/datasets/level_1/interaction/pdbbind/20261102-sdf-literal,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/pdbbind/l1/20261102-sdf-literal-v3,users/wzc/datasets/level_1/interaction/pdbbind/20261102-sdf-literal-v3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/pes2o-v3/l1/20261102-recovered,users/wzc/datasets/level_1/text/pes2o-v3/20261102-recovered,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/pes2o-v3/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/text/pes2o-v3/20261102-schema-v2-scale.nas3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/protbench-pdb-chains/l1/t11-79-r1-v3,users/wzc/datasets/level_1/protein/protbench-pdb-chains/t11-79-r1-v3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/protbench-synthetic-chains/l1/t11-81-v3,users/wzc/datasets/level_1/protein/protbench-synthetic-chains/t11-81-v3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/protbench-t7-pool/l1/20261103T072115Z_lsz_t7-pool-v2_5e0d-v3,users/wzc/datasets/level_1/protein/protbench-t7-pool/20261103t072115z-lsz-t7-pool-v2-5e0d-v3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/proteinlmbench-hf/l1/20261124-m93-native,users/wzc/datasets/level_1/protein/proteinlmbench-hf/20261124-m93-native,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/pubchem-3d/l1/20261101-v3,users/wzc/datasets/level_1/molecule/pubchem-3d/20261101-v3.nas3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/pubchem-3d/l1/v1,users/wzc/datasets/level_1/molecule/pubchem-3d/v1,待迁,
+/nas/nas3/users/wzc/datasets/pubchem-3d/l1/v1-v3,users/wzc/datasets/level_1/molecule/pubchem-3d/v1-v3,待迁,
+/nas/nas3/users/wzc/datasets/pubchem-3d/raw-files/zstd,users/wzc/datasets/raw/molecule/pubchem-3d/zstd,待迁,
+/nas/nas3/users/wzc/datasets/pubchem-monthly-sdf/l1/20261101-v3,users/wzc/datasets/level_1/molecule/pubchem-monthly-sdf/20261101-v3.nas3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/qm9-hf-yairschiff/l1/20261124-m93,users/wzc/datasets/level_1/molecule/qm9-hf-yairschiff/20261124-m93,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/rfam-15-1/l1/20261124-m95-09,users/wzc/datasets/level_1/rna/rfam-15-1/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/rnacentral-27-0/l1/20261124-m95-09,users/wzc/datasets/level_1/rna/rnacentral-27-0/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/screen-v4-grch38/l1/20261124-m95-09,users/wzc/datasets/level_1/dna/screen-v4-grch38/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/silva-138-1/l1/20261124-m95-09,users/wzc/datasets/level_1/rna/silva-138-1/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/stitch/l1/20261103-links-sharded,users/wzc/datasets/level_1/molecule/stitch/20261103-links-sharded,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/stitch/l1/20261103-links-sharded-slim-v1,users/wzc/datasets/level_1/molecule/stitch/20261103-links-sharded-slim-v1,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/the-stack-smol-xl/l1/20261124-m95-09,users/wzc/datasets/level_1/text/the-stack-smol-xl/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/wikipedia-en-20231101/l1/20261124-m95-09,users/wzc/datasets/level_1/text/wikipedia-en-20231101/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/wwpdb-mmcif/l1/20261102-targeted,users/wzc/datasets/level_1/protein/wwpdb-mmcif/20261102-targeted,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/wwpdb-mmcif/l1/20261102-targeted-v3,users/wzc/datasets/level_1/protein/wwpdb-mmcif/20261102-targeted-v3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/zinc20-3d/l1/v1,users/wzc/datasets/level_1/molecule/zinc20-3d/v1,待迁,
+/nas/nas3/users/wzc/datasets/zinc20-3d/l1/v1-v3,users/wzc/datasets/level_1/molecule/zinc20-3d/v1-v3,待迁,
+/nas/nas3/users/wzc/datasets/zinc20-3d/raw-files/zstd,users/wzc/datasets/raw/molecule/zinc20-3d/zstd,待迁,
+/nas/nas5/users/wzc/datasets/bern2/l1/20261101,users/wzc/datasets/level_1/text/bern2/20261101,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/bindingdb/l1/20261101,users/wzc/datasets/level_1/interaction/bindingdb/20261101,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/bindingdb/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/interaction/bindingdb/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/bindingdb/l1/20261102-schema-v2-scale-slim-v1,users/wzc/datasets/level_1/interaction/bindingdb/20261102-schema-v2-scale-slim-v1,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/bindingdb/raw-files/zstd,users/wzc/datasets/raw/interaction/bindingdb/zstd,待迁,
+/nas/nas5/users/wzc/datasets/biolip3/l1/20261102-schema-v2,users/wzc/datasets/level_1/interaction/biolip3/20261102-schema-v2,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/biolip3/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/interaction/biolip3/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/crossdocked2020-v1-3/l1/20261101-v3,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3/20261101-v3.nas5,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/crossdocked2020-v1-3/raw-files/parquet,users/wzc/datasets/raw/interaction/crossdocked2020-v1-3/parquet,待迁,
+/nas/nas5/users/wzc/datasets/crossdocked2020-v1-3/raw-files/zstd,users/wzc/datasets/raw/interaction/crossdocked2020-v1-3/zstd,待迁,
+/nas/nas5/users/wzc/datasets/finefineweb/l1/v1,users/wzc/datasets/level_1/text/finefineweb/v1,待迁,
+/nas/nas5/users/wzc/datasets/finefineweb/raw-files/zstd,users/wzc/datasets/raw/text/finefineweb/zstd,待迁,
+/nas/nas5/users/wzc/datasets/fineweb-edu-sample-10bt/l1/20261101,users/wzc/datasets/level_1/text/fineweb-edu-sample-10bt/20261101,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/jglaser-binding-affinity/l1/20261101,users/wzc/datasets/level_1/interaction/jglaser-binding-affinity/20261101.nas5,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/lbdd/l1/20261102-schema-v2,users/wzc/datasets/level_1/molecule/lbdd/20261102-schema-v2,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/moltextnet/l1/v1,users/wzc/datasets/level_1/molecule/moltextnet/v1,待迁,
+/nas/nas5/users/wzc/datasets/moltextnet/raw-files/zstd,users/wzc/datasets/raw/molecule/moltextnet/zstd,待迁,
+/nas/nas5/users/wzc/datasets/open-alphaseq/l1/20261101,users/wzc/datasets/level_1/protein/open-alphaseq/20261101.nas5,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pcqm4mv2/l1/20261101,users/wzc/datasets/level_1/molecule/pcqm4mv2/20261101,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pcqm4mv2/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/molecule/pcqm4mv2/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pcqm4mv2/l1/20261102-schema-v2-scale-v3,users/wzc/datasets/level_1/molecule/pcqm4mv2/20261102-schema-v2-scale-v3,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pcqm4mv2/l1/v1,users/wzc/datasets/level_1/molecule/pcqm4mv2/v1,待迁,
+/nas/nas5/users/wzc/datasets/pcqm4mv2/raw-files/zstd,users/wzc/datasets/raw/molecule/pcqm4mv2/zstd,待迁,
+/nas/nas5/users/wzc/datasets/pdbbind/l1/20261102-schema-v2,users/wzc/datasets/level_1/interaction/pdbbind/20261102-schema-v2,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pdbbind/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/interaction/pdbbind/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pdbbind/l1/20261102-schema-v2-scale-v3,users/wzc/datasets/level_1/interaction/pdbbind/20261102-schema-v2-scale-v3,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pdbbind/l1/20261102-schema-v2-v3,users/wzc/datasets/level_1/interaction/pdbbind/20261102-schema-v2-v3,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pmc-common-pile/l1/20261101,users/wzc/datasets/level_1/text/pmc-common-pile/20261101,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pmc-common-pile/l1/v1,users/wzc/datasets/level_1/text/pmc-common-pile/v1,待迁,
+/nas/nas5/users/wzc/datasets/pmc-common-pile/raw-files/zstd,users/wzc/datasets/raw/text/pmc-common-pile/zstd,待迁,
+/nas/nas5/users/wzc/datasets/ppiref/l1/20261101-v3,users/wzc/datasets/level_1/interaction/ppiref/20261101-v3.nas5,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/protein-epistasis/l1/20261102-schema-v2,users/wzc/datasets/level_1/protein/protein-epistasis/20261102-schema-v2,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/protein-epistasis/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/protein/protein-epistasis/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/proteina-training-index/l1/20261101,users/wzc/datasets/level_1/protein/proteina-training-index/20261101,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/proteina-training-index/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/protein/proteina-training-index/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pubchem-2d-sdf/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/molecule/pubchem-2d-sdf/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pubchem-2d-sdf/l1/v1,users/wzc/datasets/level_1/molecule/pubchem-2d-sdf/v1,待迁,
+/nas/nas5/users/wzc/datasets/pubchem-2d-sdf/l1/v1-v3,users/wzc/datasets/level_1/molecule/pubchem-2d-sdf/v1-v3,待迁,
+/nas/nas5/users/wzc/datasets/pubchem-2d-sdf/raw-files/zstd,users/wzc/datasets/raw/molecule/pubchem-2d-sdf/zstd,待迁,
+/nas/nas5/users/wzc/datasets/pubchem-3d/l1/20261101-v3,users/wzc/datasets/level_1/molecule/pubchem-3d/20261101-v3.nas5,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pubchem-cid/l1/20261101,users/wzc/datasets/level_1/molecule/pubchem-cid/20261101,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pubchem-cid/l1/20261101-slim-v1,users/wzc/datasets/level_1/molecule/pubchem-cid/20261101-slim-v1,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pubchem-cid/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/molecule/pubchem-cid/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pubchem-cid/l1/20261102-schema-v2-scale-slim-v1,users/wzc/datasets/level_1/molecule/pubchem-cid/20261102-schema-v2-scale-slim-v1,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pubchem-cid/raw-files/zstd,users/wzc/datasets/raw/molecule/pubchem-cid/zstd,待迁,
+/nas/nas5/users/wzc/datasets/pubchem-monthly-sdf/l1/20261101-v3,users/wzc/datasets/level_1/molecule/pubchem-monthly-sdf/20261101-v3.nas5,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pubchem-monthly-sdf/l1/v1,users/wzc/datasets/level_1/molecule/pubchem-monthly-sdf/v1,待迁,
+/nas/nas5/users/wzc/datasets/pubchem-monthly-sdf/l1/v1-v3,users/wzc/datasets/level_1/molecule/pubchem-monthly-sdf/v1-v3,待迁,
+/nas/nas5/users/wzc/datasets/pubchem-monthly-sdf/raw-files/zstd,users/wzc/datasets/raw/molecule/pubchem-monthly-sdf/zstd,待迁,
+/nas/nas5/users/wzc/datasets/pubchemqc-jcim2017-b3lyp/l1/20261101,users/wzc/datasets/level_1/molecule/pubchemqc-jcim2017-b3lyp/20261101.nas5,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pubchemqc-jcim2017-b3lyp/raw-files/zstd,users/wzc/datasets/raw/molecule/pubchemqc-jcim2017-b3lyp/zstd,待迁,
+/nas/nas5/users/wzc/datasets/pubmed/l1/20261101,users/wzc/datasets/level_1/text/pubmed/20261101.nas5,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pubmed/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/text/pubmed/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/pubmed/raw-files/zstd,users/wzc/datasets/raw/text/pubmed/zstd,待迁,
+/nas/nas5/users/wzc/datasets/rna-ensembles/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/rna/rna-ensembles/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/source-2057c99a8d47/l1/20261101,users/wzc/datasets/level_1/text/biomatrix-sft/20261101,待迁,L1-name-map真名;沿用旧名
+/nas/nas5/users/wzc/datasets/source-ccf889fe6089/l1/20261101,users/wzc/datasets/level_1/text/megascience/20261101,待迁,L1-name-map真名;沿用旧名
+/nas/nas5/users/wzc/datasets/stitch/l1/20261101,users/wzc/datasets/level_1/molecule/stitch/20261101,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/stitch/l1/20261101-slim-v1,users/wzc/datasets/level_1/molecule/stitch/20261101-slim-v1,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/stitch/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/molecule/stitch/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/stitch/l1/20261102-schema-v2-scale-slim-v1,users/wzc/datasets/level_1/molecule/stitch/20261102-schema-v2-scale-slim-v1,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/stitch/raw-files/zstd,users/wzc/datasets/raw/molecule/stitch/zstd,待迁,
+/nas/nas5/users/wzc/datasets/uniprot-swiss-prot/l1/20261101,users/wzc/datasets/level_1/protein/uniprot-swiss-prot/20261101,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/uniprot-swiss-prot/l1/20261101-v3,users/wzc/datasets/level_1/protein/uniprot-swiss-prot/20261101-v3,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/uniprot-swiss-prot/raw-files/zstd,users/wzc/datasets/raw/protein/uniprot-swiss-prot/zstd,待迁,
+/nas/nas5/users/wzc/datasets/uniprot-trembl/l1/20261101-v3,users/wzc/datasets/level_1/protein/uniprot-trembl/20261101-v3.nas5,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/uniprot-trembl/raw-files/zstd,users/wzc/datasets/raw/protein/uniprot-trembl/zstd,待迁,
+/nas/nas5/users/wzc/datasets/uniref50/l1/20261101,users/wzc/datasets/level_1/protein/uniref50/20261101,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/uniref50/l1/20261101-v3,users/wzc/datasets/level_1/protein/uniref50/20261101-v3,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/uniref50/l1/v1,users/wzc/datasets/level_1/protein/uniref50/v1,待迁,
+/nas/nas5/users/wzc/datasets/uniref50/l1/v1-v3,users/wzc/datasets/level_1/protein/uniref50/v1-v3,待迁,
+/nas/nas5/users/wzc/datasets/uniref50/raw-files/zstd,users/wzc/datasets/raw/protein/uniref50/zstd,待迁,
+/nas/nas5/users/wzc/datasets/uspto-rxn-interleaved/l1/20261101,users/wzc/datasets/level_1/molecule/uspto-rxn-interleaved/20261101.nas5,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/wwpdb-mmcif/l1/20261102-schema-v2-scale,users/wzc/datasets/level_1/protein/wwpdb-mmcif/20261102-schema-v2-scale,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/wwpdb-mmcif/l1/20261102-schema-v2-scale-v3,users/wzc/datasets/level_1/protein/wwpdb-mmcif/20261102-schema-v2-scale-v3,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/zinc20-2d/l1/20261101-slim-v1,users/wzc/datasets/level_1/molecule/zinc20-2d/20261101-slim-v1,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/zinc20-2d/l1/20261102-schema-v2,users/wzc/datasets/level_1/molecule/zinc20-2d/20261102-schema-v2,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/zinc20-2d/l1/20261102-schema-v2-scale-slim-v1,users/wzc/datasets/level_1/molecule/zinc20-2d/20261102-schema-v2-scale-slim-v1.nas5,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/zinc20-2d/l1/20261102-schema-v2-slim-v1,users/wzc/datasets/level_1/molecule/zinc20-2d/20261102-schema-v2-slim-v1,待迁,沿用旧名
+/nas/nas5/users/wzc/datasets/zinc20-2d/raw-files/zstd,users/wzc/datasets/raw/molecule/zinc20-2d/zstd,待迁,
+/nas/nas5/users/wzc/datasets/zinc20-3d/l1/20261101-v3,users/wzc/datasets/level_1/molecule/zinc20-3d/20261101-v3.nas5,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/afdb-uniprot-v4-foldcomp/l1/20261022-v3,users/wzc/datasets/level_1/protein/afdb-uniprot-v4-foldcomp/20261022-v3,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/bern2/l2/20261103-v1,users/wzc/datasets/level_2/text/bern2/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/bern2/l2/20261105-v1.1,users/wzc/datasets/level_2/text/bern2/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/bern2/l2/20261108-resource-coverage,users/wzc/datasets/level_2/text/bern2/20261108-resource-coverage,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/bindingdb/l2/20261103-v1,users/wzc/datasets/level_2/interaction/bindingdb/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/bindingdb/l2/20261105-v1.1,users/wzc/datasets/level_2/interaction/bindingdb/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/biolip3/l2/20261103-v1,users/wzc/datasets/level_2/interaction/biolip3/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/biolip3/l2/20261105-v1.1,users/wzc/datasets/level_2/interaction/biolip3/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/biorxiv-abstracts-api-partial/l2/20261103-v1,users/wzc/datasets/level_2/text/biorxiv-abstracts-api-partial/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/biorxiv-abstracts-api-partial/l2/20261105-v1.1,users/wzc/datasets/level_2/text/biorxiv-abstracts-api-partial/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/biorxiv-europe-pmc/l2/20261103-v1,users/wzc/datasets/level_2/text/biorxiv-europe-pmc/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/biorxiv-europe-pmc/l2/20261105-v1.1,users/wzc/datasets/level_2/text/biorxiv-europe-pmc/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/biorxiv-europepmc-benchmark-probe/l2/20261103-v1,users/wzc/datasets/level_2/text/biorxiv-europepmc-benchmark-probe/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/biorxiv-europepmc-benchmark-probe/l2/20261105-v1.1,users/wzc/datasets/level_2/text/biorxiv-europepmc-benchmark-probe/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/chebi20/l1/20261112-t14,users/wzc/datasets/level_1/molecule/chebi20/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/chebi_ontology_257/l1/20261113-t14-10,users/wzc/datasets/level_1/molecule/chebi-ontology-257/20261113-t14-10,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/crossdocked2020-v1-3/l2/20261103-v1,users/wzc/datasets/level_2/interaction/crossdocked2020-v1-3/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/crossdocked2020-v1-3/l2/20261105-v1.1,users/wzc/datasets/level_2/interaction/crossdocked2020-v1-3/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/crossdocked2020-v1-3--ppiref/l2/20261103-v1,users/wzc/datasets/level_2/interaction/crossdocked2020-v1-3-ppiref/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/crossdocked2020-v1-3--ppiref/l2/20261105-v1.1,users/wzc/datasets/level_2/interaction/crossdocked2020-v1-3-ppiref/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/deepsol_original/l1/20261113-t14-10,users/wzc/datasets/level_1/protein/deepsol-original/20261113-t14-10,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/ensembl_grch38_release97_sharded/l1/20261113-t14-10,users/wzc/datasets/level_1/dna/ensembl-grch38-release97-sharded/20261113-t14-10,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/finefineweb/l2/20261103-v1,users/wzc/datasets/level_2/text/finefineweb/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/finefineweb/l2/20261105-v1.1,users/wzc/datasets/level_2/text/finefineweb/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/fineweb-edu-sample-10bt/l2/20261103-v1,users/wzc/datasets/level_2/text/fineweb-edu-sample-10bt/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/fineweb-edu-sample-10bt/l2/20261105-v1.1,users/wzc/datasets/level_2/text/fineweb-edu-sample-10bt/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/genomicbenchmarks_human_nontata_promoters_v0/l1/20261112-t14,users/wzc/datasets/level_1/dna/genomicbenchmarks-human-nontata-promoters-v0/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/jglaser-binding-affinity/l2/20261103-v1,users/wzc/datasets/level_2/interaction/jglaser-binding-affinity/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/jglaser-binding-affinity/l2/20261105-v1.1,users/wzc/datasets/level_2/interaction/jglaser-binding-affinity/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/lbdd/l2/20261103-v1,users/wzc/datasets/level_2/molecule/lbdd/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/lbdd/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/lbdd/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_dielectric/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-dielectric/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_expt_gap/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-expt-gap/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_expt_is_metal/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-expt-is-metal/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_glass/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-glass/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_jdft2d/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-jdft2d/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_log_gvrh/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-log-gvrh/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_log_kvrh/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-log-kvrh/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_mp_e_form/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-mp-e-form/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_mp_gap/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-mp-gap/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_mp_is_metal/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-mp-is-metal/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_perovskites/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-perovskites/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_phonons/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-phonons/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/matbench_steels/l1/20261112-t14,users/wzc/datasets/level_1/material/matbench-steels/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/moltextnet/l2/20261103-v1,users/wzc/datasets/level_2/molecule/moltextnet/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/moltextnet/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/moltextnet/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/nas4-supplemental/l1/20261103-night,users/wzc/datasets/level_1/rna/nas4-supplemental/20261103-night,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/nas4-supplemental/l1/20261103-night-v3,users/wzc/datasets/level_1/rna/nas4-supplemental/20261103-night-v3,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/nas4-supplemental/l2/20261103-v1,users/wzc/datasets/level_2/rna/nas4-supplemental/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/nas4-supplemental/l2/20261105-v1.1,users/wzc/datasets/level_2/rna/nas4-supplemental/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/nt_revised_splice/l1/20261113-t14-10,users/wzc/datasets/level_1/dna/nt-revised-splice/20261113-t14-10,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/open-alphaseq/l2/20261103-v1,users/wzc/datasets/level_2/protein/open-alphaseq/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/open-alphaseq/l2/20261105-v1.1,users/wzc/datasets/level_2/protein/open-alphaseq/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pcqm4mv2/l2/20261103-v1,users/wzc/datasets/level_2/molecule/pcqm4mv2/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pcqm4mv2/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/pcqm4mv2/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pdbbind/l2/20261103-v1,users/wzc/datasets/level_2/interaction/pdbbind/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pdbbind/l2/20261105-v1.1,users/wzc/datasets/level_2/interaction/pdbbind/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pes2o-v3/l2/20261103-v1,users/wzc/datasets/level_2/text/pes2o-v3/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pes2o-v3/l2/20261105-v1.1,users/wzc/datasets/level_2/text/pes2o-v3/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pmc-common-pile/l2/20261103-v1,users/wzc/datasets/level_2/text/pmc-common-pile/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pmc-common-pile/l2/20261105-v1.1,users/wzc/datasets/level_2/text/pmc-common-pile/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pmc-oa-xml-txt-partial/l2/20261103-v1,users/wzc/datasets/level_2/text/pmc-oa-xml-txt-partial/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pmc-oa-xml-txt-partial/l2/20261105-v1.1,users/wzc/datasets/level_2/text/pmc-oa-xml-txt-partial/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/ppiref/l2/20261103-v1,users/wzc/datasets/level_2/interaction/ppiref/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/ppiref/l2/20261105-v1.1,users/wzc/datasets/level_2/interaction/ppiref/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/protein-epistasis/l2/20261103-v1,users/wzc/datasets/level_2/protein/protein-epistasis/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/protein-epistasis/l2/20261105-v1.1,users/wzc/datasets/level_2/protein/protein-epistasis/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/proteina-training-index/l2/20261103-v1,users/wzc/datasets/level_2/protein/proteina-training-index/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/proteina-training-index/l2/20261105-v1.1,users/wzc/datasets/level_2/protein/proteina-training-index/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchem-2d-sdf/l2/20261103-v1,users/wzc/datasets/level_2/molecule/pubchem-2d-sdf/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchem-2d-sdf/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/pubchem-2d-sdf/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchem-3d/l2/20261103-v1,users/wzc/datasets/level_2/molecule/pubchem-3d/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchem-3d/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/pubchem-3d/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchem-cid/l2/20261103-v1,users/wzc/datasets/level_2/molecule/pubchem-cid/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchem-cid/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/pubchem-cid/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchem-description-text/l2/20261103-v1,users/wzc/datasets/level_2/molecule/pubchem-description-text/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchem-description-text/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/pubchem-description-text/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchem-monthly-sdf/l2/20261103-v1,users/wzc/datasets/level_2/molecule/pubchem-monthly-sdf/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchem-monthly-sdf/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/pubchem-monthly-sdf/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchemqc-jcim2017-b3lyp/l1/20261103-pg12-logical,users/wzc/datasets/level_1/molecule/pubchemqc-jcim2017-b3lyp/20261103-pg12-logical,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchemqc-jcim2017-b3lyp/l2/20261103-v1,users/wzc/datasets/level_2/molecule/pubchemqc-jcim2017-b3lyp/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubchemqc-jcim2017-b3lyp/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/pubchemqc-jcim2017-b3lyp/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubmed/l2/20261103-v1,users/wzc/datasets/level_2/text/pubmed/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubmed/l2/20261105-v1.1,users/wzc/datasets/level_2/text/pubmed/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubmedqa_pqaa/l1/20261113-t14-10,users/wzc/datasets/level_1/text/pubmedqa-pqaa/20261113-t14-10,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/pubmedqa_pqal/l1/20261112-t14,users/wzc/datasets/level_1/text/pubmedqa-pqal/20261112-t14,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/rhea_reactions_20261113/l1/20261113-t14-10,users/wzc/datasets/level_1/molecule/rhea-reactions-20261113/20261113-t14-10,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/rna-ensembles/l2/20261103-v1,users/wzc/datasets/level_2/rna/rna-ensembles/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/rna-ensembles/l2/20261105-v1.1,users/wzc/datasets/level_2/rna/rna-ensembles/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/sifts_chain_uniprot_20261108/l1/20261113-t14-10,users/wzc/datasets/level_1/protein/sifts-chain-uniprot-20261108/20261113-t14-10,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/source-0975d15c28a0/l2/20261103-v1,users/wzc/datasets/level_2/protein/pfam/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-0975d15c28a0/l2/20261105-v1.1,users/wzc/datasets/level_2/protein/pfam/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-10e11a844d41/l2/20261103-v1,users/wzc/datasets/level_2/interaction/biogrid-mitab/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-10e11a844d41/l2/20261105-v1.1,users/wzc/datasets/level_2/interaction/biogrid-mitab/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-1b5a15586ce7/l2/20261103-v1,users/wzc/datasets/level_2/protein/interpro/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-1b5a15586ce7/l2/20261105-v1.1,users/wzc/datasets/level_2/protein/interpro/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-1fd0ec1af2eb/l2/20261103-v1,users/wzc/datasets/level_2/interaction/intact/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-1fd0ec1af2eb/l2/20261105-v1.1,users/wzc/datasets/level_2/interaction/intact/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-2057c99a8d47/l2/20261103-v1,users/wzc/datasets/level_2/text/biomatrix-sft/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-2057c99a8d47/l2/20261105-v1.1,users/wzc/datasets/level_2/text/biomatrix-sft/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-3361f6950cf1/l2/20261103-v1,users/wzc/datasets/level_2/interaction/plinder/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-3361f6950cf1/l2/20261105-v1.1,users/wzc/datasets/level_2/interaction/plinder/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-42887feb0c12/l2/20261103-v1,users/wzc/datasets/level_2/mixed/biorxiv-moleculenet/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-42887feb0c12/l2/20261105-v1.1,users/wzc/datasets/level_2/mixed/biorxiv-moleculenet/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-541cbb704438/l2/20261103-v1,users/wzc/datasets/level_2/protein/proteingym/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-541cbb704438/l2/20261105-v1.1,users/wzc/datasets/level_2/protein/proteingym/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-545bc49813eb/l2/20261103-v1,users/wzc/datasets/level_2/protein/go-goa/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-545bc49813eb/l2/20261105-v1.1,users/wzc/datasets/level_2/protein/go-goa/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-88504af8f2ce/l1/20261113-tail,users/wzc/datasets/level_1/mixed/biomatrix-megascience/20261113-tail,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-88504af8f2ce/l2/20261103-v1,users/wzc/datasets/level_2/mixed/biomatrix-megascience/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-88504af8f2ce/l2/20261105-v1.1,users/wzc/datasets/level_2/mixed/biomatrix-megascience/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-995e05b92c35/l2/20261103-v1,users/wzc/datasets/level_2/molecule/spice/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-995e05b92c35/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/spice/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-ccf889fe6089/l2/20261103-v1,users/wzc/datasets/level_2/text/megascience/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-ccf889fe6089/l2/20261105-v1.1,users/wzc/datasets/level_2/text/megascience/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-d5915ab673d7/l2/20261103-v1,users/wzc/datasets/level_2/interaction/reactome/20261103-v1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/source-d5915ab673d7/l2/20261105-v1.1,users/wzc/datasets/level_2/interaction/reactome/20261105-v1-1,待迁,L1-name-map真名;沿用旧名
+/nas/nas6/users/wzc/datasets/stitch/l2/20261103-v1,users/wzc/datasets/level_2/molecule/stitch/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/stitch/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/stitch/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/uniprot-swiss-prot/l2/20261103-v1,users/wzc/datasets/level_2/protein/uniprot-swiss-prot/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/uniprot-swiss-prot/l2/20261105-v1.1,users/wzc/datasets/level_2/protein/uniprot-swiss-prot/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/uniprot-trembl/l2/20261103-v1,users/wzc/datasets/level_2/protein/uniprot-trembl/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/uniprot-trembl/l2/20261105-v1.1,users/wzc/datasets/level_2/protein/uniprot-trembl/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/uniprot_idmapping_20261113/l1/20261113-t14-10,users/wzc/datasets/level_1/protein/uniprot-idmapping-20261113/20261113-t14-10,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/uniprot_idmapping_20261113_pilot/l1/20261113-t14-10,users/wzc/datasets/level_1/protein/uniprot-idmapping-20261113-pilot/20261113-t14-10,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/uniref50/l2/20261103-v1,users/wzc/datasets/level_2/protein/uniref50/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/uniref50/l2/20261105-v1.1,users/wzc/datasets/level_2/protein/uniref50/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/uspto-rxn-interleaved/l2/20261103-v1,users/wzc/datasets/level_2/molecule/uspto-rxn-interleaved/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/uspto-rxn-interleaved/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/uspto-rxn-interleaved/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/w1-nonprotein/l2/20261103-v1,users/wzc/datasets/level_2/molecule/w1-nonprotein/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/w1-nonprotein/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/w1-nonprotein/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/wwpdb-mmcif/l2/20261103-v1,users/wzc/datasets/level_2/protein/wwpdb-mmcif/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/wwpdb-mmcif/l2/20261105-v1.1,users/wzc/datasets/level_2/protein/wwpdb-mmcif/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/zinc20-2d/l2/20261103-v1,users/wzc/datasets/level_2/molecule/zinc20-2d/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/zinc20-2d/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/zinc20-2d/20261105-v1-1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/zinc20-3d/l2/20261103-v1,users/wzc/datasets/level_2/molecule/zinc20-3d/20261103-v1,待迁,沿用旧名
+/nas/nas6/users/wzc/datasets/zinc20-3d/l2/20261105-v1.1,users/wzc/datasets/level_2/molecule/zinc20-3d/20261105-v1-1,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/1121-scinetics-pdbbind-refined-first100-paired-followon-v3,users/wzc/datasets/level_3/interaction/pdbbind-paired-complex/1121-scinetics-pdbbind-refined-first100-paired-followon-v3,待迁,名称+manifest推断
+/nas/nas3/users/wzc/datasets/1121-scinetics-pdbbind-selected-18934-paired-raw-v1,users/wzc/datasets/level_3/interaction/pdbbind-paired-complex/1121-scinetics-pdbbind-selected-18934-paired-raw-v1,待迁,名称+manifest推断
+/nas/nas3/users/wzc/datasets/1121-scinetics-t55-r5-shard04-full-metadata-v2,users/wzc/datasets/level_3/protein/annotation-metadata/1121-scinetics-t55-r5-shard04-full-metadata-v2,待迁,名称+manifest推断;沿用旧名
+/nas/nas3/users/wzc/datasets/1121-sft-composition-v1,users/wzc/datasets/level_4/unknown-contract/mixed/_task-pending/1121-sft-composition-v1,待迁,待定
+/nas/nas3/users/wzc/datasets/biomatrix-l3-candidate-supplement-v3,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-candidate-supplement-v3,待迁,共用内容库整族
+/nas/nas3/users/wzc/datasets/biomatrix-l3-candidate-v1,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-candidate-v1,待迁,共用内容库整族
+/nas/nas3/users/wzc/datasets/biomatrix-l3-full-staging-20261119,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-full-staging-20261119,待迁,共用内容库整族;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-l3-length-index-v1,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-length-index-v1,待迁,共用内容库整族
+/nas/nas3/users/wzc/datasets/biomatrix-l3-length-index-v2,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-length-index-v2,待迁,共用内容库整族
+/nas/nas3/users/wzc/datasets/biomatrix-l3-length-index-v3,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-length-index-v3,待迁,共用内容库整族
+/nas/nas3/users/wzc/datasets/biomatrix-l3-length-index-v4,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-length-index-v4,待迁,共用内容库整族
+/nas/nas3/users/wzc/datasets/biomatrix-l3-pilot-20261119,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-pilot-20261119,待迁,共用内容库整族;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-l3-pilot-r2-20261119,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-pilot-r2-20261119,待迁,共用内容库整族;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-l3-pilot-r3-20261119,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-pilot-r3-20261119,待迁,共用内容库整族;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-l3-pilot-r4-20261119,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-pilot-r4-20261119,待迁,共用内容库整族;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-l3-pilot-r5-20261119,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-pilot-r5-20261119,待迁,共用内容库整族;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-l3-task-candidate-v2,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-task-candidate-v2,待迁,共用内容库整族
+/nas/nas3/users/wzc/datasets/biomatrix-l3-task-candidate-v3,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-task-candidate-v3,待迁,共用内容库整族
+/nas/nas3/users/wzc/datasets/biomatrix-l3-task-supplement-v3,users/wzc/datasets/level_3/mixed/biomatrix/biomatrix-l3-task-supplement-v3,待迁,共用内容库整族
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows000100-001100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows000100-001100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows001100-002100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows001100-002100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows002100-003100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows002100-003100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows003100-004100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows003100-004100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows004100-005100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows004100-005100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows005100-006100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows005100-006100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows006100-007100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows006100-007100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows007100-008100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows007100-008100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows008100-009100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows008100-009100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows009100-010100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows009100-010100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows010100-011100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows010100-011100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows011100-012100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows011100-012100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows012100-013100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows012100-013100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows013100-014100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows013100-014100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows014100-015100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows014100-015100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows015100-016100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows015100-016100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows016100-017100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows016100-017100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows017100-018100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows017100-018100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows018100-019100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows018100-019100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows019100-020100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows019100-020100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows020100-021100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows020100-021100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows021100-022100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows021100-022100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows022100-023100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows022100-023100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows023100-024100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows023100-024100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows024100-025100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows024100-025100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows025100-026100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows025100-026100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows026100-027100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows026100-027100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows027100-028100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows027100-028100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows028100-029100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows028100-029100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows029100-030100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows029100-030100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows030100-031100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows030100-031100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows031100-032100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows031100-032100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows032100-033100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows032100-033100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows033100-034100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows033100-034100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows034100-035100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows034100-035100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows035100-036100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows035100-036100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows036100-037100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows036100-037100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows037100-038100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows037100-038100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows038100-039100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows038100-039100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows039100-040100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows039100-040100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows040100-041100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows040100-041100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows041100-042100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows041100-042100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows042100-043100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows042100-043100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows043100-044100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows043100-044100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows044100-045100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows044100-045100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows045100-046100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows045100-046100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows046100-047100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows046100-047100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows047100-048100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows047100-048100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-A-rows048100-048704-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-A-rows048100-048704-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-B-first100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-B-first100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-B-rows000100-001100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-B-rows000100-001100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-B-rows001100-002100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-B-rows001100-002100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-B-rows002100-003100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-B-rows002100-003100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-B-rows003100-004100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-B-rows003100-004100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-B-rows004100-005100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-B-rows004100-005100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-B-rows005100-006100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-B-rows005100-006100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-B-rows006100-007100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-B-rows006100-007100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-B-rows007100-008100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-B-rows007100-008100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-B-rows008100-009100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-B-rows008100-009100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-B-rows009100-010100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-B-rows009100-010100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-E-first100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-E-first100-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-3d-rg-first100-v1,users/wzc/datasets/level_3/protein/ca-radius-gyration/biomatrix-sft-scinetics-3d-rg-first100-v1,待迁,manifest task_id
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-pdbbind3d-affinity-first100-v1,users/wzc/datasets/level_3/interaction/pdbbind-3d-affinity/biomatrix-sft-scinetics-pdbbind3d-affinity-first100-v1,待迁,名称+manifest推断
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-pdbbind3d-other-pl-first100-v1,users/wzc/datasets/level_3/interaction/pdbbind-3d-affinity/biomatrix-sft-scinetics-pdbbind3d-other-pl-first100-v1,待迁,名称+manifest推断
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-pdbbind3d-other-pl-ic50-native-v1,users/wzc/datasets/level_3/interaction/pdbbind-3d-ic50/biomatrix-sft-scinetics-pdbbind3d-other-pl-ic50-native-v1,待迁,名称+manifest推断
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-pdbbind3d-other-pl-remaining-v1,users/wzc/datasets/level_3/interaction/pdbbind-3d-affinity/biomatrix-sft-scinetics-pdbbind3d-other-pl-remaining-v1,待迁,名称+manifest推断
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-pdbbind3d-refined-remaining-v1,users/wzc/datasets/level_3/interaction/pdbbind-3d-affinity/biomatrix-sft-scinetics-pdbbind3d-refined-remaining-v1,待迁,名称+manifest推断
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-protein3d-native-aa-ab-first10000-v1,users/wzc/datasets/level_3/protein/native-aa-sequence/biomatrix-sft-scinetics-protein3d-native-aa-ab-first10000-v1,待迁,manifest task_id
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-protein3d-native-aa-ab-rows005000-007000-v1,users/wzc/datasets/level_3/protein/native-aa-sequence/biomatrix-sft-scinetics-protein3d-native-aa-ab-rows005000-007000-v1,待迁,manifest task_id
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-swissprot-3d-go-first100-v1,users/wzc/datasets/level_3/protein/swissprot-3d-go/biomatrix-sft-scinetics-swissprot-3d-go-first100-v1,待迁,名称+manifest推断
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-swissprot-3d-go-remaining-v1,users/wzc/datasets/level_3/protein/swissprot-3d-go/biomatrix-sft-scinetics-swissprot-3d-go-remaining-v1,待迁,名称+manifest推断
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-first10000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-first10000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-prefix390928-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-prefix390928-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows010000-020000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows010000-020000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows020000-030000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows020000-030000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows030000-040000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows030000-040000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows040000-050000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows040000-050000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows050000-060000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows050000-060000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows060000-070000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows060000-070000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows070000-080000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows070000-080000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows080000-090000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows080000-090000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows090000-100000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows090000-100000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows100000-110000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows100000-110000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows110000-120000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows110000-120000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows120000-130000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows120000-130000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows130000-140000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows130000-140000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows140000-150000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows140000-150000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows150000-160000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows150000-160000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows160000-170000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows160000-170000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows170000-180000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows170000-180000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows180000-190000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows180000-190000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows190000-200000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows190000-200000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows200000-210000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows200000-210000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows210000-220000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows210000-220000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows220000-230000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows220000-230000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows230000-240000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows230000-240000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows240000-250000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows240000-250000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows250000-260000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows250000-260000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows260000-270000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows260000-270000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows270000-280000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows270000-280000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows280000-290000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows280000-290000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows290000-300000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows290000-300000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows300000-310000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows300000-310000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows310000-320000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows310000-320000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows320000-330000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows320000-330000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows330000-340000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows330000-340000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows340000-350000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows340000-350000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows350000-360000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows350000-360000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows360000-370000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows360000-370000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows370000-380000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows370000-380000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows380000-390000-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows380000-390000-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/biomatrix-sft-scinetics-t46-mmff94-rows390000-390928-v1,users/wzc/datasets/level_3/molecule/mmff94-native-energy/biomatrix-sft-scinetics-t46-mmff94-rows390000-390928-v1,待迁,manifest task_id;沿用旧名
+/nas/nas3/users/wzc/datasets/l3-prototype-v1,users/wzc/datasets/level_3/mixed/prototype/l3-prototype-v1,待迁,名称+manifest推断;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-gue-emp-h3-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/dna/gue-classification/l4-1119-sft-gue-emp-h3-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-beacon-crion-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/rna/_task-pending/l4-1119-sft-r15-beacon-crion-short-v260376-20261120-r1,待迁,待定;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-beacon-occurrence-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/rna/_task-pending/l4-1119-sft-r15-beacon-occurrence-short-v260376-20261120-r1,待迁,待定;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-beacon-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/rna/_task-pending/l4-1119-sft-r15-beacon-short-v260376-20261120-r1,待迁,待定;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-biomatrix-bindingdb-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/biomatrix/l4-1119-sft-r15-biomatrix-bindingdb-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-biomatrix-interaction1d-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/biomatrix/l4-1119-sft-r15-biomatrix-interaction1d-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-biomatrix-interaction1d-short-v260376-20261120-r2,users/wzc/datasets/level_4/vocab-260376/interaction/biomatrix/l4-1119-sft-r15-biomatrix-interaction1d-short-v260376-20261120-r2,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-gue-h3k14ac-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/dna/gue-classification/l4-1119-sft-r15-gue-h3k14ac-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-gue-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/dna/gue-classification/l4-1119-sft-r15-gue-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-megascience-economics-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/text/megascience-native-qa/l4-1119-sft-r15-megascience-economics-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-megascience-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/text/megascience-native-qa/l4-1119-sft-r15-megascience-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-pdbbind3d-affinity-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/pdbbind-3d-affinity/l4-1119-sft-r15-scinetics-pdbbind3d-affinity-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-swissprot-3d-go-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/swissprot-3d-go/l4-1119-sft-r15-scinetics-swissprot-3d-go-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows000100-001100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows000100-001100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows001100-002100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows001100-002100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows002100-003100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows002100-003100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows003100-004100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows003100-004100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows004100-005100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows004100-005100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows005100-006100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows005100-006100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows006100-007100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows006100-007100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows007100-008100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows007100-008100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows008100-009100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows008100-009100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows009100-010100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows009100-010100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows010100-011100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows010100-011100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows011100-012100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows011100-012100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows012100-013100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows012100-013100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows013100-014100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows013100-014100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows014100-015100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows014100-015100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows015100-016100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows015100-016100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows016100-017100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows016100-017100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows017100-018100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows017100-018100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows018100-019100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows018100-019100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows019100-020100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows019100-020100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows020100-021100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows020100-021100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows021100-022100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows021100-022100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows022100-023100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows022100-023100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows023100-024100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows023100-024100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows024100-025100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows024100-025100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows025100-026100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows025100-026100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows026100-027100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows026100-027100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows027100-028100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows027100-028100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows028100-029100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows028100-029100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows029100-030100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows029100-030100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows030100-031100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows030100-031100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows031100-032100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows031100-032100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows032100-033100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows032100-033100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows033100-034100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows033100-034100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows034100-035100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows034100-035100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows035100-036100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows035100-036100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows036100-037100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows036100-037100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows037100-038100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows037100-038100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows038100-039100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows038100-039100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows039100-040100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows039100-040100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows040100-041100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows040100-041100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows041100-042100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows041100-042100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows042100-043100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows042100-043100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows043100-044100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows043100-044100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows044100-045100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows044100-045100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows045100-046100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows045100-046100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows046100-047100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows046100-047100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows047100-048100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows047100-048100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows048100-048704-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-rows048100-048704-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-shard000000-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-shard000000-short-v260376-20261120-r1,待迁,实为L4短序列发布;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-A-ca-rg-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-A-ca-rg-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-prefix10100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-prefix10100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows000100-001100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows000100-001100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows001100-002100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows001100-002100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows002100-003100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows002100-003100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows003100-004100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows003100-004100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows004100-005100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows004100-005100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows005100-006100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows005100-006100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows006100-007100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows006100-007100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows007100-008100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows007100-008100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows008100-009100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows008100-009100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows009100-010100-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-rows009100-010100-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-B-ca-rg-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-B-ca-rg-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1119-sft-r15-scinetics-t69-E-ca-rg-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/ca-radius-gyration/l4-1119-sft-r15-scinetics-t69-E-ca-rg-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-pdbbind-kdki-task-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/_task-pending/l4-1121-sft-scinetics-pdbbind-kdki-task-short-v260376-20261120-r1,待迁,待定;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-pdbbind3d-ic50-native-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/pdbbind-3d-ic50/l4-1121-sft-scinetics-pdbbind3d-ic50-native-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-pdbbind3d-other-pl-first100-pkd-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/pdbbind-3d-affinity/l4-1121-sft-scinetics-pdbbind3d-other-pl-first100-pkd-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-pdbbind3d-other-pl-first100-pki-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/pdbbind-3d-affinity/l4-1121-sft-scinetics-pdbbind3d-other-pl-first100-pki-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-pdbbind3d-other-pl-remaining-pkd-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/pdbbind-3d-affinity/l4-1121-sft-scinetics-pdbbind3d-other-pl-remaining-pkd-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-pdbbind3d-other-pl-remaining-pki-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/pdbbind-3d-affinity/l4-1121-sft-scinetics-pdbbind3d-other-pl-remaining-pki-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-pdbbind3d-refined-first100-pkd-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/pdbbind-3d-affinity/l4-1121-sft-scinetics-pdbbind3d-refined-first100-pkd-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-pdbbind3d-refined-first100-pki-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/pdbbind-3d-affinity/l4-1121-sft-scinetics-pdbbind3d-refined-first100-pki-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-pdbbind3d-refined-remaining-pkd-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/pdbbind-3d-affinity/l4-1121-sft-scinetics-pdbbind3d-refined-remaining-pkd-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-pdbbind3d-refined-remaining-pki-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/interaction/pdbbind-3d-affinity/l4-1121-sft-scinetics-pdbbind3d-refined-remaining-pki-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-swissprot-go-remaining-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/protein/swissprot-3d-go/l4-1121-sft-scinetics-swissprot-go-remaining-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-t46-mmff94-atomcarrier-prefix390928-v260376-20261120-v2,users/wzc/datasets/level_4/vocab-260376/molecule/mmff94-native-energy/l4-1121-sft-scinetics-t46-mmff94-atomcarrier-prefix390928-v260376-20261120-v2,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-t46-mmff94-prefix390928-short-v260376-20261120-r1,users/wzc/datasets/level_4/vocab-260376/molecule/mmff94-native-energy/l4-1121-sft-scinetics-t46-mmff94-prefix390928-short-v260376-20261120-r1,待迁,名称规则;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-ntp-t3-04-r1,users/wzc/datasets/level_4/unknown-contract/mixed/_task-pending/l4-ntp-t3-04-r1,待迁,待定;沿用旧名
+/nas/nas3/users/wzc/datasets/m90-1204-sft-20261123,users/wzc/datasets/level_3/mixed/molecule-protein-sft/m90-1204-sft-20261123,待迁,名称+manifest推断;沿用旧名
+/nas/nas3/users/wzc/datasets/science-ntp-v1,users/wzc/datasets/level_3/text/science-ntp/science-ntp-v1,待迁,名称+manifest推断
+/nas/nas3/users/wzc/datasets/three-pools-v1,users/wzc/datasets/level_3/mixed/three-pools/three-pools-v1,待迁,名称+manifest推断
+/nas/nas3/users/wzc/datasets/training-items-v1,users/wzc/datasets/level_3/mixed/training-items/training-items-v1,待迁,名称+manifest推断
+/nas/nas6/users/wzc/datasets/dna-exact-t51-1118-20261117-pilot-cpt-l4,users/wzc/datasets/level_4/unknown-contract/dna/_task-pending/dna-exact-t51-1118-20261117-pilot-cpt-l4,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l3-existing-sft-t39-20261116-r1,users/wzc/datasets/level_3/mixed/existing-1d-sft/l3-existing-sft-t39-20261116-r1,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/l3-t44-molecule-native-sft-20261117-r2,users/wzc/datasets/level_3/molecule/native-sft/l3-t44-molecule-native-sft-20261117-r2,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/l3-t44-molecule-rule-sft-20261116-r1,users/wzc/datasets/level_3/molecule/rule-sft/l3-t44-molecule-rule-sft-20261116-r1,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/l3-t45-rna-cri-off-rule-sft-20261116-r1,users/wzc/datasets/level_3/rna/cri-off-rule-sft/l3-t45-rna-cri-off-rule-sft-20261116-r1,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/l3-t45-rna-official-rule-sft-20261116-r2,users/wzc/datasets/level_3/rna/official-rule-sft/l3-t45-rna-official-rule-sft-20261116-r2,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/l3-t45-rna-rule-sft-20261116-r1,users/wzc/datasets/level_3/rna/rule-sft/l3-t45-rna-rule-sft-20261116-r1,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/l3-t45-rna-rule-sft-20261116-r1-expansion,users/wzc/datasets/level_3/rna/rule-sft/l3-t45-rna-rule-sft-20261116-r1-expansion,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-1118-t65-compact-vocab-20261119-r1,users/wzc/datasets/level_4/compact-vocab/mixed/_task-pending/l4-1118-t65-compact-vocab-20261119-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-1119-sft-v260376-20261119-r1,users/wzc/datasets/level_4/vocab-260376/mixed/_task-pending/l4-1119-sft-v260376-20261119-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-1120-cpt-biomatrix-v260376-20261119-r1,users/wzc/datasets/level_4/vocab-260376/mixed/biomatrix/l4-1120-cpt-biomatrix-v260376-20261119-r1,待迁,名称规则;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-1120-cpt-biomatrix-v260376-20261119-r2,users/wzc/datasets/level_4/vocab-260376/mixed/biomatrix/l4-1120-cpt-biomatrix-v260376-20261119-r2,待迁,名称规则;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-1120-cpt-protein-3d-sidecar-v260376-20261119,users/wzc/datasets/level_4/vocab-260376/protein/_task-pending/l4-1120-cpt-protein-3d-sidecar-v260376-20261119,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-1121-sft-t44-v260376-20261121-v1,users/wzc/datasets/level_4/vocab-260376/mixed/_task-pending/l4-1121-sft-t44-v260376-20261121-v1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-dna-9b-20261116-r1,users/wzc/datasets/level_4/unknown-contract/dna/_task-pending/l4-dna-9b-20261116-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-dna-sft-t45-03-20261116-r1,users/wzc/datasets/level_4/unknown-contract/dna/_task-pending/l4-dna-sft-t45-03-20261116-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-existing-sft-t39-20261116-r1,users/wzc/datasets/level_4/unknown-contract/mixed/existing-1d-sft/l4-existing-sft-t39-20261116-r1,待迁,名称规则;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-molecule-adt-9b-training-delivery-r1,users/wzc/datasets/level_4/unknown-contract/molecule/_task-pending/l4-molecule-adt-9b-training-delivery-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-molecule-adt-9b-training-delivery-r1-b02,users/wzc/datasets/level_4/unknown-contract/molecule/_task-pending/l4-molecule-adt-9b-training-delivery-r1-b02,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-original-qwen-1117-nine-lane-20261118-r1,users/wzc/datasets/level_4/qwen-original/text/_task-pending/l4-original-qwen-1117-nine-lane-20261118-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-stage1-t10-08-20261113-r1,users/wzc/datasets/level_4/unknown-contract/mixed/_task-pending/l4-stage1-t10-08-20261113-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-t44-molecule-native-sft-20261117-r2,users/wzc/datasets/level_4/unknown-contract/molecule/native-sft/l4-t44-molecule-native-sft-20261117-r2,待迁,名称规则;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-t44-molecule-rule-sft-20261116-r1,users/wzc/datasets/level_4/unknown-contract/molecule/rule-sft/l4-t44-molecule-rule-sft-20261116-r1,待迁,名称规则;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-t45-rna-cri-off-sft-20261116-r1,users/wzc/datasets/level_4/unknown-contract/rna/cri-off-rule-sft/l4-t45-rna-cri-off-sft-20261116-r1,待迁,名称规则;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-t45-rna-sft-20261116-r1,users/wzc/datasets/level_4/unknown-contract/rna/_task-pending/l4-t45-rna-sft-20261116-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-t51-general-large-20261117-r1,users/wzc/datasets/level_4/unknown-contract/text/_task-pending/l4-t51-general-large-20261117-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-t51-general-no-robots-20261117-r2,users/wzc/datasets/level_4/unknown-contract/text/_task-pending/l4-t51-general-no-robots-20261117-r2,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-t51-general-small-20261117-r1,users/wzc/datasets/level_4/unknown-contract/text/_task-pending/l4-t51-general-small-20261117-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-t51-rna-input-repair-20261117-r1,users/wzc/datasets/level_4/unknown-contract/rna/_task-pending/l4-t51-rna-input-repair-20261117-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-t51-rna-input-repair-20261117-r2,users/wzc/datasets/level_4/unknown-contract/rna/_task-pending/l4-t51-rna-input-repair-20261117-r2,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-t51-rna-input-repair-20261117-r3,users/wzc/datasets/level_4/unknown-contract/rna/_task-pending/l4-t51-rna-input-repair-20261117-r3,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/l4-t51-rna-nonstructure-20261117-r1,users/wzc/datasets/level_4/unknown-contract/rna/_task-pending/l4-t51-rna-nonstructure-20261117-r1,待迁,待定;沿用旧名
+/nas/nas6/users/wzc/datasets/sft-dna-four-batches-t45-03-20261116-r1,users/wzc/datasets/level_3/dna/existing-four-batches-sft/sft-dna-four-batches-t45-03-20261116-r1,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/sft-rule-dna-t45-03-20261116-r1,users/wzc/datasets/level_3/dna/native-label-sft/sft-rule-dna-t45-03-20261116-r1,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/sft-t51-dolci-native-messages-20261117-r2,users/wzc/datasets/level_3/text/dolci-native-sft/sft-t51-dolci-native-messages-20261117-r2,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/sft-t51-dolci-pending-20261117-r3,users/wzc/datasets/level_3/text/dolci-native-sft/sft-t51-dolci-pending-20261117-r3,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/sft-t51-megascience-native-qa-20261117-r1,users/wzc/datasets/level_3/text/megascience-native-qa/sft-t51-megascience-native-qa-20261117-r1,待迁,名称+manifest推断;沿用旧名
+/nas/nas6/users/wzc/datasets/t69-dropped-r2,users/wzc/datasets/work/protein/t69-dropped-r2,待迁,非L3数据→work;沿用旧名
+/nas/nas6/users/wzc/datasets/training-items-v1,users/wzc/datasets/level_4/unknown-contract/mixed/training-items/training-items-v1,待迁,名称规则
+/nas/nas3/users/wzc/datasets/deepstarr-native-v1/l1/20261124-m95-09,users/wzc/datasets/level_1/dna/deepstarr-native-v1/20261124-m95-09,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/afdb-foldcomp-v4/l1/20261124-m95-09-native,users/wzc/datasets/level_1/protein/afdb-foldcomp-v4/20261124-m95-09-native,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/cpt200b-downloads-20261124/wikimedia_wikipedia,users/wzc/datasets/raw/text/cpt200b-downloads-20261124/wikimedia_wikipedia,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/cpt200b-downloads-20261124/HuggingFaceTB_finemath,users/wzc/datasets/raw/text/cpt200b-downloads-20261124/HuggingFaceTB_finemath,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/cpt200b-downloads-20261124/code-math-07,users/wzc/datasets/raw/text/cpt200b-downloads-20261124/code-math-07,待迁,
+/nas/nas3/users/wzc/datasets/cpt200b-downloads-20261124/rnacentral-27.0,users/wzc/datasets/raw/rna/cpt200b-downloads-20261124/rnacentral-27.0,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/cpt200b-downloads-20261124/gencode,users/wzc/datasets/raw/rna/cpt200b-downloads-20261124/gencode,待迁,
+/nas/nas3/users/wzc/datasets/cpt200b-downloads-20261124/silva-138.1,users/wzc/datasets/raw/rna/cpt200b-downloads-20261124/silva-138.1,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/cpt200b-downloads-20261124/ensembl116-mouse,users/wzc/datasets/raw/dna/cpt200b-downloads-20261124/ensembl116-mouse,待迁,
+/nas/nas3/users/wzc/datasets/cpt200b-downloads-20261124/mirbase,users/wzc/datasets/raw/rna/cpt200b-downloads-20261124/mirbase,待迁,
+/nas/nas3/users/wzc/datasets/cpt200b-downloads-20261124/rfam-15.1,users/wzc/datasets/raw/rna/cpt200b-downloads-20261124/rfam-15.1,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/cpt200b-downloads-20261124/jaspar-2026,users/wzc/datasets/raw/dna/cpt200b-downloads-20261124/jaspar-2026,待迁,
+/nas/nas3/users/wzc/datasets/cpt200b-downloads-20261124/gtrnadb,users/wzc/datasets/raw/rna/cpt200b-downloads-20261124/gtrnadb,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/HuggingFaceH4--no_robots/l1/e6f9a4ac5c37faeb744ba9ecf0473184d7f8105b-v3/input-8eae04fa182de7e4,users/wzc/datasets/level_1/text/huggingfaceh4--no-robots/input-8eae04fa182de7e4,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/SWE-bench--SWE-smith-py/l1/77cab9055d42ab4a5c25c89a8f937096db13558e-v3,users/wzc/datasets/level_1/text/swe-bench--swe-smith-py/77cab9055d42ab4a5c25c89a8f937096db13558e-v3,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/SWE-bench--SWE-smith-trajectories/l1/08e109b4a59eaeebf80e4675cd125d42e7ac99a4-v3,users/wzc/datasets/level_1/text/swe-bench--swe-smith-trajectories/08e109b4a59eaeebf80e4675cd125d42e7ac99a4-v3,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/allenai--Dolci-Instruct-SFT/l1/bd3c8f3a9b2cc5a9682e44b96ddd0bb2ff027221-v3,users/wzc/datasets/level_1/text/allenai--dolci-instruct-sft/bd3c8f3a9b2cc5a9682e44b96ddd0bb2ff027221-v3,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/allenai--tulu-3-sft-mixture/l1/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be-v3,users/wzc/datasets/level_1/text/allenai--tulu-3-sft-mixture/b14afda60f1bbebe55d5d2fa1e4df5042f97f8be-v3,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f3/bern2,users/wzc/datasets/level_1/text/bern2/bern2,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f1/bindingdb,users/wzc/datasets/level_1/interaction/bindingdb/bindingdb,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f4/biolip3,users/wzc/datasets/level_1/interaction/biolip3/biolip3,待迁,
+/nas/nas3/users/wzc/datasets/_pilot-docblock-t2/batch1/biorxiv-abstracts-api-partial/l1/pilot-v3/input-pack-all,users/wzc/datasets/level_1/text/biorxiv-abstracts-api-partial/input-pack-all,待迁,
+/nas/nas3/users/wzc/datasets/_pilot-docblock-t2/batch1/biorxiv-europe-pmc/l1/pilot-v3/input-pack-all,users/wzc/datasets/level_1/text/biorxiv-europe-pmc/input-pack-all,待迁,
+/nas/nas3/users/wzc/datasets/_pilot-docblock-t2/batch1/biorxiv-europepmc-benchmark-probe/l1/pilot-v3/input-pack-all,users/wzc/datasets/level_1/text/biorxiv-europepmc-benchmark-probe/input-pack-all,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f4/crossdocked2020-v1-3,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3/crossdocked2020-v1-3,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f4/crossdocked2020-v1-3--ppiref,users/wzc/datasets/level_1/interaction/crossdocked2020-v1-3--ppiref/crossdocked2020-v1-3--ppiref,待迁,
+/nas/nas5/users/wzc/datasets/_pilot-docblock-t2/finefineweb/finefineweb/l1/pilot-v3,users/wzc/datasets/level_1/text/finefineweb/pilot-v3,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/fineweb-edu-sample-10bt/l1/20261101-v3,users/wzc/datasets/level_1/text/fineweb-edu-sample-10bt/20261101-v3,待迁,沿用旧名
+/nas/nas3/users/wzc/datasets/l1-v3-general/google-research-datasets--mbpp/l1/4bb6404fdc6cacfda99d4ac4205087b89d32030c-v3,users/wzc/datasets/level_1/text/google-research-datasets--mbpp/4bb6404fdc6cacfda99d4ac4205087b89d32030c-v3,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f1/jglaser-binding-affinity,users/wzc/datasets/level_1/interaction/jglaser-binding-affinity/jglaser-binding-affinity,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f3/lbdd,users/wzc/datasets/level_1/molecule/lbdd/lbdd,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f4/moltextnet/moltextnet-input-913d9bccdf014544,users/wzc/datasets/level_1/molecule/moltextnet/moltextnet-input-913d9bccdf014544,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/nvidia--Nemotron-Agentic-v1/l1/650d590978ca35c8f1ecea2faf136e5fac421b62-v3,users/wzc/datasets/level_1/text/nvidia--nemotron-agentic-v1/650d590978ca35c8f1ecea2faf136e5fac421b62-v3,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/open-r1--OpenR1-Math-220k/l1/e4e141ec9dea9f8326f4d347be56105859b2bd68-v3/input-2c8605b6c8d2c42d,users/wzc/datasets/level_1/text/open-r1--openr1-math-220k/input-2c8605b6c8d2c42d,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/open-thoughts--OpenThoughts-Agent-RL-5K/l1/409012538183a68a19c5432f88ba0791a824c657-v3/input-b064af82fb98ff6f,users/wzc/datasets/level_1/text/open-thoughts--openthoughts-agent-rl-5k/input-b064af82fb98ff6f,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/open-thoughts--OpenThoughts-Agent-SFT-100K/l1/45fb28fcc38d352133cb28a1c8a43a2f14fea97b-v3/input-1faf08cbd132e6bd,users/wzc/datasets/level_1/text/open-thoughts--openthoughts-agent-sft-100k/input-1faf08cbd132e6bd,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/open-thoughts--OpenThoughts-Agent-SFT-ColdStartForRL-10K/l1/261a70c35c0b16327c01a745ab65cc5651fb00d9-v3/input-5e719c4de7018a9f,users/wzc/datasets/level_1/text/open-thoughts--openthoughts-agent-sft-coldstartforrl-10k/input-5e719c4de7018a9f,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/open-thoughts--OpenThoughts3-1.2M/l1/61bcf9d4eb38b30295efc2021227a63cc5bb34c8-v3/input-9c23dc8a5aff8c02,users/wzc/datasets/level_1/text/open-thoughts--openthoughts3-1-2m/input-9c23dc8a5aff8c02,待迁,
+/nas/nas3/users/wzc/datasets/l1-v3-general/openai--grade-school-math/l1/3101c7d5072418e28b9008a6636bde82a006892c-v3/input-7a55c794554b65b1,users/wzc/datasets/level_1/text/openai--grade-school-math/input-7a55c794554b65b1,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f4/pdbbind,users/wzc/datasets/level_1/interaction/pdbbind/pdbbind,待迁,
+/nas/nas3/users/wzc/datasets/_pilot-docblock-t2/pes2o/pes2o-v3/l1/pilot-v3,users/wzc/datasets/level_1/text/pes2o-v3/pilot-v3,待迁,
+/nas/nas3/users/wzc/datasets/_pilot-docblock-t2/text3/pmc-common-pile/l1/pilot-v3,users/wzc/datasets/level_1/text/pmc-common-pile/pilot-v3,待迁,
+/nas/nas3/users/wzc/datasets/_pilot-docblock-t2/batch1/pmc-oa-xml-txt-partial/l1/pilot-v3,users/wzc/datasets/level_1/text/pmc-oa-xml-txt-partial/pilot-v3,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f3/protein-epistasis,users/wzc/datasets/level_1/protein/protein-epistasis/protein-epistasis,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f1/proteina-training-index,users/wzc/datasets/level_1/protein/proteina-training-index/proteina-training-index,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f1/pubchem-cid,users/wzc/datasets/level_1/molecule/pubchem-cid/pubchem-cid,待迁,
+/nas/nas3/users/wzc/datasets/_pilot-docblock-t2/batch1/pubchem-description-text/l1/pilot-v3/input-pack-all,users/wzc/datasets/level_1/text/pubchem-description-text/input-pack-all,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f3/pubchemqc-jcim2017-b3lyp,users/wzc/datasets/level_1/molecule/pubchemqc-jcim2017-b3lyp/pubchemqc-jcim2017-b3lyp,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f4/pubmed,users/wzc/datasets/level_1/text/pubmed/pubmed,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f3/rna-ensembles,users/wzc/datasets/level_1/rna/rna-ensembles/rna-ensembles,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f1/source-0975d15c28a0,users/wzc/datasets/level_1/text/pfam/source-0975d15c28a0,待迁,L1-name-map真名
+/nas/nas6/users/wzc/datasets/l1-v3/f1/source-10e11a844d41,users/wzc/datasets/level_1/text/biogrid-mitab/source-10e11a844d41,待迁,L1-name-map真名
+/nas/nas6/users/wzc/datasets/l1-v3/f1/source-1b5a15586ce7,users/wzc/datasets/level_1/text/interpro/source-1b5a15586ce7,待迁,L1-name-map真名
+/nas/nas6/users/wzc/datasets/l1-v3/f1/source-1fd0ec1af2eb,users/wzc/datasets/level_1/text/intact/source-1fd0ec1af2eb,待迁,L1-name-map真名
+/nas/nas6/users/wzc/datasets/l1-v3/f1/source-42887feb0c12,users/wzc/datasets/level_1/text/biorxiv-moleculenet/source-42887feb0c12,待迁,L1-name-map真名
+/nas/nas6/users/wzc/datasets/l1-v3/f1/source-541cbb704438,users/wzc/datasets/level_1/text/proteingym/source-541cbb704438,待迁,L1-name-map真名
+/nas/nas6/users/wzc/datasets/l1-v3/f1/source-545bc49813eb,users/wzc/datasets/level_1/text/go-goa/source-545bc49813eb,待迁,L1-name-map真名
+/nas/nas6/users/wzc/datasets/l1-v3/f1/source-88504af8f2ce,users/wzc/datasets/level_1/text/biomatrix-megascience/source-88504af8f2ce,待迁,L1-name-map真名
+/nas/nas6/users/wzc/datasets/l1-v3/f3/source-d5915ab673d7,users/wzc/datasets/level_1/text/reactome/source-d5915ab673d7,待迁,L1-name-map真名
+/nas/nas6/users/wzc/datasets/l1-v3/f1/stitch,users/wzc/datasets/level_1/interaction/stitch/stitch,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f1/uspto-rxn-interleaved,users/wzc/datasets/level_1/molecule/uspto-rxn-interleaved/uspto-rxn-interleaved,待迁,
+/nas/nas6/users/wzc/datasets/l1-v3/f3/zinc20-2d,users/wzc/datasets/level_1/molecule/zinc20-2d/zinc20-2d,待迁,
+/nas/nas3/users/wzc/datasets/protein-source-t52/selected-foldcomp-10000-v1,users/wzc/datasets/level_1/protein/biomatrix-selected-ab-foldcomp-10000-v1/selected-foldcomp-10000-v1,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-dna/change-seq-prjna625995,users/wzc/datasets/raw/dna/xdc-human-dna/change-seq-prjna625995,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-dna/deepstarr-ena-human-hct116,users/wzc/datasets/raw/dna/xdc-human-dna/deepstarr-ena-human-hct116,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-dna/encode-screen-registry-v4-grch38,users/wzc/datasets/raw/dna/xdc-human-dna/encode-screen-registry-v4-grch38,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-dna/ensembl-116-homo-sapiens-grch38-dna,users/wzc/datasets/raw/dna/xdc-human-dna/ensembl-116-homo-sapiens-grch38-dna,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-dna/epdnew-human-rel-006,users/wzc/datasets/raw/dna/xdc-human-dna/epdnew-human-rel-006,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-dna/fantom5-2019-12-20-human-hg19,users/wzc/datasets/raw/dna/xdc-human-dna/fantom5-2019-12-20-human-hg19,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/ensembl-116-homo-sapiens-grch38-rna,users/wzc/datasets/raw/rna/xdc-human-rna/ensembl-116-homo-sapiens-grch38-rna,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/expression-atlas-human,users/wzc/datasets/raw/rna/xdc-human-rna/expression-atlas-human,软链指向L1,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/human-rna/rnagenesis-utr-human,users/wzc/datasets/raw/rna/xdc-human-rna/rnagenesis-utr-human,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/azimuth,users/wzc/datasets/raw/rna/xdc-cpt-v1/azimuth,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/deepstarr-zenodo-5502060,users/wzc/datasets/raw/dna/xdc-cpt-v1/deepstarr-zenodo-5502060,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/encode-screen-registry-v4-grch38,users/wzc/datasets/raw/dna/xdc-cpt-v1/encode-screen-registry-v4-grch38,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/ensembl-116-human-grch38,users/wzc/datasets/raw/dna/xdc-cpt-v1/ensembl-116-human-grch38,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/epdnew-human,users/wzc/datasets/raw/dna/xdc-cpt-v1/epdnew-human,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/fantom5-2019-12-20-human-hg19,users/wzc/datasets/raw/dna/xdc-cpt-v1/fantom5-2019-12-20-human-hg19,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/jaspar-2026-core,users/wzc/datasets/raw/dna/xdc-cpt-v1/jaspar-2026-core,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/rfam-15.1,users/wzc/datasets/raw/rna/xdc-cpt-v1/rfam-15.1,待迁,沿用旧名
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/rnacentral-27.0,users/wzc/datasets/raw/rna/xdc-cpt-v1/rnacentral-27.0,待迁,沿用旧名
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/raw/silva-138.1,users/wzc/datasets/raw/rna/xdc-cpt-v1/silva-138.1,待迁,沿用旧名
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/staging/change-seq-prjna625995-gse149295,users/wzc/datasets/raw/dna/xdc-cpt-v1/staging-change-seq-prjna625995-gse149295,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/staging/ena-2026-09-16,users/wzc/datasets/raw/dna/xdc-cpt-v1/staging-ena-2026-09-16,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/staging/expression-atlas-2026-09-16,users/wzc/datasets/raw/rna/xdc-cpt-v1/staging-expression-atlas-2026-09-16,待迁,
+/nas/nas4/xdc/dna&rna_data/xdc-cpt-v1/staging/rnagenesis,users/wzc/datasets/raw/rna/xdc-cpt-v1/staging-rnagenesis,待迁,
+/nas/nas2/lsz/external/foldcomp-afdb-v4-full,users/wzc/datasets/raw/protein/foldcomp-afdb-v4-full/v1,待迁,补v1
+/nas/nas2/lsz/external/colabfold-envdb-202108,users/wzc/datasets/raw/protein/colabfold-envdb-202108/v1,待迁,补v1
+/nas/nas2/lsz/external/colabfold-uniref30-2302,users/wzc/datasets/raw/protein/colabfold-uniref30-2302/v1,待迁,补v1
+/nas/nas2/lsz/external/mgnify-2026_07,users/wzc/datasets/raw/protein/mgnify-2026-07/v1,待迁,补v1;沿用旧名
+/nas/nas2/lsz/external/uniref90-2026_03,users/wzc/datasets/raw/protein/uniref90-2026-03/v1,待迁,补v1;沿用旧名
+/nas/nas7/lsz/external/foldcomp-afdb-rep-v4,users/wzc/datasets/raw/protein/foldcomp-afdb-rep-v4/v1,待迁,补v1
+/nas/nas7/lsz/external/foldcomp-afdb-v4-d21m-missing,users/wzc/datasets/raw/protein/foldcomp-afdb-v4-d21m-missing/v1,待迁,补v1
+/nas/nas7/lsz/external/foldcomp-afdb-v4-long-reps,users/wzc/datasets/raw/protein/foldcomp-afdb-v4-long-reps/v1,待迁,补v1
+/nas/nas7/lsz/external/proteina-training-indices-v1,users/wzc/datasets/raw/protein/proteina-training-indices-v1/v1,待迁,补v1
+/nas/nas4/lsz/external/atlasfold-teacher-v1,users/wzc/datasets/raw/protein/atlasfold-teacher-v1/v1,待迁,补v1
+/nas/nas4/lsz/external/protenix-indices-v1,users/wzc/datasets/raw/protein/protenix-indices-v1/v1,待迁,补v1
+/nas/nas5/lsz/external/openfold3-mgnify-long-v1,users/wzc/datasets/raw/protein/openfold3-mgnify-long-v1/v1,待迁,补v1
+/nas/nas6/lsz/external/openfold3-mgnify-long-v1-b,users/wzc/datasets/raw/protein/openfold3-mgnify-long-v1-b/v1,待迁,补v1
+/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1/selected/A,users/wzc/datasets/raw/protein/biomatrix-cpt-selected-a/nas2,待迁,
+/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1/selected/B,users/wzc/datasets/raw/protein/biomatrix-cpt-selected-b/nas2,待迁,
+/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1/selected/C,users/wzc/datasets/raw/protein/biomatrix-cpt-selected-c/nas2,待迁,
+/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1/selected/D,users/wzc/datasets/raw/protein/biomatrix-cpt-selected-d/nas2,待迁,
+/nas/nas2/jiaxianyan/RSI-BioMatrix-protein-tokenize-v1/selected/E,users/wzc/datasets/raw/protein/biomatrix-cpt-selected-e/nas2,待迁,
+/nas/nas2/jiaxianyan/RSI-BioMatrix-unpacked,users/wzc/datasets/raw/protein/biomatrix-unpacked/nas2,待迁,
+/nas/nas4/jiaxianyan/RSI-BioMatrix-unpacked,users/wzc/datasets/raw/protein/biomatrix-unpacked/nas4,待迁,
+/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/bern2-resources,users/wzc/datasets/raw/protein/biomatrix-unpacked/nas5/bern2-resources,待迁,
+/nas/nas3/jiaxianyan/RSI-BioMatrix-dedup-v1/afdb-cluster-reuse-v1,users/wzc/datasets/raw/protein/afdb50-v3-cluster-mapping/v1,待迁,补v1
+/nas/nas3/jiaxianyan/RSI-BioMatrix-data/pes2o-v3,users/wzc/datasets/raw/text/biomatrix-pes2o-v3/v1,待迁,补v1
+/nas/nas3/users/wzc/datasets/m93-1123-gap-fill-20261124,users/wzc/datasets/level_4/vocab-260376/mixed/_task-pending/m93-1123-gap-fill-20261124,待迁,待定;沿用旧名
+/nas/nas3/users/wzc/datasets/l4-1121-sft-scinetics-t69-AB-source005000-007000-structure-to-aa-targetblind-short-v260376-20261121-v1,users/wzc/datasets/level_4/vocab-260376/mixed/native-aa-sequence/l4-1121-sft-scinetics-t69-AB-source005000-007000-structure-to-aa-targetblind-short-v260376-20261121-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/l4-1121-sft-t44-v260376-20261121-v1,users/wzc/datasets/level_4/vocab-260376/mixed/_task-pending/l4-1121-sft-t44-v260376-20261121-v1,待迁,待定;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/l4-1121-sft-scinetics-t69-AB-first10000-targetblind-v2,users/wzc/datasets/level_4/vocab-260376/mixed/native-aa-sequence/l4-1121-sft-scinetics-t69-AB-first10000-targetblind-v2,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/l4-1121-sft-scinetics-t46-mmff94-atomcarrier-prefix390928-v260376-20261120-v2,users/wzc/datasets/level_4/vocab-260376/molecule/mmff94-native-energy/l4-1121-sft-scinetics-t46-mmff94-atomcarrier-prefix390928-v260376-20261120-v2,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard01-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard01-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard01-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard01-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard02-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard02-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard02-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard02-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard03-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard03-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard03-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard03-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard04-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard04-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard05-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard05-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard05-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard05-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard06-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard06-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard06-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard06-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard07-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard07-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard07-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard07-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard08-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard08-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard08-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard08-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard09-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard09-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard09-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard09-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard10-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard10-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard10-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard10-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard11-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard11-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard11-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard11-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard12-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard12-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard12-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard12-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard13-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard13-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard13-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard13-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard14-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard14-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard14-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard14-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard15-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard15-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard15-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard15-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard16-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard16-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard16-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard16-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard17-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard17-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard17-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard17-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard18-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard18-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard18-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard18-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard19-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard19-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard19-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard19-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard20-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard20-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard20-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard20-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard21-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard21-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard21-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard21-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard22-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard22-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard22-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard22-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard23-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard23-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard23-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard23-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard24-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard24-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard24-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard24-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard25-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard25-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard25-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard25-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard26-pointer-l3-first100-l4-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard26-pointer-l3-first100-l4-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard26-followon-short-v260376-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard26-followon-short-v260376-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard01-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard01-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard02-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard02-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard03-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard03-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard05-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard05-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard06-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard06-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard07-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard07-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard08-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard08-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard09-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard09-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard10-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard10-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard11-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard11-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard12-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard12-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard13-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard13-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard14-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard14-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard15-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard15-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard16-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard16-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard17-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard17-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard18-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard18-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard19-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard19-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard20-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard20-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard21-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard21-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard22-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard22-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard23-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard23-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard24-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard24-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard25-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard25-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t55-r5-shard26-full-raw-sa-v1,users/wzc/datasets/level_4/vocab-260376/protein/annotation-metadata/1121-scinetics-t55-r5-shard26-full-raw-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-E-first100-raw-sa-mmcif-v1,users/wzc/datasets/level_4/vocab-260376/mixed/_task-pending/1121-scinetics-t69-E-first100-raw-sa-mmcif-v1,待迁,待定;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/scinetics/l4/sft,users/wzc/datasets/level_4/vocab-260376/mixed/_task-pending/sft,待迁,待定
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-AB-source005000-007000-target-blind-sa-v1,users/wzc/datasets/level_4/vocab-260376/mixed/native-aa-sequence/1121-scinetics-t69-AB-source005000-007000-target-blind-sa-v1,待迁,名称规则;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-pdbbind-other-pl-ic50-rows000000-001000-paired-raw-v1,users/wzc/datasets/work/protein/1121-scinetics-pdbbind-other-pl-ic50-rows000000-001000-paired-raw-v1,待迁,非数据发布→work
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-pdbbind-other-pl-remaining-rows000000-001000-paired-raw-v1,users/wzc/datasets/work/protein/1121-scinetics-pdbbind-other-pl-remaining-rows000000-001000-paired-raw-v1,待迁,非数据发布→work
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-pdbbind-refined-first100-heavy-atom-map-v1,users/wzc/datasets/work/protein/1121-scinetics-pdbbind-refined-first100-heavy-atom-map-v1,待迁,非数据发布→work
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-pdbbind-refined-first100-paired-raw-v1,users/wzc/datasets/work/protein/1121-scinetics-pdbbind-refined-first100-paired-raw-v1,待迁,非数据发布→work
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-pdbbind-refined-first100-receptor-sa-v1,users/wzc/datasets/work/protein/1121-scinetics-pdbbind-refined-first100-receptor-sa-v1,待迁,非数据发布→work
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-pdbbind-refined-remaining-rows000000-001000-paired-raw-v1,users/wzc/datasets/work/protein/1121-scinetics-pdbbind-refined-remaining-rows000000-001000-paired-raw-v1,待迁,非数据发布→work
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-swissprot-go-1003-raw-sa-mmcif-v1,users/wzc/datasets/work/protein/1121-scinetics-swissprot-go-1003-raw-sa-mmcif-v1,待迁,非数据发布→work
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-A-first100-raw-foldcomp-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-A-first100-raw-foldcomp-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-A-first100-sa-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-A-first100-sa-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-A-first100-target-blind-sa-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-A-first100-target-blind-sa-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-A-rows000100-000500-raw-foldcomp-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-A-rows000100-000500-raw-foldcomp-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-A-rows000100-000500-sa-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-A-rows000100-000500-sa-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-A-rows000500-005000-raw-sa-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-A-rows000500-005000-raw-sa-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-A-rows005000-007000-raw-sa-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-A-rows005000-007000-raw-sa-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-AB-source000100-010000-target-blind-sa-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-AB-source000100-010000-target-blind-sa-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-B-first100-raw-foldcomp-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-B-first100-raw-foldcomp-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-B-first100-sa-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-B-first100-sa-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-B-rows000100-000500-raw-foldcomp-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-B-rows000100-000500-raw-foldcomp-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-B-rows000100-000500-sa-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-B-rows000100-000500-sa-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-B-rows000500-005000-raw-sa-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-B-rows000500-005000-raw-sa-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-scinetics-t69-B-rows005000-007000-raw-sa-v1,users/wzc/datasets/work/protein/1121-scinetics-t69-B-rows005000-007000-raw-sa-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-sft-protein3d-afdb-a-rg-first100-v260376-20261121-v2,users/wzc/datasets/work/protein/1121-sft-protein3d-afdb-a-rg-first100-v260376-20261121-v2,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/1121-sft-protein3d-go-mf-first28-v260376-20261121-v1,users/wzc/datasets/work/protein/1121-sft-protein3d-go-mf-first28-v260376-20261121-v1,待迁,非数据发布→work;沿用旧名
+/mnt/h100t-30t/users/wzc/datasets/l4-1121-sft-scinetics-t69-AB-source005000-007000-structure-to-aa-targetblind-short-v260376-20261121-v1,users/wzc/datasets/work/protein/l4-1121-sft-scinetics-t69-AB-source005000-007000-structure-to-aa-targetblind-short-v260376-20261121-v1,待迁,非数据发布→work;沿用旧名

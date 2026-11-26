@@ -1,0 +1,192 @@
+pack,table_dir,files,rows_footer,reference_columns,has_path_column,ref_kind,"sampled_key_stats(col: n_distinct, in_live_v3_members, only_in_v2_catalog, in_neither)"
+A-text a-20261111-r1,SUPERSEDED_NOT_APPLIED_coverage-final-rN-hold,9435,9873523,l1_dataset l1_part unit_id,no,unit id / name + position (part/row/ordinal),
+A-text a-20261111-r1,coverage-final-rN,37740,34981520,l1_dataset l1_part unit_id,no,unit id / name + position (part/row/ordinal),
+A-text a-20261111-r1,coverage-final,9435,9523493,l1_dataset l1_part unit_id,no,unit id / name + position (part/row/ordinal),
+A-text a-20261111-r1,coverage,9435,5897858,l1_dataset l1_part unit_id,no,unit id / name + position (part/row/ordinal),
+A-text a-20261111-r1,items,7781,673544601,l1_dataset l1_part l1_record_id l1_row,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"l1_record_id: 41112, 41112, 0, 0"
+A-text a-20261111-r1,license_relabel,172,5566267,l1_dataset,yes: license_source,none found (no L1 reference column),
+A-text a-20261111-r1,license_retag,231,71278289,l1_dataset,no,none found (no L1 reference column),
+A-text a-20261111-r1,patch,21986,6681172,l1_part l1_record_id l1_row,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"l1_record_id: 72522, 72522, 0, 0"
+A-rep a-20261111-r1-rep,coverage,9435,5897858,l1_dataset l1_part unit_id,no,unit id / name + position (part/row/ordinal),
+A-rep a-20261111-r1-rep,items,7781,673544601,l1_dataset l1_part l1_record_id l1_row,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"l1_record_id: 41112, 41112, 0, 0"
+prot-pack,coverage-final,1,91142,l1_dataset,yes: unit,none found (no L1 reference column),
+prot-pack,coverage-patch,2194,42081,l1_dataset,yes: unit,none found (no L1 reference column),
+prot-pack,coverage,6981,91142,l1_dataset,yes: unit,none found (no L1 reference column),
+prot-pack,facets,9175,29333824,l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),
+prot-pack,items,9175,150006383,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 16, 16, 0, 0"
+t9-05-cpd,anchor_index,360,125234916,unit_id,no,unit id / name,
+t9-05-cpd,bodies,12,76367,,no,none found (no L1 reference column),
+t9-05-cpd,cand,5,3600134,,no,none found (no L1 reference column),
+t9-05-cpd,coverage,2,51767,l1_dataset unit_id,no,unit id / name,
+t9-05-cpd,facets,386,11189049,facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 11562, 0, 11562, 0"
+t9-05-cpd,items,386,132307587,l1_unit_id l1_unit_row,no,unit id / name + position (part/row/ordinal),
+t9-05-cpd,patch,2381,1188617,facet_key l1_dataset l1_record_id l1_unit_id l1_unit_row render_key unit_id,no,record_id (key[:tag:ordinal]) + unit id / name + position (part/row/ordinal),"l1_record_id: 8, 0, 8, 0"
+t9-05-cpd,relabel,359,124664203,,no,none found (no L1 reference column),
+t9-05-cpd,side,6,11086945,canonical_unit_id facet_key l1_dataset unit_id,no,unit id / name,
+t9-07,coverage-final-rN,2,2997724,l1_dataset unit_key,no,L1 key,"unit_key: 18, 0, 18, 0"
+t9-07,coverage-final,1,1498842,l1_dataset unit_key,no,L1 key,"unit_key: 18, 0, 18, 0"
+t9-07,coverage-licctl,4,3482,l1_dataset unit_key,no,L1 key,"unit_key: 7, 0, 7, 0"
+t9-07,coverage-main,356,1488604,l1_dataset unit_key,no,L1 key,"unit_key: 4, 0, 4, 0"
+t9-07,coverage-patch,1,95,l1_dataset unit_key,no,L1 key,"unit_key: 4, 0, 4, 0"
+t9-07,coverage-postedit,8,8,l1_dataset unit_key,no,L1 key,"unit_key: 1, 0, 1, 0"
+t9-07,coverage-rebuild,26,1488274,l1_dataset unit_key,no,L1 key,"unit_key: 4, 0, 4, 0"
+t9-07,coverage-seedctl,1,1488059,l1_dataset unit_key,no,L1 key,"unit_key: 1, 0, 1, 0"
+t9-07,coverage-smoke,3,3,l1_dataset unit_key,no,L1 key,
+t9-07,coverage-vN-rN,1,1488651,l1_dataset unit_key,no,L1 key,"unit_key: 18, 0, 18, 0"
+t9-07,coverage-vN,1,1488651,l1_dataset unit_key,no,L1 key,"unit_key: 18, 0, 18, 0"
+t9-07,events-licctl,4,9738,,no,none found (no L1 reference column),
+t9-07,events-main,356,1175453,,no,none found (no L1 reference column),
+t9-07,events-patch,1,0,,no,none found (no L1 reference column),
+t9-07,events-postedit,8,25777,,no,none found (no L1 reference column),
+t9-07,events-rebuild,26,120659,,no,none found (no L1 reference column),
+t9-07,events-seedctl,1,36303,,no,none found (no L1 reference column),
+t9-07,events-smoke,3,12025,,no,none found (no L1 reference column),
+t9-07,facets-licctl,1,1140,aux_record_id facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 1013, 0, 1013, 0"
+t9-07,facets-main,1,1375073,aux_record_id facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 2017, 0, 2017, 0"
+t9-07,facets-patch,1,64,aux_record_id facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 32, 0, 32, 0"
+t9-07,facets-rebuild,1,1375073,aux_record_id facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 2017, 0, 2017, 0"
+t9-07,facets-seedctl,1,1375073,aux_record_id facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 2017, 0, 2017, 0"
+t9-07,items-licctl,4,116827,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 4, 0, 4, 0"
+t9-07,items-main,356,46902464,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 6, 0, 6, 0"
+t9-07,items-patch,1,16,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 1, 0, 1, 0"
+t9-07,items-postedit,8,1056768,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 1, 0, 1, 0"
+t9-07,items-rebuild,26,3275113,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 6, 0, 6, 0"
+t9-07,items-seedctl,1,86346,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 3, 0, 3, 0"
+t9-07,items-smoke,3,214323,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),
+t9-07,patch,3,8462,l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 3, 0, 3, 0"
+t9-07,side,2486,14082397,child_ordinal ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"record_id: 3128, 0, 3128, 0"
+t9-07,tokens-licctl,3,131,,no,none found (no L1 reference column),
+t9-07,tokens-main,355,46662,,no,none found (no L1 reference column),
+t9-07,tokens-postedit,8,1061,,no,none found (no L1 reference column),
+t9-07,tokens-rebuild,25,3152,,no,none found (no L1 reference column),
+t9-07,tokens-smoke,3,221,,no,none found (no L1 reference column),
+struct-pack,coverage-final-rN,2,297400,l1_dataset unit_id,no,unit id / name,
+struct-pack,coverage-final,2,297299,l1_dataset unit_id,no,unit id / name,
+struct-pack,coverage,200,9191,l1_dataset unit_id,no,unit id / name,
+struct-pack,facets,200,2945888,facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),
+struct-pack,items,200,259346,l1_record_id l1_unit_id l1_unit_row,no,record_id (key[:tag:ordinal]) + unit id / name + position (part/row/ordinal),
+struct-pack,patch,901,517042,facet_key l1_dataset l1_record_id l1_unit_id l1_unit_row render_key,no,record_id (key[:tag:ordinal]) + unit id / name + position (part/row/ordinal),
+struct-pack,screen,200,6121,,no,none found (no L1 reference column),
+struct-pack,seqkeys,200,604476,,no,none found (no L1 reference column),
+struct-pack,tokens,200,259346,,no,none found (no L1 reference column),
+t9-09-zinc20,_superseded-sample,14,26808112,l1_unit_id l1_unit_row,no,unit id / name + position (part/row/ordinal),
+t9-09-zinc20,coverage,4275,59554964,,no,none found (no L1 reference column),
+t9-09-zinc20,crossref,4249,36022542,,no,none found (no L1 reference column),
+t9-09-zinc20,items,5690,1884016434,l1_unit_id l1_unit_row,no,unit id / name + position (part/row/ordinal),
+t9-09-zinc20,kb,2752,1930310026,,no,none found (no L1 reference column),
+t9-09-zinc20,patch,227,4718,,no,none found (no L1 reference column),
+t9-09-zinc20,pc,2304,125234913,,no,none found (no L1 reference column),
+t9-09-zinc20,status,2048,1930310026,,no,none found (no L1 reference column),
+t9-09-pmc-oa,_superseded-rN,82,313040,l1_dataset l1_part l1_record_id l1_row member,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"l1_record_id: 8344, 8344, 0, 0; member: 8266, 0, 0, 8266"
+t9-09-pmc-oa,coverage,21,153602,,no,none found (no L1 reference column),
+t9-09-pmc-oa,items,19,159195,l1_dataset l1_part l1_record_id l1_row member,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"l1_record_id: 8344, 8344, 0, 0; member: 8266, 0, 0, 8266"
+t9-09-pmc-oa,patch,47,363252,l1_part l1_record_id l1_row,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"l1_record_id: 1535, 1535, 0, 0"
+t9-10,cand,32853,1587013740,,no,none found (no L1 reference column),
+t9-10,checks,16,34329418,facet_key l1_dataset l1_key l1_ordinal render_key,no,L1 key + position (part/row/ordinal),"l1_key: 4, 4, 0, 0"
+t9-10,facets,128,22909190,facet_key l1_dataset render_key,no,none found (no L1 reference column),
+t9-10,isolation,128,3521,,no,none found (no L1 reference column),
+t9-10,items,128,124817862,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 7, 7, 0, 0"
+t9-10,ledger,2708,2321108788,,no,none found (no L1 reference column),
+t9-10,outcome,128,1586973980,,no,none found (no L1 reference column),
+t9-10,parts.parquet,1,6981,dataset,yes: unit,none found (no L1 reference column),
+t9-10,patch,128,61075068,,no,none found (no L1 reference column),
+t9-10,src_units.parquet,1,2708,dataset key,yes: key output uri,L1 key,"key: 724, 0, 724, 0"
+t9-10,state,661,1600522800,,no,none found (no L1 reference column),
+t9-11,coverage,2,807209,l1_dataset l1_key,no,L1 key,"l1_key: 2, 0, 2, 0"
+t9-11,crossref,2,2288931,ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"record_id: 4089, 0, 4089, 0"
+t9-11,facets,8,304657,facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 23811, 0, 23811, 0"
+t9-11,items,8,304039,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 14, 0, 14, 0"
+t9-11,lk,64,6373854,ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"record_id: 24000, 0, 24000, 0"
+t9-11,patch,15,1248565,facet_key first_record_id l1_dataset l1_key l1_ordinal l1_record_id ordinal record_id render_key,no,record_id (key[:tag:ordinal]) + L1 key + position (part/row/ordinal),"first_record_id: 223, 0, 223, 0; l1_record_id: 1939, 0, 1939, 0; record_id: 3800, 0, 3800, 0; l1_key: 3, 0, 3, 0"
+t9-11,rec,115,13752392,ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"record_id: 40841, 0, 40841, 0"
+t9-11,resolve,1,2700482,ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"record_id: 4000, 0, 4000, 0"
+t9-12,_superseded,13,479973,canonical_key facet_key l1_dataset read_key unit_id,no,L1 key + unit id / name,"unit_id: 4000, 0, 4000, 0; canonical_key: 19, 0, 19, 0; read_key: 1225, 0, 1225, 0"
+t9-12,coverage,3,58041,canonical_key l1_dataset read_key unit_id,no,L1 key + unit id / name,"unit_id: 4000, 0, 4000, 0; canonical_key: 19, 0, 19, 0; read_key: 1225, 0, 1225, 0"
+t9-12,items,6,224347,facet_key l1_dataset,no,none found (no L1 reference column),
+t9-12,patch,3,72986,,no,none found (no L1 reference column),
+t9-12,sN,3620,54034417,ordinal,no,position (part/row/ordinal),
+t9-14,bodies,720,72030,,no,none found (no L1 reference column),
+t9-14,facets,360,1817685,facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 9, 0, 9, 0"
+t9-14,held_outcome,219,1938,l1_unit_id l1_unit_row,no,unit id / name + position (part/row/ordinal),
+t9-14,hold,1,38511,unit_id,no,unit id / name,
+t9-14,items,1080,206013,l1_unit_id l1_unit_row,no,unit id / name + position (part/row/ordinal),
+t9-14,ledger,1,185180346,ordinal,no,position (part/row/ordinal),
+t9-14,pairs,1,6328128,,no,none found (no L1 reference column),
+t9-14,patch,1,68671,,no,none found (no L1 reference column),
+t9-14,protein_side,1,4586060,,no,none found (no L1 reference column),
+t9-14,side,3,7939447,facet_key l1_dataset render_key,no,none found (no L1 reference column),
+t9-15,bioassay,2,275974976,,no,none found (no L1 reference column),
+t9-15,bodies,1082,25990,,no,none found (no L1 reference column),
+t9-15,cand,4,1289981,rid,no,record_id (key[:tag:ordinal]),"rid: 8000, 0, 8000, 0"
+t9-15,facets,1106,1131950780,facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 79548, 0, 79548, 0"
+t9-15,items,1106,384552718,l1_unit_id l1_unit_row,no,unit id / name + position (part/row/ordinal),
+t9-15,lookup,2,249461360,unit_id,no,unit id / name,
+t9-15,profile,36,12001461,,no,none found (no L1 reference column),
+t9-15,side,10,370938299,facet_key l1_dataset l1_record_id,no,record_id (key[:tag:ordinal]),"l1_record_id: 36000, 0, 36000, 0"
+t9-16,_superseded,27,13378944,record_id src_dataset src_record_id,no,record_id (key[:tag:ordinal]),"record_id: 4699, 4699, 0, 0; src_record_id: 24000, 0, 24000, 0"
+t9-16,ledger,160,2287013429,record_id unit_id,yes: record_id,record_id (key[:tag:ordinal]) + unit id / name,"record_id: 44000, 0, 44000, 0"
+t9-16,ledger_revN-pubchem-Nd,16,147089609,unit_id,no,unit id / name,
+t9-16,ledger_revN-zincN-Nd,16,810395542,unit_id,no,unit id / name,
+t9-16,raw,40,3982415,ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"record_id: 24000, 0, 24000, 0"
+t9-16,seg,31997,166519302,src_dataset src_record_id,no,record_id (key[:tag:ordinal]),"src_record_id: 24000, 0, 24000, 0"
+t9-17,coverage-gf,1,1488249,l1_dataset unit_key,no,L1 key,"unit_key: 1, 0, 1, 0"
+t9-17,coverage-gfrb,1,1488249,l1_dataset unit_key,no,L1 key,"unit_key: 1, 0, 1, 0"
+t9-17,coverage-main,1,1488249,l1_dataset unit_key,no,L1 key,"unit_key: 1, 0, 1, 0"
+t9-17,coverage-rb,1,1488249,l1_dataset unit_key,no,L1 key,"unit_key: 1, 0, 1, 0"
+t9-17,coverage-tN-frb,1,17823138,l1_dataset unit_key,no,L1 key,"unit_key: 17, 0, 17, 0"
+t9-17,coverage-tN,1,17823138,l1_dataset unit_key,no,L1 key,"unit_key: 17, 0, 17, 0"
+t9-17,events-capN,543,225218,,no,none found (no L1 reference column),
+t9-17,events-f,257,108695,,no,none found (no L1 reference column),
+t9-17,events-frb,257,108695,,no,none found (no L1 reference column),
+t9-17,events-gf,1,36258,,no,none found (no L1 reference column),
+t9-17,events-gfrb,1,36258,,no,none found (no L1 reference column),
+t9-17,events-main,258,128578,,no,none found (no L1 reference column),
+t9-17,events-rb,258,144953,,no,none found (no L1 reference column),
+t9-17,facets-gf,1,1558926,aux_record_id facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 1998, 0, 1998, 0"
+t9-17,facets-gfrb,1,1558926,aux_record_id facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 1998, 0, 1998, 0"
+t9-17,facets-main,1,1558926,aux_record_id facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 1998, 0, 1998, 0"
+t9-17,facets-rb,1,1558926,aux_record_id facet_key l1_dataset l1_record_id render_key,no,record_id (key[:tag:ordinal]),"l1_record_id: 1998, 0, 1998, 0"
+t9-17,items-capN,543,6280978,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 1, 0, 1, 0"
+t9-17,items-f,257,3092722,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 2, 0, 2, 0"
+t9-17,items-frb,257,3092722,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 2, 0, 2, 0"
+t9-17,items-gf,1,86346,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 3, 0, 3, 0"
+t9-17,items-gfrb,1,86346,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 3, 0, 3, 0"
+t9-17,items-main,258,2578713,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 5, 0, 5, 0"
+t9-17,items-rb,258,3179068,l1_dataset l1_key l1_ordinal,no,L1 key + position (part/row/ordinal),"l1_key: 5, 0, 5, 0"
+t9-17,ledger-capN,543,98899362,ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),
+t9-17,ledger-f,256,46816118,ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),
+t9-17,ledger-frb,256,46816118,ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),
+t9-17,ledger-main,256,46816118,ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),
+t9-17,ledger-rb,256,46816118,ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),
+t9-17,links-capN,543,469286,rna_record_id,no,record_id (key[:tag:ordinal]),
+t9-17,links-f,256,221353,rna_record_id,no,record_id (key[:tag:ordinal]),
+t9-17,links-frb,256,221353,rna_record_id,no,record_id (key[:tag:ordinal]),
+t9-17,links-main,256,221353,rna_record_id,no,record_id (key[:tag:ordinal]),
+t9-17,links-rb,256,221353,rna_record_id,no,record_id (key[:tag:ordinal]),
+t9-17,members-capN,543,15330630,member_hdr_rest member_len member_ordinal member_record_id member_sha256 member_sid member_src member_tclass,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),
+t9-17,members-f,256,8058824,member_hdr_rest member_len member_ordinal member_record_id member_sha256 member_sid member_src member_tclass,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),
+t9-17,members-frb,256,8058824,member_hdr_rest member_len member_ordinal member_record_id member_sha256 member_sid member_src member_tclass,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),
+t9-17,members-main,256,4522077,member_hdr_rest member_len member_ordinal member_record_id member_sha256 member_sid member_src member_tclass,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),
+t9-17,members-rb,256,8058824,member_hdr_rest member_len member_ordinal member_record_id member_sha256 member_sid member_src member_tclass,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),
+t9-17,patch,2,61913,,no,none found (no L1 reference column),
+t9-17,side,48000,48428011,child_ordinal ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),
+t9-17,tokens-capN,543,6349,,no,none found (no L1 reference column),
+t9-17,tokens-f,256,3122,,no,none found (no L1 reference column),
+t9-17,tokens-frb,256,3122,,no,none found (no L1 reference column),
+t9-17,tokens-main,256,2543,,no,none found (no L1 reference column),
+t9-17,tokens-rb,256,3107,,no,none found (no L1 reference column),
+t9-19,_old_aseq,192,3666557,l1_dataset l1_record_id record_id,no,record_id (key[:tag:ordinal]),
+t9-19,_superseded,192,7238592,l1_dataset l1_record_id record_id,no,record_id (key[:tag:ordinal]),"record_id: 48000, 0, 48000, 0; l1_record_id: 21229, 0, 21229, 0"
+t9-19,facets,256,6613310,record_id,no,record_id (key[:tag:ordinal]),"record_id: 37879, 0, 37879, 0"
+t9-19,idx,3,248985008,,no,none found (no L1 reference column),
+t9-19,items,128,498764,l1_dataset l1_record_id,no,record_id (key[:tag:ordinal]),"l1_record_id: 21229, 0, 21229, 0"
+t9-19,ledger,260,20976862,record_id,no,record_id (key[:tag:ordinal]),"record_id: 50381, 0, 50381, 0"
+t9-19,part,257,7746751,record_id,no,record_id (key[:tag:ordinal]),"record_id: 46381, 0, 46381, 0"
+t9-19,rec,4650,14293400,ordinal record_id,no,record_id (key[:tag:ordinal]) + position (part/row/ordinal),"record_id: 22458, 0, 22458, 0"
+t9-19,resolve,6,16044285,key record_id,yes: source_uri,record_id (key[:tag:ordinal]) + L1 key,"record_id: 8000, 0, 8000, 0; key: 13, 0, 13, 0"
+t9-19,seg,128,827168,src_dataset src_record_id,no,record_id (key[:tag:ordinal]),"src_record_id: 8468, 0, 8468, 0"
+t9-20,ledger,3,5078343,record_id,no,record_id (key[:tag:ordinal]),"record_id: 8000, 4000, 4000, 0"
+t9-20,seg,8,1211861,src_dataset src_record_id,no,record_id (key[:tag:ordinal]),"src_record_id: 28000, 16000, 12000, 0"
+t9-22,main,25,1707042,facet_key l1_dataset l1_key l1_ordinal l1_record_id ordinal record_id unit_key,no,record_id (key[:tag:ordinal]) + L1 key + position (part/row/ordinal),"l1_record_id: 1329, 20, 1309, 0; l1_key: 18, 15, 3, 0; record_id: 12000, 0, 12000, 0"
+t9-22,pc,13,2730501,l1_dataset l1_unit_id l1_unit_row ordinal record_id src_dataset src_record_id unit_key,no,record_id (key[:tag:ordinal]) + L1 key + unit id / name + position (part/row/ordinal),"record_id: 16000, 16000, 0, 0; src_record_id: 8000, 8000, 0, 0"
+t9-22,superseded-main-vN,41,3153416,facet_key l1_dataset l1_key l1_ordinal l1_record_id ordinal record_id,no,record_id (key[:tag:ordinal]) + L1 key + position (part/row/ordinal),"l1_record_id: 1329, 20, 1309, 0; l1_key: 18, 15, 3, 0; record_id: 12000, 0, 12000, 0"

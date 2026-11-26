@@ -1,0 +1,16 @@
+{
+  "target": "10.212.106.5:2049",
+  "test_host": "n03",
+  "temporary_address": "10.212.106.74/24 on ibp218s0",
+  "temporary_address_removed": true,
+  "route_during_test": "10.212.106.5 dev ibp218s0 src 10.212.106.74",
+  "ib_ping_storage": "2 packets sent, 0 received",
+  "ib_ping_h01_10_212_106_66": "2 packets sent, 0 received",
+  "ib_tcp_2049": "timeout after 3 seconds",
+  "n03_to_h01_private_tcp_22": "timeout",
+  "h01_to_n03_private_tcp_22": "timeout",
+  "h01_sshd": "listening on 0.0.0.0:22 and [::]:22",
+  "nas_export": "showmount lists only 10.212.106.66-73 for /share/2026-11-20-10T",
+  "nas_ssh_access_from_h01": "denied or unavailable, exit 255",
+  "conclusion": "N direct NAS and private H relay currently unavailable; no permanent N network change made"
+}

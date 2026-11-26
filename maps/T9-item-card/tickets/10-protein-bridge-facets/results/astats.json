@@ -1,0 +1,103 @@
+{
+ "gaf": {
+  "records": 560570801,
+  "cand_rows": 560507364,
+  "tok": {
+   "primary": 560507364,
+   "secondary": 0
+  },
+  "core_seconds": 5338,
+  "states": {
+   "negated_annotation": 9119,
+   "unknown_or_obsolete_term": 54309,
+   "candidate": 560507364,
+   "not_a_data_row": 9
+  }
+ },
+ "p2ipr": {
+  "records": 904908849,
+  "cand_rows": 904908849,
+  "tok": {
+   "primary": 904908849,
+   "secondary": 0
+  },
+  "core_seconds": 6816,
+  "states": {
+   "candidate": 904908849
+  }
+ },
+ "biogrid": {
+  "records": 2950299,
+  "cand_rows": 5597407,
+  "tok": {
+   "primary": 5595216,
+   "secondary": 2191
+  },
+  "core_seconds": 69,
+  "states": {
+   "no_uniprot_identifier": 60774,
+   "accession_not_in_built_items": 21,
+   "ambiguous_secondary_accession_candidate": 1846,
+   "candidate": 2887658
+  }
+ },
+ "react_sbml": {
+  "records": 23604,
+  "cand_rows": 905004,
+  "tok": {
+   "primary": 901472,
+   "secondary": 3532
+  },
+  "core_seconds": 113,
+  "states": {
+   "no_uniprot_identifier": 20,
+   "candidate": 23575,
+   "accession_not_in_built_items": 9
+  }
+ },
+ "biolip": {
+  "records": 989058,
+  "cand_rows": 872479,
+  "tok": {
+   "primary": 872213,
+   "secondary": 266
+  },
+  "core_seconds": 32,
+  "states": {
+   "no_uniprot_identifier": 100623,
+   "accession_not_in_built_items": 7799,
+   "ambiguous_secondary_accession_candidate": 8157,
+   "candidate": 872479
+  }
+ },
+ "intact": {
+  "records": 1787425,
+  "cand_rows": 3205446,
+  "tok": {
+   "primary": 3205000,
+   "secondary": 446
+  },
+  "core_seconds": 39,
+  "states": {
+   "no_uniprot_identifier": 21547,
+   "isoform_identifier_hold": 19655,
+   "accession_not_in_built_items": 10961,
+   "ambiguous_secondary_accession_candidate": 232,
+   "candidate": 1735030
+  }
+ },
+ "pfam_regions": {
+  "records": 129292764,
+  "cand_rows": 111017191,
+  "tok": {
+   "primary": 111002214,
+   "secondary": 14977
+  },
+  "core_seconds": 622,
+  "states": {
+   "accession_not_in_built_items": 18275563,
+   "ambiguous_secondary_accession_candidate": 10,
+   "candidate": 111017191
+  }
+ }
+}

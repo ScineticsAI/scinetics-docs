@@ -1,0 +1,55 @@
+{
+ "items": {
+  "rows_a": 3088495,
+  "rows_b": 3088495,
+  "a_minus_b": 0,
+  "b_minus_a": 0,
+  "columns_compared": 43,
+  "ignored_columns": [
+   "recipe_code_sha256"
+  ]
+ },
+ "members": {
+  "rows_a": 8058824,
+  "rows_b": 8058824,
+  "a_minus_b": 0,
+  "b_minus_a": 0,
+  "columns_compared": 15,
+  "ignored_columns": []
+ },
+ "links": {
+  "rows_a": 221353,
+  "rows_b": 221353,
+  "a_minus_b": 0,
+  "b_minus_a": 0,
+  "columns_compared": 12,
+  "ignored_columns": []
+ },
+ "ledger": {
+  "rows_a": 46816118,
+  "rows_b": 46816118,
+  "a_minus_b": 0,
+  "b_minus_a": 0,
+  "columns_compared": 6,
+  "ignored_columns": []
+ },
+ "events": {
+  "rows_a": 108695,
+  "rows_b": 108695,
+  "a_minus_b": 0,
+  "b_minus_a": 0,
+  "columns_compared": 5,
+  "ignored_columns": []
+ },
+ "tokens": {
+  "rows_a": 3122,
+  "rows_b": 3122,
+  "a_minus_b": 0,
+  "b_minus_a": 0,
+  "columns_compared": 2,
+  "ignored_columns": []
+ },
+ "rebuild_stats_files": 256,
+ "rebuild_process_seconds": 45770.9,
+ "rebuild_any_skipped": false
+}

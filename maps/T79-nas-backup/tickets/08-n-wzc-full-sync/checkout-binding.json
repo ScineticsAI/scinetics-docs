@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "project": "scinetics-docs",
+  "checkout": "/nas/nas8/users/wzc/docs",
+  "git_common_dir": "/nas/nas8/users/wzc/docs/.git",
+  "branch": "main",
+  "registry": "/nas/nas8/users/wzc/research-harness/tools/local/projects.toml"
+}

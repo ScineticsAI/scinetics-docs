@@ -1,0 +1,30 @@
+{
+ "check": "v2bytes-struct",
+ "kind": "v2bytes",
+ "catalog": "/nas/nas3/users/wzc/datasets/_catalog-v3-candidate-20261112",
+ "seed": 20261112,
+ "avg_common_fields": 0,
+ "skip_v2_read_error": 900,
+ "first_problems": [
+  [
+   "cdc4cd626d1fea2f5a170be3045f07574c68ff72ffcb02ca12aebe43ad4032d7:000000000000",
+   "FileNotFoundError('/nas/nas2/users/wzc/datasets/wwpdb-mmcif/l1/20261101/input-44ad023492fd231b/packe"
+  ],
+  [
+   "793d02c14d1140fa4d1ed198a4a21f24c8970db08beebe7525fa7f760379a112:000000000000",
+   "FileNotFoundError('/nas/nas2/users/wzc/datasets/wwpdb-mmcif/l1/20261101/input-06f4a68309be8e3d/packe"
+  ],
+  [
+   "657647c232832247d8697d8e3294a5412243f4a558dac6a258f7f6f682aee3e5:000000000000",
+   "FileNotFoundError('/nas/nas2/users/wzc/datasets/wwpdb-mmcif/l1/20261101/input-d7af0a3dd4de7497/packe"
+  ],
+  [
+   "47ac39ae0ad6d8a4f4ee28f74c33ac38c017725fabde818e1946f9a5ec6215b1:000000000000",
+   "FileNotFoundError('/nas/nas2/users/wzc/datasets/wwpdb-mmcif/l1/20261101/input-b750c28464977c1f/packe"
+  ],
+  [
+   "ee625aaff773b7a8bbd605302109298aedbf5fb41caca8b6305b66a41fbe3e2f:000000000000",
+   "FileNotFoundError('/nas/nas2/users/wzc/datasets/wwpdb-mmcif/l1/20261101/input-d3822238442a3008/packe"
+  ]
+ ]
+}

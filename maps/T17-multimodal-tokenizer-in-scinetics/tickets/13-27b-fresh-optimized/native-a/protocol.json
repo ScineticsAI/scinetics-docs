@@ -1,0 +1,33 @@
+{
+  "state": "SMOKE_CPU_READY_DATA_ACCEPTED",
+  "nodes": [
+    "h03",
+    "h04",
+    "h05",
+    "h06"
+  ],
+  "world_size": 32,
+  "micro": 1,
+  "GA": 1,
+  "global_batch": 32,
+  "zero": 2,
+  "precision": "bf16",
+  "LR": 1e-05,
+  "source_model": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-h100-replica",
+  "tokenizer_policy": "original complete AutoTokenizer assets unchanged; no added tokens/resize",
+  "first_gate": "actual healthy steps1/2 + native checkpoint2 (32optim+32RNG); continue same fresh process if accepted",
+  "numeric_stop": "nonfinite loss/grad or preclipgrad>10000 at any logged update; original criterion retained",
+  "final_save_begin_epoch": 1795023964.7978356,
+  "hard_cleanup_by_epoch": 1795025224.7978356,
+  "periodic_seconds": 7200,
+  "storage_request_gib": 512,
+  "pre_save_free_min_gib": 512,
+  "stage_approval": "all ready lanes and missing3D explicitly frozen; no GPU before DATA consumer and PROJECT phase acceptance",
+  "encoders": "off text entry implemented; on CPU fixtures pending lease, real on GPU sidecar/adapter pending, all missing modalities remain tracked",
+  "run_kind": "engineering_gsm_smoke",
+  "max_steps": 2,
+  "max_runtime_seconds": 2400,
+  "scope": "GSM4096 only, first2actual updates+complete checkpoint2+export/cleanup; formal separate original-init",
+  "formal_periodic_save_seconds": 10800,
+  "formal_storage_request_gib": 1536
+}

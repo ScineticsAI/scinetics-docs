@@ -1,0 +1,46 @@
+{
+ "check": "counts",
+ "line": "gene_rna",
+ "l1_records_in_ledger": 86571640,
+ "items_main_rows": {
+  "rna-pack-v1": 46816118,
+  "gene-pack-v1": 86346
+ },
+ "items_with_body": {
+  "rna": 46813955,
+  "gene": 86345,
+  "total": 46900300,
+  "label": "counted",
+  "basis": "main item tables minus 2,163 RNA hold ids and the dropped text-hit gene, 16 genes replaced by items-patch rows"
+ },
+ "body_bytes": {
+  "rna": 41071837376,
+  "gene": 631165697,
+  "label": "counted"
+ },
+ "l1_bytes_of_the_54_ledger_units": {
+  "value": 25309754012,
+  "label": "counted",
+  "basis": "getsize of records/*.parquet of the 54 catalog units named in the ledger (RNAcentral, SILVA, Ensembl, Rfam, regulatory)"
+ },
+ "body_bytes_over_l1_bytes": 1.648,
+ "tokens": {
+  "gene": {
+   "value": 318627586,
+   "n_items": 86345,
+   "label": "counted (every gene body)"
+  },
+  "rna": {
+   "value": 20442827748,
+   "label": "estimated: mean tokens per item of the builder's hash sample x items",
+   "sample_n": 46661,
+   "sample_basis": "tokens-main/*.parquet (builder's deterministic ~0.1% sample, Qwen3.5 replica tokenizer)",
+   "sample_mean": 436.68
+  },
+  "tokenizer": "Qwen3.5 replica tokenizer (builder's column), not the L4-bound one"
+ },
+ "items_per_l1_record": 0.5418,
+ "compression_statement": "RNA half (46.8M items) is one item per record with no enrichment: it re-renders, body/L1 bytes 1.623; the gene half merges GTF/fasta/UniProt/GO rows into 86,345 items from 11.9M canonical L1 records (T9-07)",
+ "verdict": "INFO",
+ "seconds": 41.3
+}

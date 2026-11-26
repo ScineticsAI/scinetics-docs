@@ -1,0 +1,138 @@
+{
+ "check": "isolation",
+ "line": "A",
+ "sample": {
+  "rule": "crc32('T906|<unit16>|<part>|<row group>') % 100 == 3 (1% of row groups; builder used 1/200 and the reviewer % 40)",
+  "units": 7781,
+  "chunks_screened": 6545116,
+  "chars": 26739575158,
+  "exact_hit_chunks": 890,
+  "exact_by_split": {
+   "train": 883,
+   "dev": 4,
+   "test": 3
+  },
+  "exact_hits_held_by_patch": 890,
+  "exact_hits_not_held": 0,
+  "not_held_examples": [],
+  "neighbour_only_chunks_not_held": 2757,
+  "exact_by_dataset": {
+   "biorxiv-europe-pmc": 0,
+   "biorxiv-abstracts-api-partial": 0,
+   "finefineweb": 710,
+   "pes2o-v3": 108,
+   "fineweb-edu-sample-10bt": 5,
+   "pubmed": 2,
+   "moltextnet": 47,
+   "uspto-rxn-interleaved": 0,
+   "source-ccf889fe6089": 0,
+   "pmc-common-pile": 18
+  }
+ },
+ "protected_sets": "screen-v1 text13 + molecule/nucleotide/parent_pdb on marker spans + exact sequence hashes vs DeepSTARR val/test, ProteinGym strings, BEACON/GUE (hash file from the T9-03 reviewer, same as the builder's input)",
+ "shared_assumption": "same Screener and thresholds as the builder: confirms completeness/reproducibility of the hold, not that the rule is right; neighbour hits are not held by design",
+ "held_patches": {
+  "isolation_hold": {
+   "items_by_split": {
+    "train": 84270,
+    "dev": 438,
+    "test": 455
+   },
+   "items_by_dataset_split": {
+    "pes2o-v3": {
+     "train": 10298,
+     "dev": 49,
+     "test": 73
+    },
+    "fineweb-edu-sample-10bt": {
+     "train": 751,
+     "dev": 2,
+     "test": 4
+    },
+    "uspto-rxn-interleaved": {
+     "train": 7
+    },
+    "moltextnet": {
+     "train": 3329,
+     "test": 10,
+     "dev": 22
+    },
+    "pubmed": {
+     "train": 100,
+     "dev": 1
+    },
+    "pmc-common-pile": {
+     "train": 2018,
+     "test": 16,
+     "dev": 5
+    },
+    "biorxiv-abstracts-api-partial": {
+     "train": 1
+    },
+    "finefineweb": {
+     "train": 67685,
+     "dev": 358,
+     "test": 351
+    },
+    "source-ccf889fe6089": {
+     "train": 80,
+     "dev": 1,
+     "test": 1
+    },
+    "biorxiv-europe-pmc": {
+     "train": 1
+    }
+   },
+   "items_by_channel": {
+    "text13": 84309,
+    "seq": 826,
+    "parent_pdb": 28
+   }
+  },
+  "license_hold": {
+   "items_by_split": {
+    "train": 5510598,
+    "dev": 27497,
+    "test": 28161
+   },
+   "items_by_dataset_split": {
+    "pes2o-v3": {
+     "train": 4031350,
+     "dev": 20037,
+     "test": 20600
+    },
+    "pmc-common-pile": {
+     "train": 2593,
+     "test": 10,
+     "dev": 4
+    },
+    "biorxiv-abstracts-api-partial": {
+     "train": 235880,
+     "test": 1326,
+     "dev": 1227
+    },
+    "source-ccf889fe6089": {
+     "train": 1240775,
+     "dev": 6229,
+     "test": 6225
+    }
+   },
+   "items_by_recorded_license": {
+    "CCBYNCND": 1052862,
+    "CCBYNC": 2139369,
+    "CCBYSA": 230213,
+    "CCBYNCSA": 628868,
+    "CCBYND": 20675,
+    "Creative Commons - Attribution Share-Alike - https://creativecommons.org/licenses/by-sa/4.0/": 2607,
+    "cc_by_nc_nd": 171533,
+    "cc_by_nd": 25379,
+    "cc_by_nc": 41520,
+    "CC-BY-NC-ND": 1,
+    "cc-by-nc-sa-4.0 (dataset card, YAML front matter `license:` in /nas/nas8/users/yjx/code/RSI-BioMatrix-CPT/data/megascience-public-v1/README.md; same 1,253,230 rows and 5 columns as the L1 source parquet, not byte-compared)": 1253229
+   }
+  }
+ },
+ "scope": "screened chunks / 673,544,601 items = 0.972%",
+ "verdict": "PASS",
+ "seconds": 253.4
+}

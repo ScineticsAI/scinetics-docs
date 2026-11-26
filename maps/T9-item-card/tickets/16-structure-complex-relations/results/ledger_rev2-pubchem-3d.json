@@ -1,0 +1,19 @@
+{
+ "dataset": "pubchem-3d",
+ "ledgers": [
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/ledger/conformer3d-pubchem-3d",
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-bands-spec-20261112/ledger/conformer3d-pubchem-3d-band1",
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-bands-spec-20261112/ledger/conformer3d-pubchem-3d-band2",
+  "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-bands-spec-20261112/ledger/conformer3d-pubchem-3d-band3"
+ ],
+ "rows_base": 147089609,
+ "rows_rev2": 147089609,
+ "states_rev2": {
+  "1": 101831345,
+  "2": 50,
+  "4": 60482,
+  "6": 45197732
+ },
+ "records_with_two_nonbase_states": 0,
+ "difference_vs_base_rows": 0
+}

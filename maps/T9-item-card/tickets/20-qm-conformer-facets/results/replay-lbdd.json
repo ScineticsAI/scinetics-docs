@@ -1,0 +1,9 @@
+{
+ "src": "lbdd",
+ "sampled": 500,
+ "text_equal": 500,
+ "text_mismatch": 0,
+ "item_key_mismatch": 0,
+ "mismatching_record_ids": [],
+ "order": "sha256('replay20|'||item_id), first 500"
+}

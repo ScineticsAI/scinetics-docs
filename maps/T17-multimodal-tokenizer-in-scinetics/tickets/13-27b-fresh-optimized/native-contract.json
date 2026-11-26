@@ -1,0 +1,120 @@
+{
+  "updated_at": "2026-11-18T08:24:25.836959+00:00",
+  "user_decisions": [
+    2504,
+    2513,
+    2516
+  ],
+  "owner": "TRAIN A /root/fresh27b_optimized; DATA sole producer",
+  "state": "CPU_CONTRACT_READY_NOT_GPU_READY",
+  "model_and_tokenizer_dir": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-h100-replica",
+  "declared_model": "Qwen/Qwen3.5-27B post-trained; not Base",
+  "tokenizer_named_size": 248077,
+  "tokenizer_model_bpe_size": 248044,
+  "tokenizer_max_named_id": 248076,
+  "model_embedding_and_head_rows": 248320,
+  "unused_padded_rows": 250,
+  "vocab_extension": false,
+  "eos_id": 248046,
+  "eos_text": "<|im_end|>",
+  "pad_id": 248044,
+  "pad_text": "<|endoftext|>",
+  "generation_eos_ids": [
+    248046,
+    248044
+  ],
+  "template": {
+    "name": "qwen3_5_nothink",
+    "implementation": "scinetics.common.native_codec(original_model_dir): AutoTokenizer+LF SupervisedDatasetProcessor, asserts exact get_vocab unchanged",
+    "mm_plugin": "base",
+    "train_on_prompt": false,
+    "mask_history": true,
+    "enable_thinking": false,
+    "assistant_labels": "current assistant answer plus native <|im_end|>\\n; all prompt/system/history labels=-100; labels only -100 or same aligned input ID",
+    "CPU_runtime_probe": "R113 PASS original native_codec exact get_vocab unchanged, EOS248046/PAD248044; real2rows/collator padding/labels/complete targetEOS passed",
+    "same_role_adapter": {
+      "name": "chatml_message_order_native_v1",
+      "scope": "DATA no_robots rows strict LF role alternation cannot represent",
+      "preserve": "all original message roles/order/body, no merging/dropping turns; only final assistant full target+nativeEOS supervised",
+      "CPU_gate": "DATA must show real native tokenizer fixtures user/user/assistant and user/assistant/assistant with content order and complete target, before full queue"
+    }
+  },
+  "DATA_request": {
+    "source": "existing L3 prompt/answer/history text and source row/task maps; do not rename/reinterpret expanded264472-ID L4",
+    "text_modalities": [
+      "DNA",
+      "RNA",
+      "protein1d",
+      "molecule text",
+      "literature and other frozen SFT tasks"
+    ],
+    "semantics": "preserve source scientific representation and all modality lanes; do not silently drop/rewrite any modality",
+    "encoding": "original native tokenizer only; never add IDs, map new scientific IDs into250unnamed padding rows, or resize embeddings",
+    "output": "distinct native-original-v1 binary inputu32/labeli32/offsetu64 plus frozen snapshot and metadata_index.pkl (same BinarySFT reader shape), actual rows/input/supervised counts",
+    "length": "max32768 hard overlong error; report real incompatible source rows rather than truncating labels or silently filtering",
+    "structure": "separate sidecar described below, align sample_id/row_index; original text alone is not evidence of3D feature readiness"
+  },
+  "structure_interface": {
+    "implementation": [
+      "scinetics.data.joint.JointCollator",
+      "scinetics.model.joint.JointCausalLM",
+      "scinetics.adt_features.ADTMoleculeFeatures",
+      "scinetics.saprot_features.SaProtFeatures"
+    ],
+    "language_hidden_size": 5120,
+    "ADT": {
+      "feature_dim": 512,
+      "max_heavy_atoms": 27,
+      "xyz": "float[B,N,3] angstrom",
+      "elements": "int64[B,N] atomic numbers",
+      "mask": "bool[B,N]",
+      "atom_rows": "int64[B,N] exact LM positions",
+      "molecule_batch_rows": "int64[structure_batch] row route"
+    },
+    "SaProt": {
+      "feature_dim": 1280,
+      "max_residues": 1022,
+      "input": "separate SaProt tokenizer ids including encoder BOS/EOS; never LM/Qwen IDs",
+      "sa_sequence": "one AA+3Di two-character token per residue, or source sequence+structure_sequence",
+      "saprot_attention_mask": "encoder mask",
+      "residue_mask": "bool[B,R]",
+      "residue_rows": "int64[B,R] exact LM positions",
+      "protein_batch_rows": "int64[structure_batch] row route"
+    },
+    "fusion": "frozen encoder features → trainable projector → additive delta at explicit native LM embedding positions; original backbone embedding/head shapes unchanged",
+    "positions": "positions must be attended/nonpadding, unique per structure, nonoverlap across heads, labels=-100, strictly before supervised answer; mappings and route ledger carry identity, no added token IDs",
+    "carrier": "consumer can use placeholder_token_id=None with explicit positions; any storage carrier ID must already belong to original tokenizer, attention mask distinguishes live carrier positions from batch padding; no new special token",
+    "off": "no3D inputs leaves original LM path; inactive heads may not silently consume active routes or drop source modalities",
+    "readiness": "existing tiny CPU on/off fixtures exist, not yet rerun here; real sidecar/checkpoint binding and27B GPU/save still pending"
+  },
+  "execution_A": {
+    "nodes": [
+      "h03",
+      "h04",
+      "h05",
+      "h06"
+    ],
+    "gpus": 32,
+    "preferred_zero_stage": 2,
+    "original_absolute_deadline": "2026-11-18T18:07:04.797836Z",
+    "budget": "original accumulated480GPUh, R103 charge preserved; no timer reset",
+    "not_allowed": "old expanded nine-lane ids directly under original tokenizer; unreviewed fallback ZeRO3; no B/C jobs"
+  },
+  "encoding_tokenizer_N": {
+    "storage_domain": "N-NAS",
+    "path": "/nas/nas8/users/wzc/docs/maps/T51-sft-eval-l4-delivery-20261117/tickets/10-original-qwen-reencode/original-tokenizer",
+    "state": "DATA exact H assets copy, actual first4096 runtime/encoding PASS, original33config audio entries retained",
+    "do_not_use": "/nas/nas8/users/wzc/models/Qwen3.5-27B-h100-replica-20261023",
+    "reason": "Correction: both H/N may have33config added entries while tokenizer.json has26. Earlier26special hard-freeze was incorrect; files unchanged, runtime authority required.",
+    "authoritative_source_H": "/mnt/h100t-30t/users/wzc/models/t28-20261114-v3/27b-h100-replica",
+    "correction_at": "2026-11-18T08:28:20.553129+00:00"
+  },
+  "DATA_first_batch_receipt_request": "maps/T51-sft-eval-l4-delivery-20261117/tickets/10-original-qwen-reencode/first-batch.json with N output paths and counts; TRAIN writes consumer-first-batch.json after actual CPU read",
+  "tokenizer_runtime_state": "A actual R113 AutoTokenizer/native_codec+production LF collator PASS; original complete assets unchanged",
+  "tokenizer_json_added_entries": 26,
+  "tokenizer_config_added_entries_reported_DATA": 33,
+  "tokenizer_config_max_id_reported_DATA": 248076,
+  "tokenizer_policy": "Preserve original assets unchanged; AutoTokenizer.get_vocab includes original audio added-token metadata. Existing IDs below248320 are original model rows, not a new model vocabulary extension. Never hand-remove7audio.",
+  "model_unassigned_padding_rows": 243,
+  "tokenizer_runtime_evidence": "maps/T51-sft-eval-l4-delivery-20261117/tickets/10-original-qwen-reencode/consumer-first-batch.json"
+}

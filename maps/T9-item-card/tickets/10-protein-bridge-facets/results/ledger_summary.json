@@ -1,0 +1,288 @@
+{
+ "units_total": 2708,
+ "units_with_ledger": 2708,
+ "units_with_count_mismatch": [],
+ "groups": {
+  "GO/GOA": {
+   "records": 1259666838,
+   "sum_of_states": 1259666838,
+   "difference": 0,
+   "referenced": 149108133,
+   "referenced_share": 0.118371,
+   "units": 402,
+   "runs_total": 230885943,
+   "states": {
+    "lookup_referenced": 28746,
+    "lookup_not_used": 19605,
+    "out_of_recipe": 699047686,
+    "negated_annotation": 9119,
+    "unknown_or_obsolete_term": 54309,
+    "referenced": 149079387,
+    "duplicate_of_base_facet": 377016470,
+    "merged_into_other_row": 34411507,
+    "not_a_data_row": 9
+   }
+  },
+  "InterPro": {
+   "records": 904963773,
+   "sum_of_states": 904963773,
+   "difference": 0,
+   "referenced": 866516881,
+   "referenced_share": 0.957516,
+   "units": 244,
+   "runs_total": 29746878,
+   "states": {
+    "out_of_recipe": 54924,
+    "referenced": 866516881,
+    "facet_truncated": 38391968
+   }
+  },
+  "Pfam": {
+   "records": 129443437,
+   "sum_of_states": 129443437,
+   "difference": 0,
+   "referenced": 109467760,
+   "referenced_share": 0.84568,
+   "units": 7,
+   "runs_total": 27737686,
+   "states": {
+    "lookup_referenced": 29955,
+    "lookup_not_used": 178,
+    "out_of_recipe": 120540,
+    "accession_not_in_built_items": 18275563,
+    "ambiguous_secondary_accession_candidate": 10,
+    "referenced": 109437805,
+    "facet_truncated": 1577927,
+    "merged_into_other_row": 1459
+   }
+  },
+  "IntAct": {
+   "records": 2962608,
+   "sum_of_states": 2962608,
+   "difference": 0,
+   "referenced": 717812,
+   "referenced_share": 0.242291,
+   "units": 4,
+   "runs_total": 584430,
+   "states": {
+    "out_of_recipe": 1175183,
+    "no_uniprot_identifier": 21547,
+    "isoform_identifier_hold": 19655,
+    "accession_not_in_built_items": 10961,
+    "ambiguous_secondary_accession_candidate": 232,
+    "referenced": 717812,
+    "facet_truncated": 1017218
+   }
+  },
+  "BioGRID": {
+   "records": 2950299,
+   "sum_of_states": 2950299,
+   "difference": 0,
+   "referenced": 894336,
+   "referenced_share": 0.303134,
+   "units": 1,
+   "runs_total": 991852,
+   "states": {
+    "no_uniprot_identifier": 60774,
+    "accession_not_in_built_items": 21,
+    "ambiguous_secondary_accession_candidate": 1846,
+    "referenced": 894336,
+    "facet_truncated": 1993322
+   }
+  },
+  "Reactome": {
+   "records": 18269023,
+   "sum_of_states": 18269023,
+   "difference": 0,
+   "referenced": 23323,
+   "referenced_share": 0.001277,
+   "units": 66,
+   "runs_total": 627,
+   "states": {
+    "no_uniprot_identifier": 20,
+    "referenced": 23323,
+    "facet_truncated": 252,
+    "accession_not_in_built_items": 9,
+    "out_of_recipe": 18245419
+   }
+  },
+  "BioLiP3": {
+   "records": 2852810,
+   "sum_of_states": 2852810,
+   "difference": 0,
+   "referenced": 385270,
+   "referenced_share": 0.135049,
+   "units": 1984,
+   "runs_total": 217282,
+   "states": {
+    "out_of_recipe": 1863752,
+    "no_uniprot_identifier": 100623,
+    "accession_not_in_built_items": 7799,
+    "ambiguous_secondary_accession_candidate": 8157,
+    "referenced": 385270,
+    "facet_truncated": 483688,
+    "isolation_hold": 3521
+   }
+  }
+ },
+ "rules": {
+  "GO/GOA/lookup_go_obo": {
+   "records": 48351,
+   "sum_of_states": 48351,
+   "states": {
+    "lookup_referenced": 28746,
+    "lookup_not_used": 19605
+   }
+  },
+  "GO/GOA/out:go_owl_xml_copy_of_obo_not_compared": {
+   "records": 183841,
+   "sum_of_states": 183841,
+   "states": {
+    "out_of_recipe": 183841
+   }
+  },
+  "GO/GOA/gaf": {
+   "records": 560570801,
+   "sum_of_states": 560570801,
+   "states": {
+    "negated_annotation": 9119,
+    "unknown_or_obsolete_term": 54309,
+    "referenced": 149079387,
+    "duplicate_of_base_facet": 377016470,
+    "merged_into_other_row": 34411507,
+    "not_a_data_row": 9
+   }
+  },
+  "GO/GOA/out:gpa_alt_layout_of_gaf_not_compared": {
+   "records": 560383847,
+   "sum_of_states": 560383847,
+   "states": {
+    "out_of_recipe": 560383847
+   }
+  },
+  "GO/GOA/out:gpi_identity_table_bridge_input_only": {
+   "records": 138479998,
+   "sum_of_states": 138479998,
+   "states": {
+    "out_of_recipe": 138479998
+   }
+  },
+  "InterPro/out:interpro_entry_definitions_not_in_recipe": {
+   "records": 54924,
+   "sum_of_states": 54924,
+   "states": {
+    "out_of_recipe": 54924
+   }
+  },
+  "InterPro/p2ipr": {
+   "records": 904908849,
+   "sum_of_states": 904908849,
+   "states": {
+    "referenced": 866516881,
+    "facet_truncated": 38391968
+   }
+  },
+  "Pfam/lookup_pfam_clans": {
+   "records": 30133,
+   "sum_of_states": 30133,
+   "states": {
+    "lookup_referenced": 29955,
+    "lookup_not_used": 178
+   }
+  },
+  "Pfam/out:pfam_other_file_not_in_recipe": {
+   "records": 120540,
+   "sum_of_states": 120540,
+   "states": {
+    "out_of_recipe": 120540
+   }
+  },
+  "Pfam/pfam_regions": {
+   "records": 129292764,
+   "sum_of_states": 129292764,
+   "states": {
+    "accession_not_in_built_items": 18275563,
+    "ambiguous_secondary_accession_candidate": 10,
+    "referenced": 109437805,
+    "facet_truncated": 1577927,
+    "merged_into_other_row": 1459
+   }
+  },
+  "IntAct/out:micluster_cluster_level_rows_not_compared_with_intact_txt": {
+   "records": 1173270,
+   "sum_of_states": 1173270,
+   "states": {
+    "out_of_recipe": 1173270
+   }
+  },
+  "IntAct/out:negative_interaction_not_rendered": {
+   "records": 1913,
+   "sum_of_states": 1913,
+   "states": {
+    "out_of_recipe": 1913
+   }
+  },
+  "IntAct/intact": {
+   "records": 1787425,
+   "sum_of_states": 1787425,
+   "states": {
+    "no_uniprot_identifier": 21547,
+    "isoform_identifier_hold": 19655,
+    "accession_not_in_built_items": 10961,
+    "ambiguous_secondary_accession_candidate": 232,
+    "referenced": 717812,
+    "facet_truncated": 1017218
+   }
+  },
+  "BioGRID/biogrid": {
+   "records": 2950299,
+   "sum_of_states": 2950299,
+   "states": {
+    "no_uniprot_identifier": 60774,
+    "accession_not_in_built_items": 21,
+    "ambiguous_secondary_accession_candidate": 1846,
+    "referenced": 894336,
+    "facet_truncated": 1993322
+   }
+  },
+  "Reactome/react_sbml": {
+   "records": 23604,
+   "sum_of_states": 23604,
+   "states": {
+    "no_uniprot_identifier": 20,
+    "referenced": 23323,
+    "facet_truncated": 252,
+    "accession_not_in_built_items": 9
+   }
+  },
+  "Reactome/out:reactome_fragment_without_in_record_protein_to_pathway_relation": {
+   "records": 18245419,
+   "sum_of_states": 18245419,
+   "states": {
+    "out_of_recipe": 18245419
+   }
+  },
+  "BioLiP3/out:biolip3_structure_file_unit_structure_pack": {
+   "records": 1863752,
+   "sum_of_states": 1863752,
+   "states": {
+    "out_of_recipe": 1863752
+   }
+  },
+  "BioLiP3/biolip": {
+   "records": 989058,
+   "sum_of_states": 989058,
+   "states": {
+    "no_uniprot_identifier": 100623,
+    "accession_not_in_built_items": 7799,
+    "ambiguous_secondary_accession_candidate": 8157,
+    "referenced": 385270,
+    "facet_truncated": 483688,
+    "isolation_hold": 3521
+   }
+  }
+ },
+ "total_records": 2321108788,
+ "total_sum_of_states": 2321108788,
+ "difference": 0
+}

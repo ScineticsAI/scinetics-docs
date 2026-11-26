@@ -1,0 +1,68 @@
+[
+ {
+  "pack": "a-20261111-r1",
+  "glob": "/nas/nas6/users/wzc/datasets/training-items-v1/a-20261111-r1/coverage-final-r5/*/*.parquet",
+  "ids": 9435,
+  "same_in_candidate2": 9435
+ },
+ {
+  "pack": "prot-pack-s20261111",
+  "glob": "/nas/nas3/users/wzc/datasets/training-items-v1/prot-pack-s20261111/coverage-final/ledger.parquet",
+  "ids": 12,
+  "same_in_candidate2": 12
+ },
+ {
+  "pack": "t9-05-cpd-20261111",
+  "glob": "/nas/nas3/users/wzc/datasets/training-items-v1/t9-05-cpd-20261111/coverage/coverage-final.parquet",
+  "ids": 360,
+  "same_in_candidate2": 360
+ },
+ {
+  "pack": "struct-pack-s20261111",
+  "glob": "/nas/nas6/users/wzc/datasets/training-items-v1/struct-pack-s20261111/coverage-final-r2/ledger.parquet",
+  "ids": 200,
+  "same_in_candidate2": 200
+ },
+ {
+  "pack": "struct-pack-s20261111",
+  "glob": "/nas/nas6/users/wzc/datasets/training-items-v1/struct-pack-s20261111/coverage-final-r2/ledger_rows.parquet",
+  "ids": 200,
+  "same_in_candidate2": 200
+ },
+ {
+  "pack": "t9-09-pmc-oa-20261111",
+  "glob": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-09-pmc-oa-20261111/coverage/*.parquet",
+  "ids": 21,
+  "same_in_candidate2": 21
+ },
+ {
+  "pack": "t9-22-defn-text-20261112",
+  "glob": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-22-defn-text-20261112/pc/ledger/pcdesc.parquet",
+  "ids": 431,
+  "same_in_candidate2": 431
+ },
+ {
+  "pack": "t9-14-stitch-facets-20261112",
+  "glob": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/hold/held_all_splits.parquet",
+  "ids": 348,
+  "same_in_candidate2": 348
+ },
+ {
+  "pack": "t9-14-stitch-facets-20261112",
+  "glob": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/held_outcome/v4/*.parquet",
+  "ids": 73,
+  "same_in_candidate2": 73
+ },
+ {
+  "pack": "t9-10-prot-facets-20261111",
+  "glob": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-10-prot-facets-20261111/parts.parquet",
+  "ids": 12,
+  "same_in_candidate2": 12
+ },
+ {
+  "pack": "t9-10-prot-facets-20261111",
+  "glob": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-10-prot-facets-20261111/src_units.parquet",
+  "ids": 2708,
+  "same_in_candidate2": 2708
+ }
+]

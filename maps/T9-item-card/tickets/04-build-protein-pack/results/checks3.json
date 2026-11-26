@@ -1,0 +1,50 @@
+{
+ "swiss": {
+  "rows": 571086,
+  "files_with_column_differences": {
+   "recipe_code_sha256": 27,
+   "build_id": 27
+  },
+  "files_equal_when_recipe_code_sha256_dropped": 0,
+  "files": 27,
+  "recipe_code_sha256_fresh": [
+   "4fa240582ebe511b0349cd1303f6bbb02b1ee78361f94d3a89d975fb9556edd7"
+  ],
+  "recipe_code_sha256_main_sample": [
+   "26c12b7d780074dde169d4d50402edfd24f35ba07ac9f9cb0e767a8db574b1c4"
+  ]
+ },
+ "trembl_808a": {
+  "rows": 1085955,
+  "files_with_column_differences": {
+   "recipe_code_sha256": 51,
+   "build_id": 51
+  },
+  "files_equal_when_recipe_code_sha256_dropped": 0,
+  "files": 51,
+  "recipe_code_sha256_fresh": [
+   "4fa240582ebe511b0349cd1303f6bbb02b1ee78361f94d3a89d975fb9556edd7"
+  ],
+  "recipe_code_sha256_main_sample": [
+   "26c12b7d780074dde169d4d50402edfd24f35ba07ac9f9cb0e767a8db574b1c4"
+  ]
+ },
+ "seed_isolate": {
+  "items": 1085955,
+  "hash_differs": 71100,
+  "truncated_in_either_seed": 6696,
+  "differing_and_truncated": 6671,
+  "differing_not_truncated": 64429,
+  "sample_n": 1000,
+  "categories_in_sample": {
+   "same_lines_reordered": 637,
+   "crossref_line_reordered_only": 328,
+   "other": 35
+  },
+  "other_examples": [
+   "B:uniprot:A0A193QE89",
+   "B:uniprot:E2CXD4",
+   "B:uniprot:Q7ZGR7"
+  ]
+ }
+}

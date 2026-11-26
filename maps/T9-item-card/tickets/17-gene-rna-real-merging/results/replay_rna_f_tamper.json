@@ -1,0 +1,69 @@
+{
+ "tamper": true,
+ "sampled": 25,
+ "merged_items_in_table": 2894834,
+ "link_only_items_in_table": 193661,
+ "seed": 7,
+ "passed": 0,
+ "failed": 25,
+ "checks": {
+  "reconstruct_fail": 31,
+  "near_rule_fail": 26,
+  "nsub_mismatch": 26,
+  "members_checked": 31,
+  "items": 25,
+  "exact_not_equal": 5
+ },
+ "failures_first10": [
+  {
+   "item_id": "B:rnacentral:URS00035863C3",
+   "sha_equal": false,
+   "rule_ok": false
+  },
+  {
+   "item_id": "B:rnacentral:URS0002A175D9",
+   "sha_equal": false,
+   "rule_ok": true
+  },
+  {
+   "item_id": "B:rnacentral:URS0001CDFE3A",
+   "sha_equal": false,
+   "rule_ok": false
+  },
+  {
+   "item_id": "B:rnacentral:URS00021F13E3",
+   "sha_equal": false,
+   "rule_ok": false
+  },
+  {
+   "item_id": "B:rnacentral:URS0003584E7F",
+   "sha_equal": false,
+   "rule_ok": false
+  },
+  {
+   "item_id": "B:rnacentral:URS0002A5530E",
+   "sha_equal": false,
+   "rule_ok": true
+  },
+  {
+   "item_id": "B:rnacentral:URS0000308C33",
+   "sha_equal": false,
+   "rule_ok": false
+  },
+  {
+   "item_id": "B:rnacentral:URS000395FDDE",
+   "sha_equal": false,
+   "rule_ok": false
+  },
+  {
+   "item_id": "B:rnacentral:URS000351DF36",
+   "sha_equal": false,
+   "rule_ok": false
+  },
+  {
+   "item_id": "B:rnacentral:URS0002A454D1",
+   "sha_equal": false,
+   "rule_ok": true
+  }
+ ]
+}

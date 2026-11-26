@@ -1,0 +1,101 @@
+{
+ "scope": "T9-11 item layer only; does not edit the T1-19 registry, R6, L1, L2 or any frozen file",
+ "rule": "Same rule as T9-05/T9-09 (desk 2026-11-11, human sleep authorization): a source is ALLOW for internal non-commercial research; tagged 'desk-approved, licence text not verified' unless a licence is recorded; a source whose RECORDED terms name NC, SA or ND stays HOLD (code/licreg.py). Revocable by removing the entry and rebuilding.",
+ "permitted_internal_noncommercial": [
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:lbdd",
+   "source_id": "lbdd",
+   "l1_datasets": [
+    "lbdd"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (L2 manifest license_id; commercial_use=unknown)",
+   "evidence": "/nas/nas6/users/wzc/datasets/lbdd/l2/20261105-v1.1/ixn_lbdd/manifest.json",
+   "l1_records": "",
+   "t1_19_row_quoted_not_edited": "lbdd: HOLD, registered 'unknown'",
+   "note": "none of NC, SA, ND found; checked on the L2 manifest license_id/commercial_use fields only (L1 record texts were not searched)"
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:moleculenet",
+   "source_id": "moleculenet",
+   "l1_datasets": [
+    "source-42887feb0c12"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (L2 manifest license_id; commercial_use=unknown)",
+   "evidence": "/nas/nas6/users/wzc/datasets/source-42887feb0c12/l2/20261105-v1.1/lit_moleculenet/manifest.json",
+   "l1_records": "",
+   "t1_19_row_quoted_not_edited": "source-42887feb0c12 (MoleculeNet): HOLD, registered 'unknown'",
+   "note": "none of NC, SA, ND found; checked on the L2 manifest license_id/commercial_use fields only (L1 record texts were not searched)"
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:jglaser-binding-affinity",
+   "source_id": "jglaser-binding-affinity",
+   "l1_datasets": [
+    "jglaser-binding-affinity"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (L2 manifest license_id; commercial_use=unknown)",
+   "evidence": "/nas/nas6/users/wzc/datasets/jglaser-binding-affinity/l2/20261105-v1.1/ixn_jglaser/manifest.json",
+   "l1_records": "",
+   "t1_19_row_quoted_not_edited": "jglaser-binding-affinity: HOLD, registered 'unknown'",
+   "note": "none of NC, SA, ND found; checked on the L2 manifest license_id/commercial_use fields only (L1 record texts were not searched)"
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:open-alphaseq",
+   "source_id": "open-alphaseq",
+   "l1_datasets": [
+    "open-alphaseq"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (L2 manifest license_id; commercial_use=unknown)",
+   "evidence": "/nas/nas6/users/wzc/datasets/open-alphaseq/l2/20261105-v1.1/gap_alphaseq/manifest.json",
+   "l1_records": "",
+   "t1_19_row_quoted_not_edited": "open-alphaseq: HOLD, registered 'unknown'",
+   "note": "none of NC, SA, ND found; checked on the L2 manifest license_id/commercial_use fields only (L1 record texts were not searched)"
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:protein-epistasis",
+   "source_id": "protein-epistasis",
+   "l1_datasets": [
+    "protein-epistasis"
+   ],
+   "tag": "recorded in L1 records, not NC/SA/ND",
+   "recorded_terms": "CC-BY-4.0; cc-by-4.0 (recorded in L1 records: SOURCE_NOTES.md, zenodo_7992926_metadata.json, zenodo_13345274_metadata.json)",
+   "evidence": "/nas/nas6/users/wzc/datasets/protein-epistasis/l2/20261105-v1.1/prot_epistasis/manifest.json ; L1 records",
+   "l1_records": [
+    {
+     "l1_record_id": "812d4734813804ccff013447040ff76f2198fb12cb1472630045def9bdee56c1:v2:000000000000",
+     "source": "SOURCE_NOTES.md",
+     "licence": "CC-BY-4.0"
+    },
+    {
+     "l1_record_id": "1b5c6ec45ba70bdd96f02211ec6bb4b2f42bf2c2df8ef71d40ce099b79a70286:v2:000000000000",
+     "source": "zenodo_7992926_metadata.json",
+     "licence": "cc-by-4.0"
+    },
+    {
+     "l1_record_id": "7368c921279ce2e64c01819c0ac39e2439ae5aa79b4bad1afabbf5fa8c09ea42:v2:000000000000",
+     "source": "zenodo_13345274_metadata.json",
+     "licence": "cc-by-4.0"
+    }
+   ],
+   "t1_19_row_quoted_not_edited": "protein-epistasis: HOLD, registered 'unknown'",
+   "note": "none of NC, SA, ND found; checked on the L2 manifest license_id/commercial_use fields; the licence strings read from three L1 records (SOURCE_NOTES.md and two zenodo metadata) are cc-by; the full texts of those records were not searched for NC/SA/ND by this script"
+  },
+  {
+   "class": "PERMITTED_INTERNAL_NONCOMMERCIAL:pcqm4mv2",
+   "source_id": "pcqm4mv2",
+   "l1_datasets": [
+    "pcqm4mv2"
+   ],
+   "tag": "desk-approved, licence text not verified",
+   "recorded_terms": "unknown (L2 manifest license_id; commercial_use=unknown)",
+   "evidence": "/nas/nas6/users/wzc/datasets/pcqm4mv2/l2/20261105-v1.1/chem_pcqm4mv2/manifest.json",
+   "l1_records": "",
+   "t1_19_row_quoted_not_edited": "no T1-19 row for this source",
+   "note": "none of NC, SA, ND found; checked on the L2 manifest license_id/commercial_use fields only (L1 record texts were not searched)"
+  }
+ ],
+ "built_by": "code/make_registry.py (values read from the L2 manifests, the T1-19 CSV and L1 records)"
+}

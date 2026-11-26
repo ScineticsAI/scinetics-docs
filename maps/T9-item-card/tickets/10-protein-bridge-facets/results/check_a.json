@@ -1,0 +1,90 @@
+{
+ "gaf:src86": {
+  "records": 1410578,
+  "files_limit": null,
+  "states_equal": true,
+  "state_mismatches": 0,
+  "brute_cand": 1410429,
+  "stored_cand": 1410429,
+  "cand_equal": true,
+  "only_brute": 0,
+  "only_stored": 0
+ },
+ "gaf:src126": {
+  "records": 1411669,
+  "files_limit": null,
+  "states_equal": true,
+  "state_mismatches": 0,
+  "brute_cand": 1411486,
+  "stored_cand": 1411486,
+  "cand_equal": true,
+  "only_brute": 0,
+  "only_stored": 0
+ },
+ "p2ipr:src605": {
+  "records": 3563104,
+  "files_limit": null,
+  "states_equal": true,
+  "state_mismatches": 0,
+  "brute_cand": 3563104,
+  "stored_cand": 3563104,
+  "cand_equal": true,
+  "only_brute": 0,
+  "only_stored": 0
+ },
+ "p2ipr:src549": {
+  "records": 3595517,
+  "files_limit": null,
+  "states_equal": true,
+  "state_mismatches": 0,
+  "brute_cand": 3595517,
+  "stored_cand": 3595517,
+  "cand_equal": true,
+  "only_brute": 0,
+  "only_stored": 0
+ },
+ "pfam_regions:src649": {
+  "records": 1630208,
+  "files_limit": 3,
+  "states_equal": true,
+  "state_mismatches": 0,
+  "brute_cand": 1482347,
+  "stored_cand": 1482347,
+  "cand_equal": true,
+  "only_brute": 0,
+  "only_stored": 0
+ },
+ "intact:src655": {
+  "records": 1787425,
+  "files_limit": null,
+  "states_equal": true,
+  "state_mismatches": 0,
+  "brute_cand": 3185845,
+  "stored_cand": 3185845,
+  "cand_equal": true,
+  "only_brute": 0,
+  "only_stored": 0
+ },
+ "biogrid:src657": {
+  "records": 2950299,
+  "files_limit": null,
+  "states_equal": true,
+  "state_mismatches": 0,
+  "brute_cand": 5577248,
+  "stored_cand": 5577248,
+  "cand_equal": true,
+  "only_brute": 0,
+  "only_stored": 0
+ },
+ "biolip:src2707": {
+  "records": 989058,
+  "files_limit": null,
+  "states_equal": true,
+  "state_mismatches": 0,
+  "brute_cand": 872479,
+  "stored_cand": 872479,
+  "cand_equal": true,
+  "only_brute": 0,
+  "only_stored": 0
+ }
+}

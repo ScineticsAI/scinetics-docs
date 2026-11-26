@@ -1,0 +1,103 @@
+{
+ "obo": {
+  "counts": {
+   "records": 48351,
+   "stanza_Term": 48340,
+   "live": 38092,
+   "with_def": 48340,
+   "tag_id": 48340,
+   "tag_name": 48340,
+   "tag_namespace": 48340,
+   "tag_def": 48340,
+   "tag_synonym": 129521,
+   "tag_is_a": 57456,
+   "obsolete": 10248,
+   "tag_comment": 12537,
+   "tag_property_value": 35337,
+   "tag_is_obsolete": 10248,
+   "obsolete_def_boilerplate": 10248,
+   "tag_replaced_by": 2232,
+   "tag_consider": 3642,
+   "tag_alt_id": 3646,
+   "tag_xref": 29841,
+   "tag_created_by": 19372,
+   "tag_creation_date": 19377,
+   "tag_subset": 3274,
+   "tag_relationship": 16178,
+   "tag_intersection_of": 18643,
+   "tag_disjoint_from": 29,
+   "stanza_Typedef": 11
+  },
+  "totals": {
+   "def_chars": 7781963,
+   "def_ref_chars": 1067847,
+   "name_chars": 2127587,
+   "raw_bytes": 36723004,
+   "comment_chars": 1474447,
+   "synonym_chars": 8329111
+  }
+ },
+ "owl": {
+  "counts": {
+   "records": 183841,
+   "et_Ontology": 1,
+   "et_AnnotationProperty": 62,
+   "et_ObjectProperty": 9,
+   "et_Class": 51986,
+   "prop_subClassOf": 73634,
+   "prop_IAO_0000115": 48340,
+   "prop_hasExactSynonym": 76964,
+   "prop_hasOBONamespace": 48340,
+   "prop_id": 48340,
+   "prop_label": 48340,
+   "et_Axiom": 131783,
+   "prop_IAO_0000233": 20544,
+   "prop_comment": 12537,
+   "prop_deprecated": 13894,
+   "prop_IAO_0100001": 5878,
+   "prop_IAO_0000231": 3646,
+   "prop_consider": 3642,
+   "prop_hasRelatedSynonym": 28403,
+   "prop_hasAlternativeId": 3646,
+   "prop_hasDbXref": 29841,
+   "prop_created_by": 19372,
+   "prop_creation_date": 19377,
+   "prop_exactMatch": 9465,
+   "prop_inSubset": 3274,
+   "prop_narrowMatch": 4781,
+   "prop_equivalentClass": 9277,
+   "prop_hasNarrowSynonym": 19676,
+   "prop_hasBroadSynonym": 4478,
+   "prop_broadMatch": 546,
+   "prop_disjointWith": 29,
+   "prop_IAO_0000589": 1
+  },
+  "totals": {
+   "raw_bytes": 129924697,
+   "propchars_IAO_0000115": 7782007,
+   "propchars_hasExactSynonym": 3503419,
+   "propchars_hasOBONamespace": 870120,
+   "propchars_id": 483400,
+   "propchars_label": 2127587,
+   "propchars_IAO_0000233": 1150613,
+   "propchars_comment": 1474275,
+   "propchars_deprecated": 55576,
+   "propchars_hasRelatedSynonym": 1318453,
+   "propchars_hasAlternativeId": 36460,
+   "propchars_hasDbXref": 511785,
+   "propchars_created_by": 48878,
+   "propchars_creation_date": 387540,
+   "propchars_hasNarrowSynonym": 936793,
+   "propchars_hasBroadSynonym": 163793,
+   "propchars_IAO_0000589": 33
+  },
+  "class_prefix": {
+   "GO": 51986
+  }
+ },
+ "_run": {
+  "source": "go",
+  "sample_n": null,
+  "seconds": 6.1
+ }
+}

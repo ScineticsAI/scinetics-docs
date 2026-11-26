@@ -1,0 +1,17 @@
+{
+ "kind": "rna",
+ "tag": "main",
+ "n_sampled": 200,
+ "seed": 11,
+ "pass": 200,
+ "fail": 0,
+ "errors": 0,
+ "tamper": false,
+ "twice_equal": 200,
+ "sha_equal": 200,
+ "by_split": {
+  "train": 199,
+  "dev": 1
+ },
+ "failures": []
+}

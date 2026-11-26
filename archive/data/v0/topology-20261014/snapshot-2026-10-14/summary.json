@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-10-14T06:03:55.306218+00:00",
+  "scope": "step11688_CPT_SFT_eval_lineage; no raw-body audit or new training",
+  "cpt": {
+    "catalog": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/five-modality-catalog-v1/catalog.json",
+    "catalog_sha256": "79a044134f2a96e6a32cfebc0a5466354daa9db78b2637f41b535ea522316ec4",
+    "training_tokens": 69149518983,
+    "training_documents": 190770112,
+    "catalog_entries": 1167,
+    "all_available_split_tokens": 69220902230,
+    "image_inventory_tokens_user_supplied": 69205696868,
+    "legacy_validation_tokens": 56177885,
+    "legacy_converted_inventory_tokens": 54064300690,
+    "completed_step": 21985,
+    "heldout_policy": {
+      "human_DNA": {
+        "status": "candidate_index_only_not_tokenized",
+        "documents": 65675,
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/final-audit-v1/relations/accepted-dna-heldout-index.jsonl"
+      },
+      "RNA": {
+        "status": "candidate_index_only_not_tokenized",
+        "counts": [
+          [
+            "test",
+            472453,
+            336952256
+          ],
+          [
+            "validation",
+            473159,
+            336653675
+          ]
+        ],
+        "path": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-2B-v1/control/dna-rna-v1/final-audit-v1/exact/accepted-heldout-index.parquet",
+        "exclusions": [
+          [
+            "validation",
+            701
+          ],
+          [
+            "test",
+            693
+          ]
+        ]
+      },
+      "DeepSTARR": {
+        "status": "tokenized_official_validation_and_test_in_entries"
+      }
+    }
+  },
+  "sft1_reference_recipe": {
+    "evidence": "/nas/nas8/users/yjx/code/RSI-BioMatrix-Qwen35-9B-v1/control/sft-task-balanced-v2/data-acceptance.json",
+    "scope": "v2_reference_recipe; v5 completion and recipe need fresh read on NAS3",
+    "train": 33772974,
+    "validation": 123163,
+    "old_train": 32585472,
+    "new_original_train": 1012419,
+    "new_sampled_train": 1187502,
+    "old_tokens": 7381646841,
+    "dna_rna_tokens": 687206915,
+    "max_steps": 87951
+  },
+  "sft_source_pool": {
+    "rows": 25857421,
+    "old_rows": 24845002,
+    "shards": 1600,
+    "reference_token_count": 8068853756
+  },
+  "sft2": {
+    "dataset_acceptance": {
+      "accepted": true,
+      "scope": "new data selection and old replay sampling only; no new Arrow encoding or training",
+      "created_at_China": "2026-10-09T00:56:35.062260+08:00",
+      "new_records": 1361494,
+      "new_nonpadding_tokens": 372512782,
+      "new_supervised_tokens": 141827721,
+      "replay_records": 3126584,
+      "replay_unique_source_rows": 3126584,
+      "replay_target_tokens": 745025564,
+      "replay_actual_tokens": 745025565,
+      "replay_token_error": 1,
+      "replay_supervised_tokens": 282186022,
+      "old_to_new_actual_token_ratio": 2.0000000026844718,
+      "combined_records": 4488078,
+      "combined_nonpadding_tokens": 1117538347,
+      "combined_supervised_tokens": 424013743,
+      "new_sample_fraction": 0.3033579184675489,
+      "nonempty_replay_groups": 1440,
+      "candidate_groups": 1440,
+      "all_nonempty_groups_have_floor": true,
+      "within_replay_source_row_duplicates": 0,
+      "known_quarantined_rows_excluded": 192,
+      "validation_rows_selected": 0,
+      "new_endpoints_complete": 41,
+      "new_complete_passes": 1,
+      "modalities": {
+        "protein_and_interactions": {
+          "groups": 259,
+          "records": 579605,
+          "nonpadding_tokens": 314034466,
+          "supervised_tokens": 88942928
+        },
+        "text": {
+          "groups": 8,
+          "records": 106704,
+          "nonpadding_tokens": 81441570,
+          "supervised_tokens": 71438983
+        },
+        "molecule": {
+          "groups": 1145,
+          "records": 2336206,
+          "nonpadding_tokens": 288445335,
+          "supervised_tokens": 118625204
+        },
+        "DNA": {
+          "groups": 21,
+          "records": 89138,
+          "nonpadding_tokens": 55520278,
+          "supervised_tokens": 856405
+        },
+        "RNA": {
+          "groups": 7,
+          "records": 14931,
+          "nonpadding_tokens": 5583916,
+          "supervised_tokens": 2322502
+        }
+      },
+      "original_data_bodies_changed": false,
+      "new_arrow_encoding_complete": false,
+      "model_loaded": false,
+      "training_started": false,
+      "gpu_used": false,
+      "service_exit_acceptance_pending": true,
+      "limitations": [
+        "Original groups are normalized instruction families, not independent scientific tasks.",
+        "Source-row uniqueness does not imply biological sequence/entity uniqueness or absence of overlap across new/old pools.",
+        "Old train/validation splits and known exclusions reused; no fresh historical CPT/SFT benchmark decontamination.",
+        "New GUE/BEACON rows retain existing accepted exact-heldout filtering and original prompt/label protocol.",
+        "Mixed reference order is fixed; new raw Arrow encoding and training consumer validation remain separate work."
+      ]
+    },
+    "new_benchmarks": {
+      "GUE": {
+        "records": 542127,
+        "nonpadding_tokens": 115458261,
+        "supervised_tokens": 1626381
+      },
+      "BEACON": {
+        "records": 819367,
+        "nonpadding_tokens": 257054521,
+        "supervised_tokens": 140201340
+      }
+    },
+    "parent": "/nas/nas3/jiaxianyan/RSI-BioMatrix-Qwen35-9B-sft-storage-v5/experiments/sft-token-budget-v5/checkpoint-87951",
+    "completed_step": 11688,
+    "ready": true,
+    "actual_combined_counts": [
+      4488078,
+      1117538347,
+      424013743
+    ],
+    "encoding_accepted": true
+  },
+  "evaluation": {
+    "GUE": 28,
+    "BEACON": 13,
+    "source_cases": 177639,
+    "requests": 192533,
+    "protocol": "frozen-generative-train-exemplar-v1",
+    "VDP": "629 public test sequences only; no private-test submission; local scientific scores blocked/null."
+  }
+}

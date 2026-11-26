@@ -1,0 +1,186 @@
+{
+ "list": "/nas/nas8/users/wzc/docs/scratch/desk/t9-deletion-safe-list.tsv",
+ "started_utc": "2026-11-12T12:20Z",
+ "df_before": {
+  "/nas/nas5": 991894175744,
+  "/nas/nas6": 790336897024
+ },
+ "paths": [
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/afdb_train-ledger-r1",
+   "listed_files": 3,
+   "listed_bytes": 220362276,
+   "status": "removed",
+   "bytes_removed": 220362276,
+   "files_removed": 3
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/afdb_train-replay-r1.json",
+   "listed_files": 1,
+   "listed_bytes": 127,
+   "status": "removed",
+   "bytes_removed": 127,
+   "files_removed": 1
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/afdb_train-seg-r1",
+   "listed_files": 29,
+   "listed_bytes": 537913917,
+   "status": "removed",
+   "bytes_removed": 537913917,
+   "files_removed": 29
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/afdb_train-stats-r1.json",
+   "listed_files": 1,
+   "listed_bytes": 839,
+   "status": "removed",
+   "bytes_removed": 839,
+   "files_removed": 1
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/plinder-replay-r1.json",
+   "listed_files": 1,
+   "listed_bytes": 99,
+   "status": "removed",
+   "bytes_removed": 99,
+   "files_removed": 1
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/plinder_system-ledger-r1",
+   "listed_files": 1,
+   "listed_bytes": 2101746,
+   "status": "removed",
+   "bytes_removed": 2101746,
+   "files_removed": 1
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/plinder_system-seg-r1",
+   "listed_files": 3,
+   "listed_bytes": 20619473,
+   "status": "removed",
+   "bytes_removed": 20619473,
+   "files_removed": 3
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/plinder_system-stats-r1.json",
+   "listed_files": 1,
+   "listed_bytes": 788,
+   "status": "removed",
+   "bytes_removed": 788,
+   "files_removed": 1
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/ppi_interface-ledger-r3",
+   "listed_files": 2,
+   "listed_bytes": 14188994,
+   "status": "removed",
+   "bytes_removed": 14188994,
+   "files_removed": 2
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/ppi_interface-replay-r3.json",
+   "listed_files": 1,
+   "listed_bytes": 98,
+   "status": "removed",
+   "bytes_removed": 98,
+   "files_removed": 1
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/ppi_interface-seg-r3",
+   "listed_files": 5,
+   "listed_bytes": 27770718,
+   "status": "removed",
+   "bytes_removed": 27770718,
+   "files_removed": 5
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/ppi_interface-stats-r3.json",
+   "listed_files": 1,
+   "listed_bytes": 744,
+   "status": "removed",
+   "bytes_removed": 744,
+   "files_removed": 1
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-16-facets-20261112/_superseded/qc_b3lyp-ledger-r1",
+   "listed_files": 16,
+   "listed_bytes": 18395967,
+   "status": "removed",
+   "bytes_removed": 18395967,
+   "files_removed": 16
+  },
+  {
+   "ticket": "T9-16",
+   "path": "/nas/nas5/users/wzc/datasets/_t9-16-work/_tmp",
+   "listed_files": 0,
+   "listed_bytes": 2228224,
+   "status": "removed",
+   "bytes_removed": 2228224,
+   "files_removed": 0
+  },
+  {
+   "ticket": "T9-14",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/bodies/legacy",
+   "listed_files": 360,
+   "listed_bytes": 19091203,
+   "status": "removed",
+   "bytes_removed": 19091203,
+   "files_removed": 360
+  },
+  {
+   "ticket": "T9-14",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/facets/rebuild",
+   "listed_files": 360,
+   "listed_bytes": 71129849,
+   "status": "removed",
+   "bytes_removed": 71129849,
+   "files_removed": 360
+  },
+  {
+   "ticket": "T9-14",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/facets/legacy",
+   "listed_files": 360,
+   "listed_bytes": 57710656,
+   "status": "removed",
+   "bytes_removed": 57710656,
+   "files_removed": 360
+  },
+  {
+   "ticket": "T9-14",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/stats/rebuild",
+   "listed_files": 360,
+   "listed_bytes": 118692,
+   "status": "removed",
+   "bytes_removed": 118692,
+   "files_removed": 360
+  },
+  {
+   "ticket": "T9-14",
+   "path": "/nas/nas6/users/wzc/datasets/training-items-v1/t9-14-stitch-facets-20261112/stats/legacy",
+   "listed_files": 360,
+   "listed_bytes": 118640,
+   "status": "removed",
+   "bytes_removed": 118640,
+   "files_removed": 360
+  }
+ ],
+ "total_bytes_removed": 991753050,
+ "df_after": {
+  "/nas/nas5": 991897321472,
+  "/nas/nas6": 791330947072
+ }
+}

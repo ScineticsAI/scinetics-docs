@@ -1,0 +1,20 @@
+{
+ "check": "replay",
+ "line": "zinc",
+ "seed": 906511,
+ "how": "generic hook: replay command(s) taken from the line config/manifest",
+ "items_replayed": 0,
+ "floor_n": 1000,
+ "mismatches": 1,
+ "parts": [
+  {
+   "part": "zinc",
+   "rc": 1,
+   "n": 0,
+   "failed": 0,
+   "tail": "         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pyarrow/_dataset.pyx\", line 589, in pyarrow._dataset.Dataset.to_table\n  File \"pyarrow/_dataset.pyx\", line 3981, in pyarrow._dataset.Scanner.to_table\n  File \"pyarrow/error.pxi\", line 155, in pyarrow.lib.pyarrow_internal_check_status\n  File \"pyarrow/error.pxi\", line 92, in pyarrow.lib.check_status\npyarrow.lib.ArrowMemoryError: realloc of size 67108864 failed\n"
+  }
+ ],
+ "seconds": 636.2,
+ "verdict": "FAIL"
+}

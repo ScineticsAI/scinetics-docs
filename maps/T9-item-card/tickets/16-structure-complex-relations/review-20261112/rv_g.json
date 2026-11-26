@@ -1,0 +1,231 @@
+{
+ "rows": [
+  4763030,
+  4296240,
+  4543865
+ ],
+ "catalog_records": 4763030,
+ "uri_shapes": [
+  [
+   "extracted tree",
+   "source-empty-structure",
+   2
+  ],
+  [
+   "extracted tree",
+   "source-status-marker",
+   438328
+  ],
+  [
+   "extracted tree",
+   "structure",
+   1965363
+  ],
+  [
+   "inside zip",
+   "source-empty-structure",
+   1
+  ],
+  [
+   "inside zip",
+   "source-status-marker",
+   237144
+  ],
+  [
+   "other",
+   "structure",
+   2122192
+  ]
+ ],
+ "seg1_values_top": [
+  [
+   "",
+   2122192
+  ],
+  [
+   "ppi_10A",
+   994543
+  ],
+  [
+   "ppi_6A",
+   915143
+  ],
+  [
+   "pdb_redo_ppi_10A",
+   494007
+  ],
+  [
+   "ppi_10A.zip!",
+   85751
+  ],
+  [
+   "ppi_6A.zip!",
+   84821
+  ],
+  [
+   "pdb_redo_ppi_10A.zip!",
+   66573
+  ]
+ ],
+ "example_zip_uri_shape": [
+  [
+   "ppi_10A.zip!/XX/F"
+  ],
+  [
+   "ppi_10A.zip!/XX/F"
+  ],
+  [
+   "ppi_10A.zip!/XX/F"
+  ]
+ ],
+ "example_variantless_shape": [
+  [
+   "pf/8pfc_F_N.pdb"
+  ],
+  [
+   "u6/7u67_A_F.pdb"
+  ],
+  [
+   "tq/6tqn_S_Y.pdb"
+  ]
+ ],
+ "tree_rows": 2403693,
+ "non_tree_rows": 2359337,
+ "non_tree_by_kind": [
+  [
+   "source-empty-structure",
+   1
+  ],
+  [
+   "structure",
+   2122192
+  ],
+  [
+   "source-status-marker",
+   237144
+  ]
+ ],
+ "non_tree_with_same_filename_in_tree": [
+  [
+   "source-status-marker",
+   219164
+  ],
+  [
+   "source-empty-structure",
+   1
+  ],
+  [
+   "structure",
+   1965363
+  ]
+ ],
+ "non_tree_without_same_filename_in_tree": [
+  [
+   "structure",
+   156829
+  ],
+  [
+   "source-status-marker",
+   17980
+  ]
+ ],
+ "in_tree_duplicate_extra_rows": 219165,
+ "in_tree_dup_groups_with_differing_content": 0,
+ "compose_dup_dropped": 219165,
+ "seg": {
+  "rows": 215271,
+  "distinct": 215271,
+  "text_or_counts_differ": 0,
+  "not_in_mine": 0,
+  "base_hash_or_item_mismatch": 0,
+  "split_mismatch": 0,
+  "in_hold": 0,
+  "in_protected": 0
+ },
+ "expected_entries": 215271,
+ "expected_missing_from_seg": 0,
+ "seg_unexpected": 0,
+ "entries_no_item": 581,
+ "entries_held_or_protected(control)": 1445,
+ "held_with_seg(control)": 0,
+ "my_ledger_tree_states": {
+  "1": 1820637,
+  "3": 8153,
+  "4": 353138,
+  "2": 2600
+ },
+ "worker_ledger": {
+  "1": 1820637,
+  "2": 2600,
+  "3": 8153,
+  "4": 353138,
+  "6": 2578502
+ },
+ "worker_ledger_rows_distinct": [
+  4763030,
+  4296240
+ ],
+ "worker_ledger_keys_not_in_L1": 0,
+ "L1_keys_not_in_worker_ledger": 0,
+ "ledger_state_disagreements_tree_rows(mine,worker)": [
+  [
+   4,
+   1,
+   1047
+  ],
+  [
+   1,
+   4,
+   1192
+  ],
+  [
+   3,
+   1,
+   170
+  ],
+  [
+   2,
+   1,
+   25
+  ],
+  [
+   1,
+   3,
+   16
+  ],
+  [
+   3,
+   4,
+   20
+  ],
+  [
+   2,
+   4,
+   3
+  ],
+  [
+   1,
+   2,
+   7
+  ],
+  [
+   4,
+   3,
+   1
+  ],
+  [
+   4,
+   2,
+   1
+  ]
+ ],
+ "non_ent_rows_state": {
+  "6": 2578502
+ },
+ "structure_rows_total": 4087555,
+ "structure_rows_state1": 20277859,
+ "marker_rows_total": 675475,
+ "marker_rows_state1": 216886,
+ "distinct_pdb_ids_in_L1_ppiref": 217924,
+ "seconds": 42.0
+}

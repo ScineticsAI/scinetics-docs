@@ -1,0 +1,286 @@
+{
+ "interpro": {
+  "counts": {
+   "records": 200,
+   "event_release": 1,
+   "event_entry": 199,
+   "with_abstract": 195,
+   "had_cite_artifact": 189,
+   "xref_PUBMED": 1143,
+   "xref_other": 39371,
+   "xrefdb_PFAM": 118,
+   "xrefdb_PROFILE": 35,
+   "xrefdb_SMART": 43,
+   "xrefdb_CDD": 21,
+   "xrefdb_EC": 125,
+   "xrefdb_PROSITEDOC": 110,
+   "xrefdb_REACTOME": 8525,
+   "xrefdb_PDB": 29788,
+   "entry_type_Domain": 64,
+   "xrefdb_PRINTS": 78,
+   "rel_rel_ref": 323,
+   "entry_type_Family": 117,
+   "xrefdb_PANTHER": 48,
+   "residual_empty_brackets": 30,
+   "xrefdb_INTERPRO": 19,
+   "xrefdb_GP": 89,
+   "xrefdb_PIRSF": 16,
+   "xrefdb_HAMAP": 24,
+   "xrefdb_NCBIFAM": 26,
+   "xrefdb_IUPHAR": 18,
+   "xrefdb_PROSITE": 36,
+   "xrefdb_METACYC": 235,
+   "xrefdb_SWISSPROT": 10,
+   "entry_type_Repeat": 3,
+   "entry_type_Conserved_site": 7,
+   "entry_type_Binding_site": 2,
+   "xrefdb_CAZY": 5,
+   "entry_type_Active_site": 5,
+   "entry_type_PTM": 1,
+   "xrefdb_PDBE": 2
+  },
+  "totals": {
+   "raw_bytes": 2754874,
+   "name_chars": 5698,
+   "abstract_raw_chars": 332718,
+   "abstract_clean_chars": 300617
+  },
+  "_run": {
+   "source": "interpro",
+   "sample_n": 200,
+   "seconds": 0.2
+  }
+ },
+ "go": {
+  "obo": {
+   "counts": {
+    "records": 200,
+    "stanza_Term": 200,
+    "live": 139,
+    "with_def": 200,
+    "tag_id": 200,
+    "tag_name": 200,
+    "tag_namespace": 200,
+    "tag_def": 200,
+    "tag_synonym": 478,
+    "tag_is_a": 210,
+    "obsolete": 61,
+    "tag_comment": 88,
+    "tag_property_value": 130,
+    "tag_is_obsolete": 61,
+    "obsolete_def_boilerplate": 61,
+    "tag_replaced_by": 6,
+    "tag_consider": 51,
+    "tag_alt_id": 45,
+    "tag_xref": 146,
+    "tag_created_by": 4,
+    "tag_creation_date": 4,
+    "tag_subset": 32,
+    "tag_relationship": 58,
+    "tag_intersection_of": 50
+   },
+   "totals": {
+    "def_chars": 35662,
+    "def_ref_chars": 3910,
+    "name_chars": 7713,
+    "raw_bytes": 149344,
+    "comment_chars": 15481,
+    "synonym_chars": 25515
+   }
+  },
+  "owl": {
+   "counts": {
+    "records": 200,
+    "et_Ontology": 1,
+    "et_AnnotationProperty": 62,
+    "et_ObjectProperty": 9,
+    "et_Class": 51,
+    "prop_subClassOf": 60,
+    "prop_IAO_0000115": 42,
+    "prop_hasExactSynonym": 48,
+    "prop_hasOBONamespace": 42,
+    "prop_id": 42,
+    "prop_label": 42,
+    "et_Axiom": 77,
+    "prop_IAO_0000233": 19,
+    "prop_comment": 10,
+    "prop_deprecated": 18,
+    "prop_IAO_0100001": 10,
+    "prop_IAO_0000231": 9,
+    "prop_consider": 9,
+    "prop_hasRelatedSynonym": 12,
+    "prop_hasAlternativeId": 6,
+    "prop_hasDbXref": 36,
+    "prop_created_by": 2,
+    "prop_creation_date": 2,
+    "prop_exactMatch": 7,
+    "prop_inSubset": 1,
+    "prop_narrowMatch": 3,
+    "prop_equivalentClass": 4,
+    "prop_hasNarrowSynonym": 8,
+    "prop_hasBroadSynonym": 1
+   },
+   "totals": {
+    "raw_bytes": 116415,
+    "propchars_IAO_0000115": 7378,
+    "propchars_hasExactSynonym": 1480,
+    "propchars_hasOBONamespace": 756,
+    "propchars_id": 420,
+    "propchars_label": 1356,
+    "propchars_IAO_0000233": 1064,
+    "propchars_comment": 1089,
+    "propchars_deprecated": 72,
+    "propchars_hasRelatedSynonym": 446,
+    "propchars_hasAlternativeId": 60,
+    "propchars_hasDbXref": 717,
+    "propchars_created_by": 4,
+    "propchars_creation_date": 40,
+    "propchars_hasNarrowSynonym": 220,
+    "propchars_hasBroadSynonym": 24
+   },
+   "class_prefix": {
+    "GO": 51
+   }
+  },
+  "_run": {
+   "source": "go",
+   "sample_n": 200,
+   "seconds": 0.1
+  }
+ },
+ "pfam": {
+  "pfam_clans": {
+   "records": 200,
+   "raw_bytes": 0,
+   "payload_repr_chars": 32673,
+   "seconds": 0.01
+  },
+  "pfam_hmmdat": {
+   "records": 200,
+   "raw_bytes": 33546,
+   "text_chars": 33546,
+   "seconds": 0.01
+  },
+  "pfam_hmm": {
+   "records": 200,
+   "raw_bytes": 16048150,
+   "hmm_header_bytes": 98140,
+   "hmm_matrix_bytes": 15950010,
+   "seconds": 0.06
+  },
+  "pfam_seed": {
+   "records": 200,
+   "raw_bytes": 7531227,
+   "gf_header_bytes": 227380,
+   "rest_bytes_alignment": 7303847,
+   "gf_chars_ID": 1863,
+   "gf_chars_AC": 1933,
+   "gf_chars_DE": 6545,
+   "gf_chars_AU": 9598,
+   "gf_chars_SE": 3055,
+   "gf_chars_GA": 2400,
+   "gf_chars_TC": 2407,
+   "gf_chars_NC": 2400,
+   "gf_chars_BM": 5254,
+   "gf_chars_SM": 9800,
+   "gf_chars_TP": 1203,
+   "gf_chars_CL": 942,
+   "gf_chars_RC": 963,
+   "gf_chars_RN": 702,
+   "gf_chars_RM": 1807,
+   "gf_chars_RT": 23070,
+   "gf_chars_RA": 13188,
+   "gf_chars_RL": 7383,
+   "gf_chars_DR": 11333,
+   "gf_chars_CC": 57990,
+   "gf_has_GA": 200,
+   "gf_has_RT": 129,
+   "gf_has_RL": 129,
+   "gf_has_RA": 129,
+   "gf_has_AC": 200,
+   "gf_has_RC": 17,
+   "gf_has_SM": 200,
+   "gf_has_AU": 200,
+   "gf_has_ID": 200,
+   "gf_has_CC": 185,
+   "gf_has_DE": 200,
+   "gf_has_TC": 200,
+   "gf_has_TP": 200,
+   "gf_has_BM": 200,
+   "gf_has_RM": 129,
+   "gf_has_DR": 200,
+   "gf_has_NC": 200,
+   "gf_has_CL": 157,
+   "gf_has_RN": 129,
+   "gf_has_SE": 200,
+   "gf_chars_PI": 403,
+   "gf_has_PI": 40,
+   "gf_chars_WK": 888,
+   "gf_has_WK": 54,
+   "gf_chars_NE": 16,
+   "gf_chars_NL": 36,
+   "gf_has_NE": 2,
+   "gf_has_NL": 2,
+   "gf_chars_DC": 270,
+   "gf_has_DC": 2,
+   "seconds": 0.04
+  },
+  "pfam_txt": {
+   "records": 200,
+   "raw_bytes": 0,
+   "desc_chars": 5965,
+   "comment_chars": 38480,
+   "comment_nonempty": 200,
+   "alignment_consensus_chars": 310359,
+   "seconds": 0.07
+  },
+  "pfam_version": {
+   "records": 4,
+   "raw_bytes": 111,
+   "seconds": 0.0
+  },
+  "_run": {
+   "source": "pfam",
+   "sample_n": 200,
+   "seconds": 0.2
+  }
+ },
+ "pubchem": {
+  "counts": {
+   "records": 200,
+   "tv_values": 200,
+   "tv_equal_name": 0,
+   "tv_other_values": 200,
+   "rec_with_other_tv": 200
+  },
+  "totals": {
+   "raw_bytes": 348880,
+   "name_chars": 15310,
+   "tv_chars": 28996,
+   "tv_other_chars": 28996
+  },
+  "n_cids_hist": {
+   "1": 190,
+   "0": 3,
+   "2": 7
+  },
+  "sources": {
+   "LOTUS - the natural products occurrence database": 200
+  },
+  "distinct_source_desc_license": 1,
+  "top_pairs": [
+   {
+    "source": "LOTUS - the natural products occurrence database",
+    "description": "LOTUS is one of the largest openly available, collaboratively maintained resources for natural product occurrences. It is free to use without restriction, supports global reuse across languages and co",
+    "license_note": "The LOTUS data is available under CC0 licence.",
+    "license_url": "https://lotus.nprod.net/",
+    "records": 200
+   }
+  ],
+  "_run": {
+   "source": "pubchem",
+   "sample_n": 200,
+   "seconds": 0.2
+  }
+ }
+}

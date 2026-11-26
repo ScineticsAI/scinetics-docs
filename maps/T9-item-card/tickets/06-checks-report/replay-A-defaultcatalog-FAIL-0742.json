@@ -1,0 +1,299 @@
+{
+ "check": "replay",
+ "line": "A",
+ "seed": 908101,
+ "items_replayed": 12000,
+ "items_replayed_global_or_main": 2000,
+ "population": 673544601,
+ "strata_population": {
+  "pubmed": 39669514,
+  "biorxiv-abstracts-api-partial": 480703,
+  "biorxiv-europe-pmc": 349026,
+  "pes2o-v3": 59059750,
+  "pmc-common-pile": 11737825,
+  "finefineweb": 546735295,
+  "fineweb-edu-sample-10bt": 10195974,
+  "moltextnet": 2474586,
+  "source-ccf889fe6089": 1253229,
+  "uspto-rxn-interleaved": 1588699
+ },
+ "mismatches": 8989,
+ "by_sample": {
+  "global": {
+   "n": 2000,
+   "mismatches": 1989
+  },
+  "stratum": {
+   "n": 10000,
+   "mismatches": 7000
+  }
+ },
+ "bad": [
+  {
+   "item_id": "A:pubmed:0860cbac499537cdc7a062cbbd8e4827df18604ae1281e55a9f328a0b5f859fa:v2:000000005718#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:aa71e9bf8d9196823b3e30e23d02f62d9caf114eb97777382e1cf7a4291ccb99:000000022835#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:ab26c0311d4b697fdba9060f708ea43579e788a7b25927e7a2ed211879a24dc5:000000020809#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:ad348eb38871d7b96ef8f6bd86a98ffd6fc29b1f025efec939f91463e7fe5980:000000021857#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:ad6de4a2bc7b37f2ff9938fa92b99f59b578ffadb3d7f55520abfa74ca5f32c9:000000015393#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:ae1f340b32e046fd0ee51e3006ed44b4cc485849a8c5c90b1dbd471ce8326433:000000028261#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:af3bc1973bf3c5a923a8ab9f983c16e8432185197c9fdf923efd807769ffe629:000000013171#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:b38e70282358678399507d268a57a61f39032be39ca767ee1a96ce3d1e41dc1a:000000026503#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:b639123c6dc290404c8a3c9c96c2ea04cfd0ae5d9e019cda01054b7f2bb9fc2b:v2:000000000132#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:b7edabc90c5874a26346caafbc85676b59cd34731e5c0c4ec26cb619411ef968:000000027357#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:c18cc6f8f91d8286ba7974e2f7c168aa094b08506cb3c2af099c4be11197216b:000000016201#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:c4ddab9d138495834b9300592c3bb25f007d76bd603fe91b1f3750b244b39405:000000017114#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:c4fac4f00402ad2972c1ee72724b5d0f2e6bf58e2500f5443c8a6a0fafed2584:000000009193#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:c54a06b0306675694c28da8e93934a4263eb045667a3f3ccfc1a2b6cf1920ec5:000000018761#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:c54a06b0306675694c28da8e93934a4263eb045667a3f3ccfc1a2b6cf1920ec5:000000020298#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:c7d637e74e3e860580b90222b6f8e1a1d59b3ea221c5a5407f03abab2dc8b1f4:000000017215#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:c81245a951b480e758a9eb574bdd762c84ddd8dc5f8058add9e995c15e78c368:000000018105#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:c91e71bc220918da0c7af3f31a9d59a1e6c7be4be9b9c1f7a8850e8ac873b2e4:000000004369#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:cb9d8231d49b2bc05c5881db7963fbd37318a1b5a78dc0722c4cd7938ade687b:v2:000000011821#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:ccb4e6e8ea63f36010a3f12300463aaec378a86104bc28543b8d24c236d0c60a:000000002856#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:cd3278250f1deb9f715ae530fa092e6ebdfe399f93d710199224c00e151a16d9:000000025809#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:d2bbc1cf4bb440135d30ccd35b3239d22aa714d4c209978f10ddb032f4b1f2fb:000000009200#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:d5d449b4d4bbf18ce2e2aa7fb65e18743068e2f2b2e63235c52de643c9ca551d:000000008307#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:d912b57d0fd22d69392fb37115e252f20f77c40926b4d101ac08f2f405eec56c:000000005181#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  },
+  {
+   "item_id": "A:pubmed:de0b6ea093afa3508539355e09e28f284ffce11856a2d72f86f4fa98e988c013:000000022424#0",
+   "ds": "pubmed",
+   "ok": false,
+   "err": "KeyError(\"unknown columns ['abstract', 'title']\")",
+   "tag": "global",
+   "bytes": 0,
+   "tokens": 0
+  }
+ ],
+ "floor_n": 2000,
+ "reader": "ops/l1_v3/reader.py read_record/children (each item read twice, caches cleared between)",
+ "shared_code": "recipe/facet-selection functions are the builders' own (same files); only the L1 read path differs from the bulk builders",
+ "tokens": {
+  "tokenizer": "/nas/nas8/users/wzc/models/Qwen3.5-27B-h100-replica-20261023/tokenizer.json",
+  "note": "Qwen3.5 replica tokenizer, not the L4-bound tokenizer; add_special_tokens=False",
+  "by_group": {
+   "uspto-rxn-interleaved": {
+    "n": 1003,
+    "bytes": 822444,
+    "tokens": 325411,
+    "tokens_per_byte": 0.39566,
+    "se_tokens_per_byte": 0.00248
+   },
+   "moltextnet": {
+    "n": 1005,
+    "bytes": 2072391,
+    "tokens": 494330,
+    "tokens_per_byte": 0.23853,
+    "se_tokens_per_byte": 0.00069
+   },
+   "source-ccf889fe6089": {
+    "n": 1003,
+    "bytes": 2582853,
+    "tokens": 786739,
+    "tokens_per_byte": 0.3046,
+    "se_tokens_per_byte": 0.00297
+   }
+  }
+ },
+ "seconds": 203.8,
+ "rate_items_per_s": 58.89,
+ "secrets_screen": {
+  "n_bodies_screened": 12000,
+  "seed": 908101,
+  "hits_by_pattern": {},
+  "hit_item_ids": {},
+  "verdict": "PASS",
+  "note": "regex screen over the replayed bodies (counts and item ids only, never the matching text)"
+ },
+ "verdict": "FAIL"
+}

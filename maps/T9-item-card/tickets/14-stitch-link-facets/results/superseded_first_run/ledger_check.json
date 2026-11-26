@@ -1,0 +1,20 @@
+{
+ "units": 123,
+ "units_with_ledger_count_ne_scan_ge700": 0,
+ "examples": [],
+ "scan_rows_total": 7019540872,
+ "scan_ge700": 185180346,
+ "scan_lt700": 6834360526,
+ "ledger_rows": 185180346,
+ "catalog_records": 7019540872,
+ "reverse": {
+  "pairs": 5642030,
+  "proteins": 834996,
+  "proteins_reviewed": 103744,
+  "reverse_topk_pairs": 4235963,
+  "of_which_already_in_compound_side_shown": 391504,
+  "share_already_present": 0.09242384789479983,
+  "compound_side_shown_pairs": 1366436,
+  "proteins_with_pair_in_built_protein_pack_note": "protein pack primaries: Swiss-Prot 575,748 + TrEMBL 149,430,635; accessions here are UniProt primaries from idmapping/DR STRING"
+ }
+}

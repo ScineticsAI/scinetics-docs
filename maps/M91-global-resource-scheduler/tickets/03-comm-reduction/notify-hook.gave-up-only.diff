@@ -1,0 +1,12 @@
+--- ~/.config/research-harness/notify	2026-11-23 16:31:21.276721524 +0000
++++ ~/.config/research-harness/notify (gave-up only)	2026-11-23 16:31:21.296720808 +0000
+@@ -6,6 +6,9 @@
+ ts="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+ log="/nas/nas8/users/wzc/docs/scratch/agents/notify.log"
+ printf '%s %s\n' "$ts" "$msg" >> "$log" 2>/dev/null || true
++# Only team-watch's own give-up is a blocker for the bus. Callers that set no RH_EVENT (gpu-idle-watch ticks)
++# or other kinds stay in notify.log: a routine wake is not a blocker and must not repeat on the bus per tick.
++[ "${RH_EVENT:-}" = "gave-up" ] || exit 0
+ cd /nas/nas8/users/wzc/docs 2>/dev/null || exit 0
+ python3 scratch/bus/bus.py post --from TEAM-WATCH --to "OPS-REVIEW,PROJECT" --kind blocker \
+   --line "team-watch 放弃：${msg}" --link scratch/agents/notify.log >/dev/null 2>&1 || true

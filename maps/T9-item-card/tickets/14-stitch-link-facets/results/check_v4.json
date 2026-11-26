@@ -1,0 +1,63 @@
+{
+ "integrity": {
+  "items": 68671,
+  "unique": 68671,
+  "side_rows": 1542648,
+  "side_cids": 68671,
+  "max_protein_link_kept": 32,
+  "protein_link_kept_total": 1542648,
+  "side_rows_not_kept": 0
+ },
+ "replay": {
+  "bodies_checked": 3359,
+  "hash_or_section_mismatch": 0,
+  "mismatching_examples": [],
+  "section_equal_to_side": 3359,
+  "dump_rule": "sha256(item_id)[:4] % 20 == 0",
+  "note": "same-code-path determinism plus an independent comparison of the section to the side table; not an independent renderer of the base facets"
+ },
+ "rebuild": {
+  "items_first": 68671,
+  "items_rebuild": 68671,
+  "differing": 0,
+  "only_in_one": 0,
+  "rebuild_files": 360,
+  "rebuild_files_newer_than_all_first_files": 360,
+  "seed_note": "the seed enters only the sha-ordered selection of non-STITCH kinds; the STITCH order is score, reviewed, accession (no seed), so this proves determinism, not seed-independence"
+ },
+ "protected": {
+  "register_keys": 68639,
+  "bodies_scanned": 68671,
+  "bodies_with_protected_key": 0,
+  "unheld_bodies_with_protected_key": 0,
+  "examples": [],
+  "held_in_changed": 646,
+  "held_bodies_with_base_lines": 0,
+  "positive_control": {
+   "planted_body_flagged": true,
+   "held_items_nonempty": true
+  }
+ },
+ "counts": {
+  "units": 360,
+  "items": 68671,
+  "held_rebuilt_without_base_lines": 646,
+  "body_bytes": 181268564,
+  "body_chars": 181268564,
+  "tokens": 84157420,
+  "token_bodies": 68671,
+  "token_bytes": 181268564,
+  "tokenizer": "Qwen3.5-27B replica tokenizer.json, add_special_tokens=False, full count of all bodies (not the L4-bound tokenizer)"
+ },
+ "base_equality": {
+  "items_legacy_build": 68671,
+  "non_held": 68025,
+  "found_in_t905_build3": 68025,
+  "legacy_sha_equals_released_content_sha256": 68025,
+  "not_equal": 0,
+  "held_items_not_compared_here": 646,
+  "stripped_v4_body_equals_stripped_legacy_body": 68671,
+  "stripped_compared": 68671,
+  "note": "legacy = this builder with --legacy (cpdlib select/render v2, v3 for held, T9-05 old protein_link side); stripped = STITCH header and lines removed"
+ }
+}

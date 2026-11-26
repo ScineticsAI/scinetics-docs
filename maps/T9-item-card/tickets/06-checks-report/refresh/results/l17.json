@@ -1,0 +1,585 @@
+{
+ "line": "l17",
+ "started_utc": "2026-11-12T11:35:40Z",
+ "workers": 16,
+ "sections": {
+  "rna_pack_v2_items_f": {
+   "rows": 3088495,
+   "distinct_item_id_hash": 3088495,
+   "n_bytes": 4333547174,
+   "n_chars": 4333547174,
+   "n_tokens_text": null,
+   "withheld_license": 0,
+   "withheld_protected": 0,
+   "by_license_verdict": {
+    "CLEAN_ALLOW": 3088495
+   },
+   "by_license_mode": {
+    "registry:t917_user_decision_20261112": 3088495
+   },
+   "by_split": {
+    "dev": 44563,
+    "test": 49111,
+    "train": 2994821
+   },
+   "by_recipe_version": {
+    "2": 3088495
+   },
+   "by_recipe_id": {
+    "rna-pack": 3088495
+   },
+   "columns": [
+    "item_id",
+    "logical_id",
+    "item_type",
+    "anchor_ns",
+    "anchor_value",
+    "chunk_idx",
+    "n_chunks",
+    "provenance",
+    "recipe_id",
+    "recipe_version",
+    "recipe_code_sha256",
+    "content_sha256",
+    "n_chars",
+    "n_bytes",
+    "n_tokens_text",
+    "facets_total_by_kind",
+    "facets_kept_by_kind",
+    "facets_truncated",
+    "withheld_protected",
+    "withheld_license",
+    "evidence_best",
+    "evidence_worst",
+    "license_id",
+    "license_ids",
+    "split",
+    "exposure_group",
+    "parent_ids",
+    "build_id",
+    "build_seed",
+    "l1_dataset",
+    "l1_key",
+    "l1_ordinal",
+    "reviewed",
+    "license_verdict",
+    "license_mode",
+    "n_facets",
+    "seq_len",
+    "seq_shown",
+    "n_members",
+    "n_exact",
+    "n_near",
+    "n_links",
+    "link_status",
+    "n_rfam"
+   ]
+  },
+  "rfam_family_v1_items_f": {
+   "rows": 4227,
+   "distinct_item_id_hash": 4227,
+   "n_bytes": 1380633,
+   "n_chars": 1380633,
+   "n_tokens_text": 548654,
+   "withheld_license": 0,
+   "withheld_protected": 0,
+   "by_license_verdict": {
+    "CLEAN_ALLOW": 4227
+   },
+   "by_license_mode": {
+    "registry:t917_user_decision_20261112": 4227
+   },
+   "by_split": {
+    "dev": 29,
+    "test": 25,
+    "train": 4173
+   },
+   "by_recipe_version": {
+    "1": 4227
+   },
+   "by_recipe_id": {
+    "rfam-family": 4227
+   },
+   "columns": [
+    "item_id",
+    "logical_id",
+    "item_type",
+    "anchor_ns",
+    "anchor_value",
+    "chunk_idx",
+    "n_chunks",
+    "provenance",
+    "recipe_id",
+    "recipe_version",
+    "recipe_code_sha256",
+    "content_sha256",
+    "n_chars",
+    "n_bytes",
+    "n_tokens_text",
+    "facets_total_by_kind",
+    "facets_kept_by_kind",
+    "facets_truncated",
+    "withheld_protected",
+    "withheld_license",
+    "evidence_best",
+    "evidence_worst",
+    "license_id",
+    "license_ids",
+    "split",
+    "exposure_group",
+    "parent_ids",
+    "build_id",
+    "build_seed",
+    "l1_dataset",
+    "l1_key",
+    "l1_ordinal",
+    "reviewed",
+    "license_verdict",
+    "license_mode",
+    "n_facets",
+    "seq_len",
+    "seq_shown",
+    "n_genes",
+    "n_rna",
+    "n_regions"
+   ]
+  },
+  "gene_pack_v3_items_gf": {
+   "rows": 86346,
+   "distinct_item_id_hash": 86346,
+   "n_bytes": 645955860,
+   "n_chars": 645955860,
+   "n_tokens_text": null,
+   "withheld_license": 0,
+   "withheld_protected": 32,
+   "by_license_verdict": {
+    "CLEAN_ALLOW": 86346
+   },
+   "by_license_mode": {
+    "registry:t917_user_decision_20261112": 86346
+   },
+   "by_split": {
+    "dev": 407,
+    "test": 416,
+    "train": 85523
+   },
+   "by_recipe_version": {
+    "3": 86346
+   },
+   "by_recipe_id": {
+    "gene-pack": 86346
+   },
+   "columns": [
+    "item_id",
+    "logical_id",
+    "item_type",
+    "anchor_ns",
+    "anchor_value",
+    "chunk_idx",
+    "n_chunks",
+    "provenance",
+    "recipe_id",
+    "recipe_version",
+    "recipe_code_sha256",
+    "content_sha256",
+    "n_chars",
+    "n_bytes",
+    "n_tokens_text",
+    "facets_total_by_kind",
+    "facets_kept_by_kind",
+    "facets_truncated",
+    "withheld_protected",
+    "withheld_license",
+    "evidence_best",
+    "evidence_worst",
+    "license_id",
+    "license_ids",
+    "split",
+    "exposure_group",
+    "parent_ids",
+    "build_id",
+    "build_seed",
+    "l1_dataset",
+    "l1_key",
+    "l1_ordinal",
+    "reviewed",
+    "license_verdict",
+    "license_mode",
+    "n_facets",
+    "gtf_row_lo",
+    "gtf_row_hi",
+    "in_gtf",
+    "n_tokens"
+   ]
+  },
+  "members_f_rows": 8058824,
+  "same_seed_rebuild": {
+   "rna_v2": {
+    "joined": 3088495,
+    "differing": 0
+   },
+   "gene_v3": {
+    "joined": 86346,
+    "differing": 0
+   },
+   "note": "frb/gfrb repeat pass 2 on the SAME pass-1 spill (builder's own statement); equality on item_id -> content_sha256 recomputed here"
+  },
+  "ledger_f_states": {
+   "states": {
+    "held": 2173,
+    "member_exact": 492780,
+    "member_near": 7566044,
+    "rep_v2_item": 3088495,
+    "single_v1_item": 35666626
+   },
+   "rows": 46816118
+  },
+  "coverage_t917": {
+   "row_hi_inclusive": 1,
+   "structure": {
+    "runs": 17823138,
+    "gaps": 0,
+    "overlaps": 0,
+    "bad_start": 0,
+    "neg": 0
+   },
+   "records_total": 86571640,
+   "by_disposition": {
+    "excluded": 19420899,
+    "item": 49016759,
+    "merged": 8058824,
+    "aggregated": 10075158
+   },
+   "by_reason": {
+    "item|rna-pack-v1 item unchanged": 35666626,
+    "excluded|alias_of_canonical": 14838048,
+    "item|": 10257411,
+    "aggregated|family aggregate of the region rows (count, sequences, bit-score range, truncated) in the rfam-family item; region coordinates are not rendered": 10070931,
+    "merged|near-identical sequence listed in the representative entry (substitutions in the member table)": 7566044,
+    "item|rna-pack-v2 merged or linked entry (representative)": 3088495,
+    "excluded|no_anchor": 2885141,
+    "excluded|facet_truncated": 945512,
+    "excluded|out_of_recipe": 714138,
+    "merged|identical sequence listed in the representative entry": 492780,
+    "excluded|not_built:epdnew_licence_cleared (was core_withheld:license_hold; EPD FTP EPDnew_Copyright says CC BY 4.0; no item recipe built for EPDnew)": 29598,
+    "excluded|core_withheld:isolation_hold": 8462,
+    "item|rfam-family item (INFERNAL block)": 4227,
+    "aggregated|HMMER3 block of the same family (name, accession, description cross-checked against the INFERNAL block)": 4227
+   },
+   "referenced_item": 49016759,
+   "items_of_item_rows": 10257411
+  },
+  "licence": {
+   "registry_by_source": {
+    "ensembl": "CLEAN_ALLOW",
+    "rnacentral": "CLEAN_ALLOW",
+    "silva": "CLEAN_ALLOW",
+    "uniprot": "CLEAN_ALLOW",
+    "rfam": "CLEAN_ALLOW"
+   },
+   "licence_use_manifest": "internal non-commercial research only (tags CLEAN_ALLOW per record source: item-license-registry.t917.json)",
+   "licence_use_registry": "internal non-commercial research only"
+  },
+  "compression_json": {
+   "source": "results/compress_final_f.json + compress_final_f_gf.json + fix17.json (builder)",
+   "items_v1": 46813945,
+   "items_after_rna": 38755121,
+   "rna_item_reduction_frac": 0.1721457997184386,
+   "rna_byte_reduction_frac": 0.17968671835385197,
+   "gene_items": 86345,
+   "rfam_items": 4227,
+   "total_bytes_after": 34339077381,
+   "tokens_note": "tokens are builder ESTIMATES from samples (v2_token_sample_n=3122)"
+  },
+  "builder_replays": [
+   {
+    "name": "replay17 rna",
+    "script": "17-gene-rna-real-merging/code/replay17.py",
+    "args": [
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-17-gene-rna-merge-20261112",
+     "1875",
+     "7",
+     "/nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/t917_replay_rna.json"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 186.0,
+    "cores_leased_for_pool": 8,
+    "header": [
+     "T906_BUILDER_SCRIPT replay17.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    ],
+    "stderr_tail": "",
+    "really_read": "direct read of L1 parts by record id; env variable set, not used"
+   },
+   {
+    "name": "replay17 rna tamper",
+    "script": "17-gene-rna-real-merging/code/replay17.py",
+    "args": [
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-17-gene-rna-merge-20261112",
+     "25",
+     "7",
+     "/nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/t917_replay_rna_tamper.json",
+     "--tamper"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 112.9,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT replay17.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    ],
+    "stderr_tail": "",
+    "really_read": "direct read of L1 parts by record id; env variable set, not used"
+   },
+   {
+    "name": "replay_gene3",
+    "script": "17-gene-rna-real-merging/code/replay_gene3.py",
+    "args": [
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-17-gene-rna-merge-20261112",
+     "200",
+     "200",
+     "120",
+     "11",
+     "/nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/t917_replay_gene3.json"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 663.4,
+    "cores_leased_for_pool": 8,
+    "header": [
+     "T906_BUILDER_SCRIPT replay_gene3.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    ],
+    "stderr_tail": "",
+    "really_read": "reader.py with the draft catalog (catalog_used in its result)"
+   },
+   {
+    "name": "checks17 (invariants + isolation)",
+    "script": "17-gene-rna-real-merging/code/checks17.py",
+    "args": [
+     "/nas/nas6/users/wzc/datasets/training-items-v1/t9-17-gene-rna-merge-20261112",
+     "f",
+     "/nas/nas3/users/wzc/datasets/training-items-v1/t9-06-checks-20261111/refresh/builder-out/t917_checks17_f.json"
+    ],
+    "L1_V3_CATALOG_explicit": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "rc": 0,
+    "seconds": 21.3,
+    "cores_leased_for_pool": 1,
+    "header": [
+     "T906_BUILDER_SCRIPT checks17.py reader=/nas/nas8/users/wzc/code/scinetics-data/ops/l1_v3/reader.py CATALOG=/nas/nas3/users/wzc/datasets/_catalog-v3-draft env=/nas/nas3/users/wzc/datasets/_catalog-v3-draft"
+    ],
+    "stderr_tail": "",
+    "really_read": "pack tables and protected registries only; env variable set, not used"
+   }
+  ],
+  "builder_replay_results": {
+   "t917_replay_rna": {
+    "tamper": false,
+    "sampled": 2343,
+    "merged_items_in_table": 2894834,
+    "link_only_items_in_table": 193661,
+    "seed": 7,
+    "passed": 2343,
+    "failed": 0,
+    "checks": {
+     "members_checked": 4837,
+     "items": 2343
+    },
+    "failures_first10": []
+   },
+   "t917_replay_rna_tamper": {
+    "tamper": true,
+    "sampled": 31,
+    "merged_items_in_table": 2894834,
+    "link_only_items_in_table": 193661,
+    "seed": 7,
+    "passed": 0,
+    "failed": 31,
+    "checks": {
+     "reconstruct_fail": 38,
+     "near_rule_fail": 32,
+     "nsub_mismatch": 32,
+     "members_checked": 38,
+     "items": 31,
+     "exact_not_equal": 6
+    },
+    "failures_first10": "[{\"item_id\": \"B:rnacentral:URS00035863C3\", \"sha_equal\": false, \"rule_ok\": false}, {\"item_id\": \"B:rnacentral:URS0000EF01DA\", \"sha_equal\": false, \"rule_ok\": true}, {\"item_id\": \"B:rnacentral:URS0001CDFE3A\", \"sha_equal\": false, \"rule_ok\": false}, {\"item_id\": \"B:rnacentral:URS00021F13E3\", \"sha_equal\": false, \"rule_ok\": false}, {\"item_id\": \"B:rnacentral:URS0003584E7F\", \"sha_equal\": false, \"rule_ok\": fal"
+   },
+   "t917_replay_gene3": {
+    "tamper": false,
+    "seed": 11,
+    "catalog_used": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft",
+    "n": 520,
+    "by_stratum": {
+     "unchanged": {
+      "n": 120,
+      "equal": 120
+     },
+     "candidate_only_changed": {
+      "n": 200,
+      "equal": 200
+     },
+     "changed_new_facet_kind": {
+      "n": 200,
+      "equal": 200
+     }
+    },
+    "equal": 520,
+    "unequal": 0,
+    "errors": 0,
+    "forced_protein_link_x_genes_in_sample": 40,
+    "forced_rfam_genes_in_sample": 40,
+    "failures_first5": [],
+    "seconds": 617.9
+   },
+   "t917_checks17_f": {
+    "v2_items": 3088495,
+    "v2_distinct_item_ids": 3088495,
+    "members_rows": 8058824,
+    "members_distinct_record_ids": 8058824,
+    "member_is_also_rep": 0,
+    "members_whose_rep_has_no_item": 0,
+    "n_members_column_equals_member_rows": 0,
+    "ledger_rows": 46816118,
+    "ledger_distinct_record_ids": 46816118,
+    "ledger_by_state": {
+     "held": 2173,
+     "rep_v2_item": 3088495,
+     "member_exact": 492780,
+     "single_v1_item": 35666626,
+     "member_near": 7566044
+    },
+    "ledger_member_states_equal_member_rows": true,
+    "recipe_code_sha_equals_file": true,
+    "bad_split_values": 0,
+    "split_rule_checked_entries": 72296,
+    "split_rule_mismatch": 0,
+    "protected_registry_sizes": {
+     "deepstarr_valtest": 81756,
+     "beacon_gue": 151224
+    },
+    "union_registry_size": 239325,
+    "members_with_sha_in_registry": 0,
+    "reps_with_sha_in_registry_from_spill": 0,
+    "all_records_with_sha_in_registry_in_spill": 2173,
+    "events_exact_hits": {},
+    "events_by_result": {
+     "HIT_NEIGHBOR": 108695
+    },
+    "positive_control_held_records_hit": "25/25",
+    "negative_control_one_letter_mutants_hit": "0/25",
+    "held_records_in_ledger_as_held": 2173
+   }
+  }
+ },
+ "catalogs": {
+  "builder_replay": "/nas/nas3/users/wzc/datasets/_catalog-v3-draft (explicit; replay_gene3 sets it by default, replay17/checks17 read L1 parts directly by record id)",
+  "new_checks": "n/a"
+ },
+ "cross_checks": [
+  {
+   "name": "v2 entries (rna-pack v2 rows)",
+   "mine": 3088495,
+   "theirs": 3088495,
+   "source": "results/compress_final_f.json v2_items",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "v2 entries bytes",
+   "mine": 4333547174,
+   "theirs": 4333547174,
+   "source": "results/compress_final_f.json v2_bytes",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "rfam items",
+   "mine": 4227,
+   "theirs": 4227,
+   "source": "results/fix17.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "rfam bytes",
+   "mine": 1380633,
+   "theirs": 1380633,
+   "source": "results/fix17.json",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "gene-pack v3 rows (table)",
+   "mine": 86346,
+   "theirs": 86346,
+   "source": "results/fix17.json genes_total",
+   "equal": true,
+   "note": "table includes the 1 gene dropped by the exact-text hit (compress_final: gene_v3_items 86,345)"
+  },
+  {
+   "name": "gene-pack v3 rows minus withheld_protected",
+   "mine": 86314,
+   "theirs": 86345,
+   "source": "results/compress_final_f_gf.json gene_v3_items",
+   "equal": false,
+   "note": "if the dropped gene is flagged withheld_protected in the item table",
+   "superseded_by": "section 4 of report-5: items-gf rows minus patch/gene_v3_deductions (1 gene) = 86,345; this check used the wrong flag (withheld_protected counts withheld facets, not dropped genes)"
+  },
+  {
+   "name": "gene-pack v3 bytes",
+   "mine": 645955860,
+   "theirs": 645926041,
+   "source": "results/fix17.json gene_v3_bytes",
+   "equal": false,
+   "note": "",
+   "superseded_by": "section 4 of report-5: items-gf bytes minus the bytes of the 1 deducted gene (29,819) = 645,926,041 = fix17.json; this check compared the undeducted table"
+  },
+  {
+   "name": "members (rows of members-f)",
+   "mine": 8058824,
+   "theirs": 8058824,
+   "source": "results/compress_final_f.json members",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "ledger-f rows (RNAcentral+SILVA records)",
+   "mine": 46816118,
+   "theirs": 46816118,
+   "source": "T9-17 Answer scope (46,816,118 RNAcentral/SILVA records) - typed in the ticket text, not JSON",
+   "equal": true,
+   "note": ""
+  },
+  {
+   "name": "coverage-t917 scope S records",
+   "mine": 86571640,
+   "theirs": 86571640,
+   "source": "T9-17 Answer 'Scope S = 86,571,640' (typed in ticket text)",
+   "equal": true,
+   "note": ""
+  }
+ ],
+ "cross_checks_unequal": [
+  {
+   "name": "gene-pack v3 rows minus withheld_protected",
+   "mine": 86314,
+   "theirs": 86345,
+   "source": "results/compress_final_f_gf.json gene_v3_items",
+   "equal": false,
+   "note": "if the dropped gene is flagged withheld_protected in the item table",
+   "superseded_by": "section 4 of report-5: items-gf rows minus patch/gene_v3_deductions (1 gene) = 86,345; this check used the wrong flag (withheld_protected counts withheld facets, not dropped genes)"
+  },
+  {
+   "name": "gene-pack v3 bytes",
+   "mine": 645955860,
+   "theirs": 645926041,
+   "source": "results/fix17.json gene_v3_bytes",
+   "equal": false,
+   "note": "",
+   "superseded_by": "section 4 of report-5: items-gf bytes minus the bytes of the 1 deducted gene (29,819) = 645,926,041 = fix17.json; this check compared the undeducted table"
+  }
+ ],
+ "seconds": 1016.7,
+ "finished_utc": "2026-11-12T11:52:37Z",
+ "annotated_after_review": "really_read and superseded_by fields added by refresh/fix_json_notes.py; no measured value changed"
+}

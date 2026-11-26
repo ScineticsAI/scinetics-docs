@@ -1,0 +1,17 @@
+{
+ "v3_items": 86346,
+ "identical_to_base": 24434,
+ "changed_vs_base": 61912,
+ "facet_rows_by_kind": {
+  "protein_link_x": 617,
+  "rfam": 1470,
+  "rna_link": 162122
+ },
+ "protein_link_x_rows": 617,
+ "protein_link_x_record_names_same_id": 617,
+ "protein_link_x_failures": 0,
+ "protein_link_x_failure_examples": [],
+ "protein_link_x_check_basis": "xref rows of the scan side files (uniprot_x2, a filter of L1 xrefs files), joined again here; not the bridge code",
+ "rfam_facets_sampled": 150,
+ "rfam_header_carries_id": 150
+}

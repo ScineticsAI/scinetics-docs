@@ -1,0 +1,28 @@
+{
+ "check": "counts",
+ "line": "protv3",
+ "how": "generic hook: item tables + catalog bytes",
+ "ledger_revision": "ledger-summary.json",
+ "item_rows": 124817862,
+ "body_bytes": 284334585156,
+ "extra_column_sums": {
+  "base_n_bytes": 197455327699,
+  "ext_n_bytes": 86879257457,
+  "n_tokens_base": 538845148
+ },
+ "item_table_bytes": 13927249932,
+ "split": {
+  "train": 123570727,
+  "test": 622850,
+  "dev": 624285
+ },
+ "l1_v3_bytes_of_datasets": 13654483857,
+ "tokens_in_table": {
+  "sum": 770605461,
+  "n_items": 676747,
+  "of": 124817862,
+  "label": "counted if n_items == item_rows, otherwise a sample; the builder's tokenizer, not the L4-bound one"
+ },
+ "verdict": "INFO",
+ "note": "items are counted from the item tables as written (patch/hold rows are not subtracted; line-specific)"
+}

@@ -1,0 +1,7 @@
+{
+  "commit": "b77f4ca7970c2b4d57f8628bcc51842659e42cb6",
+  "before_launch": true,
+  "runtime": "R2",
+  "parent_attempt": "R1 preserved",
+  "sample": "same encoded original64L3 rows"
+}

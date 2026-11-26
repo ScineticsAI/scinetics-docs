@@ -1,0 +1,12 @@
+{
+  "allocation_id": "R109",
+  "pid": 198639,
+  "state": "completed",
+  "CPU_ADAM_STEP_PASS": true,
+  "wall_seconds": 69.41652917861938,
+  "cpu_seconds": 67.089647,
+  "compiler_cpu_seconds": 59.636941,
+  "GPU_hours": 0,
+  "release_evidence": "198639 no longer in ps; process-lifetime CPUflocks closed; no CUDA-visible GPU",
+  "teardown_warning": "DeepSpeedCPUAdam.__del__ ignored NoneType at interpreter finalization after successful actual optimizer.step; GPU-engine teardown still must be observed"
+}

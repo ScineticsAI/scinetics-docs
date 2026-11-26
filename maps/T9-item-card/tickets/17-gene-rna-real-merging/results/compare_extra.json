@@ -1,0 +1,22 @@
+{
+ "coverage_ledger": {
+  "rows_a": 17823138,
+  "rows_b": 17823138,
+  "a_minus_b": 0,
+  "b_minus_a": 0
+ },
+ "coverage_summary_equal": true,
+ "stats_files_compared": 256,
+ "stats_files_different_ignoring_seconds": [],
+ "stats_files_different_count": 0,
+ "gene_changed_list": {
+  "rows_gf": 61912,
+  "rows_gfrb": 61912,
+  "diff": 0
+ },
+ "gene_deduction_list": {
+  "rows_gf": 1,
+  "rows_gfrb": 1,
+  "diff": 0
+ }
+}

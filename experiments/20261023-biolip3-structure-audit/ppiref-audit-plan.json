@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "created_at": 1792744280.070379,
+  "task": {
+    "name": "ppiref-independent-full-receipt-audit-v1",
+    "kind": "cpu",
+    "authorized_nodes": [
+      "node-16"
+    ],
+    "inputs": [
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/input-inventory.jsonl",
+        "sha256": "25ebd25ff94ee4299499f56015e8f6a5927a6320a606b2ab31449bc6800e0ec4"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/full-receipt-v1.json"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/production-v1"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/ppiref"
+      },
+      {
+        "storage_domain": "h100-nas",
+        "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/audit_ppiref_receipt.py",
+        "sha256": "b3833b30ec2541a71bca7cd38b09693505ad56270c8f30dc32f4b43240a32105"
+      }
+    ],
+    "gpus_per_worker": 0,
+    "min_cpu_cores": 1,
+    "max_cpu_cores": 1,
+    "memory_gib": 8,
+    "output_mount": "/nas/nas7",
+    "output_reserve_gib": 20,
+    "estimated_output_gib": 0.1,
+    "workers": 1,
+    "shardable": false,
+    "cwd": "/tmp",
+    "argv": [
+      "python3",
+      "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/audit_ppiref_receipt.py"
+    ],
+    "max_runtime_seconds": 3600
+  },
+  "task_sha256": "270c9863bd6bcd808fe03e1361b5c7bd53072108abc0df06f1bb2d53dc4a2dd0",
+  "config_sha256": "a6e71ca9146ef83b8a45f9163eb8acbf8b58b652e4cb87e04acfb52805616b29",
+  "status": "READY_FOR_PREFLIGHT",
+  "placements": [
+    {
+      "node": "node-16",
+      "hostname": "host-10-200-1-16",
+      "pool": "h100",
+      "storage_domain": "h100-nas",
+      "gpus": [],
+      "cpu_cores": 1,
+      "host_memory_gib": 8,
+      "inputs": [
+        {
+          "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/input-inventory.jsonl",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/input-inventory.jsonl",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 293344148,
+            "mtime_ns": 1792740715017958376,
+            "device": 66304,
+            "inode": 189470141,
+            "is_file": true
+          },
+          "expected_sha256": "25ebd25ff94ee4299499f56015e8f6a5927a6320a606b2ab31449bc6800e0ec4",
+          "sha256_check": "required_at_launch"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/full-receipt-v1.json",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/full-receipt-v1.json",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 2830,
+            "mtime_ns": 1792743849668964401,
+            "device": 66304,
+            "inode": 189481239,
+            "is_file": true
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/production-v1",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/production-v1",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 200704,
+            "mtime_ns": 1792743071680926934,
+            "device": 66304,
+            "inode": 189473282,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/ppiref",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas5/jiaxianyan/RSI-BioMatrix-unpacked/data/ppiref",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 4096,
+            "mtime_ns": 1789309203715413541,
+            "device": 53,
+            "inode": 71303169,
+            "is_file": false
+          },
+          "expected_sha256": null,
+          "sha256_check": "not_supplied_stat_binding_only"
+        },
+        {
+          "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/audit_ppiref_receipt.py",
+          "storage_domain": "h100-nas",
+          "expected_stat": {
+            "path": "/nas/nas7/AI4AI/experiments/20261023_ppiref_nonllm_v1/audit_ppiref_receipt.py",
+            "exists": true,
+            "readable": true,
+            "size_bytes": 5309,
+            "mtime_ns": 1792744260028843715,
+            "device": 66304,
+            "inode": 189481765,
+            "is_file": true
+          },
+          "expected_sha256": "b3833b30ec2541a71bca7cd38b09693505ad56270c8f30dc32f4b43240a32105",
+          "sha256_check": "required_at_launch"
+        }
+      ],
+      "output_mount": "/nas/nas7",
+      "minimum_output_free_gib": 20.1,
+      "preference_match": false,
+      "observed_idle_cpu_cores": 135,
+      "shard_index": 0,
+      "shard_count": 1
+    }
+  ],
+  "alternatives": [],
+  "rejected": [],
+  "boundary": "No cross-pool copies or job execution performed. Runtime re-probe and cooperative leases required; no exclusive guarantee against other schedulers."
+}

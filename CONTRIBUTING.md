@@ -1,55 +1,61 @@
-# 文档如何改、如何上飞书
+# 文档组织与维护规范
 
-日常在 NAS 这份目录改 Markdown（枢纽：`/nas/nas8/users/wzc/docs`）。不要把订阅 URL、UUID、面板口令提交进 git。
+这页说明文档放在哪里、何时更新、怎样区分已核验事实与计划。写新页面时先确定正本归属，再按对应目录的阅读顺序组织内容。
 
-## 1. Git（已启用）
+`/nas/nas8/users/wzc/docs` 是文档维护正本。资源监控、普通文档和管理员文档均需要登录，访问范围不同。普通文档展示 benchmark、models/init、models/milestone/v0 和服务器用户指南；data_lake 的设计、L1–L4、报告及按模态档案、数据发布契约、models/milestone/1205 及其他研发记录仅 root 可看。文档记录来源、版本、决策、状态和依据；原始数据、权重和运行日志保留在生产位置。
 
-在枢纽：
+## 从哪里读、写到哪里
 
-```bash
-cd /nas/nas8/users/wzc/docs
-git status
-git add -A
-git commit -m "docs: 说明本次改了什么"
-git push origin main
-```
+先读[总入口](README.md)，再读对应主题的 README。上层目录只负责指路，每项事实由最具体的主题维护。
 
-本机已有一份 clone：`~/Desktop/wzc-docs`（origin 暂指向 NAS）。GitHub 仓库建好后：
+目录职责、读者与文档类型统一见 [文档目录职责](development/internal/layout.md)。开发任务从 [操作入口](development/agent.md)进入；个人工作区见 [工作区参考](development/workspace.md)。与文档展示无关的可执行实现留在所属代码或运维仓库。
 
-```bash
-# 在 GitHub 网页用账号 Zhicaiwww 建私有仓库 wzc-docs（不要勾选自动加 README）
-cd /nas/nas8/users/wzc/docs
-git remote add github git@github.com:Zhicaiwww/wzc-docs.git
-git push -u github main
+## 文档层级、命名与更新
 
-cd ~/Desktop/wzc-docs
-git remote add github git@github.com:Zhicaiwww/wzc-docs.git
-# 日常：NAS 继续当 origin；github 只用来触发 Actions
-```
+| 层级 | 放什么 | 命名和修改规则 |
+|---|---|---|
+| 稳定入口与规范 | 各主题 `README.md`、发布契约、方法和用户指南 | 放在主题目录，使用简短稳定的英文文件名和原后缀；核实事实后在正本原位更新，不给每次修改新建一页。正文与标题优先中文。 |
+| 动态状态 | 运行回执生成的当前进度页 | 保持固定路径，标明生成及来源时间；修改生成器和证据源，不手改生成页作为长期修复。 |
+| 临时盘点与阶段报告 | 有时点边界的库存、建议、调查和阶段判断 | 放到对应处理阶段；跨阶段报告放主题下的 `reports/`。以 `<YYYYMMDD>-<short-topic>.md` 命名，正文注明 UTC 观察时间、分母和有效范围；后续变化新建记录，在阶段入口更新当前指向。在途实验的问题、协议和 attempt 由 `experiments/` 的日期记录承载。可复用结论与实际代码版本进入所属主题文档，收口原记录归档。 |
+| 历史归档 | 已被替代、仍需复核的旧方案和快照 | 保留在 `archive/` 与原证据索引；不静默修改历史结论，也不复制为第二份当前正本。 |
 
-建议：**NAS 为集群现用稿，GitHub 为历史与 CI。**
+新增文件前先找同主题正本，判断该信息是稳定规则、实时状态、某日观察还是实验；只有没有合适正本时才建文件。文档查看器侧栏和路径导航显示**原英文目录名与完整文件名（含 `.md`）**，页面内容仍优先中文。主题 `README.md` 是入口，不应成为未经分类的新文件清单。
 
-## 2. 同步到飞书个人知识库
+新写或整理页面时，按[文件类型与写法](development/internal/document-types.md)从知识、档案、计划、记录、总结五类中确定用途与更新方式。知识页呈现有效知识，档案绑定身份与谱系，计划与实际执行分开，记录保存时点与证据；编写过程由交付记录承载，动态事实保留必要的来源与核验边界。
 
-「Scinetics公司文档」是**飞书个人版**知识库，不能把应用机器人加成成员。同步以 **WangCharles 的 user_access_token** 写文档。
+`data_lake/` 按[四层数据基建](data_lake/design/layers.md)平铺页面：`l1.md`～`l4.md` 分别是 L1～L4 的入口，其余页面同级放置；跨层设计进入 `design/`，时点报告进入 `reports/`，按模态资产档案进入 `by-modality/`。**当前页面只维护有效结论，不设“历史”小节**；被替代的页面整体移入 `archive/data/`，不再更新。旧六阶段编号只出现在归档和旧回执中，写作“旧 02”等，避免与 L2 混淆。
 
-知识库 `space_id`：`7685660980340067514`。
+修改正本时检索指向它的链接与引用该结论的页面：同步更新主题入口、上级导航、依赖其状态判断的摘要及分发清单；历史报告只追加后继链接或保留原时点判断。移动文件时修复全部入链和该文件的出链，核对普通/管理员可见范围，并运行链接检查。仅改正文措辞且不改变事实时，可不改引用页的结论，但仍须确认链接有效。
 
-### 开放平台（一次性）
+## 一项事实，一个维护位置
 
-1. 应用 **权限管理** 打开（用户身份）：`wiki:wiki`、`docs:document` / `docx:document`、`drive:drive` / `drive:file`、**`offline_access`**。
-2. **安全设置 → 重定向 URL** 增加：`http://127.0.0.1:8765/callback`
-3. 创建版本并发布。
+- 原始来源的详细说明放在 `data_lake/datasets.md`；总表保留跨来源对照，不另建相互竞争的详细统计。
+- 原始字节、派生缓存、通过准入的训练样本和模型实际消费分别计数，并注明来源时间和观察时间。
+- 自动生成的管线文档须显示回执时间、生产文件、worker 状态及未完成事项。某个解析器或队列完成，不等于整个数据版本完成。
+- 历史回执与快照保持冻结。纠正当前索引或增加新日期的记录，不静默改写旧快照。
+- 移动文件时更新相对链接与已确认的受控消费者，保留既有分发和访问边界，不另建维护副本或软链接。
+- 新实验在所属 map 和 ticket 维护，临时材料进入 `scratch/<部门>/<任务>/`。现有 [experiments](experiments/README.md) 作为过渡入口。收口后维护主题结论及实际代码版本，归档带日期的原记录，并保留在用路径。盘点、落盘与删除按[产物维护流程](development/internal/README.md#产物盘点落盘与回收)执行。实验记录使用 `experiment-lifecycle` skill，本项目目录、读者和写法使用 `scinetics-docs` skill。
 
-### 本机授权与第一次同步
+原始来源统一登记在 `data_lake/datasets.md`，每个来源一行说明范围、位置和状态；来源特有的格式、验收边界与待核项保留在备注或该来源的小节。新增来源时补充对应行与依据。没有经过核实的记录样例，应明确写明缺口，不能编造。
 
-```bash
-cd ~/Desktop/wzc-docs
-cp .env.example .env   # 填 FEISHU_APP_ID / FEISHU_APP_SECRET
-python3 scripts/feishu_oauth.py    # 浏览器登录飞书
-python3 scripts/sync_feishu.py
-```
+## 事实更新需要什么依据
 
-Token 写在 `.feishu-user.json`（已 gitignore）。不要把 App Secret、token 提交进 git。
+实质性更新应注明对象和版本、UTC 观察时间、状态属于观察/核验/转述/计划的哪一类、来源路径或回执、数量单位及分母，以及核验边界。外部路径只是查找入口，不能单凭路径存在宣称内容可读或完整。引用其他团队资料时，区分其原有声明与本地独立核验。
 
-GitHub Actions 需要 Secrets：`FEISHU_APP_ID`、`FEISHU_APP_SECRET`、`FEISHU_SPACE_ID`、`FEISHU_REFRESH_TOKEN`（oauth 成功后从 `.feishu-user.json` 的 `refresh_token` 拷贝）。refresh_token 用一次就会换新，CI 长期跑还要把新 token 写回 Secrets。
+文档树内部使用相对 Markdown 链接；文件名保持短且可辨认，页面标题负责解释内容。目录索引先回答读者要找什么，变化中的数字链接到带日期的回执。侧栏显示真实英文文件名与后缀，正文标题说明内容。
+
+页面开头直接回答该类型服务的读者问题：知识页写概念与有效结论，计划写目标与方案，记录或总结写本次结果，状态页写观察与阻塞。版本差异用于版本总览、资产档案或比较报告；设计正文只呈现有效契约与必要理由。旧路径命名解释、无关过程和重复证据目录不放在阅读主线；确需保存的历史材料归档。管线页要解释每阶段、各数据集操作、例子；进展与阻塞由状态章节或链接页面承载。
+
+## 数据清理与实验依赖保护
+
+删除、移动或修改数据权限前，必须核对[protbench保护清单](reference/server/protected-data.md)和[机器可读规则](server/storage/protected-paths.json)。该清单中的H100路径及其后代禁止删除、移动、chmod；包含保护项的祖先目录、软链接目标和硬链接别名也不能绕过。用户2026-10-30授权无损整理后删除非保护原件，但明确排除了lsz依赖；不能用该授权覆盖保护规则。路径不存在、读权限不足或任务暂停不解除保护。有疑问先通过用户与lsz核实。
+
+[2026-10-30 全局数据台账](archive/data/l1-snapshots-20261103/20261030-data-inventory.md)（快照）区分来源、编码、生成、模型工具、运行依赖与评测。无损抽样通过、同源内容相等和目录名含cache/partial均不是删除资格；完整范围、恢复验收、当前消费者与保护状态分别确认。新存储成为正本前保留原始数据，历史统计不应被静默改写为删除完成。
+
+## 访问与分发
+
+- 凭据、令牌、密钥和实时配置留在文档树之外。登录后的查看器只展示 Markdown 与允许的文本、图片附件。
+- `docs` 是唯一维护正本；既有已批准的分发与访问范围保持不变。当前主工作树中旧 `scripts/open-docs-files.txt` 清单和 `scripts/sync_open_docs.py` 助手已不存在，不再把旧同步命令作为操作步骤。需要分发时先由维护者确认现役入口、精确文件范围与接收者可读性；文档整理不建立新发布器，也不改变权限。
+- GitHub `origin` 是私有历史与同步远端。推送 `main` 可能触发既有飞书流程；本地整理不自动推送。
+
+提交前检查 `git status`，只纳入本次涉及的文件，核对链接和页面访问。当前工作树包含先前迁移，避免使用 `git add -A` 扩大范围。大型数据不进入 Git；小型管线 Markdown 由 systemd timer 在文档树内更新。

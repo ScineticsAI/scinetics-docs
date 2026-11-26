@@ -1,0 +1,43 @@
+{
+ "check": "isolation",
+ "line": "compound",
+ "register": {
+  "path": "/nas/nas3/users/wzc/datasets/three-pools-v1/screen-v1/protected/molecules.json",
+  "canonical_smiles": 68662,
+  "parsed_by_rdkit": 68662,
+  "distinct_inchikeys": 68639,
+  "rdkit": "2026.09.1"
+ },
+ "anchors_scanned": 125234916,
+ "distinct_cids_with_key": 124664203,
+ "full_key_matches": 38511,
+ "full_key_by_split": {
+  "train": 38132,
+  "test": 194,
+  "dev": 185
+ },
+ "connectivity_only_matches_not_acted_on": {
+  "train": 87790,
+  "dev": 433,
+  "test": 414
+ },
+ "status_of_matched_items": {
+  "no_body_core_withheld": 26331,
+  "rebuilt_v3_without_base_facets": 12180,
+  "unpatched_matched_items_with_body": 0
+ },
+ "unpatched_examples": [],
+ "patch_items": 12180,
+ "patch_recipe_versions": {
+  "3": 12180
+ },
+ "held_outcome_no_body": 26331,
+ "held_outcome_rebuilt": 12180,
+ "replay_sample_bodies_keyed": 1546,
+ "replay_sample_bodies_with_protected_key": 0,
+ "v3_replayed_bodies_with_smiles_line": 0,
+ "verdict": "PASS",
+ "verdict_rule": "PASS iff every full-InChIKey match (all splits, whole anchor index) is a no-body or recipe-3 patch item, 0 unpatched matched items with a body, 0 sampled bodies with a protected key",
+ "note": "keys come from RDKit on the register SMILES, anchors from the L1 PUBCHEM_IUPAC_INCHIKEY (builder's anchor index); the same register and method as the builder's protect_match.py, redone from scratch here and checked against the final patch sets",
+ "seconds": 228.1
+}

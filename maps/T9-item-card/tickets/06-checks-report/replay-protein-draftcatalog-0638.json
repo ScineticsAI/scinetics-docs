@@ -1,0 +1,55 @@
+{
+ "check": "replay",
+ "line": "protein",
+ "seed": 908202,
+ "items_replayed": 1450,
+ "items_replayed_global_or_main": 1000,
+ "population": 149962847,
+ "strata_population": {
+  "v1_items": 149962847,
+  "v2_nosec_items": 43536,
+  "truncated_candidates_in_60_parts": 1145
+ },
+ "mismatches": 0,
+ "by_sample": {
+  "main": {
+   "n": 1000,
+   "mismatches": 0
+  },
+  "truncated": {
+   "n": 150,
+   "mismatches": 0
+  },
+  "patch_v2": {
+   "n": 300,
+   "mismatches": 0
+  }
+ },
+ "bad": [],
+ "floor_n": 1000,
+ "reader": "ops/l1_v3/reader.py read_record/children (each item read twice, caches cleared between)",
+ "shared_code": "recipe/facet-selection functions are the builders' own (same files); only the L1 read path differs from the bulk builders",
+ "tokens": {
+  "tokenizer": "/nas/nas8/users/wzc/models/Qwen3.5-27B-h100-replica-20261023/tokenizer.json",
+  "note": "Qwen3.5 replica tokenizer, not the L4-bound tokenizer; add_special_tokens=False",
+  "by_group": {
+   "uniprot-swiss-prot": {
+    "n": 42,
+    "bytes": 153596,
+    "tokens": 62806,
+    "tokens_per_byte": 0.4089,
+    "se_tokens_per_byte": 0.00467
+   },
+   "uniprot-trembl": {
+    "n": 1408,
+    "bytes": 3190314,
+    "tokens": 1599800,
+    "tokens_per_byte": 0.50146,
+    "se_tokens_per_byte": 0.00082
+   }
+  }
+ },
+ "seconds": 20.1,
+ "rate_items_per_s": 72.09,
+ "verdict": "PASS"
+}

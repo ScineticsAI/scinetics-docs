@@ -1,0 +1,246 @@
+{
+  "schema": "biolip3-coordinate-pilot-independent-audit-v1",
+  "at_utc": "2026-10-23T10:23:10Z",
+  "pilot_sha256": "63c8dce65a28f72c963e741d4b3f174e2b59113beff4f0ddc71ca99f1ec05b92",
+  "g0_member_manifest_sha256": "b41941922a8b7fbfcde2e51fb4072cc0825cb8d5cb92466a02449000bf00a0ce",
+  "source_archive_denominator": 1976,
+  "pilot_archives": 32,
+  "pilot_archive_sha_pass": 32,
+  "pilot_archive_sha_expected": 32,
+  "source_member_rows": 1225093,
+  "pilot_pdb_members_recomputed": 19827,
+  "worker_pdb_members": 19827,
+  "member_key_diff_count": 0,
+  "coordinate_fact_diff_count": 0,
+  "status_counts": {
+    "coordinate_syntax_ok": 19827
+  },
+  "archive_audit": [
+    {
+      "archive": "ligand_0m.tar.bz2",
+      "member_count": 3,
+      "pdb_candidate_count": 3,
+      "full_sha256": "29deaf7264a6dd6cfb00a6954ca9fa7abe1ec18d7a42460262bb6ecb237397cf",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_b2.tar.bz2",
+      "member_count": 738,
+      "pdb_candidate_count": 738,
+      "full_sha256": "3a83fddfe06c0accbe5e48bfb3e687f77cbd0e4350ca9bc25bae3a341cbace8c",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_by.tar.bz2",
+      "member_count": 825,
+      "pdb_candidate_count": 825,
+      "full_sha256": "81ed22d1e6f3baa0872cd1191b8f42a6b5af23082c41688207208fbbc7d78197",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_dx.tar.bz2",
+      "member_count": 774,
+      "pdb_candidate_count": 774,
+      "full_sha256": "27759d22e7e50bfcb8f1dc87d1f446d5ae35392a773d460e534948894149fe75",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_g5.tar.bz2",
+      "member_count": 872,
+      "pdb_candidate_count": 872,
+      "full_sha256": "01d247f8e89b5d4a4083d84807deff2140b550998fd8100417a7bb27362e3724",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_j9.tar.bz2",
+      "member_count": 662,
+      "pdb_candidate_count": 662,
+      "full_sha256": "36a25ae196ba5b36b8afa70823f9d75546882c146f5a41ea75893174af082a5a",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_jd.tar.bz2",
+      "member_count": 1027,
+      "pdb_candidate_count": 1027,
+      "full_sha256": "dacc5f062fc78df51aab20d3b7256d99625024f6c6380886bf49360a956c6b56",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_jp.tar.bz2",
+      "member_count": 623,
+      "pdb_candidate_count": 623,
+      "full_sha256": "77d57d918d22e3533100d091a16fe558fee51051cf342d116c291193a6086332",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_mf.tar.bz2",
+      "member_count": 657,
+      "pdb_candidate_count": 657,
+      "full_sha256": "db8178c32669fc82ee5849a0a25471aab6a6196b8c3f0c5c686c3531ce99f312",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_mz.tar.bz2",
+      "member_count": 489,
+      "pdb_candidate_count": 489,
+      "full_sha256": "11a68bfb3ba01e4cb583fcf421e5af9f8009f94dd3a9e35ac738dbbb4f1e85cb",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_n8.tar.bz2",
+      "member_count": 758,
+      "pdb_candidate_count": 758,
+      "full_sha256": "154ceacb5e32af312d4939c1fba1df4c7bf1afec97af2e4a24d006b304689c66",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_oi.tar.bz2",
+      "member_count": 944,
+      "pdb_candidate_count": 944,
+      "full_sha256": "003354a86cfb61bccbc2f11cf93079899b4f4fa43ab22fc46aa1eb33eed8d92e",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_sa.tar.bz2",
+      "member_count": 453,
+      "pdb_candidate_count": 453,
+      "full_sha256": "eae7192db02f522717f979a4fbdf34adbee7fd5c767b7a7a0e0511476a07c72f",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_tc.tar.bz2",
+      "member_count": 875,
+      "pdb_candidate_count": 875,
+      "full_sha256": "6540f6c6898d02dcdf194b686b7d6c3d79dac3769277d6efee10586b6a78ef3d",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_uv.tar.bz2",
+      "member_count": 1047,
+      "pdb_candidate_count": 1047,
+      "full_sha256": "59b83f7eca611086b49e96077ebffe601afc712708b713d4d85e7bc972a91948",
+      "sha_match": true
+    },
+    {
+      "archive": "ligand_z3.tar.bz2",
+      "member_count": 708,
+      "pdb_candidate_count": 708,
+      "full_sha256": "5f27c2af5b77046ffa45b1e6a97e773840a60079306796303e64930484381c99",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_dd.tar.bz2",
+      "member_count": 484,
+      "pdb_candidate_count": 484,
+      "full_sha256": "4a482b8c81a099d78a25986953920fd8efcb44f26e6b8383a83401956d0edd93",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_dp.tar.bz2",
+      "member_count": 381,
+      "pdb_candidate_count": 381,
+      "full_sha256": "7971a182141eee50c0f777cd53ca180f1c5d78c19bcdfe0c5ab56f3fc9d241d9",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_eg.tar.bz2",
+      "member_count": 593,
+      "pdb_candidate_count": 593,
+      "full_sha256": "6d33f9c47094a73ab736574e88e585e50c553924086de90580c1a23b29d67b11",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_h5.tar.bz2",
+      "member_count": 505,
+      "pdb_candidate_count": 505,
+      "full_sha256": "26e771e069a1ff595ef45ca2b6c46a5fe6574c98a45f034eea4cbe11fa383cbd",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_hc.tar.bz2",
+      "member_count": 1224,
+      "pdb_candidate_count": 1224,
+      "full_sha256": "1b34e36ee65687566b4c60d4023ce7a3ab5cba1743cbe2f9a1a22e7304c82f51",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_jw.tar.bz2",
+      "member_count": 387,
+      "pdb_candidate_count": 387,
+      "full_sha256": "14da5db6a6d725acc99b307e949c124e47d47d36dc58defd410fd7298eea0691",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_k4.tar.bz2",
+      "member_count": 451,
+      "pdb_candidate_count": 451,
+      "full_sha256": "8ff29481664e98a46c3b0dcf97936b327eb629413a2710ca9c357a9d14cb5351",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_lv.tar.bz2",
+      "member_count": 364,
+      "pdb_candidate_count": 364,
+      "full_sha256": "85dc4b02f4661a8383413c200d14d2bd378ae0537985ffb972e1718c12250ee4",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_no.tar.bz2",
+      "member_count": 400,
+      "pdb_candidate_count": 400,
+      "full_sha256": "a6624f15542104cce041481d2829a7d208e4a627d14748b790e9e5a209bdebc6",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_rs.tar.bz2",
+      "member_count": 357,
+      "pdb_candidate_count": 357,
+      "full_sha256": "91716f7f44032045ae7a80675a0aaf9b904ed5d450193a20244d11fc3763112b",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_so.tar.bz2",
+      "member_count": 403,
+      "pdb_candidate_count": 403,
+      "full_sha256": "b7ff43a89b78a3ae736f09fcf5b55c62969ecb3514342f8b5f83ebb03a7cb7ca",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_tc.tar.bz2",
+      "member_count": 449,
+      "pdb_candidate_count": 449,
+      "full_sha256": "30f92f9315bcb85dd86b483aa6f247d9deaa6d874bdff07cfa6ecbf259105f1e",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_to.tar.bz2",
+      "member_count": 846,
+      "pdb_candidate_count": 846,
+      "full_sha256": "2ee5dcd16f9ce5013b93db48b9ce762f052eba17a5c7c7906779921a52d0988e",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_ue.tar.bz2",
+      "member_count": 634,
+      "pdb_candidate_count": 634,
+      "full_sha256": "4414a66af9d31f7d83b47346a84baa00ea2f23759956b536dc914d734e44e520",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_x7.tar.bz2",
+      "member_count": 484,
+      "pdb_candidate_count": 484,
+      "full_sha256": "e07fb78e5335274cdadd6e41b9c29c5eb680a60f02f419e96d228db534fc8353",
+      "sha_match": true
+    },
+    {
+      "archive": "receptor_yn.tar.bz2",
+      "member_count": 410,
+      "pdb_candidate_count": 410,
+      "full_sha256": "de9d48dc9216d5cd910161005165947622c84aba0f9bac6e5a5102eb7bedb404",
+      "sha_match": true
+    }
+  ],
+  "elapsed_seconds": 65.163,
+  "pass": true
+}

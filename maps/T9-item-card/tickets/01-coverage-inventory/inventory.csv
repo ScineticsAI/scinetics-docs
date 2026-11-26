@@ -1,0 +1,101 @@
+group,rule,type,anchor,disposition,records,dedup_flag_records,items,basis,note
+bern2,\.db,X,-,excl,615379731,0,,count,"BERN2 normalization lookup SQLite tables (identifier dictionaries / var2rs maps): resources for bridges, not training text"
+bern2,(default),X,-,excl,97944354,46324578,,count,BERN2 dictionary / scoring text files: bridge resources
+bindingdb,(default),C,UniProt accession + InChIKey,fold,3237052,0,,count,measurement rows; folded into protein and compound packs as relation facets
+biolip3,BioLiP\.txt,C,PDB entry + chain + ligand,fold,989058,0,,count,"ligand-binding site rows, folded into protein pack (and compound pack) as binding facets"
+biolip3,protein\.fasta,B-prot,PDB entry + chain -> UniProt,fold,512101,0,,count,chain sequences; folded into the protein pack of the mapped accession
+biolip3,(default),C,PDB entry,fold,1263830,0,,count,small auxiliary files
+biorxiv-abstracts-api-partial,(default),A,DOI + version,item,480700,0,480700,count,one item per article version (abstract metadata only; short text)
+biorxiv-europe-pmc,receipt,X,-,excl,350,0,,count,"request receipts, no content"
+biorxiv-europe-pmc,(default),A,DOI / PMID,item,349072,0,349072,count,Europe PMC result rows
+biorxiv-europepmc-benchmark-probe,(default),X,-,excl,10082,0,,count,"benchmark probe set (evaluation probe), not training text"
+crossdocked2020-v1-3--ppiref,(default),X,-,excl,447299,0,,count,"gnina atom fragments of docked poses (generated geometry, not source facts)"
+crossdocked2020-v1-3,\.sdf,C,receptor PDB + ligand,fold,48767419,0,,count,ligand molecule rows of docked poses; ligands folded into compound pack
+crossdocked2020-v1-3,(default),X,-,excl,377281920,46177973,,count,"docking-pose .types / gnina file lines: generated poses and splits, not source facts"
+finefineweb,(default),A,URL hash,item,521777947,0,521777947,count,web documents
+fineweb-edu-sample-10bt,(default),A,URL hash,item,9672101,0,9672101,count,web documents (10BT sample)
+jglaser-binding-affinity,(default),C,sequence hash + canonical SMILES,fold,3673458,0,,count,protein-ligand affinity rows (2 copies of parquet counted once in record total: all.parquet); identifier bridge missing
+lbdd,(default),C,InChIKey (after RDKit),fold,3522714,0,,count,molecule sets (MOSES etc.) mostly subsets of ZINC/PubChem; folded by InChIKey match
+moltextnet,(default),A,text hash (compound anchor if a CID/SMILES is given),item,2474584,0,2474584,count,molecule description text rows; no declared identifier bridge
+nas4-supplemental,expression-atlas-human,C,Ensembl gene id,excl,43597476496,28111474,,count,"single-cell/bulk count matrices (matrix-market cells): cell-level, 43.6B; excluded from NTP items, only gene x comparison summaries (160,060,041 rows in bridge protein/de-effective) can fold into gene packs"
+nas4-supplemental,change-seq,X,-,excl,10959985481,0,,count,"FASTQ reads of one study (Change-seq off-target): raw reads, not entity text"
+nas4-supplemental,rnacentral,B-gene,RNAcentral id,item,46210324,0,46210324,count,RNA sequences (best-effort gene/RNA pack)
+nas4-supplemental,silva,B-gene,SILVA accession,item,605794,0,605794,count,rRNA reference sequences (best-effort)
+nas4-supplemental,ensembl.*gtf,C,Ensembl gene id,fold,22497602,11248801,,count,GTF feature rows folded into gene packs (bridge gtf-full-v1)
+nas4-supplemental,ensembl.*(dna|fasta|rna),C,Ensembl gene / transcript id,fold,1345364,672681,,count,genome/transcript fasta lines; fold only after chunking policy (T9-02)
+nas4-supplemental,rfam,C,Rfam id,fold,10079422,0,,count,Rfam region rows
+nas4-supplemental,encode|fantom5|epdnew,C,region id (ENCODE cCRE / FANTOM5 / EPD),fold,5833132,2916566,,count,"regulatory region tables (cCREs duplicated across two paths: counts equal, 2,348,853 vs 2,348,854)"
+nas4-supplemental,deepstarr,C,DeepSTARR sequence id,excl,73846661,0,,count,DeepSTARR sequences/activities: Val/Test protected; train split not rendered either until splits are set in T9-02
+nas4-supplemental,nonxdc|冻结,X,-,excl,637187,0,,count,frozen small-file batch (mixed small sources) not classified individually
+nas4-supplemental,(default),C,-,excl,532582,0,,count,other nas4 files (see part table)
+open-alphaseq,(default),C,sequence hash,fold,3411816,0,,count,yeast-display PPI affinity rows folded into protein packs; identifier bridge missing
+pcqm4mv2,(default),C,PubChem CID (bridge missing: official XYZ index -> CID),fold,3378606,0,,count,quantum-property molecules; bridge incomplete so cannot fold yet
+pdbbind,(default),C,PDB code,fold,595652,256080,,count,"affinity index rows, folded into protein/compound packs as measurement facets"
+pes2o-v3,(default),A,corpus id / DOI / PMID,item,45200821,0,45200821,count,"train+valid docs (valid 345,426 kept as normal text; protected-inventory not matched)"
+pmc-common-pile,unpacked,A,PMCID,dup,4068867,4068867,,count,"same record count as foundation-v1/raw/data (4,068,867 each); treated as the same articles, content equality not yet byte-checked"
+pmc-common-pile,(default),A,PMCID,item,4068867,0,4068867,count,articles (jsonl rows)
+pmc-oa-xml-txt-partial,(default),A,PMCID,item,318669,0,,todo,"records are source fragments (XML/txt pieces), not articles: item count needs a distinct-PMCID count"
+ppiref,(default),C,PDB entry + chain pair,fold,4543865,0,,count,PPI interface structure files; folded into the structure/protein pack as interface facets
+protein-epistasis,(default),C,domain / UniProt accession + mutation,fold,3971087,13,,count,mutant stability rows folded into protein pack; ProteinGym-like protection to apply
+proteina-training-index,seq_d_21M\.fasta,C,UniProt accession (AFDB),fold,22969365,0,,count,"AFDB cluster-rep sequences, folded into protein packs as structure-source facet"
+proteina-training-index,(default),C,AFDB member id,fold,44432167,0,,count,"index / cluster membership tables, used for split and dedup only"
+pubchem-2d-sdf,/pubchem-2d/,B-cpd,PubChem CID / InChIKey,item,124664206,0,124664206,count,"installed 2D SDF, one record per compound (equals CID-SMILES count 124,664,206)"
+pubchem-2d-sdf,冻结小文件批次,X,-,excl,368,0,,count,provenance/quality event rows
+pubchem-2d-sdf,(default),B-cpd,-,dup,125854730,125284020,,count,"gz / full-sdf files; counts differ from the installed copy by 1,190,524 (pair-check table); content equality UNCHECKED, excluded by rule only (rule-based)"
+pubchem-3d,\.gz$,C,-,dup,107832691,66507417,,count,".gz files (7,499 files, 107,832,691 records) vs plain files (7,412 files, 106,092,603 records): names do not pair and counts differ by 1,740,088 (pair-check table); about 41.0M of the .gz records are not flagged by the catalog (catalog flags 66,828,554 in the group). Content equality UNCHECKED; treated as copies by rule only (rule-based exclusion)"
+pubchem-3d,(default),C,PubChem CID,fold,106092603,321137,,count,"one-conformer 3D geometry, folded into compound pack as 3D facet"
+pubchem-cid,\.gz$,C,-,dup,667549382,51878601,,count,.gz pair of the plain table
+pubchem-cid,(default),C,PubChem CID,fold,667549382,615670781,,count,CID-SMILES / Date / Title / etc. folded into compound pack
+pubchem-description-text,(default),C,PubChem CID,fold,430202,0,,count,annotation pages (records are annotation rows); text facet of compound pack
+pubchem-monthly-sdf,\.gz$,C,-,dup,159264,0,,count,.sdf.gz pair
+pubchem-monthly-sdf,(default),C,PubChem CID,fold,159264,155904,,count,monthly update records; overlap with full 2D by CID not checked (fold only)
+pubchemqc-jcim2017-b3lyp,\.env,X,-,excl,1,0,,count,"docker .env (config, not data)"
+pubchemqc-jcim2017-b3lyp,(default),C,PubChem CID,fold,3982423,0,,count,"B3LYP property rows, CID bridge 3,982,414 rows: folded into compound pack"
+pubmed,\.xml\.gz$,A,PMID,dup,45381416,26965552,,count,"byte-for-byte decompressed pair .xml (gz sum 45,381,416 vs xml sum, see check)"
+pubmed,(default),A,PMID,item,45381416,0,45381416,est,"records=articles in baseline+updatefiles; PMIDs revised in updatefiles repeat baseline PMIDs, so unique PMIDs <= this; measure"
+rna-ensembles,(default),C,RNA name / GEO id,excl,37888389,1349,,count,"DMS-MaP mutation-profile rows (reads); excluded from NTP items, bridge to PDB missing"
+source-0975d15c28a0,Pfam-A\.regions,C,UniProt accession + Pfam id,fold,129292764,0,,count,domain regions folded into protein packs
+source-0975d15c28a0,(default),C,Pfam id,fold,150673,0,,count,family definition files
+source-10e11a844d41,(default),C,UniProt / BioGRID gene id,fold,2950299,0,,count,"interaction rows folded into protein packs; 15 source MI types kept (not all ""binding"")"
+source-1b5a15586ce7,interpro\.xml,C,InterPro id,fold,54924,0,,count,"entry definitions, rendered as annotation text"
+source-1b5a15586ce7,(default),C,UniProt accession + InterPro id,fold,904908849,0,,count,protein2ipr domain assignment rows folded into protein packs
+source-1fd0ec1af2eb,(default),C,UniProt accession,fold,2962608,0,,count,IntAct interaction rows folded into protein packs
+source-2057c99a8d47,(default),X,-,excl,23592042,0,,count,"SFT-format tables derived from other sources (phase 2 SFT, out of scope of T9; also overlaps protein/molecule sources)"
+source-3361f6950cf1,index/(entry_biounit_chain|interface_annotation|ligand_pocket|ligand_mmp),C,PDB entry / system id,fold,39985812,0,,count,system annotation indices folded into structure/protein/compound packs
+source-3361f6950cf1,(default),X,-,excl,1198590375,0,,count,"sampling splits, similarity/score graphs, cluster tables (PLINDER evaluation machinery; HOLDOUT-related, used for split only)"
+source-42887feb0c12,(default),C,SMILES / InChIKey,fold,763520,0,,count,MoleculeNet benchmark tables; benchmark sources: protected status to be checked before any rendering
+source-541cbb704438,\.a2m|a2m,C,UniProt id,excl,57317687,48736,,count,"MSA alignments of DMS targets; protected eval-linked, not rendered"
+source-541cbb704438,(default),C,UniProt id + mutation,excl,19091345,0,,count,ProteinGym assay rows; protected evaluation data (Contract: not rendered into any item)
+source-545bc49813eb,go\.owl|\.obo,C,GO id,fold,232192,0,,count,GO term definitions
+source-545bc49813eb,\.gpa,C,UniProt accession + GO id,excl,560383847,0,,count,"GPA (560,383,847) vs GAF (560,570,801): counts not equal (diff 186,954); same-content NOT shown. Excluded only to avoid double rendering of the same annotations; treat as a separate group to re-check (rule-based, unchecked)"
+source-545bc49813eb,\.gpi,C,UniProt accession,fold,138479998,0,,count,"GPI = gene-product information (one row per product, 138,479,998), not an annotation copy; kept as a protein-pack facet source"
+source-545bc49813eb,(default),C,UniProt accession + GO id,fold,560570801,0,,count,GOA GAF rows folded into protein packs (evidence codes kept)
+source-88504af8f2ce,S08_proteingym,C,UniProt id,excl,4365,0,,count,"ProteinGym copies: protected evaluation data, not rendered (Contract)"
+source-88504af8f2ce,S31_plinder/HOLDOUT,X,-,excl,1,0,,count,"PLINDER HOLDOUT list: evaluation machinery, not rendered"
+source-88504af8f2ce,S06_interpro|S07_go|S06_pfam|S35_intact|S20_spice|S31_plinder,C,InterPro / GO / Pfam id,fold,257046,0,,count,vocabulary/ontology files: names and parent links rendered into protein-pack annotation facets
+source-88504af8f2ce,(default),C,-,fold,0,0,,count,remaining small files (rule-based)
+source-995e05b92c35,(default),C,"PubChem CID (partial: 29,463 candidate paths)",fold,113986,0,,count,SPICE conformations folded into compound pack where mapped
+source-ccf889fe6089,(default),A,row hash,item,1253230,0,1253230,count,MegaScience reasoning text rows
+source-d5915ab673d7,(default),C,Reactome stable id,fold,18269023,0,,count,native graph records (pathways/reactions) folded into protein packs; version equality only for base stable id
+stitch,protein_chemical\.links,C,STITCH CID + STRING protein,fold,7019540872,0,,count,"database-integrated association candidates (not experiments), folded as relation facets via both-end bridge"
+stitch,\.gz$,C,-,dup,358921926,0,,count,.gz pair of plain table
+stitch,(default),C,STITCH CID,fold,358921926,358921926,,count,chemical names / aliases / chemicals table; used as bridge and name facet
+uniprot-swiss-prot,\.gz$,B-prot,-,dup,575748,0,,count,".dat.gz pair of .dat (575,748 each)"
+uniprot-swiss-prot,(default),B-prot,UniProt accession,item,575748,575748,575748,count,reviewed entries
+uniprot-trembl,\.gz$,B-prot,-,dup,149430635,0,,count,.dat.gz pair of .dat
+uniprot-trembl,(default),B-prot,UniProt accession,fold,149430635,149430635,,count,"unreviewed entries; members of UniRef50 clusters, items counted on the uniref50 row (accession-level alternative = this record count)"
+uniref50,\.gz$,B-prot,-,dup,38840027,0,,count,.fasta.gz pair of .fasta
+uniref50,(default),B-prot,UniRef50 cluster / representative accession,item,38840027,38840027,38840027,est,one item per cluster (upper bound for protein packs; Swiss-Prot entries lie inside clusters); packing choice belongs to T9-02
+uspto-rxn-interleaved,(default),A,row hash,item,1588709,0,1588709,count,reaction text rows
+w1-nonprotein,S28_chembl,C,ChEMBL id / InChIKey,fold,74995136,0,,count,"ChEMBL sqlite rows (activities, assays, molecules): folded into compound packs"
+w1-nonprotein,S12_chebi,C,ChEBI id,fold,17213236,0,,count,ChEBI dump rows
+w1-nonprotein,S14_coconut,B-cpd,COCONUT id / InChIKey,fold,12439160,0,,count,natural products; most rows are tables of 5 formats of the same compounds; folded by InChIKey
+w1-nonprotein,S24_gnps|S22_massbank,C,spectrum id,fold,2662624,0,,count,mass spectra rows; tail
+w1-nonprotein,S37_rhea,C,Rhea id,fold,772461,0,,count,reaction rows
+w1-nonprotein,S30_ord|S27_moleculenet|S25_aqsoldb,C,reaction / SMILES,fold,3774588,4,,count,"ORD reactions, MoleculeNet, AqSolDB: tail"
+w1-nonprotein,\d+_\d+/\d+\.csv\.gz|S29_pubchem_bioassay,C,PubChem AID + CID,fold,279936978,0,,count,PubChem BioAssay per-assay CSV rows: folded into compound/protein packs as assay facets
+w1-nonprotein,(default),C,-,fold,113986,0,,count,SPICE recovered hdf5 (see SPICE row)
+wwpdb-mmcif,(default),B-struct,PDB entry,item,268332,0,268332,count,"one mmCIF per entry; entry records are joined to protein packs via residue-map / structure bridge, kept as their own structure items"
+zinc20-2d,\.txt$,B-cpd,-,dup,1930310026,0,,count,.txt pair of .smi (equal counts per tranche)
+zinc20-2d,(default),B-cpd,ZINC id / InChIKey,item,1930310026,0,1930310026,est,"SMILES per ZINC id (tail library, SMILES only); overlap with PubChem by InChIKey not measured"
+zinc20-3d,(default),C,ZINC id,fold,1108458842,298063298,,count,"3D conformer sdf, folded into zinc20-2d items as 3D facet"

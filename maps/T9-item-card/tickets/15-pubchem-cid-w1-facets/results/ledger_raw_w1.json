@@ -1,0 +1,508 @@
+{
+ "catalog": "/nas/nas8/users/wzc/datasets/_catalog/l1-20261101/",
+ "pubchem_cid_l1": "/nas/nas5/users/wzc/datasets/pubchem-cid/l1/20261102-schema-v2-scale-slim-v1",
+ "tag": "final",
+ "pubchem-cid": {
+  "catalog_records": 1335098764,
+  "retired_duplicate_tables_records": 667549382,
+  "retired_duplicate_tables": [
+   [
+    "CID-PMID.gz",
+    51878601
+   ],
+   [
+    "CID-IUPAC",
+    123762515
+   ],
+   [
+    "CID-Date",
+    124664206
+   ],
+   [
+    "CID-Title",
+    124664206
+   ],
+   [
+    "CID-Synonym-filtered",
+    117915648
+   ],
+   [
+    "CID-SMILES",
+    124664206
+   ]
+  ],
+  "canonical": {}
+ },
+ "w1-nonprotein": {
+  "catalog_records": 391908169,
+  "families": {
+   "aqsoldb": {
+    "entries": 1,
+    "records": 9982
+   },
+   "chebi:pg_dump": {
+    "entries": 1,
+    "records": 16707722
+   },
+   "chebi:sdf_or_owl": {
+    "entries": 4,
+    "records": 505514
+   },
+   "chembl:action_type": {
+    "entries": 1,
+    "records": 35
+   },
+   "chembl:activities": {
+    "entries": 1,
+    "records": 24527044
+   },
+   "chembl:activity_properties": {
+    "entries": 1,
+    "records": 12213211
+   },
+   "chembl:activity_smid": {
+    "entries": 1,
+    "records": 1732478
+   },
+   "chembl:activity_stds_lookup": {
+    "entries": 1,
+    "records": 151
+   },
+   "chembl:activity_supp": {
+    "entries": 1,
+    "records": 1776415
+   },
+   "chembl:activity_supp_map": {
+    "entries": 1,
+    "records": 2010125
+   },
+   "chembl:assay_class_map": {
+    "entries": 1,
+    "records": 244490
+   },
+   "chembl:assay_classification": {
+    "entries": 1,
+    "records": 584
+   },
+   "chembl:assay_parameters": {
+    "entries": 1,
+    "records": 460048
+   },
+   "chembl:assay_type": {
+    "entries": 1,
+    "records": 6
+   },
+   "chembl:assays": {
+    "entries": 1,
+    "records": 1970438
+   },
+   "chembl:atc_classification": {
+    "entries": 1,
+    "records": 5579
+   },
+   "chembl:binding_sites": {
+    "entries": 1,
+    "records": 4545
+   },
+   "chembl:bio_component_sequences": {
+    "entries": 1,
+    "records": 3478
+   },
+   "chembl:bioassay_ontology": {
+    "entries": 1,
+    "records": 311
+   },
+   "chembl:biotherapeutic_components": {
+    "entries": 1,
+    "records": 4415
+   },
+   "chembl:biotherapeutics": {
+    "entries": 1,
+    "records": 23849
+   },
+   "chembl:cell_dictionary": {
+    "entries": 1,
+    "records": 2238
+   },
+   "chembl:chembl_id_lookup": {
+    "entries": 1,
+    "records": 5478952
+   },
+   "chembl:chembl_release": {
+    "entries": 1,
+    "records": 37
+   },
+   "chembl:component_class": {
+    "entries": 1,
+    "records": 13180
+   },
+   "chembl:component_domains": {
+    "entries": 1,
+    "records": 28547
+   },
+   "chembl:component_go": {
+    "entries": 1,
+    "records": 153709
+   },
+   "chembl:component_sequences": {
+    "entries": 1,
+    "records": 12986
+   },
+   "chembl:component_synonyms": {
+    "entries": 1,
+    "records": 121157
+   },
+   "chembl:compound_properties": {
+    "entries": 1,
+    "records": 2901464
+   },
+   "chembl:compound_records": {
+    "entries": 1,
+    "records": 3824604
+   },
+   "chembl:compound_structural_alerts": {
+    "entries": 1,
+    "records": 5020133
+   },
+   "chembl:compound_structures": {
+    "entries": 1,
+    "records": 2897819
+   },
+   "chembl:confidence_score_lookup": {
+    "entries": 1,
+    "records": 10
+   },
+   "chembl:data_validity_lookup": {
+    "entries": 1,
+    "records": 7
+   },
+   "chembl:defined_daily_dose": {
+    "entries": 1,
+    "records": 2721
+   },
+   "chembl:docs": {
+    "entries": 1,
+    "records": 101100
+   },
+   "chembl:domains": {
+    "entries": 1,
+    "records": 3953
+   },
+   "chembl:drug_indication": {
+    "entries": 1,
+    "records": 60055
+   },
+   "chembl:drug_mechanism": {
+    "entries": 1,
+    "records": 7561
+   },
+   "chembl:drug_warning": {
+    "entries": 1,
+    "records": 2304
+   },
+   "chembl:formulations": {
+    "entries": 1,
+    "records": 53430
+   },
+   "chembl:go_classification": {
+    "entries": 1,
+    "records": 309
+   },
+   "chembl:indication_refs": {
+    "entries": 1,
+    "records": 93733
+   },
+   "chembl:ligand_eff": {
+    "entries": 1,
+    "records": 2223169
+   },
+   "chembl:mechanism_refs": {
+    "entries": 1,
+    "records": 13600
+   },
+   "chembl:metabolism": {
+    "entries": 1,
+    "records": 2147
+   },
+   "chembl:metabolism_refs": {
+    "entries": 1,
+    "records": 3296
+   },
+   "chembl:molecule_atc_classification": {
+    "entries": 1,
+    "records": 4567
+   },
+   "chembl:molecule_dictionary": {
+    "entries": 1,
+    "records": 2921148
+   },
+   "chembl:molecule_hierarchy": {
+    "entries": 1,
+    "records": 2828129
+   },
+   "chembl:molecule_synonyms": {
+    "entries": 1,
+    "records": 136061
+   },
+   "chembl:organism_class": {
+    "entries": 1,
+    "records": 4280
+   },
+   "chembl:patent_use_codes": {
+    "entries": 1,
+    "records": 4043
+   },
+   "chembl:pesticide_class_mapping": {
+    "entries": 1,
+    "records": 593
+   },
+   "chembl:pesticide_classification": {
+    "entries": 1,
+    "records": 595
+   },
+   "chembl:predicted_binding_domains": {
+    "entries": 1,
+    "records": 822313
+   },
+   "chembl:product_patents": {
+    "entries": 1,
+    "records": 19705
+   },
+   "chembl:products": {
+    "entries": 1,
+    "records": 45752
+   },
+   "chembl:protein_classification": {
+    "entries": 1,
+    "records": 905
+   },
+   "chembl:relationship_type": {
+    "entries": 1,
+    "records": 6
+   },
+   "chembl:site_components": {
+    "entries": 1,
+    "records": 5908
+   },
+   "chembl:source": {
+    "entries": 1,
+    "records": 67
+   },
+   "chembl:sqlite_stat1": {
+    "entries": 1,
+    "records": 210
+   },
+   "chembl:structural_alert_sets": {
+    "entries": 1,
+    "records": 5
+   },
+   "chembl:structural_alerts": {
+    "entries": 1,
+    "records": 936
+   },
+   "chembl:target_components": {
+    "entries": 1,
+    "records": 17284
+   },
+   "chembl:target_dictionary": {
+    "entries": 1,
+    "records": 18552
+   },
+   "chembl:target_relations": {
+    "entries": 1,
+    "records": 155208
+   },
+   "chembl:target_type": {
+    "entries": 1,
+    "records": 28
+   },
+   "chembl:tissue_dictionary": {
+    "entries": 1,
+    "records": 791
+   },
+   "chembl:usan_stems": {
+    "entries": 1,
+    "records": 834
+   },
+   "chembl:variant_sequences": {
+    "entries": 1,
+    "records": 2836
+   },
+   "chembl:version": {
+    "entries": 1,
+    "records": 11
+   },
+   "chembl:warning_refs": {
+    "entries": 1,
+    "records": 4946
+   },
+   "coconut:csv": {
+    "entries": 1,
+    "records": 738794
+   },
+   "coconut:sdf": {
+    "entries": 2,
+    "records": 1476100
+   },
+   "coconut:sql_dump": {
+    "entries": 1,
+    "records": 10224266
+   },
+   "gnps:all_msp": {
+    "entries": 1,
+    "records": 2090500
+   },
+   "gnps:library_msp": {
+    "entries": 1,
+    "records": 16100
+   },
+   "massbank:json": {
+    "entries": 1,
+    "records": 278012
+   },
+   "massbank:nist_msp": {
+    "entries": 1,
+    "records": 139006
+   },
+   "massbank:riken_msp": {
+    "entries": 1,
+    "records": 139006
+   },
+   "moleculenet": {
+    "entries": 15,
+    "records": 1335666
+   },
+   "ord": {
+    "entries": 99,
+    "records": 2428940
+   },
+   "pubchem_bioassay": {
+    "entries": 29782,
+    "records": 279936978
+   },
+   "rhea:other": {
+    "entries": 4,
+    "records": 772461
+   },
+   "spice": {
+    "entries": 16,
+    "records": 113986
+   }
+  },
+  "bioassay_data_rows_by_state": {
+   "cid_empty": 3938371,
+   "cid_not_in_2d_set": 1103,
+   "counted_in_cid_aggregate": 269391551,
+   "no_item_for_this_cid": 106815,
+   "protected_molecule_hold": 2537136
+  },
+  "bioassay_header_rows_not_data": 3962002,
+  "bioassay_rendered_facets": 5153246,
+  "bioassay_result_rows_in_rendered_counts": 269391438,
+  "bioassay_pairs_active_named_in_text": 5917238,
+  "bioassay_pairs_counted": 261773818,
+  "facet_states_in_v4": [
+   [
+    "bioassay",
+    "rendered",
+    5153246
+   ],
+   [
+    "bioassay",
+    "withheld_protected",
+    5
+   ],
+   [
+    "chebi",
+    "rendered",
+    175578
+   ],
+   [
+    "chebi",
+    "withheld_protected",
+    2
+   ],
+   [
+    "chembl_activity",
+    "rendered",
+    2748959
+   ],
+   [
+    "chembl_activity",
+    "truncated",
+    7453
+   ],
+   [
+    "chembl_activity",
+    "withheld_protected",
+    1
+   ],
+   [
+    "chembl_drug",
+    "rendered",
+    2771634
+   ],
+   [
+    "chembl_drug",
+    "withheld_protected",
+    3
+   ],
+   [
+    "np",
+    "rendered",
+    625094
+   ],
+   [
+    "np",
+    "withheld_protected",
+    6
+   ],
+   [
+    "pc_date",
+    "rendered",
+    124625675
+   ],
+   [
+    "pc_date",
+    "withheld_protected",
+    17
+   ],
+   [
+    "pc_synonym",
+    "duplicate_of_base",
+    3065430
+   ],
+   [
+    "pc_synonym",
+    "rendered",
+    103238095
+   ],
+   [
+    "pc_synonym",
+    "truncated",
+    290911
+   ],
+   [
+    "pc_synonym",
+    "withheld_protected",
+    101
+   ],
+   [
+    "pc_title",
+    "rendered",
+    124620292
+   ],
+   [
+    "pc_title",
+    "withheld_protected",
+    5400
+   ],
+   [
+    "spectra",
+    "rendered",
+    88029
+   ]
+  ]
+ },
+ "seconds": 93.02927756309509
+}

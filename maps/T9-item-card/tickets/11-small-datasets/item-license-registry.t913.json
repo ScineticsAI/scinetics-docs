@@ -1,0 +1,42 @@
+{
+ "pack": "t9-11-small-20261111",
+ "licence_use": "internal non-commercial research only",
+ "written_utc": "2026-11-12T03:45Z",
+ "basis": "user decision 2026-11-12 (T9-13 ## Decision): CLEAN_ALLOW only where permissive terms were found; everything else INTERNAL_RESEARCH_USER_APPROVED with the string found or 'unverified'",
+ "tag_classes": [
+  "CLEAN_ALLOW",
+  "INTERNAL_RESEARCH_USER_APPROVED"
+ ],
+ "sources": {
+  "M01": {
+   "source": "LBDD (lbdd)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "unverified; none found. No card or licence file is held with the data (/nas/nas5/users/wzc/pro5000-imports-20261031/lbdd/ holds example_molblock_charges.pkl, moses_aq_hdf5/, moses_test_scaffold_molblock_charges.pkl, a moses-train LFS pointer). The file names suggest MOSES-derived data; I could not confirm the origin. Repository LICENSE of molecularsets/moses (code): \"Copyright 2018 Insilico Medicine, Inc  Permission is hereby granted, free of charge...\" (MIT text).",
+   "evidence": "https://api.github.com/repos/molecularsets/moses/license (evidence/moses_license.raw, retrieved 2026-11-12T03:02:35Z) | local: L2 manifest license_id=unknown, source_version official-moses-exact-lfs-object-20261103;pro5000-imports-20261031",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:lbdd (desk-approved, licence text not verified)"
+  },
+  "M02": {
+   "source": "MoleculeNet (source-42887feb0c12, deepchem-2020-07)",
+   "tag_class": "INTERNAL_RESEARCH_USER_APPROVED",
+   "license_string": "unverified; none found for the data. moleculenet.org datasets page returned HTTP 404 (evidence/moleculenet_site.err). DeepChem repository LICENSE (code): \"Copyright 2017 PandeLab Permission is hereby granted, free of charge...\" (MIT text); the datasets are third-party collections with their own terms (e.g. HIV, BBBP, Tox21, QM9).",
+   "evidence": "https://api.github.com/repos/deepchem/deepchem/license (evidence/deepchem_license.raw, retrieved 2026-11-12T03:02:36Z) | local: L2 manifest license_id=unknown",
+   "previous_tag": "PERMITTED_INTERNAL_NONCOMMERCIAL:moleculenet (desk-approved, licence text not verified)"
+  }
+ },
+ "counts_by_tag": {
+  "CLEAN_ALLOW": {
+   "items": 0
+  },
+  "INTERNAL_RESEARCH_USER_APPROVED": {
+   "items": 398296,
+   "bytes": 129995178
+  }
+ },
+ "retag_tables": [
+  "patch/license_retag_t913/{main,qm9}.parquet"
+ ],
+ "note": "The qm9 reference question (patch/qm9_reference_candidates) is separate and untouched.",
+ "source_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-retag-sources.csv",
+ "ticket_table": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/13-licence-verification/licence-table.md",
+ "previous_registry": "/nas/nas8/users/wzc/docs/maps/T9-item-card/tickets/11-small-datasets/item-license-registry.json (previous content kept; this file supersedes it for tags)"
+}

@@ -1,0 +1,12 @@
+%% 2026-10-17 早期静态版图示；后续课程状态见 strategy-v2 第 17–18 节。
+flowchart LR
+  base["D1 有效 train catalog<br/>segment / split / mandatory filter"] --> row["定位原始 document_id / 物理行"]
+  row --> exclude{"D2 精确排除命中？"}
+  exclude -->|是| skip["跳过；保留原因与血缘"]
+  exclude -->|否| repl{"小分子 replacement 命中？"}
+  repl -->|是| overlay["读取 overlay tokens / offsets"]
+  repl -->|否| original["读取原始 tokens / offsets"]
+  overlay --> resolved["当前可重放的逻辑卡片"]
+  original --> resolved
+  resolved -.待统一冻结.-> selection["候选选择 + 课程清单"]
+  selection -.待集成验收.-> train["D2 训练 loader / packing"]

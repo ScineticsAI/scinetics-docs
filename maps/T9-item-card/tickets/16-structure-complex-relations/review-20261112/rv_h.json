@@ -1,0 +1,97 @@
+{
+ "copy_rows_structure_with_same_name_in_tree": 1965363,
+ "copy_rows_structure_same_name_AND_same_n_atoms_and_chains(any tree row with that name)": 1965363,
+ "ppi_reader_replay": {
+  "entries": 300,
+  "identical": 300,
+  "differ": 0,
+  "skipped_big": 3,
+  "member_records_read": 2777,
+  "seed": 17
+ },
+ "ppi_residue_count_semantics": {
+  "tested": 60,
+  "n_residues_equals_distinct_ATOM_residues": 0,
+  "mismatch_examples": [
+   [
+    "8e74_A_B",
+    [
+     [
+      "A",
+      95,
+      0
+     ],
+     [
+      "B",
+      119,
+      0
+     ]
+    ]
+   ],
+   [
+    "4i0p_B_C",
+    [
+     [
+      "B",
+      23,
+      0
+     ],
+     [
+      "C",
+      31,
+      0
+     ]
+    ]
+   ],
+   [
+    "2gey_C_D",
+    [
+     [
+      "C",
+      88,
+      0
+     ],
+     [
+      "D",
+      82,
+      0
+     ]
+    ]
+   ]
+  ]
+ },
+ "plinder_reader_replay": {
+  "n": 300,
+  "identical": 300,
+  "differ": 0,
+  "seed": 23
+ },
+ "plinder_base_item_split_mismatch_prio_aware": 0,
+ "plinder_seg_by_split": {
+  "test": 723,
+  "dev": 725,
+  "train": 139416
+ },
+ "ppi_seg_by_split": {
+  "train": 213069,
+  "dev": 1111,
+  "test": 1091
+ },
+ "seg_license_ids": {
+  "ppi_interface": [
+   [
+    "ppiref",
+    3,
+    215271
+   ]
+  ],
+  "plinder_system": [
+   [
+    "plinder",
+    3,
+    140864
+   ]
+  ]
+ },
+ "seconds": 125.3
+}

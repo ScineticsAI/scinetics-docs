@@ -1,0 +1,11 @@
+{
+  "time": 1794987578.2874868,
+  "scope": "existing consumption logs only, old optimizer step104 versus new108; no source data scans",
+  "old104_rows": 224,
+  "new108_rows": 192,
+  "overlap_count": 0,
+  "overlap_rows": [],
+  "new108_lane": "not recorded by migration consumption logger; cannot attribute lane from these records",
+  "numerical_stability": "unresolved; finite samples do not explain gradient spike",
+  "new108_grad_norm": 23906212.515675925
+}

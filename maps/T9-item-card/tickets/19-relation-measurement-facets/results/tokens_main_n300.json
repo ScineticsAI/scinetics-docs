@@ -1,0 +1,30 @@
+{
+ "ligand_affinity": {
+  "sections": 738348,
+  "bytes": 937191964,
+  "sample_n": 300,
+  "tokens_per_byte": 0.5148438157367214,
+  "tokens_estimate": 482507486
+ },
+ "bdb_measure": {
+  "sections": 88820,
+  "bytes": 27623998,
+  "sample_n": 300,
+  "tokens_per_byte": 0.38422430722234346,
+  "tokens_estimate": 10613811
+ },
+ "aseq": {
+  "items": 255426,
+  "bytes": 598454105,
+  "sample_n": 300,
+  "tokens_per_byte": 0.4330160255654348,
+  "tokens_estimate": 259140218
+ },
+ "stab": {
+  "items": 243338,
+  "bytes": 3063982492,
+  "sample_n": 300,
+  "tokens_per_byte": 0.7226224820274784,
+  "tokens_estimate": 2214102633
+ }
+}
